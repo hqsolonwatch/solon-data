@@ -136,6 +136,12 @@
    "total": 5000.0
   },
   {
+   "committee_id": "C00004994",
+   "name": "NATIONAL ASSOCIATION OF PROFESSIONAL INSURANCE AGENTS POLITICAL ACTION COMMITTEE (PIAPAC)",
+   "connected_org": "NATIONAL ASSOCIATION OF PROFESSIONAL INSURANCE AGENTS",
+   "total": 5000.0
+  },
+  {
    "committee_id": "C00004473",
    "name": "NATIONAL TELECOMMUNICATIONS COOPERATIVE ASSOCIATION RURAL BROADBAND PAC",
    "connected_org": "NATIONAL TELECOMMUNICATIONS COOPERATIVE ASSOCIATION",
@@ -570,12 +576,12 @@
  ],
  "pac_by_type": [
   {
-   "type": "Corporate PACs",
-   "total": 99575.0
+   "type": "Trade association PACs",
+   "total": 101600.0
   },
   {
-   "type": "Trade association PACs",
-   "total": 96600.0
+   "type": "Corporate PACs",
+   "total": 99575.0
   },
   {
    "type": "Membership group PACs",

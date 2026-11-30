@@ -340,12 +340,6 @@
    "total": 6000.0
   },
   {
-   "committee_id": "C00391979",
-   "name": "HERZOG PAC",
-   "connected_org": "HERZOG",
-   "total": 6000.0
-  },
-  {
    "committee_id": "C00022343",
    "name": "INDEPENDENT INSURANCE AGENTS & BROKERS OF AMERICA, INC. POLITICAL ACTION COMMITTEE (INSURPAC)",
    "connected_org": "INDEPENDENT INSURANCE AGENTS & BROKERS OF AMERICA, INC.",
@@ -751,6 +745,12 @@
    "committee_id": "C00007450",
    "name": "AMERICAN GAS ASSOCIATION POLITICAL ACTION COMMITTEE",
    "connected_org": "AMERICAN GAS ASSOCIATION",
+   "total": 3500.0
+  },
+  {
+   "committee_id": "C00391979",
+   "name": "HERZOG PAC",
+   "connected_org": "HERZOG",
    "total": 3500.0
   },
   {
@@ -1735,7 +1735,7 @@
  "pac_by_type": [
   {
    "type": "Corporate PACs",
-   "total": 377209.0
+   "total": 374709.0
   },
   {
    "type": "Trade association PACs",

@@ -1138,6 +1138,12 @@
    "total": 1000.0
   },
   {
+   "committee_id": "C00390583",
+   "name": "BHFS-E, PC PAC (BROWNSTEIN HYATT FARBER SCHRECK POLITICAL ACTION COMMITTEE)",
+   "connected_org": "BHFS-E, PC",
+   "total": 1000.0
+  },
+  {
    "committee_id": "C00325332",
    "name": "AMERICAN SENIORS HOUSING ASSOCIATION (SENIORS HOUSING PAC)",
    "connected_org": null,
@@ -1336,12 +1342,6 @@
    "total": 1000.0
   },
   {
-   "committee_id": "C00390583",
-   "name": "BHFS-E, PC PAC (BROWNSTEIN HYATT FARBER SCHRECK POLITICAL ACTION COMMITTEE)",
-   "connected_org": "BHFS-E, PC",
-   "total": 500.0
-  },
-  {
    "committee_id": "C00038604",
    "name": "AMERICAN FINANCIAL SERVICES ASSOCIATION PAC",
    "connected_org": "AMERICAN FINANCIAL SERVICES ASSOCIATION",
@@ -1405,7 +1405,7 @@
  "pac_by_type": [
   {
    "type": "Corporate PACs",
-   "total": 228855.0
+   "total": 229355.0
   },
   {
    "type": "Labor union PACs",

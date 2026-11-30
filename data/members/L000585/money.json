@@ -2296,6 +2296,12 @@
    "total": 1000.0
   },
   {
+   "committee_id": "C00390583",
+   "name": "BHFS-E, PC PAC (BROWNSTEIN HYATT FARBER SCHRECK POLITICAL ACTION COMMITTEE)",
+   "connected_org": "BHFS-E, PC",
+   "total": 1000.0
+  },
+  {
    "committee_id": "C00099945",
    "name": "WEC ENERGY GROUP POLITICAL ACTION COMMITTEE",
    "connected_org": "WEC ENERGY GROUP, INC.",
@@ -2824,12 +2830,6 @@
    "total": 1000.0
   },
   {
-   "committee_id": "C00390583",
-   "name": "BHFS-E, PC PAC (BROWNSTEIN HYATT FARBER SCHRECK POLITICAL ACTION COMMITTEE)",
-   "connected_org": "BHFS-E, PC",
-   "total": 500.0
-  },
-  {
    "committee_id": "C00382143",
    "name": "ASSOCIATION OF FUNDRAISING PROFESSIONALS POLITICAL ACTION COMMITTEE",
    "connected_org": "ASSOCIATION OF FUNDRAISING PROFESSIONALS",
@@ -2881,7 +2881,7 @@
  "pac_by_type": [
   {
    "type": "Corporate PACs",
-   "total": 1110000.0
+   "total": 1110500.0
   },
   {
    "type": "Trade association PACs",

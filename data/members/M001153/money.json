@@ -52,6 +52,12 @@
    "total": 6000.0
   },
   {
+   "committee_id": "C00549865",
+   "name": "CHENEGA CORPORATION PAC (CHENEGA PAC)",
+   "connected_org": null,
+   "total": 5500.0
+  },
+  {
    "committee_id": "C00197228",
    "name": "ELEVANCE HEALTH, INC. POLITICAL ACTION COMMITTEE (ELEVANCE HEALTH PAC)",
    "connected_org": "ELEVANCE HEALTH, INC.",
@@ -139,12 +145,6 @@
    "committee_id": "C00142299",
    "name": "JACOBS SOLUTIONS, INC. POLITICAL ACTION COMMITTEE (JACOBS PAC)",
    "connected_org": "JACOBS SOLUTIONS, INC.",
-   "total": 4500.0
-  },
-  {
-   "committee_id": "C00549865",
-   "name": "CHENEGA CORPORATION PAC (CHENEGA PAC)",
-   "connected_org": null,
    "total": 4500.0
   },
   {
@@ -1009,7 +1009,7 @@
  "pac_by_type": [
   {
    "type": "Corporate PACs",
-   "total": 219000.0
+   "total": 220000.0
   },
   {
    "type": "Trade association PACs",

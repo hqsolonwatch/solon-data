@@ -556,6 +556,12 @@
    "total": 4500.0
   },
   {
+   "committee_id": "C00399063",
+   "name": "KEYCORP ADVOCATES FUND-FEDERAL",
+   "connected_org": "KEYCORP",
+   "total": 4500.0
+  },
+  {
    "committee_id": "C00039578",
    "name": "THE COUNCIL OF INSURANCE AGENTS & BROKERS POLITICAL ACTION COMMITTEE",
    "connected_org": "COUNCIL OF INSURANCE AGENTS & BROKERS",
@@ -727,12 +733,6 @@
    "committee_id": "C00254656",
    "name": "SUGAR CANE GROWERS COOPERATIVE OF FLORIDA (PAC)",
    "connected_org": "SUGAR CANE GROWERS COOPERATIVE OF FLORIDA (PAC)",
-   "total": 2500.0
-  },
-  {
-   "committee_id": "C00399063",
-   "name": "KEYCORP ADVOCATES FUND-FEDERAL",
-   "connected_org": "KEYCORP",
    "total": 2500.0
   },
   {
@@ -1381,7 +1381,7 @@
  "pac_by_type": [
   {
    "type": "Corporate PACs",
-   "total": 250749.0
+   "total": 252749.0
   },
   {
    "type": "Trade association PACs",

@@ -1162,6 +1162,12 @@
    "total": 6000.0
   },
   {
+   "committee_id": "C00390583",
+   "name": "BHFS-E, PC PAC (BROWNSTEIN HYATT FARBER SCHRECK POLITICAL ACTION COMMITTEE)",
+   "connected_org": "BHFS-E, PC",
+   "total": 6000.0
+  },
+  {
    "committee_id": "C00405076",
    "name": "BEST BUY CO., INC. EMPLOYEE POLITICAL FORUM",
    "connected_org": "BEST BUY CO., INC.",
@@ -2215,12 +2221,6 @@
    "committee_id": "C00479998",
    "name": "TENASKA INC EMPLOYEES POLITICAL ACTION COMMITTEE",
    "connected_org": null,
-   "total": 4000.0
-  },
-  {
-   "committee_id": "C00390583",
-   "name": "BHFS-E, PC PAC (BROWNSTEIN HYATT FARBER SCHRECK POLITICAL ACTION COMMITTEE)",
-   "connected_org": "BHFS-E, PC",
    "total": 4000.0
   },
   {
@@ -3703,7 +3703,7 @@
  "pac_by_type": [
   {
    "type": "Corporate PACs",
-   "total": 1828655.0
+   "total": 1830655.0
   },
   {
    "type": "Trade association PACs",

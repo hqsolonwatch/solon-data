@@ -742,6 +742,12 @@
    "total": 5000.0
   },
   {
+   "committee_id": "C00390583",
+   "name": "BHFS-E, PC PAC (BROWNSTEIN HYATT FARBER SCHRECK POLITICAL ACTION COMMITTEE)",
+   "connected_org": "BHFS-E, PC",
+   "total": 5000.0
+  },
+  {
    "committee_id": "C00409714",
    "name": "FINANCIAL SERVICES INSTITUTE PAC",
    "connected_org": null,
@@ -1214,12 +1220,6 @@
    "name": "SOFI TECHNOLOGIES INC. POLITICAL ACTION COMMITTEE",
    "connected_org": "SOFI TECHNOLOGIES, INC.",
    "total": 3500.0
-  },
-  {
-   "committee_id": "C00390583",
-   "name": "BHFS-E, PC PAC (BROWNSTEIN HYATT FARBER SCHRECK POLITICAL ACTION COMMITTEE)",
-   "connected_org": "BHFS-E, PC",
-   "total": 3000.0
   },
   {
    "committee_id": "C00402107",
@@ -1933,7 +1933,7 @@
  "pac_by_type": [
   {
    "type": "Corporate PACs",
-   "total": 979750.0
+   "total": 981750.0
   },
   {
    "type": "Trade association PACs",

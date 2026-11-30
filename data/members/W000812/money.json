@@ -310,12 +310,6 @@
    "total": 10000.0
   },
   {
-   "committee_id": "C00524314",
-   "name": "AMERICA'S FIRST PAC",
-   "connected_org": "WITTMAN",
-   "total": 10000.0
-  },
-  {
    "committee_id": "C00817338",
    "name": "MVL PAC",
    "connected_org": null,
@@ -325,6 +319,12 @@
    "committee_id": "C00818542",
    "name": "FIELD OF DREAMS PAC",
    "connected_org": "FINSTAD",
+   "total": 10000.0
+  },
+  {
+   "committee_id": "C00524314",
+   "name": "AMERICA'S FIRST PAC",
+   "connected_org": "WITTMAN",
    "total": 10000.0
   },
   {
@@ -1390,6 +1390,12 @@
    "total": 1500.0
   },
   {
+   "committee_id": "C00390583",
+   "name": "BHFS-E, PC PAC (BROWNSTEIN HYATT FARBER SCHRECK POLITICAL ACTION COMMITTEE)",
+   "connected_org": "BHFS-E, PC",
+   "total": 1500.0
+  },
+  {
    "committee_id": "C00365122",
    "name": "VISA, INC. POLITICAL ACTION COMMITTEE",
    "connected_org": "VISA INC",
@@ -1477,12 +1483,6 @@
    "committee_id": "C00397851",
    "name": "CENTENE CORPORATION POLITICAL ACTION COMMITTEE (CENTENE PAC)",
    "connected_org": "CENTENE CORPORATION POLITICAL ACTION COMMITTEE (CENTENE PAC)",
-   "total": 1000.0
-  },
-  {
-   "committee_id": "C00390583",
-   "name": "BHFS-E, PC PAC (BROWNSTEIN HYATT FARBER SCHRECK POLITICAL ACTION COMMITTEE)",
-   "connected_org": "BHFS-E, PC",
    "total": 1000.0
   },
   {
@@ -1597,7 +1597,7 @@
  "pac_by_type": [
   {
    "type": "Corporate PACs",
-   "total": 712250.0
+   "total": 712750.0
   },
   {
    "type": "Trade association PACs",

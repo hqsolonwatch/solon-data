@@ -370,6 +370,12 @@
    "total": 5000.0
   },
   {
+   "committee_id": "C00479998",
+   "name": "TENASKA INC EMPLOYEES POLITICAL ACTION COMMITTEE",
+   "connected_org": null,
+   "total": 5000.0
+  },
+  {
    "committee_id": "C00438754",
    "name": "ENERGY TRANSFER EMPLOYEE MANAGEMENT COMPANY PAC (ENERGY TRANSFER PAC)",
    "connected_org": "ENERGY TRANSFER EMPLOYEE MANAGEMENT COMPANY",
@@ -430,6 +436,12 @@
    "total": 4500.0
   },
   {
+   "committee_id": "C00931212",
+   "name": "RADIANT INDUSTRIES, INC. PAC",
+   "connected_org": "RADIANT INDUSTRIES, INC",
+   "total": 4500.0
+  },
+  {
    "committee_id": "C00074096",
    "name": "DOW INC. PAC (DOWPAC)",
    "connected_org": "DOW INC.",
@@ -445,12 +457,6 @@
    "committee_id": "C00281212",
    "name": "BAE SYSTEMS INC. POLITICAL ACTION COMMITTEE (BAE SYSTEMS USA PAC)",
    "connected_org": "BAE SYSTEMS",
-   "total": 4000.0
-  },
-  {
-   "committee_id": "C00479998",
-   "name": "TENASKA INC EMPLOYEES POLITICAL ACTION COMMITTEE",
-   "connected_org": null,
    "total": 4000.0
   },
   {
@@ -661,12 +667,6 @@
    "committee_id": "C00418269",
    "name": "AMERICAN COMMERCIAL BARGE LINE LLC PAC",
    "connected_org": null,
-   "total": 2500.0
-  },
-  {
-   "committee_id": "C00931212",
-   "name": "RADIANT INDUSTRIES, INC. PAC",
-   "connected_org": "RADIANT INDUSTRIES, INC",
    "total": 2500.0
   },
   {
@@ -1225,7 +1225,7 @@
  "pac_by_type": [
   {
    "type": "Corporate PACs",
-   "total": 456050.0
+   "total": 459050.0
   },
   {
    "type": "Trade association PACs",

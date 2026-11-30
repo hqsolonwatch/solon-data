@@ -1780,6 +1780,12 @@
    "total": 3000.0
   },
   {
+   "committee_id": "C00390583",
+   "name": "BHFS-E, PC PAC (BROWNSTEIN HYATT FARBER SCHRECK POLITICAL ACTION COMMITTEE)",
+   "connected_org": "BHFS-E, PC",
+   "total": 3000.0
+  },
+  {
    "committee_id": "C00283135",
    "name": "NATIONAL ASSOCIATION OF BENEFITS AND INSURANCE PROFESSIONALS PAC (NABIP PAC)",
    "connected_org": "NATIONAL ASSOCIATION OF BENEFITS AND INSURANCE PROFESSIONALS",
@@ -2437,12 +2443,6 @@
    "committee_id": "C00471540",
    "name": "ENVIRONMENTAL DEFENSE ACTION FUND PAC (EDAF PAC)",
    "connected_org": "ENVIRONMENTAL DEFENSE ACTION FUND",
-   "total": 2000.0
-  },
-  {
-   "committee_id": "C00390583",
-   "name": "BHFS-E, PC PAC (BROWNSTEIN HYATT FARBER SCHRECK POLITICAL ACTION COMMITTEE)",
-   "connected_org": "BHFS-E, PC",
    "total": 2000.0
   },
   {
@@ -3727,7 +3727,7 @@
  "pac_by_type": [
   {
    "type": "Corporate PACs",
-   "total": 798175.0
+   "total": 799175.0
   },
   {
    "type": "Leadership PACs (run by other politicians)",

@@ -418,12 +418,6 @@
    "total": 4000.0
   },
   {
-   "committee_id": "C00391979",
-   "name": "HERZOG PAC",
-   "connected_org": "HERZOG",
-   "total": 4000.0
-  },
-  {
    "committee_id": "C00073056",
    "name": "MASTERS, MATES AND PILOTS POLITICAL CONTRIBUTION FUND",
    "connected_org": "MASTERS, MATES AND PILOTS POLITICAL CONTRIBUTION FUND",
@@ -799,6 +793,12 @@
    "committee_id": "C00014019",
    "name": "COMMITTEE ORGANIZED FOR THE TRADING OF COTTON PAC OF THE AMERICAN COTTON SHIPPERS ASSOCIAT",
    "connected_org": "AMERICAN COTTON SHIPPERS ASSN",
+   "total": 2000.0
+  },
+  {
+   "committee_id": "C00391979",
+   "name": "HERZOG PAC",
+   "connected_org": "HERZOG",
    "total": 2000.0
   },
   {
@@ -1225,7 +1225,7 @@
  "pac_by_type": [
   {
    "type": "Corporate PACs",
-   "total": 281876.0
+   "total": 279876.0
   },
   {
    "type": "Trade association PACs",

@@ -796,6 +796,12 @@
    "total": 2000.0
   },
   {
+   "committee_id": "C00390583",
+   "name": "BHFS-E, PC PAC (BROWNSTEIN HYATT FARBER SCHRECK POLITICAL ACTION COMMITTEE)",
+   "connected_org": "BHFS-E, PC",
+   "total": 2000.0
+  },
+  {
    "committee_id": "C00730531",
    "name": "TEXANS FOR RONNY JACKSON",
    "connected_org": "TEAM RONNY",
@@ -1054,12 +1060,6 @@
    "total": 1000.0
   },
   {
-   "committee_id": "C00390583",
-   "name": "BHFS-E, PC PAC (BROWNSTEIN HYATT FARBER SCHRECK POLITICAL ACTION COMMITTEE)",
-   "connected_org": "BHFS-E, PC",
-   "total": 1000.0
-  },
-  {
    "committee_id": "C00177436",
    "name": "UNUM GROUP POLITICAL ACTION COMMITTEE (UNUMPAC)",
    "connected_org": "UNUM GROUP",
@@ -1093,7 +1093,7 @@
  "pac_by_type": [
   {
    "type": "Corporate PACs",
-   "total": 203250.0
+   "total": 204250.0
   },
   {
    "type": "Trade association PACs",

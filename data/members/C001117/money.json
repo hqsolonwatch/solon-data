@@ -970,12 +970,6 @@
    "total": 2000.0
   },
   {
-   "committee_id": "C00391979",
-   "name": "HERZOG PAC",
-   "connected_org": "HERZOG",
-   "total": 2000.0
-  },
-  {
    "committee_id": "C00101766",
    "name": "UNITED AIRLINES, INC. POLITICAL ACTION COMMITTEE (UAPAC)",
    "connected_org": "UNITED AIRLINES, INC.",
@@ -1234,6 +1228,12 @@
    "total": 1000.0
   },
   {
+   "committee_id": "C00391979",
+   "name": "HERZOG PAC",
+   "connected_org": "HERZOG",
+   "total": 1000.0
+  },
+  {
    "committee_id": "C00339499",
    "name": "PITNEY BOWES INC. POLITICAL ACTION COMMITTEE",
    "connected_org": "PITNEY BOWES INC.",
@@ -1285,7 +1285,7 @@
  "pac_by_type": [
   {
    "type": "Corporate PACs",
-   "total": 438000.0
+   "total": 437000.0
   },
   {
    "type": "Trade association PACs",

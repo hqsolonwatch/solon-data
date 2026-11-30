@@ -574,6 +574,12 @@
    "total": 4500.0
   },
   {
+   "committee_id": "C00390583",
+   "name": "BHFS-E, PC PAC (BROWNSTEIN HYATT FARBER SCHRECK POLITICAL ACTION COMMITTEE)",
+   "connected_org": "BHFS-E, PC",
+   "total": 4500.0
+  },
+  {
    "committee_id": "C00893370",
    "name": "URSA MAJOR TECHNOLOGIES INC PAC (URSA MAJOR PAC)",
    "connected_org": "URSA MAJOR TECHNOLOGIES, INC.",
@@ -685,12 +691,6 @@
    "committee_id": "C00007070",
    "name": "TEXAS INSTRUMENTS INCORPORATED POLITICAL ACTION COMMITTEE (TI PAC)",
    "connected_org": "TEXAS INSTRUMENTS INCORPORATED",
-   "total": 3000.0
-  },
-  {
-   "committee_id": "C00390583",
-   "name": "BHFS-E, PC PAC (BROWNSTEIN HYATT FARBER SCHRECK POLITICAL ACTION COMMITTEE)",
-   "connected_org": "BHFS-E, PC",
    "total": 3000.0
   },
   {
@@ -1387,7 +1387,7 @@
  "pac_by_type": [
   {
    "type": "Corporate PACs",
-   "total": 476050.0
+   "total": 477550.0
   },
   {
    "type": "Trade association PACs",

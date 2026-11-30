@@ -436,15 +436,15 @@
    "total": 5000.0
   },
   {
-   "committee_id": "C00203497",
-   "name": "HOUSTON FIRE FIGHTERS POLITICAL ACTION FUND, INTERNATIONAL ASSOCIATION OF FIRE FIGHTERS",
-   "connected_org": "HOUSTON PROFRESSIONAL FIREFIGHTERS ASSOC. - LOCAL 341",
-   "total": 5000.0
-  },
-  {
    "committee_id": "C00001388",
    "name": "DAIRY FARMERS OF AMERICA, INC. POLITICAL ACTION COMMITTEE; AKA DFA-PAC",
    "connected_org": "DAIRY FARMERS OF AMERICA, INC.",
+   "total": 5000.0
+  },
+  {
+   "committee_id": "C00203497",
+   "name": "HOUSTON FIRE FIGHTERS POLITICAL ACTION FUND, INTERNATIONAL ASSOCIATION OF FIRE FIGHTERS",
+   "connected_org": "HOUSTON PROFRESSIONAL FIREFIGHTERS ASSOC. - LOCAL 341",
    "total": 5000.0
   },
   {
@@ -847,6 +847,12 @@
    "committee_id": "C00488080",
    "name": "NATIONAL STRIPPER WELL ASSOCIATION PAC (NSWA PAC)",
    "connected_org": "NATIONAL STRIPPER WELL ASSOCIATION",
+   "total": 2500.0
+  },
+  {
+   "committee_id": "C00028787",
+   "name": "NATIONAL CATTLEMEN'S BEEF ASSOCIATION POLITICAL ACTION COMMITTEE (NCBA-PAC)",
+   "connected_org": "NATIONAL CATTLEMEN'S BEEF ASSOCIATION",
    "total": 2500.0
   },
   {
@@ -1525,7 +1531,7 @@
  "pac_by_type": [
   {
    "type": "Trade association PACs",
-   "total": 219000.0
+   "total": 221500.0
   },
   {
    "type": "Corporate PACs",

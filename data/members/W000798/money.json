@@ -616,6 +616,12 @@
    "total": 4000.0
   },
   {
+   "committee_id": "C00390583",
+   "name": "BHFS-E, PC PAC (BROWNSTEIN HYATT FARBER SCHRECK POLITICAL ACTION COMMITTEE)",
+   "connected_org": "BHFS-E, PC",
+   "total": 4000.0
+  },
+  {
    "committee_id": "C00880237",
    "name": "CONSERVATIVE CLIMATE ACTION PAC",
    "connected_org": "NONE",
@@ -685,12 +691,6 @@
    "committee_id": "C00177436",
    "name": "UNUM GROUP POLITICAL ACTION COMMITTEE (UNUMPAC)",
    "connected_org": "UNUM GROUP",
-   "total": 3000.0
-  },
-  {
-   "committee_id": "C00390583",
-   "name": "BHFS-E, PC PAC (BROWNSTEIN HYATT FARBER SCHRECK POLITICAL ACTION COMMITTEE)",
-   "connected_org": "BHFS-E, PC",
    "total": 3000.0
   },
   {
@@ -1339,7 +1339,7 @@
  "pac_by_type": [
   {
    "type": "Corporate PACs",
-   "total": 424348.0
+   "total": 425348.0
   },
   {
    "type": "Trade association PACs",

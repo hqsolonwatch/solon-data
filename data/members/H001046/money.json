@@ -532,12 +532,6 @@
    "total": 2500.0
   },
   {
-   "committee_id": "C00391979",
-   "name": "HERZOG PAC",
-   "connected_org": "HERZOG",
-   "total": 2500.0
-  },
-  {
    "committee_id": "C00475673",
    "name": "NATIONAL SORGHUM PRODUCERS POLITICAL ACTION COMMITTEE",
    "connected_org": "NATIONAL SORGHUM PRODUCERS",
@@ -1126,6 +1120,12 @@
    "total": 1000.0
   },
   {
+   "committee_id": "C00390583",
+   "name": "BHFS-E, PC PAC (BROWNSTEIN HYATT FARBER SCHRECK POLITICAL ACTION COMMITTEE)",
+   "connected_org": "BHFS-E, PC",
+   "total": 1000.0
+  },
+  {
    "committee_id": "C00382424",
    "name": "AMERICAN COLLEGE OF SURGEONS PROFESSIONAL ASSOCIATION PAC",
    "connected_org": "AMERICAN COLLEGE OF SURGEONS PROFESSIONAL ASSOCIATION",
@@ -1189,7 +1189,7 @@
  "pac_by_type": [
   {
    "type": "Corporate PACs",
-   "total": 322607.0
+   "total": 321107.0
   },
   {
    "type": "Trade association PACs",

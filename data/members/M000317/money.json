@@ -1000,6 +1000,12 @@
    "total": 2500.0
   },
   {
+   "committee_id": "C00390583",
+   "name": "BHFS-E, PC PAC (BROWNSTEIN HYATT FARBER SCHRECK POLITICAL ACTION COMMITTEE)",
+   "connected_org": "BHFS-E, PC",
+   "total": 2500.0
+  },
+  {
    "committee_id": "C00571141",
    "name": "UCB, INC. POLITICAL ACTION COMMITTEE",
    "connected_org": null,
@@ -1195,12 +1201,6 @@
    "committee_id": "C00035675",
    "name": "BRISTOL-MYERS SQUIBB COMPANY POLITICAL ACTION COMMITTEE",
    "connected_org": "BRISTOL-MYERS SQUIBB COMPANY",
-   "total": 2000.0
-  },
-  {
-   "committee_id": "C00390583",
-   "name": "BHFS-E, PC PAC (BROWNSTEIN HYATT FARBER SCHRECK POLITICAL ACTION COMMITTEE)",
-   "connected_org": "BHFS-E, PC",
    "total": 2000.0
   },
   {
@@ -1867,7 +1867,7 @@
  "pac_by_type": [
   {
    "type": "Corporate PACs",
-   "total": 387000.0
+   "total": 387500.0
   },
   {
    "type": "Trade association PACs",

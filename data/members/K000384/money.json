@@ -70,6 +70,12 @@
    "total": 4000.0
   },
   {
+   "committee_id": "C00390583",
+   "name": "BHFS-E, PC PAC (BROWNSTEIN HYATT FARBER SCHRECK POLITICAL ACTION COMMITTEE)",
+   "connected_org": "BHFS-E, PC",
+   "total": 4000.0
+  },
+  {
    "committee_id": "C00034488",
    "name": "ANHEUSER-BUSCH COMPANIES LLC POLITICAL ACTION COMMITTEE",
    "connected_org": null,
@@ -292,12 +298,6 @@
    "total": 1000.0
   },
   {
-   "committee_id": "C00390583",
-   "name": "BHFS-E, PC PAC (BROWNSTEIN HYATT FARBER SCHRECK POLITICAL ACTION COMMITTEE)",
-   "connected_org": "BHFS-E, PC",
-   "total": 1000.0
-  },
-  {
    "committee_id": "C00063164",
    "name": "MCDONALDS CORPORATION POLITICAL ACTION COMMITTEE",
    "connected_org": "MCDONALDS CORPORATION",
@@ -481,7 +481,7 @@
  "pac_by_type": [
   {
    "type": "Corporate PACs",
-   "total": 84208.0
+   "total": 87208.0
   },
   {
    "type": "Trade association PACs",

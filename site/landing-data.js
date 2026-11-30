@@ -164,7 +164,7 @@ var MEMBERS = [
       "sectors": [
         [
           "Corporate PACs",
-          1109863
+          1112363
         ],
         [
           "Trade association PACs",
@@ -584,7 +584,7 @@ var ROLLCALLS = {
 };
 
 var SCHEDULE = {
-  "updated": "2026-11-29",
+  "updated": "2026-11-30",
   "house": {
     "week": "November 30",
     "rows": [

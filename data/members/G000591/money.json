@@ -544,6 +544,12 @@
    "total": 1500.0
   },
   {
+   "committee_id": "C00390583",
+   "name": "BHFS-E, PC PAC (BROWNSTEIN HYATT FARBER SCHRECK POLITICAL ACTION COMMITTEE)",
+   "connected_org": "BHFS-E, PC",
+   "total": 1500.0
+  },
+  {
    "committee_id": "C00308478",
    "name": "USA RICE FEDERATION PAC",
    "connected_org": "USA RICE FEDERATION",
@@ -583,12 +589,6 @@
    "committee_id": "C00393298",
    "name": "HERBALIFE INTERNATIONAL INC. PAC",
    "connected_org": "HERBALIFE INTERNATIONAL INC.",
-   "total": 1000.0
-  },
-  {
-   "committee_id": "C00390583",
-   "name": "BHFS-E, PC PAC (BROWNSTEIN HYATT FARBER SCHRECK POLITICAL ACTION COMMITTEE)",
-   "connected_org": "BHFS-E, PC",
    "total": 1000.0
   },
   {
@@ -823,7 +823,7 @@
  "pac_by_type": [
   {
    "type": "Corporate PACs",
-   "total": 208750.0
+   "total": 209250.0
   },
   {
    "type": "Trade association PACs",

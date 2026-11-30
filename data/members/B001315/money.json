@@ -790,6 +790,12 @@
    "total": 4000.0
   },
   {
+   "committee_id": "C00390583",
+   "name": "BHFS-E, PC PAC (BROWNSTEIN HYATT FARBER SCHRECK POLITICAL ACTION COMMITTEE)",
+   "connected_org": "BHFS-E, PC",
+   "total": 4000.0
+  },
+  {
    "committee_id": "C00171843",
    "name": "LIBERTY MUTUAL INSURANCE COMPANY - PAC",
    "connected_org": "LIBERTY MUTUAL INSURANCE COMPANY",
@@ -1876,12 +1882,6 @@
    "total": 1000.0
   },
   {
-   "committee_id": "C00390583",
-   "name": "BHFS-E, PC PAC (BROWNSTEIN HYATT FARBER SCHRECK POLITICAL ACTION COMMITTEE)",
-   "connected_org": "BHFS-E, PC",
-   "total": 1000.0
-  },
-  {
    "committee_id": "C00034470",
    "name": "DIAGEO NORTH AMERICA, INC. EMPLOYEES' POLITICAL PARTICIPATION COMMITTEE (DIAGEO PAC)",
    "connected_org": "DIAGEO NORTH AMERICA, INC.",
@@ -1975,7 +1975,7 @@
  "pac_by_type": [
   {
    "type": "Corporate PACs",
-   "total": 458500.0
+   "total": 461500.0
   },
   {
    "type": "Trade association PACs",

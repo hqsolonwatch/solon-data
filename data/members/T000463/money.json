@@ -430,6 +430,12 @@
    "total": 3000.0
   },
   {
+   "committee_id": "C00297085",
+   "name": "EASTMAN KODAK COMPANY EMPLOYEE POLITICAL ACTION COMMITTEE",
+   "connected_org": "EASTMAN KODAK COMPANY",
+   "total": 3000.0
+  },
+  {
    "committee_id": "C00003160",
    "name": "NORTH AMERICA'S BUILDING TRADES UNIONS POLITICAL EDUCATIONAL FUND",
    "connected_org": "NORTH AMERICA'S BUILDING TRADES UNIONS POLITICAL EDUCATIONAL FUND",
@@ -566,12 +572,6 @@
    "name": "TEXANS FOR RONNY JACKSON",
    "connected_org": "TEAM RONNY",
    "total": 2000.0
-  },
-  {
-   "committee_id": "C00297085",
-   "name": "EASTMAN KODAK COMPANY EMPLOYEE POLITICAL ACTION COMMITTEE",
-   "connected_org": "EASTMAN KODAK COMPANY",
-   "total": 1500.0
   },
   {
    "committee_id": "C00444539",
@@ -763,7 +763,7 @@
  "pac_by_type": [
   {
    "type": "Corporate PACs",
-   "total": 201000.0
+   "total": 202500.0
   },
   {
    "type": "Labor union PACs",
