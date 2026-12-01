@@ -1,6 +1,133 @@
 {
- "count": 1627,
+ "count": 1630,
  "votes": [
+  {
+   "id": "senate-119-2-280",
+   "chamber": "senate",
+   "congress": 119,
+   "session": 2,
+   "number": 280,
+   "date": "2026-11-30",
+   "question": "On the Nomination",
+   "kind": "nomination",
+   "result": "Nomination Confirmed (59-36)",
+   "bill": null,
+   "totals": {
+    "yea": 59,
+    "nay": 36,
+    "present": 0,
+    "not_voting": 5
+   },
+   "by_party": {
+    "D": {
+     "yea": 9,
+     "nay": 35,
+     "present": 0,
+     "not-voting": 1
+    },
+    "R": {
+     "yea": 49,
+     "nay": 0,
+     "present": 0,
+     "not-voting": 4
+    },
+    "I": {
+     "yea": 1,
+     "nay": 1,
+     "present": 0,
+     "not-voting": 0
+    }
+   },
+   "source_url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00280.xml"
+  },
+  {
+   "id": "house-119-2-329",
+   "chamber": "house",
+   "congress": 119,
+   "session": 2,
+   "number": 329,
+   "date": "2026-11-30",
+   "question": "On Motion to Suspend the Rules and Pass, as Amended",
+   "kind": "passage",
+   "result": "Passed",
+   "bill": {
+    "type": "hr",
+    "number": 3100,
+    "label": "H.R. 3100",
+    "id": "hr3100-119"
+   },
+   "totals": {
+    "yea": 390,
+    "nay": 1,
+    "present": 0,
+    "not_voting": 42
+   },
+   "by_party": {
+    "R": {
+     "yea": 196,
+     "nay": 0,
+     "present": 0,
+     "not-voting": 22
+    },
+    "D": {
+     "yea": 193,
+     "nay": 1,
+     "present": 0,
+     "not-voting": 20
+    },
+    "I": {
+     "yea": 1,
+     "nay": 0,
+     "present": 0,
+     "not-voting": 0
+    }
+   },
+   "source_url": "https://clerk.house.gov/evs/2026/roll329.xml"
+  },
+  {
+   "id": "house-119-2-328",
+   "chamber": "house",
+   "congress": 119,
+   "session": 2,
+   "number": 328,
+   "date": "2026-11-30",
+   "question": "On Motion to Suspend the Rules and Pass",
+   "kind": "passage",
+   "result": "Passed",
+   "bill": {
+    "type": "s",
+    "number": 4394,
+    "label": "S. 4394",
+    "id": "s4394-119"
+   },
+   "totals": {
+    "yea": 352,
+    "nay": 44,
+    "present": 0,
+    "not_voting": 37
+   },
+   "by_party": {
+    "R": {
+     "yea": 154,
+     "nay": 44,
+     "present": 0,
+     "not-voting": 20
+    },
+    "D": {
+     "yea": 197,
+     "nay": 0,
+     "present": 0,
+     "not-voting": 17
+    },
+    "I": {
+     "yea": 1,
+     "nay": 0,
+     "present": 0,
+     "not-voting": 0
+    }
+   },
+   "source_url": "https://clerk.house.gov/evs/2026/roll328.xml"
+  },
   {
    "id": "senate-119-2-279",
    "chamber": "senate",

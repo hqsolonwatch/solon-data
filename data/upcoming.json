@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30",
+ "updated": "2026-12-01",
  "house": [
   {
    "bill": {
@@ -213,6 +213,17 @@
   {
    "bill": {
     "type": "hr",
+    "number": 185,
+    "label": "H.R. 185",
+    "id": "hr185-119"
+   },
+   "description": "Epstein Files Transparency Act II, as amended",
+   "category": "",
+   "week_of": "2026-11-30"
+  },
+  {
+   "bill": {
+    "type": "hr",
     "number": 2347,
     "label": "H.R. 2347",
     "id": "hr2347-119"
@@ -253,21 +264,31 @@
    "description": "American Franchise Act",
    "category": "",
    "week_of": "2026-11-30"
-  }
- ],
- "senate": [
+  },
   {
    "bill": {
     "type": "hr",
-    "number": 8469,
-    "label": "H.R. 8469",
-    "id": "hr8469-119"
+    "number": 2347,
+    "label": "H.R. 2347",
+    "id": "hr2347-119"
    },
-   "description": "Making appropriations for military construction, the Department of Veterans Affairs, and related agencies for the fiscal year ending September 30, 2027, and for other purposes.. Latest action, November 20: Motion to proceed to consideration of measure made in Senate. (consideration: CR S5847)",
-   "category": "expected",
-   "basis": "congress.gov action"
+   "description": "Providing for consideration of the Senate amendment to the bill (H.R. 2347) to amend the Internal Revenue Code of 1986 to exclude from gross income any damages, other than punitive damages, received on account of any sexual acts or sexual contact.",
+   "category": "",
+   "week_of": "2026-11-30"
+  },
+  {
+   "bill": {
+    "type": "hr",
+    "number": 11142,
+    "label": "H.R. 11142",
+    "id": "hr11142-119"
+   },
+   "description": "Providing for consideration of the bill (H.R. 11142) to amend chapter 131 of title 5 to require certain restrictions on stocks for Members of Congress and their spouses and dependents, and for other purposes; providing for consideration of the bill (H.R. 3495) to amend the Fair Labor Standards Act of 1938 to clarify the definition of employee as it relates to direct sellers and real estate agents,",
+   "category": "",
+   "week_of": "2026-11-30"
   }
  ],
+ "senate": [],
  "sources": {
   "house": "House Majority Leader floor schedule, docs.house.gov",
   "senate": "Expected, not scheduled: Senate roll calls (senate.gov), bill actions (Congress.gov) and the senate.gov floor schedule"

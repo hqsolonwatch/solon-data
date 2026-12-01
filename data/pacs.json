@@ -125,7 +125,7 @@
   {
    "id": "C00001743",
    "name": "LOCAL 1814 ILA  POLITICAL ACTION AND EDUCATION FUND",
-   "connected_org": "LOCAL 1814 ILA  POLITICAL ACTION AND EDUCATION FUND",
+   "connected_org": null,
    "org_type": "L",
    "type": "Q",
    "designation": "U"
@@ -5061,7 +5061,7 @@
   {
    "id": "C00148098",
    "name": "NEW YORK STATE PUBLIC EMPLOYEES FEDERATION - COPE",
-   "connected_org": "SERVICE EMPLOYEES INTERNATIONAL UNION",
+   "connected_org": "NEW YORK STATE PUBLIC EMPLOYEES FEDERATION - COPE",
    "org_type": "L",
    "type": "Q",
    "designation": "U"
@@ -7061,7 +7061,7 @@
   {
    "id": "C00212423",
    "name": "CHEESE IMPORTERS ASSOCIATION OF AMERICA PAC",
-   "connected_org": "CHEESE IMPORTERS ASSOCIATION OF AMERICA PAC",
+   "connected_org": "CHEESE IMPORTERS ASSOCIATION OF AMERICA",
    "org_type": "T",
    "type": "N",
    "designation": "B"
@@ -7581,8 +7581,8 @@
   {
    "id": "C00229385",
    "name": "AMERICAN SOVEREIGNTY PAC",
-   "connected_org": null,
-   "org_type": null,
+   "connected_org": "NONE",
+   "org_type": "M",
    "type": "W",
    "designation": "U"
   },
@@ -8036,8 +8036,8 @@
   },
   {
    "id": "C00242040",
-   "name": "FOREST LANDOWNERS ASSOCIATION, INC., POLITICAL ACTION COMMITTEE",
-   "connected_org": null,
+   "name": "FOREST LANDOWNERS ASSOCIATION INC. POLITICAL ACTION COMMITTEE",
+   "connected_org": "NONE",
    "org_type": null,
    "type": "Q",
    "designation": "U"
@@ -10996,7 +10996,7 @@
   },
   {
    "id": "C00331918",
-   "name": "UA UNION PLUMBERS & PIPEFITTERS VOTE! PAC (UNITED ASSOCIATION OF JOURNEYMEN AND APPRENTICES OF THE PLUMBING & PIPEFITTING INDUSTRY OF THE UNITED STATES AND CANADA) PAC",
+   "name": "UA UNION PLUMBERS & PIPEFITTERS (UNITED ASSOCIATION OF JOURNEYMEN AND APPRENTICES OF THE PLUMBING & PIPEFITTING INDUSTRY OF THE UNITED STATES AND CANADA) LOCAL 290 FEDERAL PAC",
    "connected_org": "UA UNION PLUMBERS & PIPEFITTERS VOTE! PAC (UNITED ASSOCIATION OF JOURNEYMEN AND APPRENTICES OF THE PLUMBING & PIPEFITTING INDUSTRY OF THE UNITED STATES AND CANADA)",
    "org_type": "L",
    "type": "Q",
@@ -11949,7 +11949,7 @@
   {
    "id": "C00348938",
    "name": "CHUBB GROUP HOLDINGS INC. POLITICAL ACTION COMMITTEE",
-   "connected_org": "CHUBB GROUP HOLDINGS INC.",
+   "connected_org": "RAIN AND HAIL INSURANCE SOCIETY POLITICAL ACTION COMMITTEE",
    "org_type": "C",
    "type": "Q",
    "designation": "B"
@@ -12965,7 +12965,7 @@
   {
    "id": "C00368332",
    "name": "WASHINGTON WOMEN FOR CHOICE",
-   "connected_org": null,
+   "connected_org": "NONE",
    "org_type": null,
    "type": "Q",
    "designation": "U"
@@ -14813,7 +14813,7 @@
   {
    "id": "C00398248",
    "name": "THE MICRA FEDERAL PAC OF NORCAL MUTUAL INSURANCE COMPANY",
-   "connected_org": null,
+   "connected_org": "NORCAL MUTUAL INSURANCE COMPANY",
    "org_type": "C",
    "type": "Q",
    "designation": "U"
@@ -16021,7 +16021,7 @@
   {
    "id": "C00413575",
    "name": "MWW GROUP INC POLITICAL ACTION COMMITTEE, THE",
-   "connected_org": "MWW GROUP, INC.",
+   "connected_org": null,
    "org_type": "C",
    "type": "Q",
    "designation": "B"
@@ -18941,7 +18941,7 @@
   {
    "id": "C00456699",
    "name": "BOND DEALERS OF AMERICA POLITICAL ACTION COMMITTEE",
-   "connected_org": null,
+   "connected_org": "BOND DEALERS OF AMERICA",
    "org_type": "T",
    "type": "N",
    "designation": "B"
@@ -29949,7 +29949,7 @@
   {
    "id": "C00648808",
    "name": "VETERANS FOR RESPONSIBLE LEADERSHIP",
-   "connected_org": null,
+   "connected_org": "NONE",
    "org_type": null,
    "type": "V",
    "designation": "U"
@@ -30565,7 +30565,7 @@
   {
    "id": "C00659508",
    "name": "THE CENTER FOR INTERNATIONAL EDUCATION, INC POLITICAL ACTION COMMITTEE",
-   "connected_org": null,
+   "connected_org": "THE CENTER FOR INTERNATIONAL EDUCATION, INC",
    "org_type": "C",
    "type": "N",
    "designation": "B"
@@ -31437,7 +31437,7 @@
   {
    "id": "C00676544",
    "name": "STARKEY PAC",
-   "connected_org": null,
+   "connected_org": "NONE",
    "org_type": "W",
    "type": "N",
    "designation": "U"
@@ -32639,7 +32639,7 @@
    "name": "TERM LIMITS ACTION",
    "connected_org": "NONE",
    "org_type": null,
-   "type": "O",
+   "type": "V",
    "designation": "U"
   },
   {
@@ -34821,7 +34821,7 @@
   {
    "id": "C00717710",
    "name": "JUST GOOD GOVERNMENT PAC",
-   "connected_org": null,
+   "connected_org": "NONE",
    "org_type": null,
    "type": "O",
    "designation": "U"
@@ -43091,6 +43091,22 @@
    "designation": "U"
   },
   {
+   "id": "C00800081",
+   "name": "BLUEBONNET PAC",
+   "connected_org": "TALARICO",
+   "org_type": null,
+   "type": "N",
+   "designation": "D"
+  },
+  {
+   "id": "C00800082",
+   "name": "1832 PAC",
+   "connected_org": "NONE",
+   "org_type": null,
+   "type": "O",
+   "designation": "U"
+  },
+  {
    "id": "C00800227",
    "name": "DC STATEHOOD PAC",
    "connected_org": null,
@@ -45621,7 +45637,7 @@
   {
    "id": "C00820845",
    "name": "PAID LEAVE PAC",
-   "connected_org": "NONE",
+   "connected_org": null,
    "org_type": null,
    "type": "V",
    "designation": "U"
@@ -50317,7 +50333,7 @@
   {
    "id": "C00845768",
    "name": "AEVEX HOLDING LLC PAC (AEVEX PAC)",
-   "connected_org": "AEVEX HOLDING LLC",
+   "connected_org": null,
    "org_type": "C",
    "type": "N",
    "designation": "U"

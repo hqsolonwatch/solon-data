@@ -188,83 +188,77 @@ var MEMBERS = [
     }
   },
   {
-    "sample": false,
+    "sample": true,
     "party": "Democrat",
     "chamber": "house",
     "name": "Rep. Katherine Clark",
     "role": "U.S. House, Massachusetts District 5",
     "vote": {
-      "bill": "H.R. 4464",
-      "url": "https://www.congress.gov/bill/119th-congress/house-bill/4464",
-      "title": "Preventive Health Savings Act",
-      "summary": "Requires the Congressional Budget Office (CBO), upon receiving a request from Congress, to determine if proposed legislation would reduce spending outside of the 10-year budget window through the use of preventive health care.",
+      "bill": "H.R. 3100",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/3100",
+      "title": "CHILD Act of 2026",
+      "summary": "Restores the authority for businesses and organizations that provide care or care placement services for children, the elderly, or individuals with disabilities (care-providing businesses and organizations) to request national criminal history background checks for contractors and for individuals they certify or…",
       "points": [],
       "replaced": null,
       "cast": "Yea",
-      "result": "Passed 401 to 0",
-      "date": "November 19, 2026",
-      "source": "clerk.house.gov, roll call 327, 2026"
+      "result": "Passed 390 to 1",
+      "date": "November 30, 2026",
+      "source": "clerk.house.gov, roll call 329, 2026"
     },
     "lobbying": {
       "cycle": "2026 cycle",
       "groups": [
         [
-          "American Medical Association",
-          10000,
-          4540000
+          "[Organization A]",
+          0
         ],
         [
-          "American Association of Nurse Practitioners",
-          5000,
-          390000
+          "[Organization B]",
+          0
         ],
         [
-          "Premier",
-          0,
-          260000
+          "[Organization C]",
+          0
         ]
       ],
-      "source": "Lobbying reports naming this bill, filed under the Lobbying Disclosure Act (lda.gov). Shown: up to 5 groups with a federal PAC, ranked by the amount on their latest report naming the bill. Lobbying amounts are that report's total, across all issues. Donations: FEC contributions from committees to candidates, 2025 to 2026, from each group's PAC: American Medical Association (C00000422, C00003194); American Association of Nurse Practitioners (C00358903); Premier (C00346288)"
+      "source": "[Lobbying source]"
     }
   },
   {
-    "sample": false,
+    "sample": true,
     "party": "Republican",
     "chamber": "house",
     "name": "Rep. Tom Emmer",
     "role": "U.S. House, Minnesota District 6",
     "vote": {
-      "bill": "H.R. 4464",
-      "url": "https://www.congress.gov/bill/119th-congress/house-bill/4464",
-      "title": "Preventive Health Savings Act",
-      "summary": "Requires the Congressional Budget Office (CBO), upon receiving a request from Congress, to determine if proposed legislation would reduce spending outside of the 10-year budget window through the use of preventive health care.",
+      "bill": "H.R. 3100",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/3100",
+      "title": "CHILD Act of 2026",
+      "summary": "Restores the authority for businesses and organizations that provide care or care placement services for children, the elderly, or individuals with disabilities (care-providing businesses and organizations) to request national criminal history background checks for contractors and for individuals they certify or…",
       "points": [],
       "replaced": null,
       "cast": "Yea",
-      "result": "Passed 401 to 0",
-      "date": "November 19, 2026",
-      "source": "clerk.house.gov, roll call 327, 2026"
+      "result": "Passed 390 to 1",
+      "date": "November 30, 2026",
+      "source": "clerk.house.gov, roll call 329, 2026"
     },
     "lobbying": {
       "cycle": "2026 cycle",
       "groups": [
         [
-          "American Medical Association",
-          10000,
-          4540000
+          "[Organization A]",
+          0
         ],
         [
-          "American Association of Nurse Practitioners",
-          5000,
-          390000
+          "[Organization B]",
+          0
         ],
         [
-          "Premier",
-          0,
-          260000
+          "[Organization C]",
+          0
         ]
       ],
-      "source": "Lobbying reports naming this bill, filed under the Lobbying Disclosure Act (lda.gov). Shown: up to 5 groups with a federal PAC, ranked by the amount on their latest report naming the bill. Lobbying amounts are that report's total, across all issues. Donations: FEC contributions from committees to candidates, 2025 to 2026, from each group's PAC: American Medical Association (C00000422, C00003194); American Association of Nurse Practitioners (C00358903); Premier (C00346288)"
+      "source": "[Lobbying source]"
     }
   }
 ];
@@ -566,14 +560,14 @@ var ROLLCALLS = {
     ],
     [
       "Nov 2026",
-      13,
-      23
+      15,
+      24
     ]
   ],
   "meta": {
     "start": "January 3, 2025",
-    "through": "November 20, 2026",
-    "total": 1627,
+    "through": "November 30, 2026",
+    "total": 1630,
     "election": {
       "date": "November 3, 2026",
       "month": "Nov 2026",
@@ -584,7 +578,7 @@ var ROLLCALLS = {
 };
 
 var SCHEDULE = {
-  "updated": "2026-11-30",
+  "updated": "2026-12-01",
   "house": {
     "week": "November 30",
     "rows": [
@@ -596,41 +590,33 @@ var SCHEDULE = {
         "url": "https://www.congress.gov/bill/119th-congress/house-bill/2332"
       },
       {
-        "bill": "S. 3296",
-        "title": "Improving Access to Workers’ Compensation for Injured Federal Workers Act of 2025",
-        "status": "Coming up",
-        "roll": null,
-        "url": "https://www.congress.gov/bill/119th-congress/senate-bill/3296"
-      },
-      {
-        "bill": "H.R. 4624",
-        "title": "Muhammad Ali American Boxing Revival Act of 2026",
-        "status": "Coming up",
-        "roll": null,
-        "url": "https://www.congress.gov/bill/119th-congress/house-bill/4624"
-      },
-      {
         "bill": "S. 162",
         "title": "Recruiting Families Using Data Act of 2025",
         "status": "Coming up",
         "roll": null,
         "url": "https://www.congress.gov/bill/119th-congress/senate-bill/162"
+      },
+      {
+        "bill": "H.R. 3514",
+        "title": "Improving Seniors’ Timely Access to Care Act of 2025",
+        "status": "Coming up",
+        "roll": null,
+        "url": "https://www.congress.gov/bill/119th-congress/house-bill/3514"
+      },
+      {
+        "bill": "H.R. 9503",
+        "title": "Officer Leslie Coffelt U.S. Secret Service Police Act of 2026",
+        "status": "Coming up",
+        "roll": null,
+        "url": "https://www.congress.gov/bill/119th-congress/house-bill/9503"
       }
     ],
-    "listed": 23,
+    "listed": 26,
     "source": "docs.house.gov floor schedule",
-    "upcoming": 23,
+    "upcoming": 22,
     "over": false
   },
-  "senate": [
-    {
-      "bill": "H.R. 8469",
-      "title": "Military Construction, Veterans Affairs, and Related Agencies Appropriations Act, 2027",
-      "url": "https://www.congress.gov/bill/119th-congress/house-bill/8469",
-      "note": "Making appropriations for military construction, the Department of Veterans Affairs, and related agencies for the fiscal year ending September 30, 2027, and for other purposes.. Latest action, November 20: Motion to proceed to consideration of measure made in Senate. (consideration: CR S5847)",
-      "status": "Expected"
-    }
-  ],
+  "senate": [],
   "senate_recent": [
     {
       "bill": "H.R. 2347",
