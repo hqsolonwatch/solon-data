@@ -4,14 +4,14 @@
  "cycle": 2026,
  "candidate_id": "H4CO03357",
  "summary": {
-  "receipts": 4168636.04,
-  "individual_contributions": 2277995.48,
-  "pac_contributions": 705100.55,
+  "receipts": 4184773.41,
+  "individual_contributions": 2277495.48,
+  "pac_contributions": 719100.55,
   "party_contributions": 2350.0,
   "candidate_contributions": 0.0,
   "candidate_loans": 0.0,
   "transfers_from_authorized": 1146399.07,
-  "cash_on_hand": 237767.58,
+  "cash_on_hand": 260281.7,
   "coverage_end": "10/14/2026"
  },
  "pac_contributions": [
@@ -1388,14 +1388,14 @@
   "committee_name": "JEFF HURD FOR CONGRESS",
   "coverage_start": "2025-01-01T00:00:00",
   "coverage_end": "2026-10-14T00:00:00",
-  "receipts": 4168636.04,
+  "receipts": 4184773.41,
   "amounts": {
-   "individuals_200_or_less": 91241.08,
-   "individuals_over_200": 2186754.4,
-   "pacs_and_parties": 707450.55,
+   "individuals_200_or_less": 91161.08,
+   "individuals_over_200": 2186334.4,
+   "pacs_and_parties": 721450.55,
    "candidate_own": 0.0,
    "transfers_from_authorized": 1146399.07,
-   "other_receipts": 24014.83
+   "other_receipts": 26652.2
   },
   "types": [
    [
@@ -1507,9 +1507,9 @@
      "count": 7
     },
     {
-     "employer": "MOUNTAIN PACIFIC PROPERTIES",
+     "employer": "FULL CIRCLE",
      "total": 14000.0,
-     "count": 3
+     "count": 4
     },
     {
      "employer": "ULINE",
@@ -1517,17 +1517,17 @@
      "count": 4
     },
     {
-     "employer": "SHAW CONSTRUCTION",
-     "total": 14000.0,
-     "count": 4
-    },
-    {
-     "employer": "FULL CIRCLE",
-     "total": 14000.0,
-     "count": 4
-    },
-    {
      "employer": "WINKLEVOSS CAPITAL MANAGEMENT",
+     "total": 14000.0,
+     "count": 4
+    },
+    {
+     "employer": "MOUNTAIN PACIFIC PROPERTIES",
+     "total": 14000.0,
+     "count": 3
+    },
+    {
+     "employer": "SHAW CONSTRUCTION",
      "total": 14000.0,
      "count": 4
     },
@@ -1540,7 +1540,7 @@
    "note": "Itemized donations from individuals (over $200), grouped by the employer donors listed, as spelled in FEC records. Retired, self-employed and not-employed entries are left out."
   }
  },
- "detail_fetched_ts": 1795609450.232078,
+ "detail_fetched_ts": 1796217956.4071681,
  "sources": {
   "summary": "FEC candidate summary file (weball)",
   "pac_contributions": "FEC contributions from committees to candidates (pas2), direct and in-kind contributions; outside spending from independent expenditures in the same file",

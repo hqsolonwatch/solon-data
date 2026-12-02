@@ -1128,70 +1128,70 @@
    ]
   ],
   "donor_states": {
-   "itemized_total": 3257478.9,
+   "itemized_total": 3436534.6,
    "home_state": "DE",
-   "home_state_total": 775253.99,
+   "home_state_total": 841015.05,
    "home_state_share": 24,
    "top": [
     {
      "state": "DE",
      "state_full": "Delaware",
-     "total": 775253.99,
-     "count": 3580
+     "total": 841015.05,
+     "count": 4110
     },
     {
      "state": "NY",
      "state_full": "New York",
-     "total": 600508.43,
-     "count": 907
+     "total": 613274.25,
+     "count": 1007
     },
     {
      "state": "CA",
      "state_full": "California",
-     "total": 569390.42,
-     "count": 1603
+     "total": 589796.64,
+     "count": 1762
     },
     {
      "state": "DC",
      "state_full": "District Of Columbia",
-     "total": 173189.24,
-     "count": 367
+     "total": 179429.24,
+     "count": 404
     },
     {
      "state": "MA",
      "state_full": "Massachusetts",
-     "total": 165466.29,
-     "count": 689
+     "total": 175799.82,
+     "count": 754
     },
     {
      "state": "PA",
      "state_full": "Pennsylvania",
-     "total": 102356.77,
-     "count": 699
+     "total": 111807.55,
+     "count": 773
     },
     {
      "state": "MN",
      "state_full": "Minnesota",
-     "total": 101952.0,
-     "count": 121
+     "total": 102341.0,
+     "count": 127
     },
     {
      "state": "IL",
      "state_full": "Illinois",
-     "total": 90566.25,
-     "count": 249
+     "total": 94481.5,
+     "count": 280
     },
     {
      "state": "MD",
      "state_full": "Maryland",
-     "total": 77589.01,
-     "count": 405
+     "total": 86134.51,
+     "count": 444
     },
     {
      "state": "FL",
      "state_full": "Florida",
-     "total": 74102.95,
-     "count": 305
+     "total": 77968.47,
+     "count": 341
     }
    ],
    "note": "Itemized donations from individuals (over $200), by the donor's state."
@@ -1200,8 +1200,8 @@
    "top": [
     {
      "employer": "YOUNG CONAWAY STARGATT & TAYLOR LLP",
-     "total": 77475.0,
-     "count": 36
+     "total": 78075.0,
+     "count": 38
     },
     {
      "employer": "ANTHROPIC",
@@ -1225,8 +1225,8 @@
     },
     {
      "employer": "UNIVERSITY OF DELAWARE",
-     "total": 9075.84,
-     "count": 98
+     "total": 9387.84,
+     "count": 111
     },
     {
      "employer": "WILMERHALE",
@@ -1245,14 +1245,14 @@
     },
     {
      "employer": "CROOKED MEDIA",
-     "total": 8350.0,
-     "count": 8
+     "total": 8400.0,
+     "count": 10
     }
    ],
    "note": "Itemized donations from individuals (over $200), grouped by the employer donors listed, as spelled in FEC records. Retired, self-employed and not-employed entries are left out."
   }
  },
- "detail_fetched_ts": 1795609450.232078,
+ "detail_fetched_ts": 1796217956.4071681,
  "sources": {
   "summary": "FEC candidate summary file (weball)",
   "pac_contributions": "FEC contributions from committees to candidates (pas2), direct and in-kind contributions; outside spending from independent expenditures in the same file",

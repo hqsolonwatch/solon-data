@@ -1173,8 +1173,8 @@
   "coverage_end": "2026-10-14T00:00:00",
   "receipts": 1135655.28,
   "amounts": {
-   "individuals_200_or_less": 13589.71,
-   "individuals_over_200": 385698.0,
+   "individuals_200_or_less": 13889.71,
+   "individuals_over_200": 385398.0,
    "pacs_and_parties": 683750.0,
    "candidate_own": 0.0,
    "transfers_from_authorized": 0.0,
@@ -1275,7 +1275,7 @@
      "count": 3
     },
     {
-     "employer": "ANTHROPIC",
+     "employer": "STEPHENS INC",
      "total": 7000.0,
      "count": 2
     },
@@ -1285,17 +1285,7 @@
      "count": 2
     },
     {
-     "employer": "HEDGES INC.",
-     "total": 7000.0,
-     "count": 2
-    },
-    {
-     "employer": "ARVEST BANK",
-     "total": 7000.0,
-     "count": 2
-    },
-    {
-     "employer": "STEPHENS INC",
+     "employer": "ANTHROPIC",
      "total": 7000.0,
      "count": 2
     },
@@ -1306,6 +1296,16 @@
     },
     {
      "employer": "AI LAB WATCH",
+     "total": 7000.0,
+     "count": 2
+    },
+    {
+     "employer": "HEDGES INC.",
+     "total": 7000.0,
+     "count": 2
+    },
+    {
+     "employer": "ARVEST BANK",
      "total": 7000.0,
      "count": 2
     },
@@ -1323,7 +1323,7 @@
    "note": "Itemized donations from individuals (over $200), grouped by the employer donors listed, as spelled in FEC records. Retired, self-employed and not-employed entries are left out."
   }
  },
- "detail_fetched_ts": 1795609450.232078,
+ "detail_fetched_ts": 1796217956.4071681,
  "sources": {
   "summary": "FEC candidate summary file (weball)",
   "pac_contributions": "FEC contributions from committees to candidates (pas2), direct and in-kind contributions; outside spending from independent expenditures in the same file",

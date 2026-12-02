@@ -1344,52 +1344,58 @@
    ]
   ],
   "donor_states": {
-   "itemized_total": 1392101.85,
+   "itemized_total": 1684417.02,
    "home_state": "AZ",
-   "home_state_total": 1191434.35,
+   "home_state_total": 1446726.02,
    "home_state_share": 86,
    "top": [
     {
      "state": "AZ",
      "state_full": "Arizona",
-     "total": 1191434.35,
-     "count": 2043
+     "total": 1446726.02,
+     "count": 2633
     },
     {
      "state": "CA",
      "state_full": "California",
-     "total": 78545.0,
-     "count": 68
+     "total": 79545.0,
+     "count": 69
     },
     {
      "state": "DC",
      "state_full": "District Of Columbia",
-     "total": 22200.0,
-     "count": 33
+     "total": 25700.0,
+     "count": 39
     },
     {
      "state": "VA",
      "state_full": "Virginia",
-     "total": 20000.0,
-     "count": 21
+     "total": 21000.0,
+     "count": 23
     },
     {
      "state": "TX",
      "state_full": "Texas",
-     "total": 16500.0,
-     "count": 7
+     "total": 18000.0,
+     "count": 9
     },
     {
      "state": "MA",
      "state_full": "Massachusetts",
-     "total": 8271.0,
-     "count": 22
+     "total": 9492.0,
+     "count": 30
     },
     {
-     "state": "KY",
-     "state_full": "Kentucky",
-     "total": 7000.0,
-     "count": 2
+     "state": "MD",
+     "state_full": "Maryland",
+     "total": 8315.0,
+     "count": 13
+    },
+    {
+     "state": "NY",
+     "state_full": "New York",
+     "total": 7005.0,
+     "count": 12
     },
     {
      "state": "OK",
@@ -1398,16 +1404,10 @@
      "count": 2
     },
     {
-     "state": "MD",
-     "state_full": "Maryland",
-     "total": 6000.0,
-     "count": 6
-    },
-    {
-     "state": "ID",
-     "state_full": "Idaho",
-     "total": 3537.5,
-     "count": 4
+     "state": "KY",
+     "state_full": "Kentucky",
+     "total": 7000.0,
+     "count": 2
     }
    ],
    "note": "Itemized donations from individuals (over $200), by the donor's state."
@@ -1415,14 +1415,24 @@
   "donor_employers": {
    "top": [
     {
+     "employer": "SRP",
+     "total": 14500.0,
+     "count": 24
+    },
+    {
+     "employer": "ASU",
+     "total": 12800.0,
+     "count": 23
+    },
+    {
      "employer": "PERKINS COIE",
      "total": 11100.0,
      "count": 6
     },
     {
-     "employer": "SRP",
-     "total": 10500.0,
-     "count": 16
+     "employer": "SNELL & WILMER",
+     "total": 10750.0,
+     "count": 11
     },
     {
      "employer": "ANDURIL INDUSTRIES",
@@ -1430,9 +1440,14 @@
      "count": 3
     },
     {
-     "employer": "SNELL & WILMER",
-     "total": 9750.0,
-     "count": 10
+     "employer": "EB-5 NEW YORK STATE LLC",
+     "total": 10500.0,
+     "count": 5
+    },
+    {
+     "employer": "JAREN CORPORATION",
+     "total": 9500.0,
+     "count": 3
     },
     {
      "employer": "ARIZONA PUBLIC SERVICE",
@@ -1440,35 +1455,20 @@
      "count": 4
     },
     {
-     "employer": "ASU",
-     "total": 8975.0,
-     "count": 17
-    },
-    {
      "employer": "SQUIRE PATTON BOGGS",
-     "total": 8000.0,
-     "count": 2
+     "total": 8500.0,
+     "count": 3
     },
     {
-     "employer": "TAN HUCA, INC",
-     "total": 7050.0,
-     "count": 11
-    },
-    {
-     "employer": "SNELL & WILMER L.L.P.",
-     "total": 7000.0,
-     "count": 4
-    },
-    {
-     "employer": "MOBILE MINI INC.",
-     "total": 7000.0,
-     "count": 2
+     "employer": "SALT RIVER PROJECT",
+     "total": 7683.84,
+     "count": 15
     }
    ],
    "note": "Itemized donations from individuals (over $200), grouped by the employer donors listed, as spelled in FEC records. Retired, self-employed and not-employed entries are left out."
   }
  },
- "detail_fetched_ts": 1795609450.232078,
+ "detail_fetched_ts": 1796217956.4071681,
  "sources": {
   "summary": "FEC candidate summary file (weball)",
   "pac_contributions": "FEC contributions from committees to candidates (pas2), direct and in-kind contributions; outside spending from independent expenditures in the same file",

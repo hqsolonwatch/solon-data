@@ -2777,34 +2777,34 @@
    ]
   ],
   "donor_states": {
-   "itemized_total": 302269.0,
+   "itemized_total": 331687.0,
    "home_state": "AL",
-   "home_state_total": 85290.0,
-   "home_state_share": 28,
+   "home_state_total": 98925.0,
+   "home_state_share": 30,
    "top": [
     {
      "state": "AL",
      "state_full": "Alabama",
-     "total": 85290.0,
-     "count": 313
+     "total": 98925.0,
+     "count": 415
     },
     {
      "state": "DC",
      "state_full": "District Of Columbia",
-     "total": 49045.0,
-     "count": 68
+     "total": 50545.0,
+     "count": 71
     },
     {
      "state": "CA",
      "state_full": "California",
-     "total": 31105.0,
-     "count": 38
+     "total": 32055.0,
+     "count": 44
     },
     {
      "state": "NY",
      "state_full": "New York",
-     "total": 23250.0,
-     "count": 19
+     "total": 24650.0,
+     "count": 24
     },
     {
      "state": "VA",
@@ -2821,8 +2821,14 @@
     {
      "state": "MD",
      "state_full": "Maryland",
-     "total": 12955.0,
-     "count": 18
+     "total": 14243.0,
+     "count": 24
+    },
+    {
+     "state": "CO",
+     "state_full": "Colorado",
+     "total": 9000.0,
+     "count": 4
     },
     {
      "state": "NV",
@@ -2833,14 +2839,8 @@
     {
      "state": "FL",
      "state_full": "Florida",
-     "total": 7800.0,
-     "count": 11
-    },
-    {
-     "state": "CT",
-     "state_full": "Connecticut",
-     "total": 7029.0,
-     "count": 6
+     "total": 8900.0,
+     "count": 13
     }
    ],
    "note": "Itemized donations from individuals (over $200), by the donor's state."
@@ -2868,19 +2868,14 @@
      "count": 4
     },
     {
-     "employer": "ALEXANDRA PARKER",
-     "total": 7000.0,
-     "count": 2
-    },
-    {
      "employer": "SEAN PARKER",
      "total": 7000.0,
      "count": 2
     },
     {
-     "employer": "ARKANSAS UROLOGY",
-     "total": 6000.0,
-     "count": 8
+     "employer": "ALEXANDRA PARKER",
+     "total": 7000.0,
+     "count": 2
     },
     {
      "employer": "UROLOGY NEVADA",
@@ -2888,20 +2883,25 @@
      "count": 6
     },
     {
-     "employer": "MINDSET",
-     "total": 3500.0,
-     "count": 5
+     "employer": "ARKANSAS UROLOGY",
+     "total": 6000.0,
+     "count": 8
     },
     {
-     "employer": "PATIENTRIGHTSADVOCATE.ORG",
-     "total": 3500.0,
-     "count": 1
+     "employer": "DAVITA INC.",
+     "total": 5000.0,
+     "count": 2
+    },
+    {
+     "employer": "MINDSET",
+     "total": 4000.0,
+     "count": 6
     }
    ],
    "note": "Itemized donations from individuals (over $200), grouped by the employer donors listed, as spelled in FEC records. Retired, self-employed and not-employed entries are left out."
   }
  },
- "detail_fetched_ts": 1795609450.232078,
+ "detail_fetched_ts": 1796217956.4071681,
  "sources": {
   "summary": "FEC candidate summary file (weball)",
   "pac_contributions": "FEC contributions from committees to candidates (pas2), direct and in-kind contributions; outside spending from independent expenditures in the same file",

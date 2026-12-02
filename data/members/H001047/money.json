@@ -1446,70 +1446,70 @@
    ]
   ],
   "donor_states": {
-   "itemized_total": 372815.0,
+   "itemized_total": 475383.0,
    "home_state": "CT",
-   "home_state_total": 205235.0,
-   "home_state_share": 55,
+   "home_state_total": 238953.0,
+   "home_state_share": 50,
    "top": [
     {
      "state": "CT",
      "state_full": "Connecticut",
-     "total": 205235.0,
-     "count": 790
+     "total": 238953.0,
+     "count": 985
     },
     {
      "state": "NY",
      "state_full": "New York",
-     "total": 60300.0,
-     "count": 39
+     "total": 74350.0,
+     "count": 46
     },
     {
      "state": "CA",
      "state_full": "California",
-     "total": 34750.0,
-     "count": 15
-    },
-    {
-     "state": "VA",
-     "state_full": "Virginia",
-     "total": 15000.0,
-     "count": 11
+     "total": 45250.0,
+     "count": 18
     },
     {
      "state": "DC",
      "state_full": "District Of Columbia",
-     "total": 13005.0,
-     "count": 17
+     "total": 20005.0,
+     "count": 23
+    },
+    {
+     "state": "VA",
+     "state_full": "Virginia",
+     "total": 18500.0,
+     "count": 14
     },
     {
      "state": "MD",
      "state_full": "Maryland",
-     "total": 11500.0,
-     "count": 12
+     "total": 12500.0,
+     "count": 13
+    },
+    {
+     "state": "TX",
+     "state_full": "Texas",
+     "total": 10750.0,
+     "count": 5
+    },
+    {
+     "state": "FL",
+     "state_full": "Florida",
+     "total": 9850.0,
+     "count": 7
+    },
+    {
+     "state": "NJ",
+     "state_full": "New Jersey",
+     "total": 8500.0,
+     "count": 7
     },
     {
      "state": "TN",
      "state_full": "Tennessee",
      "total": 8000.0,
      "count": 3
-    },
-    {
-     "state": "FL",
-     "state_full": "Florida",
-     "total": 6550.0,
-     "count": 6
-    },
-    {
-     "state": "IL",
-     "state_full": "Illinois",
-     "total": 3750.0,
-     "count": 2
-    },
-    {
-     "state": "PR",
-     "state_full": "Puerto Rico",
-     "total": 3000.0,
-     "count": 1
     }
    ],
    "note": "Itemized donations from individuals (over $200), by the donor's state."
@@ -1520,6 +1520,16 @@
      "employer": "CHARTER COMMUNICATIONS",
      "total": 18000.0,
      "count": 8
+    },
+    {
+     "employer": "WELLS FARGO",
+     "total": 17000.0,
+     "count": 8
+    },
+    {
+     "employer": "ANTHROPIC",
+     "total": 14000.0,
+     "count": 5
     },
     {
      "employer": "APOLLO GLOBAL MANAGEMENT",
@@ -1537,40 +1547,30 @@
      "count": 3
     },
     {
-     "employer": "FREE + FAIR LITIGATION GROUP",
-     "total": 7000.0,
-     "count": 2
-    },
-    {
-     "employer": "ANTHROPIC",
-     "total": 7000.0,
-     "count": 3
-    },
-    {
-     "employer": "SEAN N PARKER FOUNDATION",
-     "total": 7000.0,
-     "count": 2
-    },
-    {
-     "employer": "AI LAB WATCH",
-     "total": 7000.0,
-     "count": 3
-    },
-    {
      "employer": "ANDURIL INDUSTRIES",
      "total": 7000.0,
      "count": 2
     },
     {
+     "employer": "LONE PINE CAPITAL",
+     "total": 7000.0,
+     "count": 1
+    },
+    {
      "employer": "DE SHAW",
      "total": 7000.0,
      "count": 1
+    },
+    {
+     "employer": "FREE + FAIR LITIGATION GROUP",
+     "total": 7000.0,
+     "count": 2
     }
    ],
    "note": "Itemized donations from individuals (over $200), grouped by the employer donors listed, as spelled in FEC records. Retired, self-employed and not-employed entries are left out."
   }
  },
- "detail_fetched_ts": 1795609450.232078,
+ "detail_fetched_ts": 1796217956.4071681,
  "sources": {
   "summary": "FEC candidate summary file (weball)",
   "pac_contributions": "FEC contributions from committees to candidates (pas2), direct and in-kind contributions; outside spending from independent expenditures in the same file",

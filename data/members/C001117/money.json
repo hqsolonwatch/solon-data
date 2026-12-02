@@ -1356,64 +1356,64 @@
    ]
   ],
   "donor_states": {
-   "itemized_total": 1145664.45,
+   "itemized_total": 1324533.01,
    "home_state": "IL",
-   "home_state_total": 817713.81,
+   "home_state_total": 939956.37,
    "home_state_share": 71,
    "top": [
     {
      "state": "IL",
      "state_full": "Illinois",
-     "total": 817713.81,
-     "count": 4166
+     "total": 939956.37,
+     "count": 5170
     },
     {
      "state": "MA",
      "state_full": "Massachusetts",
-     "total": 62082.0,
-     "count": 137
+     "total": 86253.0,
+     "count": 162
     },
     {
      "state": "CA",
      "state_full": "California",
-     "total": 54615.0,
-     "count": 83
+     "total": 63054.0,
+     "count": 106
     },
     {
      "state": "NY",
      "state_full": "New York",
-     "total": 40237.0,
-     "count": 69
+     "total": 43462.0,
+     "count": 79
     },
     {
      "state": "DC",
      "state_full": "District Of Columbia",
-     "total": 29250.0,
-     "count": 23
+     "total": 34250.0,
+     "count": 31
     },
     {
      "state": "FL",
      "state_full": "Florida",
-     "total": 25230.0,
-     "count": 50
+     "total": 29040.0,
+     "count": 58
     },
     {
      "state": "MD",
      "state_full": "Maryland",
-     "total": 13575.0,
-     "count": 29
+     "total": 13725.0,
+     "count": 35
     },
     {
      "state": "NJ",
      "state_full": "New Jersey",
-     "total": 9750.0,
-     "count": 17
+     "total": 9850.0,
+     "count": 20
     },
     {
      "state": "VA",
      "state_full": "Virginia",
-     "total": 8770.0,
-     "count": 10
+     "total": 8820.0,
+     "count": 11
     },
     {
      "state": "CT",
@@ -1432,55 +1432,55 @@
      "count": 8
     },
     {
+     "employer": "DOUGLAS ARCHITECTS LLC",
+     "total": 10500.0,
+     "count": 3
+    },
+    {
+     "employer": "UNIVERSITY OF CHICAGO",
+     "total": 8703.5,
+     "count": 67
+    },
+    {
+     "employer": "NORTHWESTERN UNIVERSITY",
+     "total": 8100.0,
+     "count": 5
+    },
+    {
+     "employer": "DLA PIPER LLC",
+     "total": 8000.0,
+     "count": 8
+    },
+    {
+     "employer": "FERMILAB",
+     "total": 7300.0,
+     "count": 18
+    },
+    {
      "employer": "INTERCAPITAL PARTNERS LLC",
      "total": 7100.0,
      "count": 3
     },
     {
-     "employer": "NORTHWESTERN UNIVERSITY",
-     "total": 7050.0,
-     "count": 3
-    },
-    {
-     "employer": "COMPUTER AIDED TECHNOLOGY",
+     "employer": "FORWARD FINANCING",
      "total": 7000.0,
      "count": 2
     },
     {
-     "employer": "GROSVENOR CAPITAL MANAGEMENT",
+     "employer": "AMG",
      "total": 7000.0,
      "count": 2
     },
     {
-     "employer": "COILCRAFT INC.",
+     "employer": "HURST BOLEKY LLC",
      "total": 7000.0,
-     "count": 2
-    },
-    {
-     "employer": "CAPITAL GROUP.",
-     "total": 7000.0,
-     "count": 2
-    },
-    {
-     "employer": "DUPAGE MEDICAL GROUP",
-     "total": 7000.0,
-     "count": 2
-    },
-    {
-     "employer": "KIRKLAND & ELLIS",
-     "total": 7000.0,
-     "count": 2
-    },
-    {
-     "employer": "MANATT PHELPS & PHILLIPS",
-     "total": 7000.0,
-     "count": 4
+     "count": 7
     }
    ],
    "note": "Itemized donations from individuals (over $200), grouped by the employer donors listed, as spelled in FEC records. Retired, self-employed and not-employed entries are left out."
   }
  },
- "detail_fetched_ts": 1795609450.232078,
+ "detail_fetched_ts": 1796217956.4071681,
  "sources": {
   "summary": "FEC candidate summary file (weball)",
   "pac_contributions": "FEC contributions from committees to candidates (pas2), direct and in-kind contributions; outside spending from independent expenditures in the same file",

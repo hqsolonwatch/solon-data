@@ -731,28 +731,28 @@
    ]
   ],
   "donor_states": {
-   "itemized_total": 368610.46,
+   "itemized_total": 394240.46,
    "home_state": "FL",
-   "home_state_total": 273706.39,
-   "home_state_share": 74,
+   "home_state_total": 293756.39,
+   "home_state_share": 75,
    "top": [
     {
      "state": "FL",
      "state_full": "Florida",
-     "total": 273706.39,
-     "count": 137
+     "total": 293756.39,
+     "count": 151
     },
     {
      "state": "DC",
      "state_full": "District Of Columbia",
-     "total": 21547.22,
-     "count": 27
+     "total": 21297.22,
+     "count": 28
     },
     {
      "state": "VA",
      "state_full": "Virginia",
-     "total": 15500.0,
-     "count": 16
+     "total": 18800.0,
+     "count": 17
     },
     {
      "state": "PA",
@@ -763,8 +763,8 @@
     {
      "state": "CA",
      "state_full": "California",
-     "total": 8025.99,
-     "count": 4
+     "total": 10525.99,
+     "count": 5
     },
     {
      "state": "NY",
@@ -787,8 +787,8 @@
     {
      "state": "GA",
      "state_full": "Georgia",
-     "total": 3620.0,
-     "count": 9
+     "total": 3650.0,
+     "count": 11
     },
     {
      "state": "NH",
@@ -807,12 +807,12 @@
      "count": 4
     },
     {
-     "employer": "MOUNTAIN VIEW PARTNERS DC, LLC",
-     "total": 7250.0,
-     "count": 7
+     "employer": "CONTINENTAL",
+     "total": 10300.0,
+     "count": 3
     },
     {
-     "employer": "TRANSPORTATION AMERICA & RELATED ENTIT",
+     "employer": "SUNSHINE GASOLINE DISTRIBUTORS, INC.",
      "total": 7000.0,
      "count": 2
     },
@@ -822,17 +822,7 @@
      "count": 2
     },
     {
-     "employer": "DACRA",
-     "total": 7000.0,
-     "count": 2
-    },
-    {
-     "employer": "SABIN METAL",
-     "total": 7000.0,
-     "count": 2
-    },
-    {
-     "employer": "POTAMKIN AUTOMOTIVE",
+     "employer": "TURNBERRY",
      "total": 7000.0,
      "count": 2
     },
@@ -842,12 +832,22 @@
      "count": 2
     },
     {
-     "employer": "CONTINENTAL",
+     "employer": "SABIN METAL",
      "total": 7000.0,
      "count": 2
     },
     {
+     "employer": "JMF CONSULTING LLC",
+     "total": 7000.0,
+     "count": 3
+    },
+    {
      "employer": "LSN PARTNERS",
+     "total": 7000.0,
+     "count": 2
+    },
+    {
+     "employer": "TRANSPORTATION AMERICA & RELATED ENTIT",
      "total": 7000.0,
      "count": 2
     }
@@ -855,7 +855,7 @@
    "note": "Itemized donations from individuals (over $200), grouped by the employer donors listed, as spelled in FEC records. Retired, self-employed and not-employed entries are left out."
   }
  },
- "detail_fetched_ts": 1795609450.232078,
+ "detail_fetched_ts": 1796217956.4071681,
  "sources": {
   "summary": "FEC candidate summary file (weball)",
   "pac_contributions": "FEC contributions from committees to candidates (pas2), direct and in-kind contributions; outside spending from independent expenditures in the same file",

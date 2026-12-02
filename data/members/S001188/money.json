@@ -4,15 +4,15 @@
  "cycle": 2026,
  "candidate_id": "H0IN03198",
  "summary": {
-  "receipts": 967094.9,
-  "individual_contributions": 400177.1,
-  "pac_contributions": 441800.0,
-  "party_contributions": 150.0,
+  "receipts": 1036680.05,
+  "individual_contributions": 423774.01,
+  "pac_contributions": 486550.0,
+  "party_contributions": 1073.55,
   "candidate_contributions": 0.0,
   "candidate_loans": 0.0,
   "transfers_from_authorized": 115397.15,
-  "cash_on_hand": 101047.75,
-  "coverage_end": "10/14/2026"
+  "cash_on_hand": 73782.59,
+  "coverage_end": "11/23/2026"
  },
  "pac_contributions": [
   {
@@ -323,12 +323,12 @@
   "committee_id": "C00838110",
   "committee_name": "STUTZMAN FOR CONGRESS",
   "coverage_start": "2025-01-01T00:00:00",
-  "coverage_end": "2026-10-14T00:00:00",
-  "receipts": 967094.9,
+  "coverage_end": "2026-11-23T00:00:00",
+  "receipts": 1036680.05,
   "amounts": {
-   "individuals_200_or_less": 92634.39,
-   "individuals_over_200": 307542.71,
-   "pacs_and_parties": 441950.0,
+   "individuals_200_or_less": 98188.27,
+   "individuals_over_200": 325585.74,
+   "pacs_and_parties": 487623.55,
    "candidate_own": 0.0,
    "transfers_from_authorized": 115397.15,
    "other_receipts": 0.0
@@ -340,11 +340,11 @@
    ],
    [
     "Individuals giving more than $200",
-    37
+    36
    ],
    [
     "PACs and party committees",
-    52
+    53
    ],
    [
     "Candidate’s own money",
@@ -476,7 +476,7 @@
    "note": "Itemized donations from individuals (over $200), grouped by the employer donors listed, as spelled in FEC records. Retired, self-employed and not-employed entries are left out."
   }
  },
- "detail_fetched_ts": 1795609450.232078,
+ "detail_fetched_ts": 1796217956.4071681,
  "sources": {
   "summary": "FEC candidate summary file (weball)",
   "pac_contributions": "FEC contributions from committees to candidates (pas2), direct and in-kind contributions; outside spending from independent expenditures in the same file",

@@ -661,22 +661,22 @@
    ]
   ],
   "donor_states": {
-   "itemized_total": 883130.03,
+   "itemized_total": 925955.48,
    "home_state": "AZ",
-   "home_state_total": 383629.38,
-   "home_state_share": 43,
+   "home_state_total": 404508.57,
+   "home_state_share": 44,
    "top": [
     {
      "state": "AZ",
      "state_full": "Arizona",
-     "total": 383629.38,
-     "count": 583
+     "total": 404508.57,
+     "count": 743
     },
     {
      "state": "CA",
      "state_full": "California",
-     "total": 95821.88,
-     "count": 337
+     "total": 97082.5,
+     "count": 430
     },
     {
      "state": "MI",
@@ -687,44 +687,44 @@
     {
      "state": "FL",
      "state_full": "Florida",
-     "total": 63573.91,
-     "count": 299
+     "total": 63934.72,
+     "count": 327
     },
     {
      "state": "VA",
      "state_full": "Virginia",
-     "total": 60468.89,
-     "count": 134
+     "total": 63310.56,
+     "count": 158
     },
     {
      "state": "TX",
      "state_full": "Texas",
-     "total": 60173.72,
-     "count": 463
+     "total": 62743.71,
+     "count": 601
     },
     {
      "state": "NY",
      "state_full": "New York",
-     "total": 33394.22,
-     "count": 78
+     "total": 33472.7,
+     "count": 83
     },
     {
      "state": "IL",
      "state_full": "Illinois",
-     "total": 17559.36,
-     "count": 65
+     "total": 18471.71,
+     "count": 85
     },
     {
-     "state": "PA",
-     "state_full": "Pennsylvania",
-     "total": 9339.28,
-     "count": 38
+     "state": "MO",
+     "state_full": "Missouri",
+     "total": 14000.0,
+     "count": 6
     },
     {
      "state": "KY",
      "state_full": "Kentucky",
-     "total": 9072.06,
-     "count": 10
+     "total": 10072.06,
+     "count": 11
     }
    ],
    "note": "Itemized donations from individuals (over $200), by the donor's state."
@@ -733,8 +733,8 @@
    "top": [
     {
      "employer": "ENTREPRENEUR",
-     "total": 23370.51,
-     "count": 15
+     "total": 26870.51,
+     "count": 18
     },
     {
      "employer": "TYR TACTICAL",
@@ -757,14 +757,14 @@
      "count": 4
     },
     {
-     "employer": "PEARL TRADING LLC",
-     "total": 10300.0,
-     "count": 4
-    },
-    {
      "employer": "LEVINE INVESTMENTS",
      "total": 10300.0,
      "count": 3
+    },
+    {
+     "employer": "PEARL TRADING LLC",
+     "total": 10300.0,
+     "count": 4
     },
     {
      "employer": "TECORE NETWORKS",
@@ -785,7 +785,7 @@
    "note": "Itemized donations from individuals (over $200), grouped by the employer donors listed, as spelled in FEC records. Retired, self-employed and not-employed entries are left out."
   }
  },
- "detail_fetched_ts": 1795609450.232078,
+ "detail_fetched_ts": 1796217956.4071681,
  "sources": {
   "summary": "FEC candidate summary file (weball)",
   "pac_contributions": "FEC contributions from committees to candidates (pas2), direct and in-kind contributions; outside spending from independent expenditures in the same file",

@@ -1596,40 +1596,40 @@
    ]
   ],
   "donor_states": {
-   "itemized_total": 2906286.01,
+   "itemized_total": 3006311.01,
    "home_state": "CA",
-   "home_state_total": 2514120.0,
-   "home_state_share": 87,
+   "home_state_total": 2544995.0,
+   "home_state_share": 85,
    "top": [
     {
      "state": "CA",
      "state_full": "California",
-     "total": 2514120.0,
-     "count": 1145
+     "total": 2544995.0,
+     "count": 1165
     },
     {
      "state": "NY",
      "state_full": "New York",
-     "total": 65635.71,
-     "count": 28
-    },
-    {
-     "state": "FL",
-     "state_full": "Florida",
-     "total": 61250.0,
-     "count": 19
+     "total": 81635.71,
+     "count": 35
     },
     {
      "state": "DC",
      "state_full": "District Of Columbia",
-     "total": 49000.0,
-     "count": 68
+     "total": 65900.0,
+     "count": 92
+    },
+    {
+     "state": "FL",
+     "state_full": "Florida",
+     "total": 62250.0,
+     "count": 22
     },
     {
      "state": "MD",
      "state_full": "Maryland",
-     "total": 34500.0,
-     "count": 42
+     "total": 42750.0,
+     "count": 52
     },
     {
      "state": "TX",
@@ -1638,28 +1638,28 @@
      "count": 11
     },
     {
-     "state": "WA",
-     "state_full": "Washington",
-     "total": 19500.0,
-     "count": 8
-    },
-    {
      "state": "VA",
      "state_full": "Virginia",
-     "total": 18250.0,
-     "count": 27
+     "total": 25250.0,
+     "count": 33
     },
     {
      "state": "IL",
      "state_full": "Illinois",
-     "total": 17500.0,
-     "count": 6
+     "total": 23000.0,
+     "count": 9
+    },
+    {
+     "state": "WA",
+     "state_full": "Washington",
+     "total": 23000.0,
+     "count": 9
     },
     {
      "state": "CT",
      "state_full": "Connecticut",
-     "total": 16966.66,
-     "count": 9
+     "total": 18466.66,
+     "count": 11
     }
    ],
    "note": "Itemized donations from individuals (over $200), by the donor's state."
@@ -1682,6 +1682,11 @@
      "count": 13
     },
     {
+     "employer": "ANTHROPIC PBC",
+     "total": 24500.0,
+     "count": 7
+    },
+    {
      "employer": "META",
      "total": 22000.0,
      "count": 7
@@ -1702,25 +1707,20 @@
      "count": 8
     },
     {
-     "employer": "ROBBINS GELLER RUDMAN & DOWD",
-     "total": 15500.0,
-     "count": 5
-    },
-    {
      "employer": "ROBINHOOD MARKETS, INC.",
      "total": 15500.0,
      "count": 6
     },
     {
-     "employer": "COINBASE",
-     "total": 15000.0,
+     "employer": "ROBBINS GELLER RUDMAN & DOWD",
+     "total": 15500.0,
      "count": 5
     }
    ],
    "note": "Itemized donations from individuals (over $200), grouped by the employer donors listed, as spelled in FEC records. Retired, self-employed and not-employed entries are left out."
   }
  },
- "detail_fetched_ts": 1795609450.232078,
+ "detail_fetched_ts": 1796217956.4071681,
  "sources": {
   "summary": "FEC candidate summary file (weball)",
   "pac_contributions": "FEC contributions from committees to candidates (pas2), direct and in-kind contributions; outside spending from independent expenditures in the same file",

@@ -8197,7 +8197,7 @@
   {
    "id": "C00248658",
    "name": "LOS ANGELES COUNTY LINCOLN CLUB",
-   "connected_org": null,
+   "connected_org": "NONE",
    "org_type": "C",
    "type": "Q",
    "designation": "U"
@@ -14269,7 +14269,7 @@
   {
    "id": "C00388652",
    "name": "TERUMO BCT, INC.",
-   "connected_org": "NONE",
+   "connected_org": null,
    "org_type": "C",
    "type": "Q",
    "designation": "U"
@@ -18789,7 +18789,7 @@
   {
    "id": "C00454454",
    "name": "NATIONAL BAR ASSOCIATION POLITICAL ACTION COMMITTEE",
-   "connected_org": null,
+   "connected_org": "NATIONAL BAR ASSOCIATION",
    "org_type": "M",
    "type": "N",
    "designation": "U"
@@ -19853,7 +19853,7 @@
   {
    "id": "C00475582",
    "name": "CONSERVATIVE MAJORITY POLITICAL ACTION COMMITTEE",
-   "connected_org": null,
+   "connected_org": "NONE",
    "org_type": null,
    "type": "W",
    "designation": "U"
@@ -24213,7 +24213,7 @@
   {
    "id": "C00544932",
    "name": "PORT AUTHORITY POLICE BENEVOLENT ASSOC INC POLITICAL ACTION COMMITTEE AKA PAPBA PAC",
-   "connected_org": null,
+   "connected_org": "PORT AUTHORITY POLICE BENEVOLENT ASSOCIATION INC",
    "org_type": "L",
    "type": "Q",
    "designation": "U"
@@ -28045,7 +28045,7 @@
   {
    "id": "C00618413",
    "name": "OHIO WOMEN'S CAUCUS",
-   "connected_org": "NONE",
+   "connected_org": null,
    "org_type": null,
    "type": "N",
    "designation": "U"
@@ -29277,7 +29277,7 @@
   {
    "id": "C00633792",
    "name": "FRIENDS OF ANDY BARR COMMITTEE",
-   "connected_org": null,
+   "connected_org": "NONE",
    "org_type": null,
    "type": "N",
    "designation": "J"
@@ -30157,9 +30157,9 @@
   {
    "id": "C00652867",
    "name": "STAND FIRM AMERICA",
-   "connected_org": null,
+   "connected_org": "NONE",
    "org_type": null,
-   "type": "O",
+   "type": "V",
    "designation": "U"
   },
   {
@@ -31053,7 +31053,7 @@
   {
    "id": "C00669119",
    "name": "HIGHPOINT GLOBAL LLC CITIZEN EXPERIENCE FUND;  ACRONYM:  HIGHPOINT CITIZEN EXPERIENCE FUND",
-   "connected_org": null,
+   "connected_org": "HIGHPOINT GLOBAL, LLC",
    "org_type": "C",
    "type": "N",
    "designation": "U"
@@ -37261,7 +37261,7 @@
   {
    "id": "C00750349",
    "name": "COMMUNITY CARE HEALTH NETWORK, LLC/MATRIX MEDICAL NETWORK POLITICAL ACTION COMMITTEE (MATR",
-   "connected_org": "CCHN GROUP HOLDINGS, INC.",
+   "connected_org": "COMMUNITY CARE HEALTH NETWORK, LLC/MATRIX MEDICAL NETWORK POLITICAL ACTION COMMITTEE (MATR",
    "org_type": "C",
    "type": "N",
    "designation": "U"
@@ -40461,7 +40461,7 @@
   {
    "id": "C00775387",
    "name": "WAGNER VICTORY COMMITTEE",
-   "connected_org": "NONE",
+   "connected_org": null,
    "org_type": null,
    "type": "N",
    "designation": "J"
@@ -41261,7 +41261,7 @@
   {
    "id": "C00782805",
    "name": "THE DOUGLASS PROJECT",
-   "connected_org": null,
+   "connected_org": "NONE",
    "org_type": null,
    "type": "O",
    "designation": "U"
@@ -42956,7 +42956,7 @@
   },
   {
    "id": "C00800053",
-   "name": "ONE VOTE ONE PERSON",
+   "name": "ONE PERSON ONE VOTE",
    "connected_org": "NONE",
    "org_type": null,
    "type": "O",
@@ -43101,6 +43101,46 @@
   {
    "id": "C00800082",
    "name": "1832 PAC",
+   "connected_org": "NONE",
+   "org_type": null,
+   "type": "O",
+   "designation": "U"
+  },
+  {
+   "id": "C00800083",
+   "name": "60 SEAT SENATE FUND",
+   "connected_org": "NONE",
+   "org_type": null,
+   "type": "V",
+   "designation": "U"
+  },
+  {
+   "id": "C00800085",
+   "name": "HOME STATE LEADERSHIP FUND",
+   "connected_org": "NONE",
+   "org_type": null,
+   "type": "O",
+   "designation": "U"
+  },
+  {
+   "id": "C00800087",
+   "name": "REPUBLIC FUTURE PAC",
+   "connected_org": "NONE",
+   "org_type": null,
+   "type": "O",
+   "designation": "U"
+  },
+  {
+   "id": "C00800088",
+   "name": "WORKERS OVER WEALTH PAC",
+   "connected_org": "POINDEXTER",
+   "org_type": null,
+   "type": "N",
+   "designation": "D"
+  },
+  {
+   "id": "C00800089",
+   "name": "LASTPAC",
    "connected_org": "NONE",
    "org_type": null,
    "type": "O",
@@ -47645,7 +47685,7 @@
   {
    "id": "C00830463",
    "name": "AMERICAN HONOR PAC",
-   "connected_org": "NONE",
+   "connected_org": null,
    "org_type": null,
    "type": "O",
    "designation": "U"
@@ -53701,7 +53741,7 @@
   {
    "id": "C00865725",
    "name": "NEIGHBORS FOR RESULTS",
-   "connected_org": null,
+   "connected_org": "NONE",
    "org_type": null,
    "type": "O",
    "designation": "U"
@@ -65717,7 +65757,7 @@
   {
    "id": "C00899682",
    "name": "GEORGIA CONSERVATIVE ALLIANCE INC.",
-   "connected_org": "NONE",
+   "connected_org": null,
    "org_type": null,
    "type": "O",
    "designation": "U"
@@ -68333,7 +68373,7 @@
   {
    "id": "C00909226",
    "name": "EMPOWER CALIFORNIA NOW",
-   "connected_org": "EMPOWER CA NOW AND CHRIS BENNETT JOINT FUNDRAISING CAMPAIGN",
+   "connected_org": null,
    "org_type": null,
    "type": "V",
    "designation": "U"
@@ -75741,7 +75781,7 @@
   {
    "id": "C00938472",
    "name": "VIRGINIA PATRIOT PAC",
-   "connected_org": "NONE",
+   "connected_org": null,
    "org_type": null,
    "type": "O",
    "designation": "U"
@@ -79981,7 +80021,7 @@
   {
    "id": "C00951368",
    "name": "EMILIA SYKES OHIO VICTORY FUND 2026",
-   "connected_org": "NONE",
+   "connected_org": null,
    "org_type": null,
    "type": "N",
    "designation": "J"
@@ -81669,7 +81709,7 @@
   {
    "id": "C00955252",
    "name": "EXPERIENCED PILOTS ADVANCING SAFETY",
-   "connected_org": "NONE",
+   "connected_org": null,
    "org_type": null,
    "type": "N",
    "designation": "U"
@@ -81709,7 +81749,7 @@
   {
    "id": "C00955302",
    "name": "QUALITY EDUCATION ALLIANCE",
-   "connected_org": "NONE",
+   "connected_org": null,
    "org_type": null,
    "type": "O",
    "designation": "U"
@@ -82245,7 +82285,7 @@
   {
    "id": "C00956698",
    "name": "VOTERS FIRST PAC",
-   "connected_org": "NONE",
+   "connected_org": null,
    "org_type": null,
    "type": "O",
    "designation": "U"
@@ -82317,7 +82357,7 @@
   {
    "id": "C00956854",
    "name": "CLEVELAND HUSTED VICTORY",
-   "connected_org": "NONE",
+   "connected_org": null,
    "org_type": null,
    "type": "N",
    "designation": "J"
@@ -82941,7 +82981,7 @@
   {
    "id": "C00958025",
    "name": "REBUILDING AMERICA PAC",
-   "connected_org": "NONE",
+   "connected_org": null,
    "org_type": null,
    "type": "O",
    "designation": "U"
@@ -82949,7 +82989,7 @@
   {
    "id": "C00958041",
    "name": "PROYECTO LONE STAR",
-   "connected_org": "NONE",
+   "connected_org": null,
    "org_type": null,
    "type": "N",
    "designation": "J"
@@ -84104,7 +84144,7 @@
    "connected_org": "ELECTROLUX CONSUMER PRODUCTS, INC.",
    "org_type": "C",
    "type": "N",
-   "designation": "U"
+   "designation": "B"
   },
   {
    "id": "C00960096",
@@ -84949,7 +84989,7 @@
   {
    "id": "C00961565",
    "name": "UNITED WATER FOR SAFETY AND SUSTAINABILITY",
-   "connected_org": "NONE",
+   "connected_org": null,
    "org_type": null,
    "type": "N",
    "designation": "U"
@@ -86221,7 +86261,7 @@
   {
    "id": "C00963835",
    "name": "AMOR ARMOUR",
-   "connected_org": "NONE",
+   "connected_org": null,
    "org_type": null,
    "type": "O",
    "designation": "U"

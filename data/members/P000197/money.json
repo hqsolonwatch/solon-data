@@ -259,17 +259,17 @@
      "count": 8
     },
     {
-     "employer": "GREYLOCK PARTNERS",
-     "total": 7000.0,
-     "count": 2
-    },
-    {
      "employer": "HMI CAPITAL",
      "total": 7000.0,
      "count": 2
     },
     {
      "employer": "KLEINER, PERKINS, CAUFIELD, & BYERS",
+     "total": 7000.0,
+     "count": 2
+    },
+    {
+     "employer": "GREYLOCK PARTNERS",
      "total": 7000.0,
      "count": 2
     },
@@ -282,11 +282,6 @@
      "employer": "UNIVERSITY OF CALIFORNIA, SAN FRANCISC",
      "total": 6357.0,
      "count": 61
-    },
-    {
-     "employer": "QUOTIDIAN GALLERY CORPORATION",
-     "total": 5000.0,
-     "count": 2
     },
     {
      "employer": "RIVERVIEW CAPITAL INVESTMENTS",
@@ -302,12 +297,17 @@
      "employer": "KEKER & VAN NEST LLP",
      "total": 5000.0,
      "count": 2
+    },
+    {
+     "employer": "KAY KIMPTON CONTEMPORARY ART",
+     "total": 5000.0,
+     "count": 2
     }
    ],
    "note": "Itemized donations from individuals (over $200), grouped by the employer donors listed, as spelled in FEC records. Retired, self-employed and not-employed entries are left out."
   }
  },
- "detail_fetched_ts": 1795609450.232078,
+ "detail_fetched_ts": 1796217956.4071681,
  "sources": {
   "summary": "FEC candidate summary file (weball)",
   "pac_contributions": "FEC contributions from committees to candidates (pas2), direct and in-kind contributions; outside spending from independent expenditures in the same file",

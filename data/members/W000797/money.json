@@ -1476,46 +1476,46 @@
    ]
   ],
   "donor_states": {
-   "itemized_total": 2416890.92,
+   "itemized_total": 2590279.92,
    "home_state": "FL",
-   "home_state_total": 1310534.5,
+   "home_state_total": 1388081.5,
    "home_state_share": 54,
    "top": [
     {
      "state": "FL",
      "state_full": "Florida",
-     "total": 1310534.5,
-     "count": 1339
+     "total": 1388081.5,
+     "count": 1521
     },
     {
      "state": "NY",
      "state_full": "New York",
-     "total": 248810.0,
-     "count": 142
+     "total": 253560.0,
+     "count": 147
     },
     {
      "state": "CA",
      "state_full": "California",
-     "total": 224861.0,
-     "count": 161
+     "total": 252681.0,
+     "count": 180
     },
     {
      "state": "MD",
      "state_full": "Maryland",
-     "total": 122380.0,
-     "count": 137
+     "total": 124242.0,
+     "count": 157
     },
     {
      "state": "MA",
      "state_full": "Massachusetts",
-     "total": 98800.0,
-     "count": 65
+     "total": 103800.0,
+     "count": 69
     },
     {
      "state": "DC",
      "state_full": "District Of Columbia",
-     "total": 71300.0,
-     "count": 81
+     "total": 79300.0,
+     "count": 90
     },
     {
      "state": "PA",
@@ -1524,22 +1524,22 @@
      "count": 47
     },
     {
-     "state": "NJ",
-     "state_full": "New Jersey",
-     "total": 37815.0,
-     "count": 21
-    },
-    {
-     "state": "NC",
-     "state_full": "North Carolina",
-     "total": 36000.0,
-     "count": 46
-    },
-    {
      "state": "VA",
      "state_full": "Virginia",
-     "total": 32700.0,
-     "count": 42
+     "total": 41550.0,
+     "count": 48
+    },
+    {
+     "state": "NJ",
+     "state_full": "New Jersey",
+     "total": 38080.0,
+     "count": 22
+    },
+    {
+     "state": "GA",
+     "state_full": "Georgia",
+     "total": 37800.0,
+     "count": 19
     }
    ],
    "note": "Itemized donations from individuals (over $200), by the donor's state."
@@ -1562,12 +1562,12 @@
      "count": 8
     },
     {
-     "employer": "FLORIDA CRYSTALS CORPORATION",
+     "employer": "LEON MEDICAL CENTERS",
      "total": 14000.0,
      "count": 4
     },
     {
-     "employer": "LEON MEDICAL CENTERS",
+     "employer": "FLORIDA CRYSTALS CORPORATION",
      "total": 14000.0,
      "count": 4
     },
@@ -1582,25 +1582,25 @@
      "count": 3
     },
     {
-     "employer": "BBX CAPITAL",
-     "total": 9600.0,
+     "employer": "ORACLE",
+     "total": 10000.0,
      "count": 5
     },
     {
-     "employer": "BERGER SINGERMAN LLP",
-     "total": 8800.0,
-     "count": 10
+     "employer": "BELL LEGAL GROUP",
+     "total": 10000.0,
+     "count": 4
     },
     {
-     "employer": "MERRILL LYNCH",
-     "total": 8000.0,
-     "count": 3
+     "employer": "BBX CAPITAL",
+     "total": 9600.0,
+     "count": 5
     }
    ],
    "note": "Itemized donations from individuals (over $200), grouped by the employer donors listed, as spelled in FEC records. Retired, self-employed and not-employed entries are left out."
   }
  },
- "detail_fetched_ts": 1795609450.232078,
+ "detail_fetched_ts": 1796217956.4071681,
  "sources": {
   "summary": "FEC candidate summary file (weball)",
   "pac_contributions": "FEC contributions from committees to candidates (pas2), direct and in-kind contributions; outside spending from independent expenditures in the same file",

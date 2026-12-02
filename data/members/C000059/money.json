@@ -2230,70 +2230,70 @@
    ]
   ],
   "donor_states": {
-   "itemized_total": 4511994.31,
+   "itemized_total": 5001925.56,
    "home_state": "CA",
-   "home_state_total": 1697643.75,
-   "home_state_share": 38,
+   "home_state_total": 1948592.7,
+   "home_state_share": 39,
    "top": [
     {
      "state": "CA",
      "state_full": "California",
-     "total": 1697643.75,
-     "count": 1441
-    },
-    {
-     "state": "FL",
-     "state_full": "Florida",
-     "total": 490109.36,
-     "count": 391
+     "total": 1948592.7,
+     "count": 1709
     },
     {
      "state": "VA",
      "state_full": "Virginia",
-     "total": 454483.67,
-     "count": 287
+     "total": 505233.67,
+     "count": 326
+    },
+    {
+     "state": "FL",
+     "state_full": "Florida",
+     "total": 498704.47,
+     "count": 410
     },
     {
      "state": "TX",
      "state_full": "Texas",
-     "total": 316184.01,
-     "count": 218
+     "total": 354439.01,
+     "count": 246
     },
     {
      "state": "NY",
      "state_full": "New York",
-     "total": 205971.53,
-     "count": 148
+     "total": 219941.53,
+     "count": 159
     },
     {
      "state": "DC",
      "state_full": "District Of Columbia",
-     "total": 168650.0,
-     "count": 129
+     "total": 194400.0,
+     "count": 148
     },
     {
      "state": "MD",
      "state_full": "Maryland",
-     "total": 125318.0,
-     "count": 101
+     "total": 129328.0,
+     "count": 110
     },
     {
      "state": "AL",
      "state_full": "Alabama",
-     "total": 82600.0,
-     "count": 43
+     "total": 82800.0,
+     "count": 45
+    },
+    {
+     "state": "NC",
+     "state_full": "North Carolina",
+     "total": 75118.99,
+     "count": 71
     },
     {
      "state": "LA",
      "state_full": "Louisiana",
-     "total": 73947.58,
-     "count": 55
-    },
-    {
-     "state": "NV",
-     "state_full": "Nevada",
-     "total": 70974.29,
-     "count": 29
+     "total": 74252.58,
+     "count": 57
     }
    ],
    "note": "Itemized donations from individuals (over $200), by the donor's state."
@@ -2301,9 +2301,14 @@
   "donor_employers": {
    "top": [
     {
+     "employer": "ASTRANIS",
+     "total": 38500.0,
+     "count": 16
+    },
+    {
      "employer": "CORVID TECHNOLOGIES",
-     "total": 26000.0,
-     "count": 9
+     "total": 29500.0,
+     "count": 10
     },
     {
      "employer": "GENERAL ATOMICS",
@@ -2326,6 +2331,16 @@
      "count": 7
     },
     {
+     "employer": "ES3",
+     "total": 18000.0,
+     "count": 6
+    },
+    {
+     "employer": "INVARIANT",
+     "total": 17500.0,
+     "count": 12
+    },
+    {
      "employer": "CENTAURUS FINANCIAL",
      "total": 17500.0,
      "count": 5
@@ -2334,27 +2349,12 @@
      "employer": "KAREM AIRCRAFT",
      "total": 17017.37,
      "count": 9
-    },
-    {
-     "employer": "GE AEROSPACE",
-     "total": 16250.0,
-     "count": 10
-    },
-    {
-     "employer": "ASTRANIS",
-     "total": 16000.0,
-     "count": 8
-    },
-    {
-     "employer": "APPLIED RESEARCH ASSOCIATES",
-     "total": 14800.0,
-     "count": 10
     }
    ],
    "note": "Itemized donations from individuals (over $200), grouped by the employer donors listed, as spelled in FEC records. Retired, self-employed and not-employed entries are left out."
   }
  },
- "detail_fetched_ts": 1795609450.232078,
+ "detail_fetched_ts": 1796217956.4071681,
  "sources": {
   "summary": "FEC candidate summary file (weball)",
   "pac_contributions": "FEC contributions from committees to candidates (pas2), direct and in-kind contributions; outside spending from independent expenditures in the same file",

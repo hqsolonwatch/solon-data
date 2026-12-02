@@ -1,27 +1,111 @@
 {
  "bioguide": "C001112",
  "latest_passage_vote": {
-  "vote_id": "house-119-2-329",
-  "date": "2026-11-30",
+  "vote_id": "house-119-2-333",
+  "date": "2026-12-01",
   "vote": "Yea",
   "kind": "passage",
   "question": "On Motion to Suspend the Rules and Pass, as Amended",
   "result": "Passed",
   "bill": {
    "type": "hr",
-   "number": 3100,
-   "label": "H.R. 3100",
-   "id": "hr3100-119"
+   "number": 185,
+   "label": "H.R. 185",
+   "id": "hr185-119"
   },
   "totals": {
-   "yea": 390,
-   "nay": 1,
+   "yea": 419,
+   "nay": 4,
    "present": 0,
-   "not_voting": 42
+   "not_voting": 10
   },
-  "source_url": "https://clerk.house.gov/evs/2026/roll329.xml"
+  "source_url": "https://clerk.house.gov/evs/2026/roll333.xml"
  },
  "votes": [
+  {
+   "vote_id": "house-119-2-333",
+   "date": "2026-12-01",
+   "vote": "Yea",
+   "kind": "passage",
+   "question": "On Motion to Suspend the Rules and Pass, as Amended",
+   "result": "Passed",
+   "bill": {
+    "type": "hr",
+    "number": 185,
+    "label": "H.R. 185",
+    "id": "hr185-119"
+   },
+   "totals": {
+    "yea": 419,
+    "nay": 4,
+    "present": 0,
+    "not_voting": 10
+   },
+   "source_url": "https://clerk.house.gov/evs/2026/roll333.xml"
+  },
+  {
+   "vote_id": "house-119-2-332",
+   "date": "2026-12-01",
+   "vote": "Nay",
+   "kind": "final_action",
+   "question": "On Motion to Concur in the Senate Amendment",
+   "result": "Passed",
+   "bill": {
+    "type": "hr",
+    "number": 2347,
+    "label": "H.R. 2347",
+    "id": "hr2347-119"
+   },
+   "totals": {
+    "yea": 249,
+    "nay": 176,
+    "present": 0,
+    "not_voting": 8
+   },
+   "source_url": "https://clerk.house.gov/evs/2026/roll332.xml"
+  },
+  {
+   "vote_id": "house-119-2-331",
+   "date": "2026-12-01",
+   "vote": "Nay",
+   "kind": "resolution",
+   "question": "On Agreeing to the Resolution",
+   "result": "Passed",
+   "bill": {
+    "type": "hres",
+    "number": 1678,
+    "label": "H.Res. 1678",
+    "id": "hres1678-119"
+   },
+   "totals": {
+    "yea": 213,
+    "nay": 210,
+    "present": 0,
+    "not_voting": 10
+   },
+   "source_url": "https://clerk.house.gov/evs/2026/roll331.xml"
+  },
+  {
+   "vote_id": "house-119-2-330",
+   "date": "2026-12-01",
+   "vote": "Nay",
+   "kind": "procedural",
+   "question": "On Ordering the Previous Question",
+   "result": "Passed",
+   "bill": {
+    "type": "hres",
+    "number": 1678,
+    "label": "H.Res. 1678",
+    "id": "hres1678-119"
+   },
+   "totals": {
+    "yea": 214,
+    "nay": 211,
+    "present": 0,
+    "not_voting": 8
+   },
+   "source_url": "https://clerk.house.gov/evs/2026/roll330.xml"
+  },
   {
    "vote_id": "house-119-2-329",
    "date": "2026-11-30",

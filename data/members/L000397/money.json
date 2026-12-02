@@ -916,70 +916,70 @@
    ]
   ],
   "donor_states": {
-   "itemized_total": 833778.13,
+   "itemized_total": 937700.48,
    "home_state": "CA",
-   "home_state_total": 622408.78,
-   "home_state_share": 75,
+   "home_state_total": 686471.09,
+   "home_state_share": 73,
    "top": [
     {
      "state": "CA",
      "state_full": "California",
-     "total": 622408.78,
-     "count": 2562
+     "total": 686471.09,
+     "count": 3117
     },
     {
      "state": "DC",
      "state_full": "District Of Columbia",
-     "total": 38120.0,
-     "count": 40
+     "total": 41240.0,
+     "count": 46
     },
     {
      "state": "NY",
      "state_full": "New York",
-     "total": 22091.5,
-     "count": 323
+     "total": 25116.0,
+     "count": 398
     },
     {
      "state": "TX",
      "state_full": "Texas",
-     "total": 20352.5,
-     "count": 166
+     "total": 22032.5,
+     "count": 217
     },
     {
      "state": "MD",
      "state_full": "Maryland",
-     "total": 15760.0,
-     "count": 69
+     "total": 19842.5,
+     "count": 95
     },
     {
      "state": "FL",
      "state_full": "Florida",
-     "total": 13010.0,
-     "count": 113
+     "total": 16185.5,
+     "count": 150
     },
     {
      "state": "MA",
      "state_full": "Massachusetts",
-     "total": 12230.0,
-     "count": 185
+     "total": 14132.5,
+     "count": 228
     },
     {
      "state": "AZ",
      "state_full": "Arizona",
-     "total": 11803.0,
-     "count": 111
+     "total": 12507.5,
+     "count": 151
+    },
+    {
+     "state": "IL",
+     "state_full": "Illinois",
+     "total": 11140.0,
+     "count": 58
     },
     {
      "state": "NV",
      "state_full": "Nevada",
      "total": 11100.0,
      "count": 5
-    },
-    {
-     "state": "VA",
-     "state_full": "Virginia",
-     "total": 9592.5,
-     "count": 80
     }
    ],
    "note": "Itemized donations from individuals (over $200), by the donor's state."
@@ -998,8 +998,8 @@
     },
     {
      "employer": "CISCO",
-     "total": 15500.0,
-     "count": 5
+     "total": 15575.0,
+     "count": 8
     },
     {
      "employer": "ANDREESSEN HOROWITZ",
@@ -1012,22 +1012,12 @@
      "count": 7
     },
     {
-     "employer": "A16Z",
-     "total": 7000.0,
-     "count": 2
-    },
-    {
-     "employer": "NOTE EMPLOYED",
-     "total": 7000.0,
-     "count": 2
-    },
-    {
      "employer": "MARCUS & MILLICHAP",
      "total": 7000.0,
      "count": 2
     },
     {
-     "employer": "BALLISTIC VENTURES",
+     "employer": "MONUMENT ADVOCACY",
      "total": 7000.0,
      "count": 2
     },
@@ -1035,12 +1025,22 @@
      "employer": "PARTNER AT KLEINER PERKINS CAUFIELD &",
      "total": 7000.0,
      "count": 2
+    },
+    {
+     "employer": "NANOSOLAR, INC.",
+     "total": 7000.0,
+     "count": 2
+    },
+    {
+     "employer": "ICSI",
+     "total": 7000.0,
+     "count": 2
     }
    ],
    "note": "Itemized donations from individuals (over $200), grouped by the employer donors listed, as spelled in FEC records. Retired, self-employed and not-employed entries are left out."
   }
  },
- "detail_fetched_ts": 1795609450.232078,
+ "detail_fetched_ts": 1796217956.4071681,
  "sources": {
   "summary": "FEC candidate summary file (weball)",
   "pac_contributions": "FEC contributions from committees to candidates (pas2), direct and in-kind contributions; outside spending from independent expenditures in the same file",

@@ -1024,70 +1024,70 @@
    ]
   ],
   "donor_states": {
-   "itemized_total": 376708.9,
+   "itemized_total": 454183.24,
    "home_state": "CA",
-   "home_state_total": 251590.46,
-   "home_state_share": 67,
+   "home_state_total": 288221.6,
+   "home_state_share": 63,
    "top": [
     {
      "state": "CA",
      "state_full": "California",
-     "total": 251590.46,
-     "count": 421
+     "total": 288221.6,
+     "count": 707
     },
     {
      "state": "IL",
      "state_full": "Illinois",
-     "total": 36100.26,
-     "count": 41
+     "total": 38584.82,
+     "count": 64
     },
     {
      "state": "DC",
      "state_full": "District Of Columbia",
-     "total": 23800.0,
-     "count": 36
+     "total": 26800.0,
+     "count": 41
     },
     {
      "state": "MD",
      "state_full": "Maryland",
-     "total": 14057.14,
-     "count": 37
+     "total": 19977.4,
+     "count": 64
     },
     {
      "state": "VA",
      "state_full": "Virginia",
-     "total": 9875.0,
-     "count": 14
+     "total": 11413.82,
+     "count": 32
     },
     {
      "state": "NC",
      "state_full": "North Carolina",
-     "total": 7750.0,
-     "count": 6
+     "total": 8451.3,
+     "count": 18
     },
     {
      "state": "NY",
      "state_full": "New York",
-     "total": 5340.26,
-     "count": 19
+     "total": 8066.3,
+     "count": 52
+    },
+    {
+     "state": "MA",
+     "state_full": "Massachusetts",
+     "total": 7679.0,
+     "count": 16
+    },
+    {
+     "state": "TX",
+     "state_full": "Texas",
+     "total": 5593.12,
+     "count": 38
     },
     {
      "state": "AZ",
      "state_full": "Arizona",
      "total": 4050.0,
      "count": 5
-    },
-    {
-     "state": "GA",
-     "state_full": "Georgia",
-     "total": 3750.0,
-     "count": 2
-    },
-    {
-     "state": "PR",
-     "state_full": "Puerto Rico",
-     "total": 3500.0,
-     "count": 1
     }
    ],
    "note": "Itemized donations from individuals (over $200), by the donor's state."
@@ -1110,37 +1110,37 @@
      "count": 3
     },
     {
+     "employer": "KABAFUSION",
+     "total": 4000.0,
+     "count": 2
+    },
+    {
      "employer": "EPIC LEVEL",
      "total": 4000.0,
      "count": 4
     },
     {
-     "employer": "CONCISE CARE GROUP",
+     "employer": "SIDLEY",
      "total": 3500.0,
      "count": 1
     },
     {
-     "employer": "DULAN'S ON CRENSHAW SOUL FOOD RESTAURA",
+     "employer": "ARIEL INVESTMENTS",
      "total": 3500.0,
      "count": 1
     },
     {
-     "employer": "KAREN MACK",
+     "employer": "DAKE WILSON ARCHITECTS",
+     "total": 3500.0,
+     "count": 2
+    },
+    {
+     "employer": "ROBSON ORR ENTERTAINMENT",
      "total": 3500.0,
      "count": 1
     },
     {
-     "employer": "ARIEL INVESTMENTS LLC",
-     "total": 3500.0,
-     "count": 1
-    },
-    {
-     "employer": "ATLANTA HAWKS",
-     "total": 3500.0,
-     "count": 1
-    },
-    {
-     "employer": "THE VISTREA GROUP",
+     "employer": "ACTUM LLC",
      "total": 3500.0,
      "count": 1
     }
@@ -1148,7 +1148,7 @@
    "note": "Itemized donations from individuals (over $200), grouped by the employer donors listed, as spelled in FEC records. Retired, self-employed and not-employed entries are left out."
   }
  },
- "detail_fetched_ts": 1795609450.232078,
+ "detail_fetched_ts": 1796217956.4071681,
  "sources": {
   "summary": "FEC candidate summary file (weball)",
   "pac_contributions": "FEC contributions from committees to candidates (pas2), direct and in-kind contributions; outside spending from independent expenditures in the same file",

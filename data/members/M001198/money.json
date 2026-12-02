@@ -2514,70 +2514,70 @@
    ]
   ],
   "donor_states": {
-   "itemized_total": 2473984.84,
+   "itemized_total": 2957712.18,
    "home_state": "KS",
-   "home_state_total": 444498.42,
-   "home_state_share": 18,
+   "home_state_total": 638200.67,
+   "home_state_share": 22,
    "top": [
     {
      "state": "KS",
      "state_full": "Kansas",
-     "total": 444498.42,
-     "count": 605
+     "total": 638200.67,
+     "count": 807
     },
     {
      "state": "FL",
      "state_full": "Florida",
-     "total": 233288.34,
-     "count": 369
+     "total": 256538.65,
+     "count": 433
     },
     {
      "state": "TX",
      "state_full": "Texas",
-     "total": 210459.41,
-     "count": 210
+     "total": 227507.47,
+     "count": 242
     },
     {
      "state": "NY",
      "state_full": "New York",
-     "total": 185087.63,
-     "count": 84
+     "total": 211587.63,
+     "count": 98
     },
     {
      "state": "CA",
      "state_full": "California",
-     "total": 150827.35,
-     "count": 250
-    },
-    {
-     "state": "IL",
-     "state_full": "Illinois",
-     "total": 127095.13,
-     "count": 121
+     "total": 185594.19,
+     "count": 306
     },
     {
      "state": "VA",
      "state_full": "Virginia",
-     "total": 123649.34,
-     "count": 174
+     "total": 150407.59,
+     "count": 193
     },
     {
-     "state": "NJ",
-     "state_full": "New Jersey",
-     "total": 90889.47,
-     "count": 106
+     "state": "IL",
+     "state_full": "Illinois",
+     "total": 143399.36,
+     "count": 153
     },
     {
      "state": "MO",
      "state_full": "Missouri",
-     "total": 85485.53,
-     "count": 68
+     "total": 104860.53,
+     "count": 87
+    },
+    {
+     "state": "NJ",
+     "state_full": "New Jersey",
+     "total": 94639.47,
+     "count": 108
     },
     {
      "state": "DC",
      "state_full": "District Of Columbia",
-     "total": 71083.33,
-     "count": 67
+     "total": 78877.45,
+     "count": 80
     }
    ],
    "note": "Itemized donations from individuals (over $200), by the donor's state."
@@ -2590,12 +2590,12 @@
      "count": 11
     },
     {
-     "employer": "JRC",
+     "employer": "MID-KANSAS WOUND SPECIALIST",
      "total": 21000.0,
      "count": 5
     },
     {
-     "employer": "SPRINKLER WORKS",
+     "employer": "M&M INDUSTRIES INCL",
      "total": 21000.0,
      "count": 5
     },
@@ -2605,12 +2605,12 @@
      "count": 9
     },
     {
-     "employer": "M&M INDUSTRIES INCL",
+     "employer": "SPRINKLER WORKS",
      "total": 21000.0,
      "count": 5
     },
     {
-     "employer": "MID-KANSAS WOUND SPECIALIST",
+     "employer": "JRC",
      "total": 21000.0,
      "count": 5
     },
@@ -2618,6 +2618,11 @@
      "employer": "SQUARESPACE",
      "total": 21000.0,
      "count": 5
+    },
+    {
+     "employer": "HEALTHEQUITY",
+     "total": 20500.0,
+     "count": 10
     },
     {
      "employer": "MBLA INTERNATIONAL LLC",
@@ -2628,17 +2633,12 @@
      "employer": "TONIX PHARMACEUTICALS",
      "total": 17100.0,
      "count": 9
-    },
-    {
-     "employer": "MOBLEY HOLDINGS",
-     "total": 16500.0,
-     "count": 5
     }
    ],
    "note": "Itemized donations from individuals (over $200), grouped by the employer donors listed, as spelled in FEC records. Retired, self-employed and not-employed entries are left out."
   }
  },
- "detail_fetched_ts": 1795609450.232078,
+ "detail_fetched_ts": 1796217956.4071681,
  "sources": {
   "summary": "FEC candidate summary file (weball)",
   "pac_contributions": "FEC contributions from committees to candidates (pas2), direct and in-kind contributions; outside spending from independent expenditures in the same file",

@@ -1101,28 +1101,28 @@
    ]
   ],
   "donor_states": {
-   "itemized_total": 539380.08,
+   "itemized_total": 678078.89,
    "home_state": "ID",
-   "home_state_total": 16746.02,
-   "home_state_share": 3,
+   "home_state_total": 33386.02,
+   "home_state_share": 5,
    "top": [
     {
      "state": "TX",
      "state_full": "Texas",
-     "total": 100431.4,
-     "count": 46
+     "total": 124931.4,
+     "count": 53
     },
     {
      "state": "FL",
      "state_full": "Florida",
-     "total": 55500.0,
-     "count": 30
+     "total": 95696.69,
+     "count": 47
     },
     {
      "state": "NY",
      "state_full": "New York",
-     "total": 53700.0,
-     "count": 22
+     "total": 60700.0,
+     "count": 24
     },
     {
      "state": "IL",
@@ -1131,16 +1131,28 @@
      "count": 17
     },
     {
-     "state": "AL",
-     "state_full": "Alabama",
-     "total": 25600.0,
-     "count": 12
+     "state": "WY",
+     "state_full": "Wyoming",
+     "total": 33500.0,
+     "count": 15
+    },
+    {
+     "state": "ID",
+     "state_full": "Idaho",
+     "total": 33386.02,
+     "count": 62
     },
     {
      "state": "CA",
      "state_full": "California",
-     "total": 25310.0,
-     "count": 25
+     "total": 26310.0,
+     "count": 26
+    },
+    {
+     "state": "AL",
+     "state_full": "Alabama",
+     "total": 25600.0,
+     "count": 12
     },
     {
      "state": "VA",
@@ -1149,22 +1161,10 @@
      "count": 22
     },
     {
-     "state": "WY",
-     "state_full": "Wyoming",
-     "total": 25000.0,
-     "count": 11
-    },
-    {
      "state": "GA",
      "state_full": "Georgia",
      "total": 20666.66,
      "count": 8
-    },
-    {
-     "state": "ID",
-     "state_full": "Idaho",
-     "total": 16746.02,
-     "count": 46
     }
    ],
    "note": "Itemized donations from individuals (over $200), by the donor's state."
@@ -1177,14 +1177,19 @@
      "count": 6
     },
     {
+     "employer": "FORTRESS INVESTMENT GROUP",
+     "total": 12000.0,
+     "count": 4
+    },
+    {
      "employer": "WEBB CREEK",
      "total": 12000.0,
      "count": 4
     },
     {
-     "employer": "ALLIANTGROUP LP",
-     "total": 10500.0,
-     "count": 3
+     "employer": "THE SINCLAIR COMPANIES",
+     "total": 11900.0,
+     "count": 4
     },
     {
      "employer": "ENERGY TRANSFER",
@@ -1192,8 +1197,8 @@
      "count": 3
     },
     {
-     "employer": "THE SINCLAIR COMPANIES",
-     "total": 8500.0,
+     "employer": "ALLIANTGROUP LP",
+     "total": 10500.0,
      "count": 3
     },
     {
@@ -1215,17 +1220,12 @@
      "employer": "BLACKSTONE",
      "total": 7100.0,
      "count": 3
-    },
-    {
-     "employer": "POTTER VENTURES LLC",
-     "total": 7000.0,
-     "count": 2
     }
    ],
    "note": "Itemized donations from individuals (over $200), grouped by the employer donors listed, as spelled in FEC records. Retired, self-employed and not-employed entries are left out."
   }
  },
- "detail_fetched_ts": 1795609450.232078,
+ "detail_fetched_ts": 1796217956.4071681,
  "sources": {
   "summary": "FEC candidate summary file (weball)",
   "pac_contributions": "FEC contributions from committees to candidates (pas2), direct and in-kind contributions; outside spending from independent expenditures in the same file",

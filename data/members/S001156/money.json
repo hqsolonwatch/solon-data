@@ -2280,16 +2280,16 @@
    ]
   ],
   "donor_states": {
-   "itemized_total": 318665.92,
+   "itemized_total": 416766.96,
    "home_state": "CA",
-   "home_state_total": 106352.52,
+   "home_state_total": 138042.52,
    "home_state_share": 33,
    "top": [
     {
      "state": "CA",
      "state_full": "California",
-     "total": 106352.52,
-     "count": 213
+     "total": 138042.52,
+     "count": 292
     },
     {
      "state": "DC",
@@ -2298,52 +2298,52 @@
      "count": 65
     },
     {
-     "state": "VA",
-     "state_full": "Virginia",
-     "total": 31250.0,
-     "count": 28
-    },
-    {
      "state": "MD",
      "state_full": "Maryland",
-     "total": 26550.0,
-     "count": 24
+     "total": 37050.0,
+     "count": 31
+    },
+    {
+     "state": "VA",
+     "state_full": "Virginia",
+     "total": 31750.0,
+     "count": 29
     },
     {
      "state": "FL",
      "state_full": "Florida",
-     "total": 25000.0,
-     "count": 17
-    },
-    {
-     "state": "MA",
-     "state_full": "Massachusetts",
-     "total": 6250.0,
-     "count": 5
-    },
-    {
-     "state": "OH",
-     "state_full": "Ohio",
-     "total": 6000.0,
-     "count": 6
+     "total": 31000.0,
+     "count": 23
     },
     {
      "state": "TX",
      "state_full": "Texas",
-     "total": 5250.0,
-     "count": 6
+     "total": 8750.0,
+     "count": 13
     },
     {
-     "state": "NY",
-     "state_full": "New York",
-     "total": 3785.72,
+     "state": "KS",
+     "state_full": "Kansas",
+     "total": 8611.04,
+     "count": 10
+    },
+    {
+     "state": "ME",
+     "state_full": "Maine",
+     "total": 8500.0,
      "count": 3
     },
     {
-     "state": "NM",
-     "state_full": "New Mexico",
-     "total": 3500.0,
-     "count": 2
+     "state": "MA",
+     "state_full": "Massachusetts",
+     "total": 7250.0,
+     "count": 7
+    },
+    {
+     "state": "IL",
+     "state_full": "Illinois",
+     "total": 7000.0,
+     "count": 11
     }
    ],
    "note": "Itemized donations from individuals (over $200), by the donor's state."
@@ -2361,17 +2361,12 @@
      "count": 3
     },
     {
-     "employer": "CASSIDY & ASSOC",
-     "total": 7000.0,
-     "count": 2
-    },
-    {
-     "employer": "HACKMAN CAPITAL PARTNERS",
-     "total": 7000.0,
-     "count": 2
-    },
-    {
      "employer": "MILLER BARONDESS",
+     "total": 7000.0,
+     "count": 2
+    },
+    {
+     "employer": "CASSIDY & ASSOC",
      "total": 7000.0,
      "count": 2
     },
@@ -2381,12 +2376,22 @@
      "count": 2
     },
     {
+     "employer": "HACKMAN CAPITAL PARTNERS",
+     "total": 7000.0,
+     "count": 2
+    },
+    {
+     "employer": "PISCES, INC.",
+     "total": 6800.0,
+     "count": 2
+    },
+    {
      "employer": "NFP",
      "total": 6000.0,
      "count": 3
     },
     {
-     "employer": "RIDGELINE ADVOCACY GROUP",
+     "employer": "ROCK CREEK COUNSEL",
      "total": 6000.0,
      "count": 4
     },
@@ -2394,17 +2399,12 @@
      "employer": "S-3 GROUP",
      "total": 6000.0,
      "count": 4
-    },
-    {
-     "employer": "ROCK CREEK COUNSEL",
-     "total": 6000.0,
-     "count": 4
     }
    ],
    "note": "Itemized donations from individuals (over $200), grouped by the employer donors listed, as spelled in FEC records. Retired, self-employed and not-employed entries are left out."
   }
  },
- "detail_fetched_ts": 1795609450.232078,
+ "detail_fetched_ts": 1796217956.4071681,
  "sources": {
   "summary": "FEC candidate summary file (weball)",
   "pac_contributions": "FEC contributions from committees to candidates (pas2), direct and in-kind contributions; outside spending from independent expenditures in the same file",

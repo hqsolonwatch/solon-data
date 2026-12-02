@@ -894,12 +894,12 @@
   "committee_id": "C00680918",
   "committee_name": "CASE FOR CONGRESS",
   "coverage_start": "2025-01-01T00:00:00",
-  "coverage_end": "2026-10-14T00:00:00",
-  "receipts": 1339008.35,
+  "coverage_end": "2026-11-23T00:00:00",
+  "receipts": 1380101.29,
   "amounts": {
-   "individuals_200_or_less": 20349.87,
-   "individuals_over_200": 679561.06,
-   "pacs_and_parties": 639097.42,
+   "individuals_200_or_less": 20937.81,
+   "individuals_over_200": 705566.06,
+   "pacs_and_parties": 653597.42,
    "candidate_own": 0.0,
    "transfers_from_authorized": 0.0,
    "other_receipts": 0.0
@@ -907,7 +907,7 @@
   "types": [
    [
     "Individuals giving $200 or less",
-    1
+    2
    ],
    [
     "Individuals giving more than $200",
@@ -915,7 +915,7 @@
    ],
    [
     "PACs and party committees",
-    48
+    47
    ],
    [
     "Candidate’s own money",
@@ -923,58 +923,58 @@
    ]
   ],
   "donor_states": {
-   "itemized_total": 553075.06,
+   "itemized_total": 677876.06,
    "home_state": "HI",
-   "home_state_total": 187017.46,
-   "home_state_share": 34,
+   "home_state_total": 206337.46,
+   "home_state_share": 30,
    "top": [
     {
      "state": "HI",
      "state_full": "Hawaii",
-     "total": 187017.46,
-     "count": 199
-    },
-    {
-     "state": "VA",
-     "state_full": "Virginia",
-     "total": 74275.0,
-     "count": 53
-    },
-    {
-     "state": "TX",
-     "state_full": "Texas",
-     "total": 46450.88,
-     "count": 21
+     "total": 206337.46,
+     "count": 233
     },
     {
      "state": "CA",
      "state_full": "California",
-     "total": 44000.0,
-     "count": 25
+     "total": 86085.0,
+     "count": 51
     },
     {
-     "state": "MD",
-     "state_full": "Maryland",
-     "total": 33000.0,
-     "count": 29
-    },
-    {
-     "state": "DC",
-     "state_full": "District Of Columbia",
-     "total": 32846.0,
-     "count": 34
+     "state": "VA",
+     "state_full": "Virginia",
+     "total": 82025.0,
+     "count": 57
     },
     {
      "state": "NY",
      "state_full": "New York",
-     "total": 31535.72,
-     "count": 13
+     "total": 63035.72,
+     "count": 24
+    },
+    {
+     "state": "TX",
+     "state_full": "Texas",
+     "total": 46550.88,
+     "count": 22
+    },
+    {
+     "state": "MD",
+     "state_full": "Maryland",
+     "total": 37750.0,
+     "count": 33
+    },
+    {
+     "state": "DC",
+     "state_full": "District Of Columbia",
+     "total": 35392.0,
+     "count": 39
     },
     {
      "state": "FL",
      "state_full": "Florida",
-     "total": 23800.0,
-     "count": 16
+     "total": 27800.0,
+     "count": 18
     },
     {
      "state": "AZ",
@@ -1000,8 +1000,8 @@
     },
     {
      "employer": "ANDURIL INDUSTRIES",
-     "total": 10500.0,
-     "count": 3
+     "total": 14000.0,
+     "count": 4
     },
     {
      "employer": "MORAN GLOBAL STRATEGIES",
@@ -1019,27 +1019,27 @@
      "count": 4
     },
     {
-     "employer": "SILBEY STRATEGIES",
-     "total": 7000.0,
-     "count": 2
-    },
-    {
-     "employer": "BREAKTHRU BEVERAGE",
-     "total": 7000.0,
-     "count": 2
-    },
-    {
      "employer": "SUTHERLAND CAPITAL MGMT, INC.",
      "total": 7000.0,
      "count": 2
     },
     {
-     "employer": "AVALON GROUP",
+     "employer": "PETERSON MANAGEMENT LLC",
      "total": 7000.0,
      "count": 2
     },
     {
-     "employer": "VFIC",
+     "employer": "RAFT LLC",
+     "total": 7000.0,
+     "count": 2
+    },
+    {
+     "employer": "DOWLING COMPANY, INC.",
+     "total": 7000.0,
+     "count": 2
+    },
+    {
+     "employer": "BESSEMER VENTURE CAPITAL",
      "total": 7000.0,
      "count": 2
     }
@@ -1047,7 +1047,7 @@
    "note": "Itemized donations from individuals (over $200), grouped by the employer donors listed, as spelled in FEC records. Retired, self-employed and not-employed entries are left out."
   }
  },
- "detail_fetched_ts": 1795609450.232078,
+ "detail_fetched_ts": 1796217956.4071681,
  "sources": {
   "summary": "FEC candidate summary file (weball)",
   "pac_contributions": "FEC contributions from committees to candidates (pas2), direct and in-kind contributions; outside spending from independent expenditures in the same file",

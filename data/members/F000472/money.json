@@ -851,34 +851,34 @@
    ]
   ],
   "donor_states": {
-   "itemized_total": 431136.0,
+   "itemized_total": 483386.0,
    "home_state": "FL",
-   "home_state_total": 284586.0,
-   "home_state_share": 66,
+   "home_state_total": 322836.0,
+   "home_state_share": 67,
    "top": [
     {
      "state": "FL",
      "state_full": "Florida",
-     "total": 284586.0,
-     "count": 232
+     "total": 322836.0,
+     "count": 266
     },
     {
      "state": "VA",
      "state_full": "Virginia",
-     "total": 50250.0,
-     "count": 52
+     "total": 57250.0,
+     "count": 58
+    },
+    {
+     "state": "CA",
+     "state_full": "California",
+     "total": 30750.0,
+     "count": 32
     },
     {
      "state": "DC",
      "state_full": "District Of Columbia",
      "total": 24000.0,
      "count": 26
-    },
-    {
-     "state": "CA",
-     "state_full": "California",
-     "total": 23750.0,
-     "count": 30
     },
     {
      "state": "MD",
@@ -937,19 +937,9 @@
      "count": 3
     },
     {
-     "employer": "CROSS POTOMAC CONSULTING",
+     "employer": "A19 STRATEGIES",
      "total": 7000.0,
-     "count": 14
-    },
-    {
-     "employer": "ALAKAI DEFENSE",
-     "total": 7000.0,
-     "count": 3
-    },
-    {
-     "employer": "H.T.MAI, INC",
-     "total": 7000.0,
-     "count": 3
+     "count": 7
     },
     {
      "employer": "PEOPLE TECHNOLOGY AND PROCESSES LLC",
@@ -957,9 +947,19 @@
      "count": 2
     },
     {
-     "employer": "A19 STRATEGIES",
-     "total": 6000.0,
-     "count": 6
+     "employer": "ALAKAI DEFENSE",
+     "total": 7000.0,
+     "count": 3
+    },
+    {
+     "employer": "CROSS POTOMAC CONSULTING",
+     "total": 7000.0,
+     "count": 14
+    },
+    {
+     "employer": "H.T.MAI, INC",
+     "total": 7000.0,
+     "count": 3
     },
     {
      "employer": "STADLEN FAMILY HOLDINGS",
@@ -967,15 +967,15 @@
      "count": 3
     },
     {
-     "employer": "FORTRESS INFORMATION SECURITY",
+     "employer": "MZ ADVISING LLC",
      "total": 4500.0,
-     "count": 5
+     "count": 2
     }
    ],
    "note": "Itemized donations from individuals (over $200), grouped by the employer donors listed, as spelled in FEC records. Retired, self-employed and not-employed entries are left out."
   }
  },
- "detail_fetched_ts": 1795609450.232078,
+ "detail_fetched_ts": 1796217956.4071681,
  "sources": {
   "summary": "FEC candidate summary file (weball)",
   "pac_contributions": "FEC contributions from committees to candidates (pas2), direct and in-kind contributions; outside spending from independent expenditures in the same file",

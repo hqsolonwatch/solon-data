@@ -772,10 +772,10 @@
   "committee_name": "NORMA TORRES FOR CONGRESS",
   "coverage_start": "2025-01-01T00:00:00",
   "coverage_end": "2026-10-14T00:00:00",
-  "receipts": 922924.14,
+  "receipts": 925957.14,
   "amounts": {
-   "individuals_200_or_less": 58900.47,
-   "individuals_over_200": 279256.0,
+   "individuals_200_or_less": 59628.47,
+   "individuals_over_200": 281561.0,
    "pacs_and_parties": 581320.0,
    "candidate_own": 0.0,
    "transfers_from_authorized": 0.0,
@@ -784,11 +784,11 @@
   "types": [
    [
     "Individuals giving $200 or less",
-    7
+    6
    ],
    [
     "Individuals giving more than $200",
-    30
+    31
    ],
    [
     "PACs and party committees",
@@ -800,16 +800,16 @@
    ]
   ],
   "donor_states": {
-   "itemized_total": 311581.0,
+   "itemized_total": 347291.0,
    "home_state": "CA",
-   "home_state_total": 177620.0,
-   "home_state_share": 57,
+   "home_state_total": 204755.0,
+   "home_state_share": 59,
    "top": [
     {
      "state": "CA",
      "state_full": "California",
-     "total": 177620.0,
-     "count": 216
+     "total": 204755.0,
+     "count": 293
     },
     {
      "state": "NY",
@@ -832,8 +832,14 @@
     {
      "state": "DC",
      "state_full": "District Of Columbia",
-     "total": 16000.0,
-     "count": 27
+     "total": 16500.0,
+     "count": 28
+    },
+    {
+     "state": "FL",
+     "state_full": "Florida",
+     "total": 8500.0,
+     "count": 3
     },
     {
      "state": "AL",
@@ -848,22 +854,16 @@
      "count": 2
     },
     {
-     "state": "FL",
-     "state_full": "Florida",
-     "total": 7000.0,
-     "count": 2
-    },
-    {
      "state": "VA",
      "state_full": "Virginia",
      "total": 4500.0,
      "count": 8
     },
     {
-     "state": "PA",
-     "state_full": "Pennsylvania",
-     "total": 4000.0,
-     "count": 2
+     "state": "WA",
+     "state_full": "Washington",
+     "total": 4500.0,
+     "count": 3
     }
    ],
    "note": "Itemized donations from individuals (over $200), by the donor's state."
@@ -881,12 +881,12 @@
      "count": 4
     },
     {
-     "employer": "BROWN & BROWN INSURANCE",
+     "employer": "HACKMAN CAPITAL",
      "total": 7000.0,
      "count": 2
     },
     {
-     "employer": "HACKMAN CAPITAL",
+     "employer": "BROWN & BROWN INSURANCE",
      "total": 7000.0,
      "count": 2
     },
@@ -911,12 +911,12 @@
      "count": 2
     },
     {
-     "employer": "SPRUCE CAPITAL PARTNERS",
+     "employer": "RIDA",
      "total": 4000.0,
-     "count": 2
+     "count": 1
     },
     {
-     "employer": "DAVIS POLK & WARDWELL LLP",
+     "employer": "SPRUCE CAPITAL PARTNERS",
      "total": 4000.0,
      "count": 2
     }
@@ -924,7 +924,7 @@
    "note": "Itemized donations from individuals (over $200), grouped by the employer donors listed, as spelled in FEC records. Retired, self-employed and not-employed entries are left out."
   }
  },
- "detail_fetched_ts": 1795609450.232078,
+ "detail_fetched_ts": 1796217956.4071681,
  "sources": {
   "summary": "FEC candidate summary file (weball)",
   "pac_contributions": "FEC contributions from committees to candidates (pas2), direct and in-kind contributions; outside spending from independent expenditures in the same file",

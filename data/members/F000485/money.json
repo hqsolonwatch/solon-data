@@ -652,58 +652,58 @@
    ]
   ],
   "donor_states": {
-   "itemized_total": 911312.03,
+   "itemized_total": 1066900.16,
    "home_state": "GA",
-   "home_state_total": 381502.53,
-   "home_state_share": 42,
+   "home_state_total": 501069.42,
+   "home_state_share": 47,
    "top": [
     {
      "state": "GA",
      "state_full": "Georgia",
-     "total": 381502.53,
-     "count": 353
+     "total": 501069.42,
+     "count": 455
     },
     {
      "state": "FL",
      "state_full": "Florida",
-     "total": 75691.15,
-     "count": 261
+     "total": 84731.9,
+     "count": 353
     },
     {
      "state": "TX",
      "state_full": "Texas",
-     "total": 74229.41,
-     "count": 217
+     "total": 78151.69,
+     "count": 293
     },
     {
      "state": "TN",
      "state_full": "Tennessee",
-     "total": 70064.23,
-     "count": 77
+     "total": 72914.24,
+     "count": 88
     },
     {
      "state": "CA",
      "state_full": "California",
-     "total": 68212.35,
-     "count": 98
+     "total": 71256.09,
+     "count": 112
     },
     {
      "state": "NY",
      "state_full": "New York",
-     "total": 42741.02,
-     "count": 45
-    },
-    {
-     "state": "IL",
-     "state_full": "Illinois",
-     "total": 23518.87,
-     "count": 54
+     "total": 43121.15,
+     "count": 53
     },
     {
      "state": "CT",
      "state_full": "Connecticut",
-     "total": 23500.0,
-     "count": 16
+     "total": 24000.0,
+     "count": 17
+    },
+    {
+     "state": "IL",
+     "state_full": "Illinois",
+     "total": 23837.41,
+     "count": 72
     },
     {
      "state": "CO",
@@ -714,8 +714,8 @@
     {
      "state": "MD",
      "state_full": "Maryland",
-     "total": 13969.71,
-     "count": 9
+     "total": 14469.71,
+     "count": 10
     }
    ],
    "note": "Itemized donations from individuals (over $200), by the donor's state."
@@ -723,9 +723,19 @@
   "donor_employers": {
    "top": [
     {
-     "employer": "ROSEWOOD CORPORATION",
-     "total": 7000.0,
-     "count": 2
+     "employer": "BRENT SCARBROUGH COMPANY",
+     "total": 10500.0,
+     "count": 3
+    },
+    {
+     "employer": "CIMBAR RESOURCES INC",
+     "total": 10000.0,
+     "count": 3
+    },
+    {
+     "employer": "COBB V REALTY",
+     "total": 7143.56,
+     "count": 4
     },
     {
      "employer": "EPM",
@@ -733,14 +743,19 @@
      "count": 2
     },
     {
-     "employer": "OLD COURT GROUP",
-     "total": 7000.0,
-     "count": 7
-    },
-    {
      "employer": "RNDC",
      "total": 7000.0,
      "count": 2
+    },
+    {
+     "employer": "ROSEWOOD CORPORATION",
+     "total": 7000.0,
+     "count": 2
+    },
+    {
+     "employer": "OLD COURT GROUP",
+     "total": 7000.0,
+     "count": 7
     },
     {
      "employer": "FEDERAL GOVERNMENT",
@@ -753,30 +768,15 @@
      "count": 2
     },
     {
-     "employer": "KIRKLAND & ELLIS LLP",
-     "total": 4000.0,
-     "count": 3
-    },
-    {
-     "employer": "COBB V REALTY",
-     "total": 3643.56,
-     "count": 3
-    },
-    {
-     "employer": "TIP TOP",
-     "total": 3643.56,
-     "count": 3
-    },
-    {
-     "employer": "SEMG",
-     "total": 3643.56,
-     "count": 3
+     "employer": "SOUTHEAST 1ST NATIONAL BANK",
+     "total": 4100.0,
+     "count": 4
     }
    ],
    "note": "Itemized donations from individuals (over $200), grouped by the employer donors listed, as spelled in FEC records. Retired, self-employed and not-employed entries are left out."
   }
  },
- "detail_fetched_ts": 1795609450.232078,
+ "detail_fetched_ts": 1796217956.4071681,
  "sources": {
   "summary": "FEC candidate summary file (weball)",
   "pac_contributions": "FEC contributions from committees to candidates (pas2), direct and in-kind contributions; outside spending from independent expenditures in the same file",

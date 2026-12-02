@@ -1,0 +1,36 @@
+{
+ "bill": "hr185-119",
+ "filing_years": [
+  2025,
+  2026
+ ],
+ "fetched_ts": 1796219011,
+ "report_count": 1,
+ "clients": [
+  {
+   "client": "DEMAND PROGRESS ACTION, INC",
+   "display_name": "Demand Progress Action",
+   "reports": 1,
+   "latest_report_amount": 40000.0,
+   "latest_report": "969fa4f8-9843-49f5-bcff-4cd7aa75caa7",
+   "latest_report_period": "2025 third_quarter",
+   "pac_ids": [],
+   "pac_names": []
+  }
+ ],
+ "groups_shown": [],
+ "rule": "Groups shown: up to 5 groups that have a federal PAC, ranked by the lobbying amount on their latest report naming the bill.",
+ "filings": [
+  {
+   "filing_uuid": "969fa4f8-9843-49f5-bcff-4cd7aa75caa7",
+   "year": 2025,
+   "period": "third_quarter",
+   "posted": "2025-10-17T18:50:17-04:00",
+   "amount": 40000.0,
+   "registrant": "DEMAND PROGRESS ACTION, INC",
+   "client": "DEMAND PROGRESS ACTION, INC",
+   "url": "https://lda.gov/filings/public/filing/969fa4f8-9843-49f5-bcff-4cd7aa75caa7/print/"
+  }
+ ],
+ "source": "Lobbying Disclosure Act reports, lda.gov; PACs from the FEC committee file"
+}

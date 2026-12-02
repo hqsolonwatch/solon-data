@@ -1212,76 +1212,81 @@
    ]
   ],
   "donor_states": {
-   "itemized_total": 1237053.8,
+   "itemized_total": 1673042.41,
    "home_state": "CO",
-   "home_state_total": 808794.85,
-   "home_state_share": 65,
+   "home_state_total": 1108244.15,
+   "home_state_share": 66,
    "top": [
     {
      "state": "CO",
      "state_full": "Colorado",
-     "total": 808794.85,
-     "count": 594
+     "total": 1108244.15,
+     "count": 949
     },
     {
      "state": "TX",
      "state_full": "Texas",
-     "total": 65991.58,
-     "count": 253
+     "total": 95919.81,
+     "count": 332
     },
     {
      "state": "VA",
      "state_full": "Virginia",
-     "total": 64918.65,
-     "count": 145
+     "total": 85793.65,
+     "count": 170
     },
     {
      "state": "FL",
      "state_full": "Florida",
-     "total": 58621.49,
-     "count": 298
+     "total": 68926.81,
+     "count": 375
     },
     {
      "state": "MD",
      "state_full": "Maryland",
-     "total": 32632.74,
-     "count": 41
-    },
-    {
-     "state": "NY",
-     "state_full": "New York",
-     "total": 27692.67,
-     "count": 62
+     "total": 40163.97,
+     "count": 51
     },
     {
      "state": "CA",
      "state_full": "California",
-     "total": 24685.65,
-     "count": 188
+     "total": 35508.33,
+     "count": 214
+    },
+    {
+     "state": "IL",
+     "state_full": "Illinois",
+     "total": 31391.19,
+     "count": 56
     },
     {
      "state": "DC",
      "state_full": "District Of Columbia",
-     "total": 19770.51,
-     "count": 23
+     "total": 27770.51,
+     "count": 28
+    },
+    {
+     "state": "NY",
+     "state_full": "New York",
+     "total": 22493.32,
+     "count": 70
     },
     {
      "state": "NV",
      "state_full": "Nevada",
      "total": 18045.0,
      "count": 19
-    },
-    {
-     "state": "CT",
-     "state_full": "Connecticut",
-     "total": 12789.7,
-     "count": 5
     }
    ],
    "note": "Itemized donations from individuals (over $200), by the donor's state."
   },
   "donor_employers": {
    "top": [
+    {
+     "employer": "STARKEY HEARING TECHNOLOGIES",
+     "total": 14000.0,
+     "count": 4
+    },
     {
      "employer": "NOR'WOOD FOUNDATION",
      "total": 14000.0,
@@ -1293,9 +1298,29 @@
      "count": 4
     },
     {
+     "employer": "PHIL WINSLOW MOTORS INC",
+     "total": 12642.99,
+     "count": 11
+    },
+    {
+     "employer": "ENTREPRENEUR",
+     "total": 12041.02,
+     "count": 8
+    },
+    {
      "employer": "YORK SPACE SYSTEMS",
      "total": 11061.53,
      "count": 10
+    },
+    {
+     "employer": "EMPIRE HOMES",
+     "total": 9602.54,
+     "count": 6
+    },
+    {
+     "employer": "CORNERSTONE GOVERNMENT AFFAIRS",
+     "total": 9500.0,
+     "count": 15
     },
     {
      "employer": "VENU HOLDING CORPORATION",
@@ -1303,40 +1328,15 @@
      "count": 3
     },
     {
-     "employer": "NORTHWESTERN MUTUAL",
-     "total": 8000.0,
-     "count": 3
-    },
-    {
-     "employer": "FRAZEE CONSTRUCTION",
-     "total": 7500.0,
-     "count": 5
-    },
-    {
-     "employer": "HEDERA",
-     "total": 7500.0,
-     "count": 3
-    },
-    {
-     "employer": "CLASSIC HOMES",
-     "total": 7400.0,
+     "employer": "ACADEMY ASPHALT PAVING",
+     "total": 8500.0,
      "count": 4
-    },
-    {
-     "employer": "GINKGO BIOWORKS",
-     "total": 7000.0,
-     "count": 2
-    },
-    {
-     "employer": "TG",
-     "total": 7000.0,
-     "count": 3
     }
    ],
    "note": "Itemized donations from individuals (over $200), grouped by the employer donors listed, as spelled in FEC records. Retired, self-employed and not-employed entries are left out."
   }
  },
- "detail_fetched_ts": 1795609450.232078,
+ "detail_fetched_ts": 1796217956.4071681,
  "sources": {
   "summary": "FEC candidate summary file (weball)",
   "pac_contributions": "FEC contributions from committees to candidates (pas2), direct and in-kind contributions; outside spending from independent expenditures in the same file",

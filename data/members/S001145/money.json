@@ -441,6 +441,21 @@
      "count": 6
     },
     {
+     "employer": "HORWITZ HORWITZ AND ASSOCIATES",
+     "total": 3500.0,
+     "count": 1
+    },
+    {
+     "employer": "SHARED USE MOBILILTY CENTER",
+     "total": 3500.0,
+     "count": 1
+    },
+    {
+     "employer": "SAP",
+     "total": 3500.0,
+     "count": 1
+    },
+    {
      "employer": "VISTRIA GROUP",
      "total": 3500.0,
      "count": 1
@@ -451,22 +466,7 @@
      "count": 1
     },
     {
-     "employer": "SHARED USE MOBILILTY CENTER",
-     "total": 3500.0,
-     "count": 1
-    },
-    {
-     "employer": "HORWITZ HORWITZ AND ASSOCIATES",
-     "total": 3500.0,
-     "count": 1
-    },
-    {
      "employer": "IL BIRTH TO FIVE PAC",
-     "total": 3500.0,
-     "count": 1
-    },
-    {
-     "employer": "JOHNSON, JONES, SNELLING, GILBERT & DA",
      "total": 3500.0,
      "count": 1
     },
@@ -479,7 +479,7 @@
    "note": "Itemized donations from individuals (over $200), grouped by the employer donors listed, as spelled in FEC records. Retired, self-employed and not-employed entries are left out."
   }
  },
- "detail_fetched_ts": 1795609450.232078,
+ "detail_fetched_ts": 1796217956.4071681,
  "sources": {
   "summary": "FEC candidate summary file (weball)",
   "pac_contributions": "FEC contributions from committees to candidates (pas2), direct and in-kind contributions; outside spending from independent expenditures in the same file",

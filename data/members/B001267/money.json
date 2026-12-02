@@ -179,28 +179,28 @@
    ]
   ],
   "donor_states": {
-   "itemized_total": 124250.56,
+   "itemized_total": 129517.56,
    "home_state": "CO",
-   "home_state_total": 56779.56,
-   "home_state_share": 46,
+   "home_state_total": 57521.56,
+   "home_state_share": 44,
    "top": [
     {
      "state": "CO",
      "state_full": "Colorado",
-     "total": 56779.56,
-     "count": 1191
+     "total": 57521.56,
+     "count": 1211
+    },
+    {
+     "state": "CT",
+     "state_full": "Connecticut",
+     "total": 15975.0,
+     "count": 13
     },
     {
      "state": "NY",
      "state_full": "New York",
      "total": 15590.5,
      "count": 64
-    },
-    {
-     "state": "CT",
-     "state_full": "Connecticut",
-     "total": 14975.0,
-     "count": 12
     },
     {
      "state": "CA",
@@ -213,6 +213,12 @@
      "state_full": "Florida",
      "total": 6325.0,
      "count": 8
+    },
+    {
+     "state": "PA",
+     "state_full": "Pennsylvania",
+     "total": 3625.0,
+     "count": 5
     },
     {
      "state": "MA",
@@ -237,12 +243,6 @@
      "state_full": "North Carolina",
      "total": 1055.0,
      "count": 10
-    },
-    {
-     "state": "MN",
-     "state_full": "Minnesota",
-     "total": 1000.0,
-     "count": 1
     }
    ],
    "note": "Itemized donations from individuals (over $200), by the donor's state."
@@ -260,12 +260,12 @@
      "count": 2
     },
     {
-     "employer": "BROWN-FORMAN CORP",
+     "employer": "NYU STERN SCHOOL OF BUSINESS",
      "total": 5000.0,
      "count": 2
     },
     {
-     "employer": "NYU STERN SCHOOL OF BUSINESS",
+     "employer": "BROWN-FORMAN CORP",
      "total": 5000.0,
      "count": 2
     },
@@ -285,14 +285,14 @@
      "count": 1
     },
     {
-     "employer": "APOLLOMD",
-     "total": 1500.0,
-     "count": 1
-    },
-    {
      "employer": "VITUITY",
      "total": 1500.0,
      "count": 4
+    },
+    {
+     "employer": "APOLLOMD",
+     "total": 1500.0,
+     "count": 1
     },
     {
      "employer": "THIRD ROCK VENTURES",
@@ -303,7 +303,7 @@
    "note": "Itemized donations from individuals (over $200), grouped by the employer donors listed, as spelled in FEC records. Retired, self-employed and not-employed entries are left out."
   }
  },
- "detail_fetched_ts": 1795609450.232078,
+ "detail_fetched_ts": 1796217956.4071681,
  "sources": {
   "summary": "FEC candidate summary file (weball)",
   "pac_contributions": "FEC contributions from committees to candidates (pas2), direct and in-kind contributions; outside spending from independent expenditures in the same file",

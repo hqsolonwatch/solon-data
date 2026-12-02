@@ -232,28 +232,28 @@
    ]
   ],
   "donor_states": {
-   "itemized_total": 362121.04,
+   "itemized_total": 365478.04,
    "home_state": "AZ",
-   "home_state_total": 254862.54,
+   "home_state_total": 257320.54,
    "home_state_share": 70,
    "top": [
     {
      "state": "AZ",
      "state_full": "Arizona",
-     "total": 254862.54,
-     "count": 293
+     "total": 257320.54,
+     "count": 325
     },
     {
      "state": "TX",
      "state_full": "Texas",
-     "total": 37433.08,
-     "count": 39
+     "total": 37633.08,
+     "count": 40
     },
     {
      "state": "CA",
      "state_full": "California",
-     "total": 24312.86,
-     "count": 14
+     "total": 24716.86,
+     "count": 24
     },
     {
      "state": "VA",
@@ -282,14 +282,14 @@
     {
      "state": "IL",
      "state_full": "Illinois",
-     "total": 4410.25,
-     "count": 6
+     "total": 4460.25,
+     "count": 7
     },
     {
      "state": "FL",
      "state_full": "Florida",
-     "total": 3950.0,
-     "count": 5
+     "total": 4090.0,
+     "count": 8
     },
     {
      "state": "OK",
@@ -313,32 +313,22 @@
      "count": 3
     },
     {
-     "employer": "RIPPLE LABS INC",
-     "total": 7000.0,
-     "count": 2
-    },
-    {
      "employer": "EL DORADO HOLDINGS",
      "total": 7000.0,
      "count": 2
     },
     {
-     "employer": "MARWEST SERVICES",
+     "employer": "HCSS",
      "total": 7000.0,
      "count": 2
     },
     {
-     "employer": "CAS",
+     "employer": "SAFTI",
      "total": 7000.0,
-     "count": 2
+     "count": 5
     },
     {
      "employer": "NOGALES PROPERTY MANAGEMENT",
-     "total": 7000.0,
-     "count": 2
-    },
-    {
-     "employer": "HCSS",
      "total": 7000.0,
      "count": 2
     },
@@ -351,12 +341,22 @@
      "employer": "BILL LUKE DODGE CHRYSLER JEEP",
      "total": 7000.0,
      "count": 2
+    },
+    {
+     "employer": "MARWEST SERVICES",
+     "total": 7000.0,
+     "count": 2
+    },
+    {
+     "employer": "CAS",
+     "total": 7000.0,
+     "count": 2
     }
    ],
    "note": "Itemized donations from individuals (over $200), grouped by the employer donors listed, as spelled in FEC records. Retired, self-employed and not-employed entries are left out."
   }
  },
- "detail_fetched_ts": 1795609450.232078,
+ "detail_fetched_ts": 1796217956.4071681,
  "sources": {
   "summary": "FEC candidate summary file (weball)",
   "pac_contributions": "FEC contributions from committees to candidates (pas2), direct and in-kind contributions; outside spending from independent expenditures in the same file",

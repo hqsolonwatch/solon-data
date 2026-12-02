@@ -364,7 +364,7 @@
    ]
   ],
   "donor_states": {
-   "itemized_total": 27957.18,
+   "itemized_total": 28107.18,
    "home_state": "FL",
    "home_state_total": 18780.0,
    "home_state_share": 67,
@@ -396,8 +396,8 @@
     {
      "state": "MA",
      "state_full": "Massachusetts",
-     "total": 900.0,
-     "count": 18
+     "total": 1050.0,
+     "count": 21
     },
     {
      "state": "OH",
@@ -428,6 +428,11 @@
      "count": 1
     },
     {
+     "employer": "ONEUNITED BANK",
+     "total": 1050.0,
+     "count": 21
+    },
+    {
      "employer": "BALLARD PARTNERS",
      "total": 1000.0,
      "count": 2
@@ -438,12 +443,12 @@
      "count": 1
     },
     {
-     "employer": "ONEUNITED BANK",
-     "total": 900.0,
-     "count": 18
+     "employer": "MIAMI-DADE COUNTY PUBLIC SCHOOLS",
+     "total": 500.0,
+     "count": 1
     },
     {
-     "employer": "MIAMI-DADE COUNTY PUBLIC SCHOOLS",
+     "employer": "LAWYER",
      "total": 500.0,
      "count": 1
     },
@@ -453,22 +458,17 @@
      "count": 2
     },
     {
-     "employer": "LAWYER",
-     "total": 500.0,
-     "count": 1
-    },
-    {
-     "employer": "HOLLAND & KNIGHT",
-     "total": 500.0,
-     "count": 1
-    },
-    {
      "employer": "LOBBBYIST",
      "total": 500.0,
      "count": 1
     },
     {
-     "employer": "CLYBURN CONSULTING",
+     "employer": "ALCALDE & FAY",
+     "total": 500.0,
+     "count": 1
+    },
+    {
+     "employer": "THE CORMAC GROUP",
      "total": 500.0,
      "count": 1
     }
@@ -476,7 +476,7 @@
    "note": "Itemized donations from individuals (over $200), grouped by the employer donors listed, as spelled in FEC records. Retired, self-employed and not-employed entries are left out."
   }
  },
- "detail_fetched_ts": 1795609450.232078,
+ "detail_fetched_ts": 1796217956.4071681,
  "sources": {
   "summary": "FEC candidate summary file (weball)",
   "pac_contributions": "FEC contributions from committees to candidates (pas2), direct and in-kind contributions; outside spending from independent expenditures in the same file",

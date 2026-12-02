@@ -1498,70 +1498,70 @@
    ]
   ],
   "donor_states": {
-   "itemized_total": 541416.39,
+   "itemized_total": 699930.68,
    "home_state": "CT",
-   "home_state_total": 124984.0,
-   "home_state_share": 23,
+   "home_state_total": 207608.0,
+   "home_state_share": 30,
    "top": [
-    {
-     "state": "CA",
-     "state_full": "California",
-     "total": 127607.03,
-     "count": 152
-    },
     {
      "state": "CT",
      "state_full": "Connecticut",
-     "total": 124984.0,
-     "count": 1341
+     "total": 207608.0,
+     "count": 1889
+    },
+    {
+     "state": "CA",
+     "state_full": "California",
+     "total": 147382.78,
+     "count": 170
     },
     {
      "state": "NY",
      "state_full": "New York",
-     "total": 74619.35,
-     "count": 106
+     "total": 96322.68,
+     "count": 127
     },
     {
      "state": "MA",
      "state_full": "Massachusetts",
-     "total": 57227.64,
-     "count": 61
+     "total": 60833.51,
+     "count": 70
     },
     {
      "state": "TX",
      "state_full": "Texas",
-     "total": 28416.68,
-     "count": 16
+     "total": 33693.95,
+     "count": 22
     },
     {
      "state": "MD",
      "state_full": "Maryland",
-     "total": 14500.0,
-     "count": 14
-    },
-    {
-     "state": "NJ",
-     "state_full": "New Jersey",
-     "total": 13000.0,
-     "count": 4
-    },
-    {
-     "state": "FL",
-     "state_full": "Florida",
-     "total": 11492.72,
-     "count": 35
-    },
-    {
-     "state": "IL",
-     "state_full": "Illinois",
-     "total": 10330.0,
-     "count": 5
+     "total": 17681.84,
+     "count": 21
     },
     {
      "state": "DC",
      "state_full": "District Of Columbia",
-     "total": 8877.28,
-     "count": 37
+     "total": 16626.84,
+     "count": 58
+    },
+    {
+     "state": "FL",
+     "state_full": "Florida",
+     "total": 13442.72,
+     "count": 45
+    },
+    {
+     "state": "NJ",
+     "state_full": "New Jersey",
+     "total": 13235.0,
+     "count": 6
+    },
+    {
+     "state": "IL",
+     "state_full": "Illinois",
+     "total": 13115.71,
+     "count": 7
     }
    ],
    "note": "Itemized donations from individuals (over $200), by the donor's state."
@@ -1569,12 +1569,7 @@
   "donor_employers": {
    "top": [
     {
-     "employer": "LAW OFFICES OF R. STEPHEN MCNALLY",
-     "total": 7000.0,
-     "count": 2
-    },
-    {
-     "employer": "STREAM LINE CIRCLE LLC",
+     "employer": "GIVE FORWARD FOUNDATION",
      "total": 7000.0,
      "count": 2
     },
@@ -1584,17 +1579,22 @@
      "count": 3
     },
     {
-     "employer": "THE BAUPOST GROUP",
-     "total": 7000.0,
-     "count": 3
-    },
-    {
      "employer": "PUMA SPRINGS VINEYARDS",
      "total": 7000.0,
      "count": 3
     },
     {
+     "employer": "LAW OFFICES OF R. STEPHEN MCNALLY",
+     "total": 7000.0,
+     "count": 2
+    },
+    {
      "employer": "BAIN CAPITAL",
+     "total": 7000.0,
+     "count": 2
+    },
+    {
+     "employer": "STREAM LINE CIRCLE LLC",
      "total": 7000.0,
      "count": 2
     },
@@ -1604,12 +1604,12 @@
      "count": 2
     },
     {
-     "employer": "GIVE FORWARD FOUNDATION",
+     "employer": "ARENA DESTINATION MARKETING",
      "total": 7000.0,
-     "count": 2
+     "count": 3
     },
     {
-     "employer": "ARENA DESTINATION MARKETING",
+     "employer": "THE BAUPOST GROUP",
      "total": 7000.0,
      "count": 3
     },
@@ -1622,7 +1622,7 @@
    "note": "Itemized donations from individuals (over $200), grouped by the employer donors listed, as spelled in FEC records. Retired, self-employed and not-employed entries are left out."
   }
  },
- "detail_fetched_ts": 1795609450.232078,
+ "detail_fetched_ts": 1796217956.4071681,
  "sources": {
   "summary": "FEC candidate summary file (weball)",
   "pac_contributions": "FEC contributions from committees to candidates (pas2), direct and in-kind contributions; outside spending from independent expenditures in the same file",

@@ -2006,40 +2006,46 @@
    ]
   ],
   "donor_states": {
-   "itemized_total": 3162353.28,
+   "itemized_total": 3487623.28,
    "home_state": "AR",
-   "home_state_total": 613990.0,
-   "home_state_share": 19,
+   "home_state_total": 804685.0,
+   "home_state_share": 23,
    "top": [
     {
      "state": "AR",
      "state_full": "Arkansas",
-     "total": 613990.0,
-     "count": 482
+     "total": 804685.0,
+     "count": 668
     },
     {
      "state": "TX",
      "state_full": "Texas",
-     "total": 512567.28,
-     "count": 303
+     "total": 520167.28,
+     "count": 309
     },
     {
      "state": "CA",
      "state_full": "California",
-     "total": 327150.0,
-     "count": 136
+     "total": 351150.0,
+     "count": 144
     },
     {
      "state": "NY",
      "state_full": "New York",
-     "total": 293450.0,
-     "count": 112
+     "total": 315700.0,
+     "count": 120
     },
     {
      "state": "FL",
      "state_full": "Florida",
-     "total": 276050.0,
-     "count": 144
+     "total": 297050.0,
+     "count": 155
+    },
+    {
+     "state": "VA",
+     "state_full": "Virginia",
+     "total": 177475.0,
+     "count": 133
     },
     {
      "state": "IL",
@@ -2048,34 +2054,33 @@
      "count": 82
     },
     {
-     "state": "VA",
-     "state_full": "Virginia",
-     "total": 163225.0,
-     "count": 123
-    },
-    {
      "state": "DC",
      "state_full": "District Of Columbia",
-     "total": 92894.0,
-     "count": 83
+     "total": 99994.0,
+     "count": 89
+    },
+    {
+     "state": "MD",
+     "state_full": "Maryland",
+     "total": 75250.0,
+     "count": 46
     },
     {
      "state": "GA",
      "state_full": "Georgia",
      "total": 71500.0,
      "count": 42
-    },
-    {
-     "state": "MD",
-     "state_full": "Maryland",
-     "total": 68750.0,
-     "count": 41
     }
    ],
    "note": "Itemized donations from individuals (over $200), by the donor's state."
   },
   "donor_employers": {
    "top": [
+    {
+     "employer": "STEPHENS INC.",
+     "total": 46750.0,
+     "count": 25
+    },
     {
      "employer": "COINBASE",
      "total": 44500.0,
@@ -2087,14 +2092,14 @@
      "count": 18
     },
     {
-     "employer": "STEPHENS INC.",
-     "total": 40500.0,
-     "count": 21
-    },
-    {
      "employer": "METLIFE",
      "total": 37700.0,
      "count": 17
+    },
+    {
+     "employer": "KKR",
+     "total": 34500.0,
+     "count": 12
     },
     {
      "employer": "VIRTU FINANCIAL",
@@ -2117,11 +2122,6 @@
      "count": 11
     },
     {
-     "employer": "ANDREESSEN HOROWITZ",
-     "total": 21000.0,
-     "count": 6
-    },
-    {
      "employer": "CLIFFWATER LLC",
      "total": 21000.0,
      "count": 9
@@ -2130,7 +2130,7 @@
    "note": "Itemized donations from individuals (over $200), grouped by the employer donors listed, as spelled in FEC records. Retired, self-employed and not-employed entries are left out."
   }
  },
- "detail_fetched_ts": 1795609450.232078,
+ "detail_fetched_ts": 1796217956.4071681,
  "sources": {
   "summary": "FEC candidate summary file (weball)",
   "pac_contributions": "FEC contributions from committees to candidates (pas2), direct and in-kind contributions; outside spending from independent expenditures in the same file",

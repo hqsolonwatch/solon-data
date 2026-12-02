@@ -1070,28 +1070,34 @@
    ]
   ],
   "donor_states": {
-   "itemized_total": 564555.3,
+   "itemized_total": 596055.3,
    "home_state": "AL",
-   "home_state_total": 427579.57,
-   "home_state_share": 76,
+   "home_state_total": 439829.57,
+   "home_state_share": 74,
    "top": [
     {
      "state": "AL",
      "state_full": "Alabama",
-     "total": 427579.57,
-     "count": 222
+     "total": 439829.57,
+     "count": 229
     },
     {
      "state": "TX",
      "state_full": "Texas",
-     "total": 45000.0,
-     "count": 21
+     "total": 46000.0,
+     "count": 22
     },
     {
      "state": "FL",
      "state_full": "Florida",
-     "total": 30000.0,
-     "count": 15
+     "total": 30250.0,
+     "count": 16
+    },
+    {
+     "state": "CA",
+     "state_full": "California",
+     "total": 19500.0,
+     "count": 10
     },
     {
      "state": "GA",
@@ -1102,8 +1108,8 @@
     {
      "state": "VA",
      "state_full": "Virginia",
-     "total": 10500.0,
-     "count": 13
+     "total": 10750.0,
+     "count": 14
     },
     {
      "state": "DC",
@@ -1124,16 +1130,10 @@
      "count": 2
     },
     {
-     "state": "UT",
-     "state_full": "Utah",
-     "total": 3000.0,
-     "count": 3
-    },
-    {
-     "state": "CA",
-     "state_full": "California",
-     "total": 3000.0,
-     "count": 3
+     "state": "MD",
+     "state_full": "Maryland",
+     "total": 3750.0,
+     "count": 6
     }
    ],
    "note": "Itemized donations from individuals (over $200), by the donor's state."
@@ -1151,9 +1151,9 @@
      "count": 5
     },
     {
-     "employer": "KYKENKEE INC.",
+     "employer": "COOKS PEST CONTROL",
      "total": 10500.0,
-     "count": 5
+     "count": 4
     },
     {
      "employer": "M3 RESOURCES",
@@ -1161,32 +1161,32 @@
      "count": 3
     },
     {
+     "employer": "COOKS PEST CONTROL INC.",
+     "total": 10500.0,
+     "count": 4
+    },
+    {
+     "employer": "KYKENKEE INC.",
+     "total": 10500.0,
+     "count": 5
+    },
+    {
      "employer": "NEWCASTLE CONSTRUCTION",
      "total": 10000.0,
      "count": 5
     },
     {
-     "employer": "FOUNDERS INVESTMENT BANKING",
+     "employer": "MCGRUFF SEIBLES",
      "total": 7000.0,
      "count": 4
     },
     {
-     "employer": "DOMINION PARTNERS",
-     "total": 7000.0,
-     "count": 2
-    },
-    {
-     "employer": "HUNT CONSOLIDATED INC.",
+     "employer": "MCKINNEY CAPITAL",
      "total": 7000.0,
      "count": 3
     },
     {
-     "employer": "DEASON CAPITAL SERVICES",
-     "total": 7000.0,
-     "count": 2
-    },
-    {
-     "employer": "HAEBERT MANAGEMENT CORP",
+     "employer": "HUNT CONSOLIDATED INC.",
      "total": 7000.0,
      "count": 3
     }
@@ -1194,7 +1194,7 @@
    "note": "Itemized donations from individuals (over $200), grouped by the employer donors listed, as spelled in FEC records. Retired, self-employed and not-employed entries are left out."
   }
  },
- "detail_fetched_ts": 1795609450.232078,
+ "detail_fetched_ts": 1796217956.4071681,
  "sources": {
   "summary": "FEC candidate summary file (weball)",
   "pac_contributions": "FEC contributions from committees to candidates (pas2), direct and in-kind contributions; outside spending from independent expenditures in the same file",

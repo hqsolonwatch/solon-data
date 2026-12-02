@@ -668,22 +668,22 @@
    ]
   ],
   "donor_states": {
-   "itemized_total": 484704.58,
+   "itemized_total": 543133.84,
    "home_state": "CA",
-   "home_state_total": 432045.19,
-   "home_state_share": 89,
+   "home_state_total": 475216.45,
+   "home_state_share": 87,
    "top": [
     {
      "state": "CA",
      "state_full": "California",
-     "total": 432045.19,
-     "count": 987
+     "total": 475216.45,
+     "count": 1146
     },
     {
      "state": "NY",
      "state_full": "New York",
-     "total": 21000.0,
-     "count": 16
+     "total": 21500.0,
+     "count": 17
     },
     {
      "state": "MT",
@@ -692,28 +692,34 @@
      "count": 4
     },
     {
-     "state": "DC",
-     "state_full": "District Of Columbia",
-     "total": 6500.0,
-     "count": 11
-    },
-    {
      "state": "NV",
      "state_full": "Nevada",
-     "total": 4000.0,
-     "count": 2
+     "total": 7500.0,
+     "count": 3
+    },
+    {
+     "state": "DC",
+     "state_full": "District Of Columbia",
+     "total": 7000.0,
+     "count": 12
     },
     {
      "state": "MD",
      "state_full": "Maryland",
-     "total": 3750.0,
-     "count": 5
+     "total": 5450.0,
+     "count": 7
+    },
+    {
+     "state": "TX",
+     "state_full": "Texas",
+     "total": 4500.0,
+     "count": 3
     },
     {
      "state": "VA",
      "state_full": "Virginia",
-     "total": 2500.0,
-     "count": 6
+     "total": 3500.0,
+     "count": 7
     },
     {
      "state": "WI",
@@ -722,16 +728,10 @@
      "count": 2
     },
     {
-     "state": "AZ",
-     "state_full": "Arizona",
-     "total": 1000.0,
-     "count": 1
-    },
-    {
-     "state": "MA",
-     "state_full": "Massachusetts",
-     "total": 909.39,
-     "count": 5
+     "state": "CO",
+     "state_full": "Colorado",
+     "total": 1500.0,
+     "count": 2
     }
    ],
    "note": "Itemized donations from individuals (over $200), by the donor's state."
@@ -744,16 +744,6 @@
      "count": 5
     },
     {
-     "employer": "ADEPT",
-     "total": 7000.0,
-     "count": 2
-    },
-    {
-     "employer": "DE SHAW",
-     "total": 7000.0,
-     "count": 2
-    },
-    {
      "employer": "LINKEDIN",
      "total": 7000.0,
      "count": 2
@@ -764,12 +754,27 @@
      "count": 3
     },
     {
+     "employer": "DAKE WILSON ARCHITECTS",
+     "total": 7000.0,
+     "count": 2
+    },
+    {
+     "employer": "ADEPT",
+     "total": 7000.0,
+     "count": 2
+    },
+    {
      "employer": "GDML",
      "total": 7000.0,
      "count": 2
     },
     {
-     "employer": "DAKE WILSON ARCHITECTS",
+     "employer": "DE SHAW",
+     "total": 7000.0,
+     "count": 2
+    },
+    {
+     "employer": "ART ADVISORS LLC",
      "total": 7000.0,
      "count": 2
     },
@@ -782,17 +787,12 @@
      "employer": "FORD MOTOR COMPANY",
      "total": 5500.0,
      "count": 3
-    },
-    {
-     "employer": "WBPA",
-     "total": 4000.0,
-     "count": 2
     }
    ],
    "note": "Itemized donations from individuals (over $200), grouped by the employer donors listed, as spelled in FEC records. Retired, self-employed and not-employed entries are left out."
   }
  },
- "detail_fetched_ts": 1795609450.232078,
+ "detail_fetched_ts": 1796217956.4071681,
  "sources": {
   "summary": "FEC candidate summary file (weball)",
   "pac_contributions": "FEC contributions from committees to candidates (pas2), direct and in-kind contributions; outside spending from independent expenditures in the same file",

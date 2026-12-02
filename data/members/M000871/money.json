@@ -4,15 +4,15 @@
  "cycle": 2026,
  "candidate_id": "H0KS01123",
  "summary": {
-  "receipts": 1793300.23,
-  "individual_contributions": 396737.83,
-  "pac_contributions": 816190.0,
+  "receipts": 1846124.59,
+  "individual_contributions": 403817.76,
+  "pac_contributions": 846690.0,
   "party_contributions": 0.0,
   "candidate_contributions": 0.0,
   "candidate_loans": 0.0,
-  "transfers_from_authorized": 464308.95,
-  "cash_on_hand": 2914104.35,
-  "coverage_end": "10/14/2026"
+  "transfers_from_authorized": 471166.38,
+  "cash_on_hand": 2848727.56,
+  "coverage_end": "11/23/2026"
  },
  "pac_contributions": [
   {
@@ -1248,15 +1248,15 @@
   "committee_id": "C00460659",
   "committee_name": "MANN FOR CONGRESS",
   "coverage_start": "2025-01-01T00:00:00",
-  "coverage_end": "2026-10-14T00:00:00",
-  "receipts": 1793300.23,
+  "coverage_end": "2026-11-23T00:00:00",
+  "receipts": 1846124.59,
   "amounts": {
-   "individuals_200_or_less": 12754.82,
-   "individuals_over_200": 383983.01,
-   "pacs_and_parties": 816190.0,
+   "individuals_200_or_less": 13284.75,
+   "individuals_over_200": 390533.01,
+   "pacs_and_parties": 846690.0,
    "candidate_own": 0.0,
-   "transfers_from_authorized": 464308.95,
-   "other_receipts": 116063.45
+   "transfers_from_authorized": 471166.38,
+   "other_receipts": 124450.45
   },
   "types": [
    [
@@ -1265,11 +1265,11 @@
    ],
    [
     "Individuals giving more than $200",
-    32
+    31
    ],
    [
     "PACs and party committees",
-    67
+    68
    ],
    [
     "Candidate’s own money",
@@ -1401,7 +1401,7 @@
    "note": "Itemized donations from individuals (over $200), grouped by the employer donors listed, as spelled in FEC records. Retired, self-employed and not-employed entries are left out."
   }
  },
- "detail_fetched_ts": 1795609450.232078,
+ "detail_fetched_ts": 1796217956.4071681,
  "sources": {
   "summary": "FEC candidate summary file (weball)",
   "pac_contributions": "FEC contributions from committees to candidates (pas2), direct and in-kind contributions; outside spending from independent expenditures in the same file",

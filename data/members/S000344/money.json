@@ -1212,16 +1212,16 @@
    ]
   ],
   "donor_states": {
-   "itemized_total": 1471813.76,
+   "itemized_total": 1545834.76,
    "home_state": "CA",
-   "home_state_total": 1045609.76,
-   "home_state_share": 71,
+   "home_state_total": 1112094.76,
+   "home_state_share": 72,
    "top": [
     {
      "state": "CA",
      "state_full": "California",
-     "total": 1045609.76,
-     "count": 772
+     "total": 1112094.76,
+     "count": 829
     },
     {
      "state": "NY",
@@ -1232,8 +1232,8 @@
     {
      "state": "FL",
      "state_full": "Florida",
-     "total": 61750.0,
-     "count": 52
+     "total": 67750.0,
+     "count": 55
     },
     {
      "state": "MA",
@@ -1244,8 +1244,8 @@
     {
      "state": "MD",
      "state_full": "Maryland",
-     "total": 32100.0,
-     "count": 27
+     "total": 32136.0,
+     "count": 28
     },
     {
      "state": "CT",
@@ -1284,8 +1284,8 @@
    "top": [
     {
      "employer": "NOT-EMPLOYED",
-     "total": 106700.0,
-     "count": 100
+     "total": 106775.0,
+     "count": 103
     },
     {
      "employer": "THE AZOFF COMPANY",
@@ -1298,8 +1298,23 @@
      "count": 11
     },
     {
+     "employer": "HERSHCOVITCH MD PC",
+     "total": 10500.0,
+     "count": 3
+    },
+    {
      "employer": "CAPITAL GROUP",
      "total": 10500.0,
+     "count": 3
+    },
+    {
+     "employer": "KTBS LAW LLP",
+     "total": 10000.0,
+     "count": 5
+    },
+    {
+     "employer": "CARGO SOLUTION EXPRESS INC.",
+     "total": 10000.0,
      "count": 3
     },
     {
@@ -1308,35 +1323,20 @@
      "count": 6
     },
     {
-     "employer": "EVOLVE REALTY AND DEVELOPMENT",
-     "total": 8000.0,
-     "count": 4
+     "employer": "LIEBERMAN RESEARCH WORLDWIDE",
+     "total": 9000.0,
+     "count": 5
     },
     {
-     "employer": "HERSHCOVITCH MD PC",
-     "total": 7000.0,
-     "count": 2
-    },
-    {
-     "employer": "BECKER LAW GROUP",
-     "total": 7000.0,
-     "count": 2
-    },
-    {
-     "employer": "SABAN CAPITAL GROUP",
-     "total": 7000.0,
-     "count": 2
-    },
-    {
-     "employer": "AMERICAN HEALTHCARE SYSTEMS",
-     "total": 7000.0,
-     "count": 2
+     "employer": "PDQ MARKET",
+     "total": 8500.0,
+     "count": 7
     }
    ],
    "note": "Itemized donations from individuals (over $200), grouped by the employer donors listed, as spelled in FEC records. Retired, self-employed and not-employed entries are left out."
   }
  },
- "detail_fetched_ts": 1795609450.232078,
+ "detail_fetched_ts": 1796217956.4071681,
  "sources": {
   "summary": "FEC candidate summary file (weball)",
   "pac_contributions": "FEC contributions from committees to candidates (pas2), direct and in-kind contributions; outside spending from independent expenditures in the same file",

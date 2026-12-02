@@ -472,22 +472,22 @@
    ]
   ],
   "donor_states": {
-   "itemized_total": 349485.5,
+   "itemized_total": 462817.5,
    "home_state": "CA",
-   "home_state_total": 275470.5,
-   "home_state_share": 79,
+   "home_state_total": 368799.5,
+   "home_state_share": 80,
    "top": [
     {
      "state": "CA",
      "state_full": "California",
-     "total": 275470.5,
-     "count": 1150
+     "total": 368799.5,
+     "count": 1615
     },
     {
      "state": "NY",
      "state_full": "New York",
-     "total": 29300.0,
-     "count": 22
+     "total": 36800.0,
+     "count": 26
     },
     {
      "state": "TX",
@@ -496,22 +496,34 @@
      "count": 7
     },
     {
+     "state": "DC",
+     "state_full": "District Of Columbia",
+     "total": 9625.0,
+     "count": 15
+    },
+    {
      "state": "KY",
      "state_full": "Kentucky",
      "total": 7000.0,
      "count": 2
     },
     {
-     "state": "DC",
-     "state_full": "District Of Columbia",
-     "total": 6550.0,
-     "count": 9
-    },
-    {
      "state": "CO",
      "state_full": "Colorado",
-     "total": 5300.0,
-     "count": 9
+     "total": 5900.0,
+     "count": 12
+    },
+    {
+     "state": "NJ",
+     "state_full": "New Jersey",
+     "total": 3533.0,
+     "count": 2
+    },
+    {
+     "state": "IL",
+     "state_full": "Illinois",
+     "total": 3500.0,
+     "count": 1
     },
     {
      "state": "MT",
@@ -520,22 +532,10 @@
      "count": 1
     },
     {
-     "state": "NJ",
-     "state_full": "New Jersey",
-     "total": 3500.0,
+     "state": "WI",
+     "state_full": "Wisconsin",
+     "total": 2500.0,
      "count": 1
-    },
-    {
-     "state": "NC",
-     "state_full": "North Carolina",
-     "total": 2000.0,
-     "count": 2
-    },
-    {
-     "state": "MA",
-     "state_full": "Massachusetts",
-     "total": 1700.0,
-     "count": 4
     }
    ],
    "note": "Itemized donations from individuals (over $200), by the donor's state."
@@ -543,7 +543,7 @@
   "donor_employers": {
    "top": [
     {
-     "employer": "MAF LLC",
+     "employer": "LINKEDIN",
      "total": 10500.0,
      "count": 3
     },
@@ -553,9 +553,9 @@
      "count": 3
     },
     {
-     "employer": "JACOBS INVESTMENT COMPANY LLC",
-     "total": 7000.0,
-     "count": 2
+     "employer": "MAF LLC",
+     "total": 10500.0,
+     "count": 3
     },
     {
      "employer": "GFP REAL ESTATE",
@@ -568,7 +568,12 @@
      "count": 2
     },
     {
-     "employer": "LINKEDIN",
+     "employer": "CLARKE JOHNSTON THORP & RICE",
+     "total": 7000.0,
+     "count": 4
+    },
+    {
+     "employer": "JACOBS INVESTMENT COMPANY LLC",
      "total": 7000.0,
      "count": 2
     },
@@ -578,25 +583,20 @@
      "count": 2
     },
     {
-     "employer": "SINGLETON SCHREIBER",
-     "total": 3750.0,
+     "employer": "VIASAT",
+     "total": 4500.0,
      "count": 2
     },
     {
-     "employer": "JOBY AVIATION",
-     "total": 3600.0,
-     "count": 2
-    },
-    {
-     "employer": "CHILDRENS RESEARCH AND EDUCATION INSTI",
-     "total": 3500.0,
-     "count": 1
+     "employer": "GENERAL ATOMICS",
+     "total": 4325.0,
+     "count": 8
     }
    ],
    "note": "Itemized donations from individuals (over $200), grouped by the employer donors listed, as spelled in FEC records. Retired, self-employed and not-employed entries are left out."
   }
  },
- "detail_fetched_ts": 1795609450.232078,
+ "detail_fetched_ts": 1796217956.4071681,
  "sources": {
   "summary": "FEC candidate summary file (weball)",
   "pac_contributions": "FEC contributions from committees to candidates (pas2), direct and in-kind contributions; outside spending from independent expenditures in the same file",
