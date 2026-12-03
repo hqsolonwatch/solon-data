@@ -4,15 +4,15 @@
  "cycle": 2026,
  "candidate_id": "H6NE03115",
  "summary": {
-  "receipts": 2246593.11,
-  "individual_contributions": 442147.2,
-  "pac_contributions": 1619000.0,
+  "receipts": 2369484.75,
+  "individual_contributions": 459849.14,
+  "pac_contributions": 1711500.0,
   "party_contributions": 0.0,
   "candidate_contributions": 0.0,
   "candidate_loans": 0.0,
-  "transfers_from_authorized": 127566.96,
-  "cash_on_hand": 1101567.09,
-  "coverage_end": "10/14/2026"
+  "transfers_from_authorized": 137908.31,
+  "cash_on_hand": 1054381.93,
+  "coverage_end": "11/23/2026"
  },
  "pac_contributions": [
   {
@@ -1608,7 +1608,7 @@
   {
    "committee_id": "C00040329",
    "name": "NATIONAL RETAIL FEDERATION RETAILPAC",
-   "connected_org": null,
+   "connected_org": "NATIONAL RETAIL FEDERATION",
    "total": 2000.0
   },
   {
@@ -1686,7 +1686,7 @@
   {
    "committee_id": "C00225342",
    "name": "MCGUIREWOODS FEDERAL PAC",
-   "connected_org": "NONE",
+   "connected_org": null,
    "total": 2000.0
   },
   {
@@ -2539,15 +2539,15 @@
   "committee_id": "C00412890",
   "committee_name": "ADRIAN SMITH FOR CONGRESS",
   "coverage_start": "2025-01-01T00:00:00",
-  "coverage_end": "2026-10-14T00:00:00",
-  "receipts": 2246593.11,
+  "coverage_end": "2026-11-23T00:00:00",
+  "receipts": 2369484.75,
   "amounts": {
-   "individuals_200_or_less": 3923.65,
-   "individuals_over_200": 438223.55,
-   "pacs_and_parties": 1619000.0,
+   "individuals_200_or_less": 3932.59,
+   "individuals_over_200": 455916.55,
+   "pacs_and_parties": 1711500.0,
    "candidate_own": 0.0,
-   "transfers_from_authorized": 127566.96,
-   "other_receipts": 57817.48
+   "transfers_from_authorized": 137908.31,
+   "other_receipts": 60165.83
   },
   "types": [
    [
@@ -2692,7 +2692,7 @@
    "note": "Itemized donations from individuals (over $200), grouped by the employer donors listed, as spelled in FEC records. Retired, self-employed and not-employed entries are left out."
   }
  },
- "detail_fetched_ts": 1795695697.5668972,
+ "detail_fetched_ts": 1796304748.9878907,
  "sources": {
   "summary": "FEC candidate summary file (weball)",
   "pac_contributions": "FEC contributions from committees to candidates (pas2), direct and in-kind contributions; outside spending from independent expenditures in the same file",

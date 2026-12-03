@@ -1352,52 +1352,52 @@
    ]
   ],
   "donor_states": {
-   "itemized_total": 962308.74,
+   "itemized_total": 1072966.4,
    "home_state": "PA",
-   "home_state_total": 488621.47,
-   "home_state_share": 51,
+   "home_state_total": 554921.61,
+   "home_state_share": 52,
    "top": [
     {
      "state": "PA",
      "state_full": "Pennsylvania",
-     "total": 488621.47,
-     "count": 2281
+     "total": 554921.61,
+     "count": 2948
     },
     {
      "state": "NY",
      "state_full": "New York",
-     "total": 121600.0,
-     "count": 65
+     "total": 129799.55,
+     "count": 74
     },
     {
      "state": "CA",
      "state_full": "California",
-     "total": 98347.27,
-     "count": 129
+     "total": 110807.27,
+     "count": 159
     },
     {
      "state": "MA",
      "state_full": "Massachusetts",
-     "total": 69760.0,
-     "count": 35
+     "total": 70760.0,
+     "count": 36
     },
     {
      "state": "VA",
      "state_full": "Virginia",
-     "total": 39250.0,
-     "count": 36
+     "total": 42009.09,
+     "count": 45
     },
     {
      "state": "MD",
      "state_full": "Maryland",
-     "total": 22350.0,
-     "count": 21
+     "total": 26548.18,
+     "count": 25
     },
     {
      "state": "TX",
      "state_full": "Texas",
-     "total": 20885.0,
-     "count": 19
+     "total": 21180.0,
+     "count": 23
     },
     {
      "state": "CT",
@@ -1408,14 +1408,14 @@
     {
      "state": "DC",
      "state_full": "District Of Columbia",
-     "total": 13150.0,
-     "count": 33
+     "total": 18120.92,
+     "count": 45
     },
     {
      "state": "FL",
      "state_full": "Florida",
-     "total": 13100.0,
-     "count": 14
+     "total": 14854.55,
+     "count": 17
     }
    ],
    "note": "Itemized donations from individuals (over $200), by the donor's state."
@@ -1448,27 +1448,27 @@
      "count": 3
     },
     {
+     "employer": "RTD FINANCIAL ADVISORS",
+     "total": 7000.0,
+     "count": 2
+    },
+    {
      "employer": "LINKEDIN",
      "total": 7000.0,
      "count": 2
     },
     {
-     "employer": "PETER G. PETERSON FOUNDATION",
+     "employer": "PEPSI-COLA",
      "total": 7000.0,
      "count": 2
     },
     {
-     "employer": "TA ASSOCIATES",
+     "employer": "ACCEL PARTNERS",
      "total": 7000.0,
      "count": 2
     },
     {
-     "employer": "GOOGLE",
-     "total": 7000.0,
-     "count": 2
-    },
-    {
-     "employer": "THE CARSON FAMILY CHARITABLE TRUST",
+     "employer": "BAIN CAPITAL",
      "total": 7000.0,
      "count": 2
     }
@@ -1476,7 +1476,7 @@
    "note": "Itemized donations from individuals (over $200), grouped by the employer donors listed, as spelled in FEC records. Retired, self-employed and not-employed entries are left out."
   }
  },
- "detail_fetched_ts": 1795695697.5668972,
+ "detail_fetched_ts": 1796304748.9878907,
  "sources": {
   "summary": "FEC candidate summary file (weball)",
   "pac_contributions": "FEC contributions from committees to candidates (pas2), direct and in-kind contributions; outside spending from independent expenditures in the same file",

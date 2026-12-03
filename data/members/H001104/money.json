@@ -1878,7 +1878,7 @@
   {
    "committee_id": "C00225342",
    "name": "MCGUIREWOODS FEDERAL PAC",
-   "connected_org": "NONE",
+   "connected_org": null,
    "total": 4000.0
   },
   {
@@ -2892,7 +2892,7 @@
   {
    "committee_id": "C00040329",
    "name": "NATIONAL RETAIL FEDERATION RETAILPAC",
-   "connected_org": null,
+   "connected_org": "NATIONAL RETAIL FEDERATION",
    "total": 1000.0
   },
   {
@@ -3371,14 +3371,14 @@
   "committee_id": "C00896019",
   "committee_name": "HUSTED FOR SENATE",
   "coverage_start": "2025-01-01T00:00:00",
-  "coverage_end": "2026-10-14T00:00:00",
-  "receipts": 19885382.87,
+  "coverage_end": "2026-11-23T00:00:00",
+  "receipts": 21305178.78,
   "amounts": {
-   "individuals_200_or_less": 2908528.05,
-   "individuals_over_200": 6925261.39,
-   "pacs_and_parties": 2799060.0,
+   "individuals_200_or_less": 3118243.38,
+   "individuals_over_200": 7570263.66,
+   "pacs_and_parties": 2937810.0,
    "candidate_own": 0.0,
-   "transfers_from_authorized": 7229767.92,
+   "transfers_from_authorized": 7583879.23,
    "other_receipts": 0.0
   },
   "types": [
@@ -3524,7 +3524,7 @@
    "note": "Itemized donations from individuals (over $200), grouped by the employer donors listed, as spelled in FEC records. Retired, self-employed and not-employed entries are left out."
   }
  },
- "detail_fetched_ts": 1795695697.5668972,
+ "detail_fetched_ts": 1796304748.9878907,
  "sources": {
   "summary": "FEC candidate summary file (weball)",
   "pac_contributions": "FEC contributions from committees to candidates (pas2), direct and in-kind contributions; outside spending from independent expenditures in the same file",

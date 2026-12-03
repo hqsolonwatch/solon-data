@@ -1337,10 +1337,10 @@
    ]
   ],
   "donor_states": {
-   "itemized_total": 219754.64,
+   "itemized_total": 227254.64,
    "home_state": "OK",
    "home_state_total": 138254.64,
-   "home_state_share": 63,
+   "home_state_share": 61,
    "top": [
     {
      "state": "OK",
@@ -1363,8 +1363,14 @@
     {
      "state": "VA",
      "state_full": "Virginia",
-     "total": 11250.0,
-     "count": 13
+     "total": 13750.0,
+     "count": 16
+    },
+    {
+     "state": "MD",
+     "state_full": "Maryland",
+     "total": 10750.0,
+     "count": 10
     },
     {
      "state": "DC",
@@ -1379,16 +1385,10 @@
      "count": 3
     },
     {
-     "state": "MD",
-     "state_full": "Maryland",
-     "total": 6250.0,
-     "count": 7
-    },
-    {
      "state": "AL",
      "state_full": "Alabama",
-     "total": 4500.0,
-     "count": 2
+     "total": 5000.0,
+     "count": 3
     },
     {
      "state": "NC",
@@ -1397,10 +1397,10 @@
      "count": 2
     },
     {
-     "state": "CO",
-     "state_full": "Colorado",
+     "state": "FL",
+     "state_full": "Florida",
      "total": 2000.0,
-     "count": 2
+     "count": 1
     }
    ],
    "note": "Itemized donations from individuals (over $200), by the donor's state."
@@ -1438,17 +1438,7 @@
      "count": 2
     },
     {
-     "employer": "WILMES CHEVROLET",
-     "total": 3500.0,
-     "count": 1
-    },
-    {
-     "employer": "GROENDYKE TRANSPORT",
-     "total": 3500.0,
-     "count": 1
-    },
-    {
-     "employer": "HILLIARY COMMUNICATIONS",
+     "employer": "CONSTITUTION PARTNERS",
      "total": 3500.0,
      "count": 1
     },
@@ -1456,12 +1446,22 @@
      "employer": "BERGEY WINDPOWER",
      "total": 3500.0,
      "count": 1
+    },
+    {
+     "employer": "WILMES CHEVROLET",
+     "total": 3500.0,
+     "count": 1
+    },
+    {
+     "employer": "HILLIARY COMMUNICATIONS",
+     "total": 3500.0,
+     "count": 1
     }
    ],
    "note": "Itemized donations from individuals (over $200), grouped by the employer donors listed, as spelled in FEC records. Retired, self-employed and not-employed entries are left out."
   }
  },
- "detail_fetched_ts": 1795695697.5668972,
+ "detail_fetched_ts": 1796304748.9878907,
  "sources": {
   "summary": "FEC candidate summary file (weball)",
   "pac_contributions": "FEC contributions from committees to candidates (pas2), direct and in-kind contributions; outside spending from independent expenditures in the same file",

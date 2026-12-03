@@ -1092,52 +1092,52 @@
    ]
   ],
   "donor_states": {
-   "itemized_total": 666716.77,
+   "itemized_total": 773715.25,
    "home_state": "NC",
-   "home_state_total": 308298.35,
-   "home_state_share": 46,
+   "home_state_total": 381813.21,
+   "home_state_share": 49,
    "top": [
     {
      "state": "NC",
      "state_full": "North Carolina",
-     "total": 308298.35,
-     "count": 245
+     "total": 381813.21,
+     "count": 362
     },
     {
      "state": "VA",
      "state_full": "Virginia",
-     "total": 54482.75,
+     "total": 63817.75,
+     "count": 89
+    },
+    {
+     "state": "NY",
+     "state_full": "New York",
+     "total": 51526.45,
      "count": 71
     },
     {
      "state": "CA",
      "state_full": "California",
-     "total": 46738.27,
-     "count": 111
-    },
-    {
-     "state": "NY",
-     "state_full": "New York",
-     "total": 46212.2,
-     "count": 64
+     "total": 49615.39,
+     "count": 118
     },
     {
      "state": "FL",
      "state_full": "Florida",
-     "total": 31169.3,
-     "count": 141
+     "total": 33768.75,
+     "count": 149
     },
     {
      "state": "TX",
      "state_full": "Texas",
-     "total": 25113.87,
-     "count": 276
+     "total": 32376.4,
+     "count": 321
     },
     {
      "state": "DC",
      "state_full": "District Of Columbia",
-     "total": 25041.02,
-     "count": 27
+     "total": 25791.02,
+     "count": 29
     },
     {
      "state": "NV",
@@ -1146,16 +1146,16 @@
      "count": 25
     },
     {
+     "state": "MD",
+     "state_full": "Maryland",
+     "total": 18961.66,
+     "count": 21
+    },
+    {
      "state": "PA",
      "state_full": "Pennsylvania",
      "total": 18170.25,
      "count": 10
-    },
-    {
-     "state": "MD",
-     "state_full": "Maryland",
-     "total": 17461.66,
-     "count": 19
     }
    ],
    "note": "Itemized donations from individuals (over $200), by the donor's state."
@@ -1164,8 +1164,8 @@
    "top": [
     {
      "employer": "WINKLEVOSS CAPITAL MANAGEMENT",
-     "total": 17300.0,
-     "count": 7
+     "total": 20600.0,
+     "count": 8
     },
     {
      "employer": "CORVID TECHNOLOGIES",
@@ -1183,9 +1183,19 @@
      "count": 4
     },
     {
+     "employer": "CPFRM LLC",
+     "total": 11500.0,
+     "count": 5
+    },
+    {
      "employer": "ANDURIL INDUSTRIES, INC.",
      "total": 10500.0,
      "count": 3
+    },
+    {
+     "employer": "C2 STRATEGIES",
+     "total": 10270.51,
+     "count": 8
     },
     {
      "employer": "ANTHROPIC",
@@ -1193,22 +1203,12 @@
      "count": 4
     },
     {
-     "employer": "C2 STRATEGIES",
-     "total": 9770.51,
-     "count": 7
-    },
-    {
-     "employer": "CPFRM LLC",
-     "total": 8500.0,
-     "count": 4
-    },
-    {
-     "employer": "MAXWELL GROUP INC",
+     "employer": "ALG SENIOR LLC",
      "total": 7000.0,
      "count": 2
     },
     {
-     "employer": "ALG SENIOR LLC",
+     "employer": "EXECUTIVE",
      "total": 7000.0,
      "count": 2
     }
@@ -1216,7 +1216,7 @@
    "note": "Itemized donations from individuals (over $200), grouped by the employer donors listed, as spelled in FEC records. Retired, self-employed and not-employed entries are left out."
   }
  },
- "detail_fetched_ts": 1795695697.5668972,
+ "detail_fetched_ts": 1796304748.9878907,
  "sources": {
   "summary": "FEC candidate summary file (weball)",
   "pac_contributions": "FEC contributions from committees to candidates (pas2), direct and in-kind contributions; outside spending from independent expenditures in the same file",

@@ -1056,7 +1056,7 @@
   {
    "committee_id": "C00040329",
    "name": "NATIONAL RETAIL FEDERATION RETAILPAC",
-   "connected_org": null,
+   "connected_org": "NATIONAL RETAIL FEDERATION",
    "total": 2000.0
   },
   {
@@ -1754,7 +1754,7 @@
    ]
   ],
   "donor_states": {
-   "itemized_total": 460840.0,
+   "itemized_total": 464340.0,
    "home_state": "OH",
    "home_state_total": 195340.0,
    "home_state_share": 42,
@@ -1790,16 +1790,16 @@
      "count": 38
     },
     {
+     "state": "CA",
+     "state_full": "California",
+     "total": 24800.0,
+     "count": 10
+    },
+    {
      "state": "CT",
      "state_full": "Connecticut",
      "total": 21500.0,
      "count": 7
-    },
-    {
-     "state": "CA",
-     "state_full": "California",
-     "total": 21300.0,
-     "count": 9
     },
     {
      "state": "MD",
@@ -1840,9 +1840,24 @@
      "count": 4
     },
     {
-     "employer": "TRIMBLE",
+     "employer": "APOLLO MANAGEMENT",
      "total": 7000.0,
-     "count": 3
+     "count": 2
+    },
+    {
+     "employer": "ANDURIL INDUSTRIES, INC.",
+     "total": 7000.0,
+     "count": 2
+    },
+    {
+     "employer": "CROSS POTOMAC CONSULTING",
+     "total": 7000.0,
+     "count": 4
+    },
+    {
+     "employer": "BLACKSTONE",
+     "total": 7000.0,
+     "count": 2
     },
     {
      "employer": "AUTONODYNE LLC",
@@ -1855,22 +1870,7 @@
      "count": 2
     },
     {
-     "employer": "ANDURIL INDUSTRIES, INC.",
-     "total": 7000.0,
-     "count": 2
-    },
-    {
-     "employer": "BLACKSTONE",
-     "total": 7000.0,
-     "count": 2
-    },
-    {
-     "employer": "APOLLO MANAGEMENT",
-     "total": 7000.0,
-     "count": 2
-    },
-    {
-     "employer": "MCCAULLEY & CO.",
+     "employer": "ARROW INTERNATIONAL",
      "total": 7000.0,
      "count": 2
     }
@@ -1878,7 +1878,7 @@
    "note": "Itemized donations from individuals (over $200), grouped by the employer donors listed, as spelled in FEC records. Retired, self-employed and not-employed entries are left out."
   }
  },
- "detail_fetched_ts": 1795695697.5668972,
+ "detail_fetched_ts": 1796304748.9878907,
  "sources": {
   "summary": "FEC candidate summary file (weball)",
   "pac_contributions": "FEC contributions from committees to candidates (pas2), direct and in-kind contributions; outside spending from independent expenditures in the same file",

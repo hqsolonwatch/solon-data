@@ -330,7 +330,7 @@
   {
    "committee_id": "C00225342",
    "name": "MCGUIREWOODS FEDERAL PAC",
-   "connected_org": "NONE",
+   "connected_org": null,
    "total": 3500.0
   },
   {
@@ -1278,28 +1278,28 @@
    ]
   ],
   "donor_states": {
-   "itemized_total": 321453.11,
+   "itemized_total": 354154.31,
    "home_state": "NC",
-   "home_state_total": 255088.11,
+   "home_state_total": 281513.31,
    "home_state_share": 79,
    "top": [
     {
      "state": "NC",
      "state_full": "North Carolina",
-     "total": 255088.11,
-     "count": 1180
+     "total": 281513.31,
+     "count": 1483
     },
     {
      "state": "CA",
      "state_full": "California",
-     "total": 24750.0,
-     "count": 8
+     "total": 28250.0,
+     "count": 9
     },
     {
      "state": "DC",
      "state_full": "District Of Columbia",
-     "total": 13500.0,
-     "count": 21
+     "total": 15000.0,
+     "count": 23
     },
     {
      "state": "NY",
@@ -1310,8 +1310,8 @@
     {
      "state": "MD",
      "state_full": "Maryland",
-     "total": 3750.0,
-     "count": 6
+     "total": 3786.0,
+     "count": 7
     },
     {
      "state": "NJ",
@@ -1326,22 +1326,22 @@
      "count": 3
     },
     {
+     "state": "VA",
+     "state_full": "Virginia",
+     "total": 1500.0,
+     "count": 3
+    },
+    {
      "state": "OH",
      "state_full": "Ohio",
-     "total": 1240.0,
-     "count": 7
+     "total": 1280.0,
+     "count": 8
     },
     {
      "state": "MA",
      "state_full": "Massachusetts",
-     "total": 1050.0,
-     "count": 15
-    },
-    {
-     "state": "VA",
-     "state_full": "Virginia",
-     "total": 1000.0,
-     "count": 2
+     "total": 1125.0,
+     "count": 18
     }
    ],
    "note": "Itemized donations from individuals (over $200), by the donor's state."
@@ -1360,16 +1360,21 @@
     },
     {
      "employer": "UNC CHAPEL HILL",
-     "total": 5300.0,
-     "count": 24
+     "total": 5450.0,
+     "count": 27
     },
     {
      "employer": "DUKE UNIVERSITY",
-     "total": 5050.0,
-     "count": 15
+     "total": 5200.0,
+     "count": 17
     },
     {
-     "employer": "JACOBS INVESTMENT COMPANY LLC",
+     "employer": "ANTHROPIC PBC",
+     "total": 3500.0,
+     "count": 1
+    },
+    {
+     "employer": "FCR INC.",
      "total": 3500.0,
      "count": 1
     },
@@ -1384,25 +1389,20 @@
      "count": 1
     },
     {
-     "employer": "MARKETING ASSOCIATES",
-     "total": 3500.0,
-     "count": 1
-    },
-    {
-     "employer": "FCR INC.",
+     "employer": "JACOBS INVESTMENT COMPANY LLC",
      "total": 3500.0,
      "count": 1
     },
     {
      "employer": "PEREGRINE 9 LLC",
-     "total": 3000.0,
-     "count": 12
+     "total": 3500.0,
+     "count": 14
     }
    ],
    "note": "Itemized donations from individuals (over $200), grouped by the employer donors listed, as spelled in FEC records. Retired, self-employed and not-employed entries are left out."
   }
  },
- "detail_fetched_ts": 1795695697.5668972,
+ "detail_fetched_ts": 1796304748.9878907,
  "sources": {
   "summary": "FEC candidate summary file (weball)",
   "pac_contributions": "FEC contributions from committees to candidates (pas2), direct and in-kind contributions; outside spending from independent expenditures in the same file",

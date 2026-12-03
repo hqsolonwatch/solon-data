@@ -498,70 +498,70 @@
    ]
   ],
   "donor_states": {
-   "itemized_total": 833648.97,
+   "itemized_total": 878446.95,
    "home_state": "PA",
-   "home_state_total": 177289.72,
-   "home_state_share": 21,
+   "home_state_total": 192471.28,
+   "home_state_share": 22,
    "top": [
     {
      "state": "CA",
      "state_full": "California",
-     "total": 231007.8,
-     "count": 474
+     "total": 235466.31,
+     "count": 580
     },
     {
      "state": "PA",
      "state_full": "Pennsylvania",
-     "total": 177289.72,
-     "count": 1281
+     "total": 192471.28,
+     "count": 1615
     },
     {
      "state": "NY",
      "state_full": "New York",
-     "total": 80189.0,
-     "count": 231
+     "total": 81594.5,
+     "count": 287
     },
     {
      "state": "TX",
      "state_full": "Texas",
-     "total": 51728.0,
-     "count": 87
+     "total": 52667.0,
+     "count": 114
     },
     {
      "state": "IL",
      "state_full": "Illinois",
-     "total": 42510.0,
-     "count": 77
+     "total": 43320.0,
+     "count": 89
     },
     {
      "state": "FL",
      "state_full": "Florida",
-     "total": 41210.77,
-     "count": 96
+     "total": 42837.77,
+     "count": 124
     },
     {
      "state": "MO",
      "state_full": "Missouri",
-     "total": 28264.68,
-     "count": 64
+     "total": 28279.68,
+     "count": 67
     },
     {
      "state": "DC",
      "state_full": "District Of Columbia",
-     "total": 26241.0,
-     "count": 86
-    },
-    {
-     "state": "VA",
-     "state_full": "Virginia",
-     "total": 23493.26,
-     "count": 93
+     "total": 26692.0,
+     "count": 96
     },
     {
      "state": "NJ",
      "state_full": "New Jersey",
-     "total": 22973.0,
-     "count": 61
+     "total": 24872.0,
+     "count": 68
+    },
+    {
+     "state": "VA",
+     "state_full": "Virginia",
+     "total": 24660.16,
+     "count": 129
     }
    ],
    "note": "Itemized donations from individuals (over $200), by the donor's state."
@@ -570,8 +570,8 @@
    "top": [
     {
      "employer": "UPMC",
-     "total": 12150.0,
-     "count": 16
+     "total": 12237.0,
+     "count": 22
     },
     {
      "employer": "HIMS & HERS HEALTH INC.",
@@ -584,14 +584,14 @@
      "count": 3
     },
     {
+     "employer": "RESURGENS",
+     "total": 7250.0,
+     "count": 3
+    },
+    {
      "employer": "STANFORD UNIVERSITY",
      "total": 7250.0,
      "count": 6
-    },
-    {
-     "employer": "UNITY HEALTH CARE",
-     "total": 7000.0,
-     "count": 3
     },
     {
      "employer": "OLMOS & BARHOUM APC",
@@ -599,19 +599,19 @@
      "count": 2
     },
     {
-     "employer": "RESURGENS",
+     "employer": "UNITY HEALTH CARE",
      "total": 7000.0,
-     "count": 2
-    },
-    {
-     "employer": "FLEETWOOD PHARMACY",
-     "total": 7000.0,
-     "count": 2
+     "count": 3
     },
     {
      "employer": "ORACLE CORPORATION",
      "total": 7000.0,
      "count": 3
+    },
+    {
+     "employer": "FLEETWOOD PHARMACY",
+     "total": 7000.0,
+     "count": 2
     },
     {
      "employer": "MCKINSEY & COMPANY",
@@ -622,7 +622,7 @@
    "note": "Itemized donations from individuals (over $200), grouped by the employer donors listed, as spelled in FEC records. Retired, self-employed and not-employed entries are left out."
   }
  },
- "detail_fetched_ts": 1795695697.5668972,
+ "detail_fetched_ts": 1796304748.9878907,
  "sources": {
   "summary": "FEC candidate summary file (weball)",
   "pac_contributions": "FEC contributions from committees to candidates (pas2), direct and in-kind contributions; outside spending from independent expenditures in the same file",

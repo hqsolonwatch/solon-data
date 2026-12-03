@@ -2873,9 +2873,9 @@
   "amounts": {
    "individuals_200_or_less": 5878.45,
    "individuals_over_200": 844965.29,
-   "pacs_and_parties": 2228500.0,
+   "pacs_and_parties": 2223500.0,
    "candidate_own": 0.0,
-   "transfers_from_authorized": 901787.73,
+   "transfers_from_authorized": 906787.73,
    "other_receipts": 74586.05
   },
   "types": [
@@ -2988,12 +2988,12 @@
      "count": 13
     },
     {
-     "employer": "WINKLEVOSS CAPITAL MANAGEMENT",
+     "employer": "ARNOLD VENTURES",
      "total": 14000.0,
      "count": 4
     },
     {
-     "employer": "ARNOLD VENTURES",
+     "employer": "WINKLEVOSS CAPITAL MANAGEMENT",
      "total": 14000.0,
      "count": 4
     },
@@ -3013,15 +3013,15 @@
      "count": 13
     },
     {
-     "employer": "SE MANAGEMENT CORP.",
+     "employer": "MINDSET",
      "total": 10000.0,
-     "count": 4
+     "count": 6
     }
    ],
    "note": "Itemized donations from individuals (over $200), grouped by the employer donors listed, as spelled in FEC records. Retired, self-employed and not-employed entries are left out."
   }
  },
- "detail_fetched_ts": 1795695697.5668972,
+ "detail_fetched_ts": 1796304748.9878907,
  "sources": {
   "summary": "FEC candidate summary file (weball)",
   "pac_contributions": "FEC contributions from committees to candidates (pas2), direct and in-kind contributions; outside spending from independent expenditures in the same file",

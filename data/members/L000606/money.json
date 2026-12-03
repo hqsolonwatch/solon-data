@@ -568,22 +568,28 @@
    ]
   ],
   "donor_states": {
-   "itemized_total": 266487.0,
+   "itemized_total": 325758.0,
    "home_state": "NY",
-   "home_state_total": 225566.0,
-   "home_state_share": 85,
+   "home_state_total": 278822.0,
+   "home_state_share": 86,
    "top": [
     {
      "state": "NY",
      "state_full": "New York",
-     "total": 225566.0,
-     "count": 611
+     "total": 278822.0,
+     "count": 814
     },
     {
      "state": "CA",
      "state_full": "California",
-     "total": 13425.0,
-     "count": 53
+     "total": 13560.0,
+     "count": 59
+    },
+    {
+     "state": "CT",
+     "state_full": "Connecticut",
+     "total": 6100.0,
+     "count": 6
     },
     {
      "state": "IL",
@@ -592,16 +598,16 @@
      "count": 3
     },
     {
-     "state": "CT",
-     "state_full": "Connecticut",
-     "total": 5850.0,
-     "count": 5
-    },
-    {
      "state": "DC",
      "state_full": "District Of Columbia",
-     "total": 4650.0,
-     "count": 12
+     "total": 5750.0,
+     "count": 14
+    },
+    {
+     "state": "PA",
+     "state_full": "Pennsylvania",
+     "total": 4000.0,
+     "count": 2
     },
     {
      "state": "FL",
@@ -610,28 +616,22 @@
      "count": 5
     },
     {
-     "state": "PA",
-     "state_full": "Pennsylvania",
-     "total": 3500.0,
-     "count": 1
-    },
-    {
      "state": "MD",
      "state_full": "Maryland",
-     "total": 1500.0,
+     "total": 3000.0,
+     "count": 6
+    },
+    {
+     "state": "NJ",
+     "state_full": "New Jersey",
+     "total": 1350.0,
      "count": 4
     },
     {
-     "state": "NC",
-     "state_full": "North Carolina",
+     "state": "DE",
+     "state_full": "Delaware",
      "total": 1000.0,
      "count": 1
-    },
-    {
-     "state": "CO",
-     "state_full": "Colorado",
-     "total": 700.0,
-     "count": 2
     }
    ],
    "note": "Itemized donations from individuals (over $200), by the donor's state."
@@ -649,7 +649,7 @@
      "count": 2
     },
     {
-     "employer": "CBRE",
+     "employer": "R.A. COHEN & ASSOCIATES, INC.",
      "total": 3500.0,
      "count": 1
     },
@@ -659,12 +659,12 @@
      "count": 2
     },
     {
-     "employer": "R.A. COHEN & ASSOCIATES, INC.",
+     "employer": "SUTHERLAND CAPITAL MGMT. INC",
      "total": 3500.0,
      "count": 1
     },
     {
-     "employer": "ATALAN CAPITAL",
+     "employer": "GFP DEVELOPMENT LLC",
      "total": 3500.0,
      "count": 1
     },
@@ -674,25 +674,25 @@
      "count": 1
     },
     {
-     "employer": "RUBRIC",
-     "total": 3300.0,
+     "employer": "CERTIFIED FINANCIAL PLANNER",
+     "total": 3500.0,
      "count": 1
     },
     {
-     "employer": "WESTCHESTER COUNTY",
-     "total": 2565.0,
-     "count": 6
+     "employer": "CBRE",
+     "total": 3500.0,
+     "count": 1
     },
     {
-     "employer": "RPW GROUP INC",
-     "total": 2500.0,
+     "employer": "ATALAN CAPITAL",
+     "total": 3500.0,
      "count": 1
     }
    ],
    "note": "Itemized donations from individuals (over $200), grouped by the employer donors listed, as spelled in FEC records. Retired, self-employed and not-employed entries are left out."
   }
  },
- "detail_fetched_ts": 1795695697.5668972,
+ "detail_fetched_ts": 1796304748.9878907,
  "sources": {
   "summary": "FEC candidate summary file (weball)",
   "pac_contributions": "FEC contributions from committees to candidates (pas2), direct and in-kind contributions; outside spending from independent expenditures in the same file",

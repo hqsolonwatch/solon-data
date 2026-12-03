@@ -1638,46 +1638,58 @@
    ]
   ],
   "donor_states": {
-   "itemized_total": 706435.16,
+   "itemized_total": 907683.41,
    "home_state": "NV",
-   "home_state_total": 287600.0,
-   "home_state_share": 41,
+   "home_state_total": 391155.91,
+   "home_state_share": 43,
    "top": [
     {
      "state": "NV",
      "state_full": "Nevada",
-     "total": 287600.0,
-     "count": 625
+     "total": 391155.91,
+     "count": 991
     },
     {
      "state": "CA",
      "state_full": "California",
-     "total": 103838.5,
-     "count": 97
-    },
-    {
-     "state": "MA",
-     "state_full": "Massachusetts",
-     "total": 51282.68,
-     "count": 45
+     "total": 116368.5,
+     "count": 125
     },
     {
      "state": "NY",
      "state_full": "New York",
-     "total": 47958.97,
-     "count": 37
+     "total": 79242.31,
+     "count": 60
+    },
+    {
+     "state": "MA",
+     "state_full": "Massachusetts",
+     "total": 52853.55,
+     "count": 50
     },
     {
      "state": "TX",
      "state_full": "Texas",
-     "total": 37541.66,
-     "count": 16
+     "total": 46291.66,
+     "count": 19
     },
     {
      "state": "DC",
      "state_full": "District Of Columbia",
-     "total": 26227.27,
-     "count": 41
+     "total": 32641.81,
+     "count": 46
+    },
+    {
+     "state": "HI",
+     "state_full": "Hawaii",
+     "total": 21000.0,
+     "count": 6
+    },
+    {
+     "state": "IL",
+     "state_full": "Illinois",
+     "total": 18318.32,
+     "count": 11
     },
     {
      "state": "OK",
@@ -1686,22 +1698,10 @@
      "count": 5
     },
     {
-     "state": "VA",
-     "state_full": "Virginia",
-     "total": 14250.0,
-     "count": 27
-    },
-    {
-     "state": "HI",
-     "state_full": "Hawaii",
-     "total": 14000.0,
-     "count": 4
-    },
-    {
-     "state": "FL",
-     "state_full": "Florida",
-     "total": 13623.08,
-     "count": 9
+     "state": "MD",
+     "state_full": "Maryland",
+     "total": 14931.81,
+     "count": 20
     }
    ],
    "note": "Itemized donations from individuals (over $200), by the donor's state."
@@ -1710,8 +1710,8 @@
    "top": [
     {
      "employer": "EO SOLUTIONS",
-     "total": 28000.0,
-     "count": 8
+     "total": 31500.0,
+     "count": 9
     },
     {
      "employer": "PARAGON GAMING",
@@ -1724,22 +1724,17 @@
      "count": 3
     },
     {
-     "employer": "ART ADVISORS LLC",
-     "total": 7000.0,
-     "count": 2
-    },
-    {
-     "employer": "MASS GENERAL HOSPITAL",
-     "total": 7000.0,
-     "count": 2
-    },
-    {
-     "employer": "U.S. SENATE",
+     "employer": "GIVE FORWARD FOUNDATION",
      "total": 7000.0,
      "count": 2
     },
     {
      "employer": "SCHUSTERMAN INTERESTS LLC",
+     "total": 7000.0,
+     "count": 2
+    },
+    {
+     "employer": "BROWN, BROWN, & PREMSRITUT",
      "total": 7000.0,
      "count": 2
     },
@@ -1754,7 +1749,12 @@
      "count": 2
     },
     {
-     "employer": "LAW OFFICES OF R. STEPHEN MCNALLY",
+     "employer": "MASS GENERAL HOSPITAL",
+     "total": 7000.0,
+     "count": 2
+    },
+    {
+     "employer": "PDT PARTNERS",
      "total": 7000.0,
      "count": 2
     }
@@ -1762,7 +1762,7 @@
    "note": "Itemized donations from individuals (over $200), grouped by the employer donors listed, as spelled in FEC records. Retired, self-employed and not-employed entries are left out."
   }
  },
- "detail_fetched_ts": 1795695697.5668972,
+ "detail_fetched_ts": 1796304748.9878907,
  "sources": {
   "summary": "FEC candidate summary file (weball)",
   "pac_contributions": "FEC contributions from committees to candidates (pas2), direct and in-kind contributions; outside spending from independent expenditures in the same file",

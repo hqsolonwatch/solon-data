@@ -1,0 +1,56 @@
+{
+ "bill": "hr4382-119",
+ "filing_years": [
+  2025,
+  2026
+ ],
+ "fetched_ts": 1796305929,
+ "report_count": 3,
+ "clients": [
+  {
+   "client": "LA 2028 -LOS ANGELES ORGANIZING COMMITTEE FOR OLYMPIC AND PARALYMPIC GAMES 2028",
+   "display_name": "La 2028 -los Angeles Organizing Committee for Olympic and Paralympic Games 2028",
+   "reports": 3,
+   "latest_report_amount": 40000.0,
+   "latest_report": "54360145-24c0-45d6-9360-86a27c60e4cf",
+   "latest_report_period": "2026 first_quarter",
+   "pac_ids": [],
+   "pac_names": []
+  }
+ ],
+ "groups_shown": [],
+ "rule": "Groups shown: up to 5 groups that have a federal PAC, ranked by the lobbying amount on their latest report naming the bill.",
+ "filings": [
+  {
+   "filing_uuid": "cfcaf592-a89f-4f97-b09e-3fa31df8d034",
+   "year": 2025,
+   "period": "third_quarter",
+   "posted": "2025-10-20T11:55:35-04:00",
+   "amount": 60000.0,
+   "registrant": "THE NICKLES GROUP, LLC",
+   "client": "LA 2028 -LOS ANGELES ORGANIZING COMMITTEE FOR OLYMPIC AND PARALYMPIC GAMES 2028",
+   "url": "https://lda.gov/filings/public/filing/cfcaf592-a89f-4f97-b09e-3fa31df8d034/print/"
+  },
+  {
+   "filing_uuid": "d9f9989d-e1a6-4f6d-8b47-84ef6f3cc3ed",
+   "year": 2025,
+   "period": "fourth_quarter",
+   "posted": "2026-01-15T18:03:07-05:00",
+   "amount": 60000.0,
+   "registrant": "THE NICKLES GROUP, LLC",
+   "client": "LA 2028 -LOS ANGELES ORGANIZING COMMITTEE FOR OLYMPIC AND PARALYMPIC GAMES 2028",
+   "url": "https://lda.gov/filings/public/filing/d9f9989d-e1a6-4f6d-8b47-84ef6f3cc3ed/print/"
+  },
+  {
+   "filing_uuid": "54360145-24c0-45d6-9360-86a27c60e4cf",
+   "year": 2026,
+   "period": "first_quarter",
+   "posted": "2026-04-20T10:24:26-04:00",
+   "amount": 40000.0,
+   "registrant": "THE NICKLES GROUP, LLC",
+   "client": "LA 2028 -LOS ANGELES ORGANIZING COMMITTEE FOR OLYMPIC AND PARALYMPIC GAMES 2028",
+   "url": "https://lda.gov/filings/public/filing/54360145-24c0-45d6-9360-86a27c60e4cf/print/"
+  }
+ ],
+ "source": "Lobbying Disclosure Act reports, lda.gov; PACs from the FEC committee file"
+}

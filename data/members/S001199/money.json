@@ -1656,22 +1656,22 @@
    ]
   ],
   "donor_states": {
-   "itemized_total": 690666.97,
+   "itemized_total": 715719.16,
    "home_state": "PA",
-   "home_state_total": 356797.97,
+   "home_state_total": 375307.41,
    "home_state_share": 52,
    "top": [
     {
      "state": "PA",
      "state_full": "Pennsylvania",
-     "total": 356797.97,
-     "count": 211
+     "total": 375307.41,
+     "count": 235
     },
     {
      "state": "FL",
      "state_full": "Florida",
-     "total": 91614.46,
-     "count": 38
+     "total": 95114.46,
+     "count": 39
     },
     {
      "state": "NY",
@@ -1682,8 +1682,8 @@
     {
      "state": "VA",
      "state_full": "Virginia",
-     "total": 37770.51,
-     "count": 38
+     "total": 39770.51,
+     "count": 41
     },
     {
      "state": "TX",
@@ -1694,20 +1694,20 @@
     {
      "state": "CA",
      "state_full": "California",
-     "total": 24690.58,
-     "count": 19
-    },
-    {
-     "state": "MD",
-     "state_full": "Maryland",
-     "total": 18250.0,
-     "count": 15
+     "total": 24733.33,
+     "count": 22
     },
     {
      "state": "DC",
      "state_full": "District Of Columbia",
-     "total": 17750.0,
-     "count": 17
+     "total": 20250.0,
+     "count": 21
+    },
+    {
+     "state": "MD",
+     "state_full": "Maryland",
+     "total": 19250.0,
+     "count": 16
     },
     {
      "state": "CT",
@@ -1727,6 +1727,11 @@
   "donor_employers": {
    "top": [
     {
+     "employer": "SOURCENOW",
+     "total": 10500.0,
+     "count": 3
+    },
+    {
      "employer": "ROCKERBOX",
      "total": 8561.52,
      "count": 6
@@ -1742,37 +1747,32 @@
      "count": 4
     },
     {
-     "employer": "ADAPTIVE CONSTRUCTION SOLUTION",
-     "total": 7000.0,
-     "count": 2
-    },
-    {
-     "employer": "QR JOY INC",
-     "total": 7000.0,
-     "count": 2
-    },
-    {
      "employer": "ADAPTIVE CONSTRUCTION SOLUTIONS INC.",
      "total": 7000.0,
      "count": 2
     },
     {
-     "employer": "REPUBLICAN NATIONAL COMMITTEE",
+     "employer": "CLARK ASSOCIATES INC.",
+     "total": 7000.0,
+     "count": 3
+    },
+    {
+     "employer": "GREINER INTERIOR DESIGN",
      "total": 7000.0,
      "count": 2
+    },
+    {
+     "employer": "BLACKSTONE",
+     "total": 7000.0,
+     "count": 3
+    },
+    {
+     "employer": "SEAN N. PARKER FOUNDATION",
+     "total": 7000.0,
+     "count": 3
     },
     {
      "employer": "THE WITMER GROUP",
-     "total": 7000.0,
-     "count": 2
-    },
-    {
-     "employer": "TW PONESSA & ASSOCIATES",
-     "total": 7000.0,
-     "count": 2
-    },
-    {
-     "employer": "READING BLUE MOUNTIAN RAILROAD",
      "total": 7000.0,
      "count": 2
     }
@@ -1780,7 +1780,7 @@
    "note": "Itemized donations from individuals (over $200), grouped by the employer donors listed, as spelled in FEC records. Retired, self-employed and not-employed entries are left out."
   }
  },
- "detail_fetched_ts": 1795695697.5668972,
+ "detail_fetched_ts": 1796304748.9878907,
  "sources": {
   "summary": "FEC candidate summary file (weball)",
   "pac_contributions": "FEC contributions from committees to candidates (pas2), direct and in-kind contributions; outside spending from independent expenditures in the same file",

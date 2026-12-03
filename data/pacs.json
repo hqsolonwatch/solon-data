@@ -1669,7 +1669,7 @@
   {
    "id": "C00040329",
    "name": "NATIONAL RETAIL FEDERATION RETAILPAC",
-   "connected_org": null,
+   "connected_org": "NATIONAL RETAIL FEDERATION",
    "org_type": "T",
    "type": "Q",
    "designation": "B"
@@ -5109,7 +5109,7 @@
   {
    "id": "C00149948",
    "name": "SMALL BUSINESS COUNCIL OF AMERICA-PAC, INC.",
-   "connected_org": "SMALL BUSINESS COUNCIL OF AMERICA, INC.",
+   "connected_org": "SMALL BUSINESS COUNCIL OF AMERICA",
    "org_type": "M",
    "type": "Q",
    "designation": "U"
@@ -7493,7 +7493,7 @@
   {
    "id": "C00225342",
    "name": "MCGUIREWOODS FEDERAL PAC",
-   "connected_org": "NONE",
+   "connected_org": null,
    "org_type": "C",
    "type": "Q",
    "designation": "B"
@@ -7781,7 +7781,7 @@
   {
    "id": "C00235911",
    "name": "CHROMALLOY CORPORATION/CHROMALLOY GAS TURBINE LLC PAC (CHROMALLOY PAC)",
-   "connected_org": null,
+   "connected_org": "CHROMALLOY CORPORATION/CHROMALLOY GAS TURBINE LLC",
    "org_type": "C",
    "type": "Q",
    "designation": "B"
@@ -11877,7 +11877,7 @@
   {
    "id": "C00347989",
    "name": "COCA-COLA BOTTLING COMPANY UNITED, INC. COMMITTEE FOR GOOD GOVERNMENT",
-   "connected_org": null,
+   "connected_org": "COCA-COLA BOTTLING COMPANY UNITED INC.",
    "org_type": "C",
    "type": "Q",
    "designation": "U"
@@ -13781,7 +13781,7 @@
   {
    "id": "C00382242",
    "name": "BADGERPAC",
-   "connected_org": "KIND",
+   "connected_org": null,
    "org_type": null,
    "type": "Q",
    "designation": "D"
@@ -17876,7 +17876,7 @@
   },
   {
    "id": "C00438002",
-   "name": "LATHROP & GAGE LLP POLITICAL ACTION COMMITTEE",
+   "name": "LATHROP GPM LLP POLITICAL ACTION COMMITTEE",
    "connected_org": "NONE",
    "org_type": null,
    "type": "Q",
@@ -17925,7 +17925,7 @@
   {
    "id": "C00438747",
    "name": "LIFE AND LIBERTY PAC INC",
-   "connected_org": "NONE",
+   "connected_org": null,
    "org_type": null,
    "type": "Q",
    "designation": "U"
@@ -19853,7 +19853,7 @@
   {
    "id": "C00475582",
    "name": "CONSERVATIVE MAJORITY POLITICAL ACTION COMMITTEE",
-   "connected_org": "NONE",
+   "connected_org": null,
    "org_type": null,
    "type": "W",
    "designation": "U"
@@ -36693,7 +36693,7 @@
   {
    "id": "C00744599",
    "name": "HICKENLOOPER VICTORY FUND",
-   "connected_org": "NONE",
+   "connected_org": null,
    "org_type": null,
    "type": "N",
    "designation": "J"
@@ -39037,7 +39037,7 @@
   {
    "id": "C00763847",
    "name": "NATIONAL RENTAL HOME COUNCIL POLITICAL ACTION COMMITTEE",
-   "connected_org": "NATIONAL RENTAL HOME COUNCIL",
+   "connected_org": null,
    "org_type": "T",
    "type": "N",
    "designation": "B"
@@ -39743,7 +39743,7 @@
    "name": "PAC FOR GOOD",
    "connected_org": null,
    "org_type": null,
-   "type": "N",
+   "type": "Q",
    "designation": "D"
   },
   {
@@ -40509,7 +40509,7 @@
   {
    "id": "C00776005",
    "name": "REDEEM DEMOCRACY INC",
-   "connected_org": "NONE",
+   "connected_org": null,
    "org_type": null,
    "type": "O",
    "designation": "U"
@@ -43141,6 +43141,14 @@
   {
    "id": "C00800089",
    "name": "LASTPAC",
+   "connected_org": "NONE",
+   "org_type": null,
+   "type": "O",
+   "designation": "U"
+  },
+  {
+   "id": "C00800091",
+   "name": "INTEGRITY FOR ALL",
    "connected_org": "NONE",
    "org_type": null,
    "type": "O",
@@ -46672,7 +46680,7 @@
    "connected_org": "ENHABIT, INC.",
    "org_type": "C",
    "type": "N",
-   "designation": "U"
+   "designation": "B"
   },
   {
    "id": "C00826115",
@@ -49687,7 +49695,7 @@
    "name": "RESTORE OUR NATION (RON PAC)",
    "connected_org": null,
    "org_type": null,
-   "type": "V",
+   "type": "W",
    "designation": "U"
   },
   {
@@ -51573,7 +51581,7 @@
   {
    "id": "C00851923",
    "name": "STRONG ISLAND FUND",
-   "connected_org": "NONE",
+   "connected_org": null,
    "org_type": null,
    "type": "N",
    "designation": "J"
@@ -55269,7 +55277,7 @@
   {
    "id": "C00872556",
    "name": "BLUE TO THE FUTURE 2024",
-   "connected_org": "NONE",
+   "connected_org": null,
    "org_type": null,
    "type": "N",
    "designation": "J"
@@ -55901,8 +55909,8 @@
   {
    "id": "C00874867",
    "name": "PILOT MENTAL HEALTH CAMPAIGN PAC",
-   "connected_org": null,
-   "org_type": "C",
+   "connected_org": "PILOT MENTAL HEALTH CAMPAIGN",
+   "org_type": "W",
    "type": "N",
    "designation": "U"
   },
@@ -56949,7 +56957,7 @@
   {
    "id": "C00878355",
    "name": "SOUTH CAROLINA CONSERVATIVE LEADERSHIP FUND",
-   "connected_org": "NONE",
+   "connected_org": null,
    "org_type": null,
    "type": "O",
    "designation": "U"
@@ -57317,7 +57325,7 @@
   {
    "id": "C00879437",
    "name": "PIT CREW FUND",
-   "connected_org": "NONE",
+   "connected_org": null,
    "org_type": null,
    "type": "N",
    "designation": "J"
@@ -60821,7 +60829,7 @@
   {
    "id": "C00887539",
    "name": "IOWA VALUES PAC",
-   "connected_org": "FEENSTRA",
+   "connected_org": null,
    "org_type": null,
    "type": "N",
    "designation": "D"
@@ -63853,7 +63861,7 @@
   {
    "id": "C00894303",
    "name": "PRIMARY THE SWAMP",
-   "connected_org": "NONE",
+   "connected_org": null,
    "org_type": null,
    "type": "O",
    "designation": "U"
@@ -65229,7 +65237,7 @@
   {
    "id": "C00898338",
    "name": "SAVE ILLINOIS COALITION",
-   "connected_org": "NONE",
+   "connected_org": null,
    "org_type": null,
    "type": "O",
    "designation": "U"
@@ -71517,7 +71525,7 @@
   {
    "id": "C00921726",
    "name": "THE GOOD GUYS",
-   "connected_org": "NONE",
+   "connected_org": null,
    "org_type": null,
    "type": "V",
    "designation": "U"
@@ -72829,7 +72837,7 @@
   {
    "id": "C00927186",
    "name": "AMERICAN CONSERVATIVE FUND",
-   "connected_org": "NONE",
+   "connected_org": null,
    "org_type": null,
    "type": "O",
    "designation": "U"
@@ -74293,7 +74301,7 @@
   {
    "id": "C00932699",
    "name": "FREEDOM SPARK",
-   "connected_org": "NONE",
+   "connected_org": null,
    "org_type": null,
    "type": "O",
    "designation": "U"
@@ -77077,7 +77085,7 @@
   {
    "id": "C00943050",
    "name": "FEARLESS ARIZONA PAC",
-   "connected_org": "KEENAN VICTORY FUND",
+   "connected_org": null,
    "org_type": null,
    "type": "V",
    "designation": "U"
@@ -79007,7 +79015,7 @@
    "name": "DEMOCRATIC DOCTORS PAC (DEM DOC PAC)",
    "connected_org": null,
    "org_type": null,
-   "type": "N",
+   "type": "Q",
    "designation": "U"
   },
   {
@@ -79709,7 +79717,7 @@
   {
    "id": "C00950485",
    "name": "TAKE CALIFORNIA BACK VICTORY",
-   "connected_org": "NONE",
+   "connected_org": null,
    "org_type": null,
    "type": "O",
    "designation": "U"
@@ -80477,7 +80485,7 @@
   {
    "id": "C00952630",
    "name": "FLORIDA'S VOICE PAC",
-   "connected_org": "NONE",
+   "connected_org": null,
    "org_type": null,
    "type": "O",
    "designation": "U"
@@ -84517,7 +84525,7 @@
   {
    "id": "C00960740",
    "name": "COOVER VICTORY FUND",
-   "connected_org": "NONE",
+   "connected_org": null,
    "org_type": null,
    "type": "N",
    "designation": "J"
@@ -84717,7 +84725,7 @@
   {
    "id": "C00961136",
    "name": "MAJORITY MANDATE, INC.",
-   "connected_org": "NONE",
+   "connected_org": null,
    "org_type": null,
    "type": "V",
    "designation": "U"
@@ -85613,7 +85621,7 @@
   {
    "id": "C00962712",
    "name": "VOTE YES ON 1 PAC",
-   "connected_org": "NONE",
+   "connected_org": null,
    "org_type": null,
    "type": "O",
    "designation": "U"
@@ -85821,7 +85829,7 @@
   {
    "id": "C00963066",
    "name": "NORTHSHORE JUSTICE",
-   "connected_org": "NONE",
+   "connected_org": null,
    "org_type": null,
    "type": "O",
    "designation": "U"
@@ -85933,7 +85941,7 @@
   {
    "id": "C00963272",
    "name": "STOP DSA LOCALLY",
-   "connected_org": "NONE",
+   "connected_org": null,
    "org_type": null,
    "type": "O",
    "designation": "U"
@@ -86392,14 +86400,6 @@
    "connected_org": "NONE",
    "org_type": null,
    "type": "O",
-   "designation": "U"
-  },
-  {
-   "id": "C00964064",
-   "name": "NORWIN PENN TRAFFORD AREA DEMOCRATS",
-   "connected_org": null,
-   "org_type": null,
-   "type": "N",
    "designation": "U"
   },
   {

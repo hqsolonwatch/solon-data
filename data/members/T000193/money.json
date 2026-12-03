@@ -4,15 +4,15 @@
  "cycle": 2026,
  "candidate_id": "H4MS02068",
  "summary": {
-  "receipts": 928245.03,
-  "individual_contributions": 225194.66,
-  "pac_contributions": 696291.33,
-  "party_contributions": 5500.0,
+  "receipts": 1141360.15,
+  "individual_contributions": 334297.14,
+  "pac_contributions": 800103.97,
+  "party_contributions": 5700.0,
   "candidate_contributions": 0.0,
   "candidate_loans": 0.0,
   "transfers_from_authorized": 0.0,
-  "cash_on_hand": 1282156.34,
-  "coverage_end": "10/14/2026"
+  "cash_on_hand": 1239318.44,
+  "coverage_end": "11/23/2026"
  },
  "pac_contributions": [
   {
@@ -576,7 +576,7 @@
   {
    "committee_id": "C00225342",
    "name": "MCGUIREWOODS FEDERAL PAC",
-   "connected_org": "NONE",
+   "connected_org": null,
    "total": 3000.0
   },
   {
@@ -1163,12 +1163,12 @@
   "committee_id": "C00279851",
   "committee_name": "FRIENDS OF BENNIE THOMPSON",
   "coverage_start": "2025-01-01T00:00:00",
-  "coverage_end": "2026-10-14T00:00:00",
-  "receipts": 928245.03,
+  "coverage_end": "2026-11-23T00:00:00",
+  "receipts": 1141360.15,
   "amounts": {
-   "individuals_200_or_less": 8897.12,
-   "individuals_over_200": 216297.54,
-   "pacs_and_parties": 701791.33,
+   "individuals_200_or_less": 14797.11,
+   "individuals_over_200": 319500.03,
+   "pacs_and_parties": 805803.97,
    "candidate_own": 0.0,
    "transfers_from_authorized": 0.0,
    "other_receipts": 0.0
@@ -1180,11 +1180,11 @@
    ],
    [
     "Individuals giving more than $200",
-    23
+    28
    ],
    [
     "PACs and party committees",
-    76
+    71
    ],
    [
     "Candidate’s own money",
@@ -1316,7 +1316,7 @@
    "note": "Itemized donations from individuals (over $200), grouped by the employer donors listed, as spelled in FEC records. Retired, self-employed and not-employed entries are left out."
   }
  },
- "detail_fetched_ts": 1795695697.5668972,
+ "detail_fetched_ts": 1796304748.9878907,
  "sources": {
   "summary": "FEC candidate summary file (weball)",
   "pac_contributions": "FEC contributions from committees to candidates (pas2), direct and in-kind contributions; outside spending from independent expenditures in the same file",

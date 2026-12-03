@@ -774,7 +774,7 @@
   {
    "committee_id": "C00225342",
    "name": "MCGUIREWOODS FEDERAL PAC",
-   "connected_org": "NONE",
+   "connected_org": null,
    "total": 1000.0
   },
   {
@@ -889,28 +889,28 @@
    ]
   ],
   "donor_states": {
-   "itemized_total": 448759.03,
+   "itemized_total": 542531.54,
    "home_state": "MS",
-   "home_state_total": 286885.54,
-   "home_state_share": 64,
+   "home_state_total": 357213.19,
+   "home_state_share": 66,
    "top": [
     {
      "state": "MS",
      "state_full": "Mississippi",
-     "total": 286885.54,
-     "count": 248
+     "total": 357213.19,
+     "count": 316
     },
     {
      "state": "VA",
      "state_full": "Virginia",
-     "total": 45623.06,
-     "count": 46
+     "total": 51643.57,
+     "count": 52
     },
     {
      "state": "DC",
      "state_full": "District Of Columbia",
-     "total": 35000.0,
-     "count": 43
+     "total": 40000.0,
+     "count": 46
     },
     {
      "state": "CA",
@@ -925,6 +925,12 @@
      "count": 5
     },
     {
+     "state": "FL",
+     "state_full": "Florida",
+     "total": 8500.0,
+     "count": 4
+    },
+    {
      "state": "AZ",
      "state_full": "Arizona",
      "total": 7500.0,
@@ -933,26 +939,20 @@
     {
      "state": "MD",
      "state_full": "Maryland",
-     "total": 6000.0,
-     "count": 6
-    },
-    {
-     "state": "GA",
-     "state_full": "Georgia",
-     "total": 5041.02,
-     "count": 3
+     "total": 6500.0,
+     "count": 7
     },
     {
      "state": "TX",
      "state_full": "Texas",
-     "total": 5000.0,
-     "count": 3
+     "total": 6000.0,
+     "count": 4
     },
     {
-     "state": "LA",
-     "state_full": "Louisiana",
-     "total": 5000.0,
-     "count": 7
+     "state": "AL",
+     "state_full": "Alabama",
+     "total": 5822.23,
+     "count": 16
     }
    ],
    "note": "Itemized donations from individuals (over $200), by the donor's state."
@@ -970,6 +970,11 @@
      "count": 6
     },
     {
+     "employer": "USMI",
+     "total": 14000.0,
+     "count": 4
+    },
+    {
      "employer": "ANDURIL INDUSTRIES, INC.",
      "total": 10500.0,
      "count": 5
@@ -980,7 +985,7 @@
      "count": 4
     },
     {
-     "employer": "KEY CONSTRUCTORS",
+     "employer": "SOUTHERN BEVERAGE COMPANY",
      "total": 7000.0,
      "count": 2
     },
@@ -990,22 +995,17 @@
      "count": 2
     },
     {
-     "employer": "SOUTHERN  PIPE & SUPPLY CO.",
+     "employer": "A&B ELECTRIC",
      "total": 7000.0,
      "count": 2
     },
     {
-     "employer": "LANDMARK MANAGEMENT COMPANY",
+     "employer": "US MARINE INC",
      "total": 7000.0,
      "count": 2
     },
     {
-     "employer": "SOUTHERN BEVERAGE COMPANY",
-     "total": 7000.0,
-     "count": 2
-    },
-    {
-     "employer": "TOWER LOAN",
+     "employer": "FREEPORT-MCMORAN, INC.",
      "total": 7000.0,
      "count": 2
     }
@@ -1013,7 +1013,7 @@
    "note": "Itemized donations from individuals (over $200), grouped by the employer donors listed, as spelled in FEC records. Retired, self-employed and not-employed entries are left out."
   }
  },
- "detail_fetched_ts": 1795695697.5668972,
+ "detail_fetched_ts": 1796304748.9878907,
  "sources": {
   "summary": "FEC candidate summary file (weball)",
   "pac_contributions": "FEC contributions from committees to candidates (pas2), direct and in-kind contributions; outside spending from independent expenditures in the same file",

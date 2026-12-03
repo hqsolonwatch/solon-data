@@ -1280,22 +1280,22 @@
    ]
   ],
   "donor_states": {
-   "itemized_total": 766456.0,
+   "itemized_total": 790111.0,
    "home_state": "NJ",
-   "home_state_total": 433820.0,
-   "home_state_share": 57,
+   "home_state_total": 443225.0,
+   "home_state_share": 56,
    "top": [
     {
      "state": "NJ",
      "state_full": "New Jersey",
-     "total": 433820.0,
-     "count": 332
+     "total": 443225.0,
+     "count": 358
     },
     {
      "state": "PA",
      "state_full": "Pennsylvania",
-     "total": 138850.0,
-     "count": 75
+     "total": 139850.0,
+     "count": 76
     },
     {
      "state": "NY",
@@ -1306,20 +1306,26 @@
     {
      "state": "MD",
      "state_full": "Maryland",
-     "total": 38850.0,
-     "count": 39
+     "total": 43850.0,
+     "count": 42
     },
     {
      "state": "FL",
      "state_full": "Florida",
-     "total": 22000.0,
-     "count": 11
+     "total": 24000.0,
+     "count": 13
     },
     {
      "state": "DC",
      "state_full": "District Of Columbia",
-     "total": 12000.0,
-     "count": 13
+     "total": 14250.0,
+     "count": 16
+    },
+    {
+     "state": "VA",
+     "state_full": "Virginia",
+     "total": 10750.0,
+     "count": 8
     },
     {
      "state": "NE",
@@ -1332,12 +1338,6 @@
      "state_full": "Texas",
      "total": 10000.0,
      "count": 4
-    },
-    {
-     "state": "VA",
-     "state_full": "Virginia",
-     "total": 7250.0,
-     "count": 6
     },
     {
      "state": "DE",
@@ -1356,24 +1356,19 @@
      "count": 5
     },
     {
-     "employer": "THE FOUR B'S",
-     "total": 15500.0,
-     "count": 5
-    },
-    {
      "employer": "APOLLO",
      "total": 15500.0,
      "count": 5
     },
     {
-     "employer": "VIRTUA HEALTH",
-     "total": 11500.0,
-     "count": 23
+     "employer": "THE FOUR B'S",
+     "total": 15500.0,
+     "count": 5
     },
     {
-     "employer": "BACH ASSOCIATES, PC",
-     "total": 10500.0,
-     "count": 3
+     "employer": "VIRTUA HEALTH",
+     "total": 12000.0,
+     "count": 24
     },
     {
      "employer": "HOLT LOGISTICS CORP",
@@ -1386,6 +1381,16 @@
      "count": 3
     },
     {
+     "employer": "WINNING STRATEGIES WASHINGTON",
+     "total": 10500.0,
+     "count": 6
+    },
+    {
+     "employer": "BACH ASSOCIATES, PC",
+     "total": 10500.0,
+     "count": 3
+    },
+    {
      "employer": "CONNER STRONG BUCKELEW",
      "total": 10000.0,
      "count": 5
@@ -1394,17 +1399,12 @@
      "employer": "ENVIRONMENTAL RESOLUTIONS, INC",
      "total": 9225.0,
      "count": 23
-    },
-    {
-     "employer": "UTILITY LINE SERVICE, INC.",
-     "total": 8500.0,
-     "count": 3
     }
    ],
    "note": "Itemized donations from individuals (over $200), grouped by the employer donors listed, as spelled in FEC records. Retired, self-employed and not-employed entries are left out."
   }
  },
- "detail_fetched_ts": 1795695697.5668972,
+ "detail_fetched_ts": 1796304748.9878907,
  "sources": {
   "summary": "FEC candidate summary file (weball)",
   "pac_contributions": "FEC contributions from committees to candidates (pas2), direct and in-kind contributions; outside spending from independent expenditures in the same file",

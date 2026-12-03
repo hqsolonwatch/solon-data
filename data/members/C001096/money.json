@@ -504,7 +504,7 @@
   {
    "committee_id": "C00225342",
    "name": "MCGUIREWOODS FEDERAL PAC",
-   "connected_org": "NONE",
+   "connected_org": null,
    "total": 1000.0
   },
   {
@@ -675,70 +675,70 @@
    ]
   ],
   "donor_states": {
-   "itemized_total": 405020.13,
+   "itemized_total": 489981.39,
    "home_state": "ND",
-   "home_state_total": 15870.45,
-   "home_state_share": 4,
+   "home_state_total": 16156.02,
+   "home_state_share": 3,
    "top": [
     {
      "state": "CA",
      "state_full": "California",
-     "total": 81837.8,
-     "count": 887
-    },
-    {
-     "state": "FL",
-     "state_full": "Florida",
-     "total": 38941.12,
-     "count": 773
+     "total": 84406.53,
+     "count": 997
     },
     {
      "state": "VA",
      "state_full": "Virginia",
-     "total": 37845.4,
-     "count": 138
+     "total": 53088.85,
+     "count": 171
+    },
+    {
+     "state": "FL",
+     "state_full": "Florida",
+     "total": 40769.99,
+     "count": 873
     },
     {
      "state": "TX",
      "state_full": "Texas",
-     "total": 24300.94,
-     "count": 1061
+     "total": 26313.74,
+     "count": 1150
     },
     {
      "state": "MD",
      "state_full": "Maryland",
-     "total": 21512.85,
-     "count": 146
-    },
-    {
-     "state": "DC",
-     "state_full": "District Of Columbia",
-     "total": 20643.56,
-     "count": 22
+     "total": 25620.95,
+     "count": 156
     },
     {
      "state": "CO",
      "state_full": "Colorado",
-     "total": 18456.79,
+     "total": 25574.9,
+     "count": 102
+    },
+    {
+     "state": "DC",
+     "state_full": "District Of Columbia",
+     "total": 22664.07,
+     "count": 25
+    },
+    {
+     "state": "MN",
+     "state_full": "Minnesota",
+     "total": 20289.25,
      "count": 91
+    },
+    {
+     "state": "AZ",
+     "state_full": "Arizona",
+     "total": 18397.28,
+     "count": 299
     },
     {
      "state": "ND",
      "state_full": "North Dakota",
-     "total": 15870.45,
-     "count": 117
-    },
-    {
-     "state": "PA",
-     "state_full": "Pennsylvania",
-     "total": 14439.9,
-     "count": 153
-    },
-    {
-     "state": "NC",
-     "state_full": "North Carolina",
-     "total": 12756.04,
-     "count": 247
+     "total": 16156.02,
+     "count": 132
     }
    ],
    "note": "Itemized donations from individuals (over $200), by the donor's state."
@@ -756,11 +756,6 @@
      "count": 22
     },
     {
-     "employer": "REDWOOD RESEARCH",
-     "total": 14000.0,
-     "count": 4
-    },
-    {
      "employer": "METR",
      "total": 14000.0,
      "count": 4
@@ -771,9 +766,9 @@
      "count": 4
     },
     {
-     "employer": "ELLIOTT INVESTMENT MANAGEMENT",
-     "total": 7000.0,
-     "count": 3
+     "employer": "REDWOOD RESEARCH",
+     "total": 14000.0,
+     "count": 4
     },
     {
      "employer": "GENERAL ATOMICS ASI",
@@ -781,12 +776,7 @@
      "count": 2
     },
     {
-     "employer": "DMM PROPRIETA MANAGEMENT",
-     "total": 7000.0,
-     "count": 3
-    },
-    {
-     "employer": "SOROBAN CAPITAL PARTNERS LP",
+     "employer": "ELLIOTT INVESTMENT MANAGEMENT",
      "total": 7000.0,
      "count": 3
     },
@@ -794,12 +784,22 @@
      "employer": "ANTHROPIC",
      "total": 7000.0,
      "count": 3
+    },
+    {
+     "employer": "DMM PROPRIETA MANAGEMENT",
+     "total": 7000.0,
+     "count": 3
+    },
+    {
+     "employer": "CIVIC SERVICE INC.",
+     "total": 7000.0,
+     "count": 2
     }
    ],
    "note": "Itemized donations from individuals (over $200), grouped by the employer donors listed, as spelled in FEC records. Retired, self-employed and not-employed entries are left out."
   }
  },
- "detail_fetched_ts": 1795695697.5668972,
+ "detail_fetched_ts": 1796304748.9878907,
  "sources": {
   "summary": "FEC candidate summary file (weball)",
   "pac_contributions": "FEC contributions from committees to candidates (pas2), direct and in-kind contributions; outside spending from independent expenditures in the same file",

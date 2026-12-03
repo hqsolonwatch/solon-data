@@ -4,15 +4,15 @@
  "cycle": 2026,
  "candidate_id": "H8NY21203",
  "summary": {
-  "receipts": 1247202.32,
-  "individual_contributions": 426101.29,
-  "pac_contributions": 818555.0,
+  "receipts": 1326190.65,
+  "individual_contributions": 453985.63,
+  "pac_contributions": 869555.0,
   "party_contributions": 0.0,
   "candidate_contributions": 0.0,
   "candidate_loans": 0.0,
   "transfers_from_authorized": 0.0,
-  "cash_on_hand": 490736.0,
-  "coverage_end": "10/14/2026"
+  "cash_on_hand": 504961.92,
+  "coverage_end": "11/23/2026"
  },
  "pac_contributions": [
   {
@@ -1353,15 +1353,15 @@
   "committee_id": "C00450049",
   "committee_name": "PAUL TONKO FOR CONGRESS",
   "coverage_start": "2025-01-01T00:00:00",
-  "coverage_end": "2026-10-14T00:00:00",
-  "receipts": 1247202.32,
+  "coverage_end": "2026-11-23T00:00:00",
+  "receipts": 1326190.65,
   "amounts": {
-   "individuals_200_or_less": 109527.12,
-   "individuals_over_200": 316574.17,
-   "pacs_and_parties": 818555.0,
+   "individuals_200_or_less": 114906.97,
+   "individuals_over_200": 339078.66,
+   "pacs_and_parties": 869555.0,
    "candidate_own": 0.0,
    "transfers_from_authorized": 0.0,
-   "other_receipts": 2546.03
+   "other_receipts": 2650.02
   },
   "types": [
    [
@@ -1382,22 +1382,22 @@
    ]
   ],
   "donor_states": {
-   "itemized_total": 239594.69,
+   "itemized_total": 288440.49,
    "home_state": "NY",
-   "home_state_total": 189275.09,
+   "home_state_total": 226676.89,
    "home_state_share": 79,
    "top": [
     {
      "state": "NY",
      "state_full": "New York",
-     "total": 189275.09,
-     "count": 1298
+     "total": 226676.89,
+     "count": 1580
     },
     {
      "state": "DC",
      "state_full": "District Of Columbia",
-     "total": 12716.45,
-     "count": 22
+     "total": 14716.45,
+     "count": 27
     },
     {
      "state": "TX",
@@ -1420,32 +1420,32 @@
     {
      "state": "MD",
      "state_full": "Maryland",
-     "total": 3800.0,
-     "count": 12
+     "total": 5050.0,
+     "count": 16
     },
     {
      "state": "VA",
      "state_full": "Virginia",
-     "total": 3016.45,
-     "count": 6
+     "total": 3516.45,
+     "count": 7
     },
     {
      "state": "KY",
      "state_full": "Kentucky",
-     "total": 1200.0,
-     "count": 2
+     "total": 3200.0,
+     "count": 4
     },
     {
-     "state": "NJ",
-     "state_full": "New Jersey",
-     "total": 1105.0,
-     "count": 5
+     "state": "WI",
+     "state_full": "Wisconsin",
+     "total": 2500.0,
+     "count": 1
     },
     {
      "state": "AR",
      "state_full": "Arkansas",
-     "total": 1000.0,
-     "count": 1
+     "total": 2000.0,
+     "count": 2
     }
    ],
    "note": "Itemized donations from individuals (over $200), by the donor's state."
@@ -1473,13 +1473,23 @@
      "count": 2
     },
     {
-     "employer": "OPEN SPACE INSTITUTE",
-     "total": 2500.0,
-     "count": 5
+     "employer": "NY STATE BROADCASTERS ASSOCIATION",
+     "total": 4100.0,
+     "count": 2
     },
     {
      "employer": "PLUG POWER, INC.",
-     "total": 2250.0,
+     "total": 2750.0,
+     "count": 6
+    },
+    {
+     "employer": "S.C. JOHNSON & SON, INC.",
+     "total": 2500.0,
+     "count": 1
+    },
+    {
+     "employer": "OPEN SPACE INSTITUTE",
+     "total": 2500.0,
      "count": 5
     },
     {
@@ -1488,25 +1498,15 @@
      "count": 3
     },
     {
-     "employer": "HIPPO'S HOME ENTERTAINMENT",
-     "total": 2000.0,
-     "count": 2
-    },
-    {
-     "employer": "NY STATE BROADCASTERS ASSOCIATION",
+     "employer": "HUNTER POINT CAPITAL",
      "total": 2000.0,
      "count": 1
-    },
-    {
-     "employer": "NYS PUBLIC EMPLOYEES FEDERATION",
-     "total": 1630.0,
-     "count": 49
     }
    ],
    "note": "Itemized donations from individuals (over $200), grouped by the employer donors listed, as spelled in FEC records. Retired, self-employed and not-employed entries are left out."
   }
  },
- "detail_fetched_ts": 1795695697.5668972,
+ "detail_fetched_ts": 1796304748.9878907,
  "sources": {
   "summary": "FEC candidate summary file (weball)",
   "pac_contributions": "FEC contributions from committees to candidates (pas2), direct and in-kind contributions; outside spending from independent expenditures in the same file",

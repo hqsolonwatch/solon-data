@@ -4,15 +4,15 @@
  "cycle": 2026,
  "candidate_id": "H4MI12079",
  "summary": {
-  "receipts": 1525722.57,
-  "individual_contributions": 487646.62,
-  "pac_contributions": 910093.25,
+  "receipts": 1645962.07,
+  "individual_contributions": 554136.12,
+  "pac_contributions": 963843.25,
   "party_contributions": 0.0,
   "candidate_contributions": 0.0,
   "candidate_loans": 0.0,
   "transfers_from_authorized": 120295.23,
-  "cash_on_hand": 455811.49,
-  "coverage_end": "10/14/2026"
+  "cash_on_hand": 379228.89,
+  "coverage_end": "11/23/2026"
  },
  "pac_contributions": [
   {
@@ -1411,12 +1411,12 @@
   "committee_id": "C00558213",
   "committee_name": "DEBBIE DINGELL FOR CONGRESS",
   "coverage_start": "2025-01-01T00:00:00",
-  "coverage_end": "2026-10-14T00:00:00",
-  "receipts": 1525722.57,
+  "coverage_end": "2026-11-23T00:00:00",
+  "receipts": 1645962.07,
   "amounts": {
-   "individuals_200_or_less": 85205.26,
-   "individuals_over_200": 402441.36,
-   "pacs_and_parties": 910093.25,
+   "individuals_200_or_less": 94469.76,
+   "individuals_over_200": 459666.36,
+   "pacs_and_parties": 963843.25,
    "candidate_own": 0.0,
    "transfers_from_authorized": 120295.23,
    "other_receipts": 4871.92
@@ -1428,11 +1428,11 @@
    ],
    [
     "Individuals giving more than $200",
-    29
+    30
    ],
    [
     "PACs and party committees",
-    65
+    64
    ],
    [
     "Candidate’s own money",
@@ -1564,7 +1564,7 @@
    "note": "Itemized donations from individuals (over $200), grouped by the employer donors listed, as spelled in FEC records. Retired, self-employed and not-employed entries are left out."
   }
  },
- "detail_fetched_ts": 1795695697.5668972,
+ "detail_fetched_ts": 1796304748.9878907,
  "sources": {
   "summary": "FEC candidate summary file (weball)",
   "pac_contributions": "FEC contributions from committees to candidates (pas2), direct and in-kind contributions; outside spending from independent expenditures in the same file",

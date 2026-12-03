@@ -888,7 +888,7 @@
   {
    "committee_id": "C00040329",
    "name": "NATIONAL RETAIL FEDERATION RETAILPAC",
-   "connected_org": null,
+   "connected_org": "NATIONAL RETAIL FEDERATION",
    "total": 2000.0
   },
   {
@@ -1230,7 +1230,7 @@
   {
    "committee_id": "C00225342",
    "name": "MCGUIREWOODS FEDERAL PAC",
-   "connected_org": "NONE",
+   "connected_org": null,
    "total": 1000.0
   },
   {
@@ -1553,28 +1553,34 @@
    ]
   ],
   "donor_states": {
-   "itemized_total": 699392.57,
+   "itemized_total": 841004.19,
    "home_state": "NC",
-   "home_state_total": 544347.57,
+   "home_state_total": 659916.19,
    "home_state_share": 78,
    "top": [
     {
      "state": "NC",
      "state_full": "North Carolina",
-     "total": 544347.57,
-     "count": 557
+     "total": 659916.19,
+     "count": 709
     },
     {
      "state": "VA",
      "state_full": "Virginia",
-     "total": 37750.0,
-     "count": 49
+     "total": 44250.0,
+     "count": 55
     },
     {
      "state": "DC",
      "state_full": "District Of Columbia",
-     "total": 20500.0,
-     "count": 28
+     "total": 25875.0,
+     "count": 34
+    },
+    {
+     "state": "FL",
+     "state_full": "Florida",
+     "total": 22168.0,
+     "count": 12
     },
     {
      "state": "NJ",
@@ -1583,34 +1589,28 @@
      "count": 9
     },
     {
+     "state": "NY",
+     "state_full": "New York",
+     "total": 17500.0,
+     "count": 5
+    },
+    {
      "state": "TX",
      "state_full": "Texas",
      "total": 14545.0,
      "count": 10
     },
     {
-     "state": "FL",
-     "state_full": "Florida",
-     "total": 14500.0,
-     "count": 7
-    },
-    {
-     "state": "NY",
-     "state_full": "New York",
-     "total": 14000.0,
-     "count": 4
+     "state": "MD",
+     "state_full": "Maryland",
+     "total": 8000.0,
+     "count": 12
     },
     {
      "state": "CA",
      "state_full": "California",
      "total": 7000.0,
      "count": 2
-    },
-    {
-     "state": "MD",
-     "state_full": "Maryland",
-     "total": 7000.0,
-     "count": 11
     },
     {
      "state": "SC",
@@ -1644,32 +1644,32 @@
      "count": 3
     },
     {
+     "employer": "KENNEY COMPANIES",
+     "total": 7000.0,
+     "count": 4
+    },
+    {
+     "employer": "S&J FOODS INC",
+     "total": 7000.0,
+     "count": 4
+    },
+    {
+     "employer": "BARKER REALTY",
+     "total": 7000.0,
+     "count": 2
+    },
+    {
+     "employer": "PRESTON DEVELOPMENT COMPANY",
+     "total": 7000.0,
+     "count": 2
+    },
+    {
      "employer": "SMITH ANDERSON",
      "total": 7000.0,
      "count": 6
     },
     {
-     "employer": "BLACKSTONE",
-     "total": 7000.0,
-     "count": 2
-    },
-    {
-     "employer": "ALG SENIOR LLC",
-     "total": 7000.0,
-     "count": 2
-    },
-    {
-     "employer": "RESOLUTE HOLDINGS LIMITED",
-     "total": 7000.0,
-     "count": 2
-    },
-    {
-     "employer": "JOHNSON LEXUS",
-     "total": 7000.0,
-     "count": 2
-    },
-    {
-     "employer": "BARKER REALTY",
+     "employer": "RALEIGH EYE CENTER",
      "total": 7000.0,
      "count": 2
     }
@@ -1677,7 +1677,7 @@
    "note": "Itemized donations from individuals (over $200), grouped by the employer donors listed, as spelled in FEC records. Retired, self-employed and not-employed entries are left out."
   }
  },
- "detail_fetched_ts": 1795695697.5668972,
+ "detail_fetched_ts": 1796304748.9878907,
  "sources": {
   "summary": "FEC candidate summary file (weball)",
   "pac_contributions": "FEC contributions from committees to candidates (pas2), direct and in-kind contributions; outside spending from independent expenditures in the same file",

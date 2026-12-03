@@ -854,52 +854,52 @@
    ]
   ],
   "donor_states": {
-   "itemized_total": 580541.19,
+   "itemized_total": 693433.22,
    "home_state": "OR",
-   "home_state_total": 435640.83,
-   "home_state_share": 75,
+   "home_state_total": 511439.6,
+   "home_state_share": 74,
    "top": [
     {
      "state": "OR",
      "state_full": "Oregon",
-     "total": 435640.83,
-     "count": 803
+     "total": 511439.6,
+     "count": 1039
     },
     {
      "state": "CA",
      "state_full": "California",
-     "total": 49170.36,
-     "count": 48
+     "total": 57393.62,
+     "count": 69
     },
     {
      "state": "WA",
      "state_full": "Washington",
-     "total": 26005.0,
-     "count": 54
+     "total": 40125.0,
+     "count": 64
     },
     {
      "state": "DC",
      "state_full": "District Of Columbia",
-     "total": 19800.0,
-     "count": 20
+     "total": 28800.0,
+     "count": 31
     },
     {
      "state": "MA",
      "state_full": "Massachusetts",
-     "total": 13800.0,
-     "count": 17
+     "total": 17300.0,
+     "count": 18
+    },
+    {
+     "state": "VA",
+     "state_full": "Virginia",
+     "total": 4550.0,
+     "count": 8
     },
     {
      "state": "AL",
      "state_full": "Alabama",
      "total": 4500.0,
      "count": 2
-    },
-    {
-     "state": "VA",
-     "state_full": "Virginia",
-     "total": 4300.0,
-     "count": 7
     },
     {
      "state": "OK",
@@ -931,13 +931,18 @@
     },
     {
      "employer": "VERNIER SCIENCE EDUCATION",
-     "total": 13500.0,
-     "count": 7
+     "total": 13900.0,
+     "count": 8
     },
     {
      "employer": "OHSU",
-     "total": 8421.99,
-     "count": 28
+     "total": 9321.99,
+     "count": 38
+    },
+    {
+     "employer": "ACCELERATE STRATEGIES",
+     "total": 8300.0,
+     "count": 7
     },
     {
      "employer": "MINERVA VENTURES LLC",
@@ -955,12 +960,7 @@
      "count": 2
     },
     {
-     "employer": "METRO WEST AMBULA",
-     "total": 7000.0,
-     "count": 2
-    },
-    {
-     "employer": "ARPININE",
+     "employer": "MASS GENERAL",
      "total": 7000.0,
      "count": 2
     },
@@ -970,7 +970,7 @@
      "count": 4
     },
     {
-     "employer": "MASS GENERAL",
+     "employer": "GALLO",
      "total": 7000.0,
      "count": 2
     }
@@ -978,7 +978,7 @@
    "note": "Itemized donations from individuals (over $200), grouped by the employer donors listed, as spelled in FEC records. Retired, self-employed and not-employed entries are left out."
   }
  },
- "detail_fetched_ts": 1795695697.5668972,
+ "detail_fetched_ts": 1796304748.9878907,
  "sources": {
   "summary": "FEC candidate summary file (weball)",
   "pac_contributions": "FEC contributions from committees to candidates (pas2), direct and in-kind contributions; outside spending from independent expenditures in the same file",

@@ -920,46 +920,52 @@
    ]
   ],
   "donor_states": {
-   "itemized_total": 464509.21,
+   "itemized_total": 547668.42,
    "home_state": "NE",
-   "home_state_total": 148110.25,
-   "home_state_share": 32,
+   "home_state_total": 148734.93,
+   "home_state_share": 27,
    "top": [
     {
      "state": "NE",
      "state_full": "Nebraska",
-     "total": 148110.25,
-     "count": 134
+     "total": 148734.93,
+     "count": 146
     },
     {
      "state": "VA",
      "state_full": "Virginia",
-     "total": 65972.29,
-     "count": 72
+     "total": 79472.29,
+     "count": 88
     },
     {
      "state": "FL",
      "state_full": "Florida",
-     "total": 48936.0,
-     "count": 62
+     "total": 58981.0,
+     "count": 68
+    },
+    {
+     "state": "CA",
+     "state_full": "California",
+     "total": 47407.77,
+     "count": 49
     },
     {
      "state": "IL",
      "state_full": "Illinois",
-     "total": 35150.0,
-     "count": 39
+     "total": 35200.0,
+     "count": 40
     },
     {
      "state": "DC",
      "state_full": "District Of Columbia",
-     "total": 31750.0,
-     "count": 29
+     "total": 33250.0,
+     "count": 30
     },
     {
      "state": "AZ",
      "state_full": "Arizona",
-     "total": 18500.0,
-     "count": 6
+     "total": 19530.0,
+     "count": 10
     },
     {
      "state": "NY",
@@ -974,16 +980,10 @@
      "count": 5
     },
     {
-     "state": "MD",
-     "state_full": "Maryland",
-     "total": 12300.0,
-     "count": 10
-    },
-    {
      "state": "CO",
      "state_full": "Colorado",
-     "total": 12250.0,
-     "count": 8
+     "total": 12500.0,
+     "count": 9
     }
    ],
    "note": "Itemized donations from individuals (over $200), by the donor's state."
@@ -1001,27 +1001,17 @@
      "count": 8
     },
     {
-     "employer": "UNION PACIFIC",
-     "total": 7000.0,
+     "employer": "ANTHROPIC",
+     "total": 21000.0,
+     "count": 6
+    },
+    {
+     "employer": "ANTHROPIC PBC",
+     "total": 14000.0,
      "count": 4
     },
     {
-     "employer": "ERGON",
-     "total": 7000.0,
-     "count": 2
-    },
-    {
      "employer": "KANA SYSTEMS",
-     "total": 7000.0,
-     "count": 3
-    },
-    {
-     "employer": "1ST FINANCIAL BANK USA",
-     "total": 7000.0,
-     "count": 2
-    },
-    {
-     "employer": "HAWKINS CONSTRUCTION",
      "total": 7000.0,
      "count": 3
     },
@@ -1031,20 +1021,30 @@
      "count": 3
     },
     {
-     "employer": "SAMPSON CONSTRUCTION",
-     "total": 6600.0,
+     "employer": "HAWKINS CONSTRUCTION",
+     "total": 7000.0,
+     "count": 3
+    },
+    {
+     "employer": "ERGON",
+     "total": 7000.0,
      "count": 2
     },
     {
-     "employer": "INNOVET",
-     "total": 6500.0,
-     "count": 3
+     "employer": "BGR GROUP",
+     "total": 7000.0,
+     "count": 5
+    },
+    {
+     "employer": "CIVIC SERVICE INC",
+     "total": 7000.0,
+     "count": 2
     }
    ],
    "note": "Itemized donations from individuals (over $200), grouped by the employer donors listed, as spelled in FEC records. Retired, self-employed and not-employed entries are left out."
   }
  },
- "detail_fetched_ts": 1795695697.5668972,
+ "detail_fetched_ts": 1796304748.9878907,
  "sources": {
   "summary": "FEC candidate summary file (weball)",
   "pac_contributions": "FEC contributions from committees to candidates (pas2), direct and in-kind contributions; outside spending from independent expenditures in the same file",

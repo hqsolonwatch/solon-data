@@ -900,7 +900,7 @@
   {
    "committee_id": "C00225342",
    "name": "MCGUIREWOODS FEDERAL PAC",
-   "connected_org": "NONE",
+   "connected_org": null,
    "total": 1000.0
   },
   {
@@ -1145,40 +1145,40 @@
    ]
   ],
   "donor_states": {
-   "itemized_total": 489174.85,
+   "itemized_total": 534427.87,
    "home_state": "MS",
-   "home_state_total": 312568.61,
+   "home_state_total": 340920.66,
    "home_state_share": 64,
    "top": [
     {
      "state": "MS",
      "state_full": "Mississippi",
-     "total": 312568.61,
-     "count": 354
+     "total": 340920.66,
+     "count": 375
     },
     {
      "state": "LA",
      "state_full": "Louisiana",
-     "total": 65500.0,
-     "count": 23
+     "total": 66280.76,
+     "count": 25
     },
     {
      "state": "VA",
      "state_full": "Virginia",
-     "total": 21873.06,
-     "count": 33
+     "total": 25914.08,
+     "count": 41
     },
     {
      "state": "DC",
      "state_full": "District Of Columbia",
-     "total": 19398.58,
-     "count": 31
+     "total": 22398.58,
+     "count": 38
     },
     {
      "state": "TX",
      "state_full": "Texas",
-     "total": 18705.08,
-     "count": 21
+     "total": 19361.23,
+     "count": 25
     },
     {
      "state": "NY",
@@ -1189,25 +1189,25 @@
     {
      "state": "FL",
      "state_full": "Florida",
-     "total": 9250.0,
-     "count": 5
+     "total": 12750.0,
+     "count": 6
     },
     {
      "state": "CA",
      "state_full": "California",
-     "total": 8041.02,
-     "count": 5
-    },
-    {
-     "state": "MD",
-     "state_full": "Maryland",
-     "total": 3750.0,
+     "total": 8561.53,
      "count": 6
     },
     {
      "state": "AL",
      "state_full": "Alabama",
-     "total": 3471.97,
+     "total": 6124.5,
+     "count": 15
+    },
+    {
+     "state": "MD",
+     "state_full": "Maryland",
+     "total": 4750.0,
      "count": 7
     }
    ],
@@ -1222,13 +1222,13 @@
     },
     {
      "employer": "SEEMANN COMPOSITIES",
-     "total": 14015.0,
-     "count": 7
+     "total": 14515.0,
+     "count": 8
     },
     {
      "employer": "WAYPOINT CONSULTING",
-     "total": 8205.08,
-     "count": 13
+     "total": 8705.08,
+     "count": 14
     },
     {
      "employer": "OCEAN AERO",
@@ -1236,9 +1236,9 @@
      "count": 4
     },
     {
-     "employer": "ANDURIL INDUSTRIES INC.",
+     "employer": "SOMNIFERA BEST",
      "total": 7000.0,
-     "count": 4
+     "count": 3
     },
     {
      "employer": "EDISON CHOEDISON CHOUEST GROUP",
@@ -1246,9 +1246,9 @@
      "count": 2
     },
     {
-     "employer": "SOMNIFERA BEST",
+     "employer": "ANDURIL INDUSTRIES INC.",
      "total": 7000.0,
-     "count": 3
+     "count": 4
     },
     {
      "employer": "EMPRESS ELECTRONICS",
@@ -1261,15 +1261,15 @@
      "count": 5
     },
     {
-     "employer": "CARNIVAL CRUISE LINE",
+     "employer": "COASTAL DEVELOPMENT",
      "total": 6000.0,
-     "count": 2
+     "count": 3
     }
    ],
    "note": "Itemized donations from individuals (over $200), grouped by the employer donors listed, as spelled in FEC records. Retired, self-employed and not-employed entries are left out."
   }
  },
- "detail_fetched_ts": 1795695697.5668972,
+ "detail_fetched_ts": 1796304748.9878907,
  "sources": {
   "summary": "FEC candidate summary file (weball)",
   "pac_contributions": "FEC contributions from committees to candidates (pas2), direct and in-kind contributions; outside spending from independent expenditures in the same file",

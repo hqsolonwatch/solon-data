@@ -1446,70 +1446,70 @@
    ]
   ],
   "donor_states": {
-   "itemized_total": 1020385.71,
+   "itemized_total": 1219807.59,
    "home_state": "MI",
-   "home_state_total": 423629.09,
-   "home_state_share": 42,
+   "home_state_total": 501504.51,
+   "home_state_share": 41,
    "top": [
     {
      "state": "MI",
      "state_full": "Michigan",
-     "total": 423629.09,
-     "count": 645
+     "total": 501504.51,
+     "count": 848
     },
     {
      "state": "VA",
      "state_full": "Virginia",
-     "total": 98172.88,
-     "count": 91
+     "total": 110706.52,
+     "count": 108
     },
     {
      "state": "TX",
      "state_full": "Texas",
-     "total": 64188.0,
-     "count": 89
+     "total": 80728.15,
+     "count": 112
     },
     {
      "state": "FL",
      "state_full": "Florida",
-     "total": 63651.0,
-     "count": 75
+     "total": 73506.25,
+     "count": 90
     },
     {
      "state": "DC",
      "state_full": "District Of Columbia",
-     "total": 49280.76,
-     "count": 60
+     "total": 54051.27,
+     "count": 68
     },
     {
      "state": "CA",
      "state_full": "California",
-     "total": 41787.5,
-     "count": 63
-    },
-    {
-     "state": "IL",
-     "state_full": "Illinois",
-     "total": 27253.02,
-     "count": 21
-    },
-    {
-     "state": "NJ",
-     "state_full": "New Jersey",
-     "total": 23841.03,
-     "count": 14
+     "total": 49301.5,
+     "count": 82
     },
     {
      "state": "MD",
      "state_full": "Maryland",
-     "total": 23679.06,
-     "count": 53
+     "total": 32389.06,
+     "count": 65
+    },
+    {
+     "state": "IL",
+     "state_full": "Illinois",
+     "total": 31365.27,
+     "count": 27
     },
     {
      "state": "NC",
      "state_full": "North Carolina",
-     "total": 22333.02,
-     "count": 9
+     "total": 24937.12,
+     "count": 11
+    },
+    {
+     "state": "NJ",
+     "state_full": "New Jersey",
+     "total": 24297.03,
+     "count": 18
     }
    ],
    "note": "Itemized donations from individuals (over $200), by the donor's state."
@@ -1537,9 +1537,14 @@
      "count": 4
     },
     {
+     "employer": "VETERANS UNITED HOME LOANS",
+     "total": 14000.0,
+     "count": 4
+    },
+    {
      "employer": "ZURICH",
-     "total": 11435.35,
-     "count": 6
+     "total": 12935.35,
+     "count": 7
     },
     {
      "employer": "MICHIGAN RESEARCH INSTITUTE",
@@ -1548,29 +1553,24 @@
     },
     {
      "employer": "KOLL LLC",
-     "total": 8107.03,
-     "count": 6
+     "total": 9482.03,
+     "count": 8
     },
     {
-     "employer": "CHARLES SCHWAB CORP",
-     "total": 7700.0,
-     "count": 4
+     "employer": "ATLAS AIR WORLDWIDE",
+     "total": 8700.0,
+     "count": 7
     },
     {
      "employer": "BRAMER GROUP",
-     "total": 7625.0,
-     "count": 22
-    },
-    {
-     "employer": "HUNT COMPANIES",
-     "total": 7000.0,
-     "count": 2
+     "total": 8375.0,
+     "count": 25
     }
    ],
    "note": "Itemized donations from individuals (over $200), grouped by the employer donors listed, as spelled in FEC records. Retired, self-employed and not-employed entries are left out."
   }
  },
- "detail_fetched_ts": 1795695697.5668972,
+ "detail_fetched_ts": 1796304748.9878907,
  "sources": {
   "summary": "FEC candidate summary file (weball)",
   "pac_contributions": "FEC contributions from committees to candidates (pas2), direct and in-kind contributions; outside spending from independent expenditures in the same file",

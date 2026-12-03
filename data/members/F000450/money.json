@@ -420,7 +420,7 @@
   {
    "committee_id": "C00040329",
    "name": "NATIONAL RETAIL FEDERATION RETAILPAC",
-   "connected_org": null,
+   "connected_org": "NATIONAL RETAIL FEDERATION",
    "total": 3000.0
   },
   {
@@ -852,7 +852,7 @@
   {
    "committee_id": "C00225342",
    "name": "MCGUIREWOODS FEDERAL PAC",
-   "connected_org": "NONE",
+   "connected_org": null,
    "total": 1000.0
   },
   {
@@ -1079,9 +1079,9 @@
      "count": 10
     },
     {
-     "employer": "ICI HOMES INC.",
+     "employer": "AFFINITY LIVING GROUP",
      "total": 14000.0,
-     "count": 2
+     "count": 4
     },
     {
      "employer": "PAGE INTERWORKS PA",
@@ -1089,9 +1089,9 @@
      "count": 4
     },
     {
-     "employer": "AFFINITY LIVING GROUP",
+     "employer": "ICI HOMES INC.",
      "total": 14000.0,
-     "count": 4
+     "count": 2
     },
     {
      "employer": "APOLLO",
@@ -1122,7 +1122,7 @@
    "note": "Itemized donations from individuals (over $200), grouped by the employer donors listed, as spelled in FEC records. Retired, self-employed and not-employed entries are left out."
   }
  },
- "detail_fetched_ts": 1795695697.5668972,
+ "detail_fetched_ts": 1796304748.9878907,
  "sources": {
   "summary": "FEC candidate summary file (weball)",
   "pac_contributions": "FEC contributions from committees to candidates (pas2), direct and in-kind contributions; outside spending from independent expenditures in the same file",

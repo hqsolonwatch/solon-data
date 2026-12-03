@@ -4,15 +4,15 @@
  "cycle": 2026,
  "candidate_id": "H4MA03022",
  "summary": {
-  "receipts": 1013810.25,
-  "individual_contributions": 702872.33,
-  "pac_contributions": 306126.0,
+  "receipts": 1107274.39,
+  "individual_contributions": 758081.58,
+  "pac_contributions": 344176.0,
   "party_contributions": 0.0,
   "candidate_contributions": 0.0,
   "candidate_loans": 0.0,
   "transfers_from_authorized": 0.0,
-  "cash_on_hand": 369456.63,
-  "coverage_end": "10/14/2026"
+  "cash_on_hand": 415328.87,
+  "coverage_end": "11/23/2026"
  },
  "pac_contributions": [
   {
@@ -467,28 +467,28 @@
   "committee_id": "C00285171",
   "committee_name": "RE-ELECT MCGOVERN COMMITTEE",
   "coverage_start": "2025-01-01T00:00:00",
-  "coverage_end": "2026-10-14T00:00:00",
-  "receipts": 1013810.25,
+  "coverage_end": "2026-11-23T00:00:00",
+  "receipts": 1107274.39,
   "amounts": {
-   "individuals_200_or_less": 189616.9,
-   "individuals_over_200": 513255.43,
-   "pacs_and_parties": 306126.0,
+   "individuals_200_or_less": 218245.89,
+   "individuals_over_200": 539835.69,
+   "pacs_and_parties": 344176.0,
    "candidate_own": 0.0,
    "transfers_from_authorized": 0.0,
-   "other_receipts": 3943.94
+   "other_receipts": 4148.83
   },
   "types": [
    [
     "Individuals giving $200 or less",
-    19
+    20
    ],
    [
     "Individuals giving more than $200",
-    51
+    49
    ],
    [
     "PACs and party committees",
-    30
+    31
    ],
    [
     "Candidate’s own money",
@@ -620,7 +620,7 @@
    "note": "Itemized donations from individuals (over $200), grouped by the employer donors listed, as spelled in FEC records. Retired, self-employed and not-employed entries are left out."
   }
  },
- "detail_fetched_ts": 1795695697.5668972,
+ "detail_fetched_ts": 1796304748.9878907,
  "sources": {
   "summary": "FEC candidate summary file (weball)",
   "pac_contributions": "FEC contributions from committees to candidates (pas2), direct and in-kind contributions; outside spending from independent expenditures in the same file",

@@ -1566,28 +1566,28 @@
    ]
   ],
   "donor_states": {
-   "itemized_total": 874707.77,
+   "itemized_total": 1061700.41,
    "home_state": "NY",
-   "home_state_total": 665387.08,
+   "home_state_total": 806079.72,
    "home_state_share": 76,
    "top": [
     {
      "state": "NY",
      "state_full": "New York",
-     "total": 665387.08,
-     "count": 1141
+     "total": 806079.72,
+     "count": 1441
     },
     {
      "state": "DC",
      "state_full": "District Of Columbia",
-     "total": 64400.0,
-     "count": 84
+     "total": 81050.0,
+     "count": 100
     },
     {
      "state": "VA",
      "state_full": "Virginia",
-     "total": 35570.69,
-     "count": 31
+     "total": 51820.69,
+     "count": 42
     },
     {
      "state": "CT",
@@ -1596,40 +1596,40 @@
      "count": 13
     },
     {
-     "state": "MD",
-     "state_full": "Maryland",
-     "total": 22000.0,
-     "count": 28
-    },
-    {
      "state": "FL",
      "state_full": "Florida",
-     "total": 21000.0,
-     "count": 15
+     "total": 24000.0,
+     "count": 18
+    },
+    {
+     "state": "MD",
+     "state_full": "Maryland",
+     "total": 23500.0,
+     "count": 32
     },
     {
      "state": "CA",
      "state_full": "California",
-     "total": 13700.0,
-     "count": 7
+     "total": 17450.0,
+     "count": 9
     },
     {
      "state": "MA",
      "state_full": "Massachusetts",
-     "total": 5350.0,
-     "count": 5
+     "total": 6000.0,
+     "count": 8
     },
     {
      "state": "NJ",
      "state_full": "New Jersey",
-     "total": 4750.0,
-     "count": 7
+     "total": 5750.0,
+     "count": 8
     },
     {
-     "state": "SC",
-     "state_full": "South Carolina",
+     "state": "PA",
+     "state_full": "Pennsylvania",
      "total": 3500.0,
-     "count": 4
+     "count": 1
     }
    ],
    "note": "Itemized donations from individuals (over $200), by the donor's state."
@@ -1638,8 +1638,8 @@
    "top": [
     {
      "employer": "UNIVERSITY OF ROCHESTER",
-     "total": 35400.0,
-     "count": 39
+     "total": 36950.0,
+     "count": 42
     },
     {
      "employer": "L3HARRIS TECHNOLOGIES, INC.",
@@ -1653,6 +1653,16 @@
     },
     {
      "employer": "EOPTIC",
+     "total": 14000.0,
+     "count": 4
+    },
+    {
+     "employer": "ROCHESTER REGIONAL HEALTH",
+     "total": 13312.5,
+     "count": 18
+    },
+    {
+     "employer": "CONSTELLATION BRANDS",
      "total": 10500.0,
      "count": 3
     },
@@ -1667,22 +1677,12 @@
      "count": 3
     },
     {
-     "employer": "CONSTELLATION BRANDS",
-     "total": 10500.0,
-     "count": 3
-    },
-    {
-     "employer": "ROCHESTER REGIONAL HEALTH",
-     "total": 9250.0,
-     "count": 11
-    },
-    {
      "employer": "LONG ISLAND THORACIC SURGERY",
      "total": 7500.0,
      "count": 3
     },
     {
-     "employer": "BLOOMBERG",
+     "employer": "THE CARLYLE GROUP",
      "total": 7000.0,
      "count": 2
     }
@@ -1690,7 +1690,7 @@
    "note": "Itemized donations from individuals (over $200), grouped by the employer donors listed, as spelled in FEC records. Retired, self-employed and not-employed entries are left out."
   }
  },
- "detail_fetched_ts": 1795695697.5668972,
+ "detail_fetched_ts": 1796304748.9878907,
  "sources": {
   "summary": "FEC candidate summary file (weball)",
   "pac_contributions": "FEC contributions from committees to candidates (pas2), direct and in-kind contributions; outside spending from independent expenditures in the same file",

@@ -1470,7 +1470,7 @@
   {
    "committee_id": "C00763847",
    "name": "NATIONAL RENTAL HOME COUNCIL POLITICAL ACTION COMMITTEE",
-   "connected_org": "NATIONAL RENTAL HOME COUNCIL",
+   "connected_org": null,
    "total": 1000.0
   },
   {
@@ -1727,27 +1727,33 @@
    ]
   ],
   "donor_states": {
-   "itemized_total": 1179252.49,
+   "itemized_total": 1263012.49,
    "home_state": "NE",
-   "home_state_total": 756531.82,
+   "home_state_total": 810291.82,
    "home_state_share": 64,
    "top": [
     {
      "state": "NE",
      "state_full": "Nebraska",
-     "total": 756531.82,
-     "count": 517
+     "total": 810291.82,
+     "count": 581
     },
     {
      "state": "NY",
      "state_full": "New York",
-     "total": 53670.0,
-     "count": 25
+     "total": 54170.0,
+     "count": 26
     },
     {
      "state": "DC",
      "state_full": "District Of Columbia",
-     "total": 48500.0,
+     "total": 52000.0,
+     "count": 42
+    },
+    {
+     "state": "VA",
+     "state_full": "Virginia",
+     "total": 40850.67,
      "count": 39
     },
     {
@@ -1755,12 +1761,6 @@
      "state_full": "California",
      "total": 36000.0,
      "count": 23
-    },
-    {
-     "state": "VA",
-     "state_full": "Virginia",
-     "total": 28350.67,
-     "count": 31
     },
     {
      "state": "TX",
@@ -1798,22 +1798,22 @@
   "donor_employers": {
    "top": [
     {
-     "employer": "ARNOLD VENTURES",
-     "total": 14000.0,
-     "count": 4
-    },
-    {
-     "employer": "SANDHILLS PUBLISHING",
-     "total": 14000.0,
-     "count": 4
-    },
-    {
      "employer": "SUMMIT AGRICULTURAL GROUP",
      "total": 14000.0,
      "count": 4
     },
     {
+     "employer": "ARNOLD VENTURES",
+     "total": 14000.0,
+     "count": 4
+    },
+    {
      "employer": "HAWKINS CONSTRUCTION COMPANY",
+     "total": 14000.0,
+     "count": 4
+    },
+    {
+     "employer": "SANDHILLS PUBLISHING",
      "total": 14000.0,
      "count": 4
     },
@@ -1843,15 +1843,15 @@
      "count": 4
     },
     {
-     "employer": "DINKEL IMPLEMENT",
+     "employer": "BLACKSTONE",
      "total": 8500.0,
-     "count": 6
+     "count": 4
     }
    ],
    "note": "Itemized donations from individuals (over $200), grouped by the employer donors listed, as spelled in FEC records. Retired, self-employed and not-employed entries are left out."
   }
  },
- "detail_fetched_ts": 1795695697.5668972,
+ "detail_fetched_ts": 1796304748.9878907,
  "sources": {
   "summary": "FEC candidate summary file (weball)",
   "pac_contributions": "FEC contributions from committees to candidates (pas2), direct and in-kind contributions; outside spending from independent expenditures in the same file",

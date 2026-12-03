@@ -2208,7 +2208,7 @@
   {
    "committee_id": "C00040329",
    "name": "NATIONAL RETAIL FEDERATION RETAILPAC",
-   "connected_org": null,
+   "connected_org": "NATIONAL RETAIL FEDERATION",
    "total": 1000.0
   },
   {
@@ -2382,58 +2382,58 @@
    ]
   ],
   "donor_states": {
-   "itemized_total": 942372.5,
+   "itemized_total": 1050320.51,
    "home_state": "PA",
-   "home_state_total": 553960.18,
-   "home_state_share": 59,
+   "home_state_total": 596253.44,
+   "home_state_share": 57,
    "top": [
     {
      "state": "PA",
      "state_full": "Pennsylvania",
-     "total": 553960.18,
-     "count": 295
+     "total": 596253.44,
+     "count": 318
     },
     {
      "state": "VA",
      "state_full": "Virginia",
-     "total": 106988.06,
-     "count": 106
+     "total": 118211.48,
+     "count": 116
     },
     {
      "state": "TX",
      "state_full": "Texas",
-     "total": 49891.6,
-     "count": 34
+     "total": 54391.6,
+     "count": 36
     },
     {
      "state": "DC",
      "state_full": "District Of Columbia",
-     "total": 36750.0,
-     "count": 45
+     "total": 40750.0,
+     "count": 51
     },
     {
      "state": "CA",
      "state_full": "California",
-     "total": 36617.0,
-     "count": 21
+     "total": 39219.54,
+     "count": 22
     },
     {
      "state": "FL",
      "state_full": "Florida",
-     "total": 27750.0,
-     "count": 14
+     "total": 33791.02,
+     "count": 22
     },
     {
      "state": "MD",
      "state_full": "Maryland",
-     "total": 22271.15,
-     "count": 23
+     "total": 26771.15,
+     "count": 27
     },
     {
      "state": "NY",
      "state_full": "New York",
-     "total": 18520.51,
-     "count": 9
+     "total": 19561.53,
+     "count": 10
     },
     {
      "state": "NC",
@@ -2444,8 +2444,8 @@
     {
      "state": "IL",
      "state_full": "Illinois",
-     "total": 12460.25,
-     "count": 10
+     "total": 14001.27,
+     "count": 12
     }
    ],
    "note": "Itemized donations from individuals (over $200), by the donor's state."
@@ -2456,6 +2456,16 @@
      "employer": "DEGOL INDUSTRIES",
      "total": 19000.0,
      "count": 7
+    },
+    {
+     "employer": "MIDLANTIC UROLOGY",
+     "total": 16763.82,
+     "count": 6
+    },
+    {
+     "employer": "COMCAST",
+     "total": 15998.0,
+     "count": 9
     },
     {
      "employer": "JWF INDUSTRIES",
@@ -2478,35 +2488,25 @@
      "count": 5
     },
     {
-     "employer": "COMCAST",
-     "total": 11643.56,
-     "count": 5
+     "employer": "BGR GROUP",
+     "total": 12450.0,
+     "count": 14
     },
     {
-     "employer": "BGR GROUP",
-     "total": 11625.0,
-     "count": 13
+     "employer": "GENENTECH",
+     "total": 12040.98,
+     "count": 19
     },
     {
      "employer": "MOUNTAIN GATE PROPERTIES",
      "total": 11562.81,
      "count": 10
-    },
-    {
-     "employer": "ALSTON  BIRD LLP",
-     "total": 11500.0,
-     "count": 10
-    },
-    {
-     "employer": "MIDLANTIC UROLOGY",
-     "total": 11100.0,
-     "count": 4
     }
    ],
    "note": "Itemized donations from individuals (over $200), grouped by the employer donors listed, as spelled in FEC records. Retired, self-employed and not-employed entries are left out."
   }
  },
- "detail_fetched_ts": 1795695697.5668972,
+ "detail_fetched_ts": 1796304748.9878907,
  "sources": {
   "summary": "FEC candidate summary file (weball)",
   "pac_contributions": "FEC contributions from committees to candidates (pas2), direct and in-kind contributions; outside spending from independent expenditures in the same file",

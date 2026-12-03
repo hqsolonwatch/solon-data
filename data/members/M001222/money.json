@@ -1538,70 +1538,70 @@
    ]
   ],
   "donor_states": {
-   "itemized_total": 1509303.85,
+   "itemized_total": 1615989.3,
    "home_state": "OH",
-   "home_state_total": 448422.59,
+   "home_state_total": 483034.11,
    "home_state_share": 30,
    "top": [
     {
      "state": "OH",
      "state_full": "Ohio",
-     "total": 448422.59,
-     "count": 403
+     "total": 483034.11,
+     "count": 444
     },
     {
      "state": "FL",
      "state_full": "Florida",
-     "total": 187572.25,
-     "count": 182
+     "total": 190196.36,
+     "count": 241
     },
     {
      "state": "NY",
      "state_full": "New York",
-     "total": 173012.61,
-     "count": 82
+     "total": 181047.96,
+     "count": 104
     },
     {
      "state": "CA",
      "state_full": "California",
-     "total": 131273.21,
-     "count": 237
-    },
-    {
-     "state": "TX",
-     "state_full": "Texas",
-     "total": 70069.16,
-     "count": 163
+     "total": 150424.47,
+     "count": 379
     },
     {
      "state": "VA",
      "state_full": "Virginia",
-     "total": 69436.95,
-     "count": 115
+     "total": 74893.32,
+     "count": 141
     },
     {
-     "state": "IL",
-     "state_full": "Illinois",
-     "total": 55273.35,
-     "count": 34
+     "state": "TX",
+     "state_full": "Texas",
+     "total": 73150.88,
+     "count": 243
     },
     {
      "state": "DC",
      "state_full": "District Of Columbia",
-     "total": 55191.02,
-     "count": 61
+     "total": 58791.02,
+     "count": 66
+    },
+    {
+     "state": "IL",
+     "state_full": "Illinois",
+     "total": 55643.04,
+     "count": 55
     },
     {
      "state": "MI",
      "state_full": "Michigan",
-     "total": 52422.83,
-     "count": 44
+     "total": 52894.98,
+     "count": 54
     },
     {
      "state": "MD",
      "state_full": "Maryland",
-     "total": 36834.46,
-     "count": 38
+     "total": 40804.46,
+     "count": 46
     }
    ],
    "note": "Itemized donations from individuals (over $200), by the donor's state."
@@ -1617,6 +1617,11 @@
      "employer": "BGR GROUP",
      "total": 14041.02,
      "count": 13
+    },
+    {
+     "employer": "HASLAM SPORTS GROUP",
+     "total": 14000.0,
+     "count": 4
     },
     {
      "employer": "JANE STREET",
@@ -1639,30 +1644,25 @@
      "count": 12
     },
     {
-     "employer": "BREAKTHRU BEVERAGE",
-     "total": 10500.0,
-     "count": 4
-    },
-    {
      "employer": "MONTGOMERY CAPITAL INC",
      "total": 10500.0,
      "count": 3
     },
     {
-     "employer": "MILLER STRATEGIES LLC",
-     "total": 9000.0,
+     "employer": "BREAKTHRU BEVERAGE",
+     "total": 10500.0,
      "count": 4
     },
     {
-     "employer": "GROSS BUILDERS",
-     "total": 7200.0,
-     "count": 4
+     "employer": "BLACKSTONE",
+     "total": 10500.0,
+     "count": 3
     }
    ],
    "note": "Itemized donations from individuals (over $200), grouped by the employer donors listed, as spelled in FEC records. Retired, self-employed and not-employed entries are left out."
   }
  },
- "detail_fetched_ts": 1795695697.5668972,
+ "detail_fetched_ts": 1796304748.9878907,
  "sources": {
   "summary": "FEC candidate summary file (weball)",
   "pac_contributions": "FEC contributions from committees to candidates (pas2), direct and in-kind contributions; outside spending from independent expenditures in the same file",

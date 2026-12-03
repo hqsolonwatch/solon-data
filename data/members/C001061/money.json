@@ -876,7 +876,7 @@
   {
    "committee_id": "C00225342",
    "name": "MCGUIREWOODS FEDERAL PAC",
-   "connected_org": "NONE",
+   "connected_org": null,
    "total": 2500.0
   },
   {
@@ -1566,46 +1566,52 @@
    ]
   ],
   "donor_states": {
-   "itemized_total": 337870.09,
+   "itemized_total": 463011.69,
    "home_state": "MO",
-   "home_state_total": 215197.98,
-   "home_state_share": 64,
+   "home_state_total": 289292.24,
+   "home_state_share": 62,
    "top": [
     {
      "state": "MO",
      "state_full": "Missouri",
-     "total": 215197.98,
-     "count": 914
-    },
-    {
-     "state": "KS",
-     "state_full": "Kansas",
-     "total": 17307.5,
-     "count": 87
+     "total": 289292.24,
+     "count": 1358
     },
     {
      "state": "DC",
      "state_full": "District Of Columbia",
-     "total": 14926.0,
-     "count": 19
+     "total": 26951.0,
+     "count": 28
+    },
+    {
+     "state": "KS",
+     "state_full": "Kansas",
+     "total": 21281.5,
+     "count": 124
+    },
+    {
+     "state": "FL",
+     "state_full": "Florida",
+     "total": 18845.0,
+     "count": 21
     },
     {
      "state": "CA",
      "state_full": "California",
-     "total": 12816.67,
-     "count": 30
+     "total": 18141.67,
+     "count": 39
     },
     {
      "state": "MD",
      "state_full": "Maryland",
-     "total": 11650.0,
-     "count": 18
+     "total": 17900.0,
+     "count": 23
     },
     {
      "state": "TX",
      "state_full": "Texas",
-     "total": 10830.28,
-     "count": 16
+     "total": 11430.28,
+     "count": 19
     },
     {
      "state": "NY",
@@ -1614,22 +1620,16 @@
      "count": 6
     },
     {
-     "state": "FL",
-     "state_full": "Florida",
-     "total": 9550.0,
-     "count": 10
+     "state": "MA",
+     "state_full": "Massachusetts",
+     "total": 9091.68,
+     "count": 11
     },
     {
      "state": "CT",
      "state_full": "Connecticut",
      "total": 9000.0,
      "count": 4
-    },
-    {
-     "state": "VA",
-     "state_full": "Virginia",
-     "total": 7775.0,
-     "count": 10
     }
    ],
    "note": "Itemized donations from individuals (over $200), by the donor's state."
@@ -1642,12 +1642,22 @@
      "count": 16
     },
     {
+     "employer": "MINDSET",
+     "total": 8000.0,
+     "count": 4
+    },
+    {
      "employer": "RETIRED.",
-     "total": 7576.0,
-     "count": 5
+     "total": 7601.0,
+     "count": 6
     },
     {
      "employer": "HPI",
+     "total": 7000.0,
+     "count": 2
+    },
+    {
+     "employer": "ALPHA-GAL ALLIANCE ACTION FUND",
      "total": 7000.0,
      "count": 2
     },
@@ -1675,22 +1685,12 @@
      "employer": "PELOFSKY CONSULTING",
      "total": 4500.0,
      "count": 2
-    },
-    {
-     "employer": "GATES BAR-B-QUE",
-     "total": 4000.0,
-     "count": 3
-    },
-    {
-     "employer": "BRYAN CAVE",
-     "total": 3750.0,
-     "count": 4
     }
    ],
    "note": "Itemized donations from individuals (over $200), grouped by the employer donors listed, as spelled in FEC records. Retired, self-employed and not-employed entries are left out."
   }
  },
- "detail_fetched_ts": 1795695697.5668972,
+ "detail_fetched_ts": 1796304748.9878907,
  "sources": {
   "summary": "FEC candidate summary file (weball)",
   "pac_contributions": "FEC contributions from committees to candidates (pas2), direct and in-kind contributions; outside spending from independent expenditures in the same file",

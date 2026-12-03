@@ -1,6 +1,436 @@
 {
- "count": 1636,
+ "count": 1646,
  "votes": [
+  {
+   "id": "senate-119-2-287",
+   "chamber": "senate",
+   "congress": 119,
+   "session": 2,
+   "number": 287,
+   "date": "2026-12-02",
+   "question": "On the Motion to Proceed",
+   "kind": "procedural",
+   "result": "Motion to Proceed Agreed to (51-48)",
+   "bill": {
+    "type": "sjres",
+    "number": 209,
+    "label": "S.J.Res. 209",
+    "id": "sjres209-119"
+   },
+   "totals": {
+    "yea": 51,
+    "nay": 48,
+    "present": 0,
+    "not_voting": 1
+   },
+   "by_party": {
+    "D": {
+     "yea": 0,
+     "nay": 44,
+     "present": 0,
+     "not-voting": 1
+    },
+    "R": {
+     "yea": 51,
+     "nay": 2,
+     "present": 0,
+     "not-voting": 0
+    },
+    "I": {
+     "yea": 0,
+     "nay": 2,
+     "present": 0,
+     "not-voting": 0
+    }
+   },
+   "source_url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00287.xml"
+  },
+  {
+   "id": "senate-119-2-286",
+   "chamber": "senate",
+   "congress": 119,
+   "session": 2,
+   "number": 286,
+   "date": "2026-12-02",
+   "question": "On the Motion to Table",
+   "kind": "procedural",
+   "result": "Motion to Table Agreed to (52-47)",
+   "bill": {
+    "type": "sjres",
+    "number": 209,
+    "label": "S.J.Res. 209",
+    "id": "sjres209-119"
+   },
+   "totals": {
+    "yea": 52,
+    "nay": 47,
+    "present": 0,
+    "not_voting": 1
+   },
+   "by_party": {
+    "D": {
+     "yea": 0,
+     "nay": 44,
+     "present": 0,
+     "not-voting": 1
+    },
+    "R": {
+     "yea": 52,
+     "nay": 1,
+     "present": 0,
+     "not-voting": 0
+    },
+    "I": {
+     "yea": 0,
+     "nay": 2,
+     "present": 0,
+     "not-voting": 0
+    }
+   },
+   "source_url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00286.xml"
+  },
+  {
+   "id": "senate-119-2-285",
+   "chamber": "senate",
+   "congress": 119,
+   "session": 2,
+   "number": 285,
+   "date": "2026-12-02",
+   "question": "On the Motion to Proceed",
+   "kind": "procedural",
+   "result": "Motion to Proceed Rejected (46-52)",
+   "bill": {
+    "type": "sjres",
+    "number": 213,
+    "label": "S.J.Res. 213",
+    "id": "sjres213-119"
+   },
+   "totals": {
+    "yea": 46,
+    "nay": 52,
+    "present": 0,
+    "not_voting": 2
+   },
+   "by_party": {
+    "D": {
+     "yea": 43,
+     "nay": 0,
+     "present": 0,
+     "not-voting": 2
+    },
+    "R": {
+     "yea": 1,
+     "nay": 52,
+     "present": 0,
+     "not-voting": 0
+    },
+    "I": {
+     "yea": 2,
+     "nay": 0,
+     "present": 0,
+     "not-voting": 0
+    }
+   },
+   "source_url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00285.xml"
+  },
+  {
+   "id": "senate-119-2-284",
+   "chamber": "senate",
+   "congress": 119,
+   "session": 2,
+   "number": 284,
+   "date": "2026-12-02",
+   "question": "On the Nomination",
+   "kind": "nomination",
+   "result": "Nomination Confirmed (52-45)",
+   "bill": null,
+   "totals": {
+    "yea": 52,
+    "nay": 45,
+    "present": 0,
+    "not_voting": 3
+   },
+   "by_party": {
+    "D": {
+     "yea": 0,
+     "nay": 43,
+     "present": 0,
+     "not-voting": 2
+    },
+    "R": {
+     "yea": 52,
+     "nay": 0,
+     "present": 0,
+     "not-voting": 1
+    },
+    "I": {
+     "yea": 0,
+     "nay": 2,
+     "present": 0,
+     "not-voting": 0
+    }
+   },
+   "source_url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00284.xml"
+  },
+  {
+   "id": "senate-119-2-283",
+   "chamber": "senate",
+   "congress": 119,
+   "session": 2,
+   "number": 283,
+   "date": "2026-12-02",
+   "question": "On the Nomination",
+   "kind": "nomination",
+   "result": "Nomination Confirmed (56-43)",
+   "bill": null,
+   "totals": {
+    "yea": 56,
+    "nay": 43,
+    "present": 0,
+    "not_voting": 1
+   },
+   "by_party": {
+    "D": {
+     "yea": 3,
+     "nay": 41,
+     "present": 0,
+     "not-voting": 1
+    },
+    "R": {
+     "yea": 53,
+     "nay": 0,
+     "present": 0,
+     "not-voting": 0
+    },
+    "I": {
+     "yea": 0,
+     "nay": 2,
+     "present": 0,
+     "not-voting": 0
+    }
+   },
+   "source_url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00283.xml"
+  },
+  {
+   "id": "house-119-2-338",
+   "chamber": "house",
+   "congress": 119,
+   "session": 2,
+   "number": 338,
+   "date": "2026-12-02",
+   "question": "On Motion to Suspend the Rules and Pass",
+   "kind": "passage",
+   "result": "Passed",
+   "bill": {
+    "type": "hr",
+    "number": 4382,
+    "label": "H.R. 4382",
+    "id": "hr4382-119"
+   },
+   "totals": {
+    "yea": 410,
+    "nay": 0,
+    "present": 0,
+    "not_voting": 23
+   },
+   "by_party": {
+    "R": {
+     "yea": 202,
+     "nay": 0,
+     "present": 0,
+     "not-voting": 16
+    },
+    "D": {
+     "yea": 207,
+     "nay": 0,
+     "present": 0,
+     "not-voting": 7
+    },
+    "I": {
+     "yea": 1,
+     "nay": 0,
+     "present": 0,
+     "not-voting": 0
+    }
+   },
+   "source_url": "https://clerk.house.gov/evs/2026/roll338.xml"
+  },
+  {
+   "id": "house-119-2-337",
+   "chamber": "house",
+   "congress": 119,
+   "session": 2,
+   "number": 337,
+   "date": "2026-12-02",
+   "question": "On Passage",
+   "kind": "passage",
+   "result": "Passed",
+   "bill": {
+    "type": "hr",
+    "number": 5267,
+    "label": "H.R. 5267",
+    "id": "hr5267-119"
+   },
+   "totals": {
+    "yea": 231,
+    "nay": 187,
+    "present": 0,
+    "not_voting": 15
+   },
+   "by_party": {
+    "R": {
+     "yea": 210,
+     "nay": 0,
+     "present": 0,
+     "not-voting": 8
+    },
+    "D": {
+     "yea": 20,
+     "nay": 187,
+     "present": 0,
+     "not-voting": 7
+    },
+    "I": {
+     "yea": 1,
+     "nay": 0,
+     "present": 0,
+     "not-voting": 0
+    }
+   },
+   "source_url": "https://clerk.house.gov/evs/2026/roll337.xml"
+  },
+  {
+   "id": "house-119-2-336",
+   "chamber": "house",
+   "congress": 119,
+   "session": 2,
+   "number": 336,
+   "date": "2026-12-02",
+   "question": "On Agreeing to the Resolution",
+   "kind": "resolution",
+   "result": "Passed",
+   "bill": {
+    "type": "hres",
+    "number": 1679,
+    "label": "H.Res. 1679",
+    "id": "hres1679-119"
+   },
+   "totals": {
+    "yea": 212,
+    "nay": 206,
+    "present": 0,
+    "not_voting": 15
+   },
+   "by_party": {
+    "R": {
+     "yea": 211,
+     "nay": 0,
+     "present": 0,
+     "not-voting": 7
+    },
+    "D": {
+     "yea": 0,
+     "nay": 206,
+     "present": 0,
+     "not-voting": 8
+    },
+    "I": {
+     "yea": 1,
+     "nay": 0,
+     "present": 0,
+     "not-voting": 0
+    }
+   },
+   "source_url": "https://clerk.house.gov/evs/2026/roll336.xml"
+  },
+  {
+   "id": "house-119-2-335",
+   "chamber": "house",
+   "congress": 119,
+   "session": 2,
+   "number": 335,
+   "date": "2026-12-02",
+   "question": "On Ordering the Previous Question",
+   "kind": "procedural",
+   "result": "Passed",
+   "bill": {
+    "type": "hres",
+    "number": 1679,
+    "label": "H.Res. 1679",
+    "id": "hres1679-119"
+   },
+   "totals": {
+    "yea": 210,
+    "nay": 207,
+    "present": 0,
+    "not_voting": 16
+   },
+   "by_party": {
+    "R": {
+     "yea": 209,
+     "nay": 0,
+     "present": 0,
+     "not-voting": 9
+    },
+    "D": {
+     "yea": 0,
+     "nay": 207,
+     "present": 0,
+     "not-voting": 7
+    },
+    "I": {
+     "yea": 1,
+     "nay": 0,
+     "present": 0,
+     "not-voting": 0
+    }
+   },
+   "source_url": "https://clerk.house.gov/evs/2026/roll335.xml"
+  },
+  {
+   "id": "house-119-2-334",
+   "chamber": "house",
+   "congress": 119,
+   "session": 2,
+   "number": 334,
+   "date": "2026-12-02",
+   "question": "On Motion to Suspend the Rules and Pass",
+   "kind": "passage",
+   "result": "Passed",
+   "bill": {
+    "type": "s",
+    "number": 162,
+    "label": "S. 162",
+    "id": "s162-119"
+   },
+   "totals": {
+    "yea": 382,
+    "nay": 42,
+    "present": 0,
+    "not_voting": 9
+   },
+   "by_party": {
+    "R": {
+     "yea": 172,
+     "nay": 42,
+     "present": 0,
+     "not-voting": 4
+    },
+    "D": {
+     "yea": 209,
+     "nay": 0,
+     "present": 0,
+     "not-voting": 5
+    },
+    "I": {
+     "yea": 1,
+     "nay": 0,
+     "present": 0,
+     "not-voting": 0
+    }
+   },
+   "source_url": "https://clerk.house.gov/evs/2026/roll334.xml"
+  },
   {
    "id": "senate-119-2-282",
    "chamber": "senate",

@@ -23,6 +23,101 @@
  },
  "votes": [
   {
+   "vote_id": "senate-119-2-287",
+   "date": "2026-12-02",
+   "vote": "Not Voting",
+   "kind": "procedural",
+   "question": "On the Motion to Proceed",
+   "result": "Motion to Proceed Agreed to (51-48)",
+   "bill": {
+    "type": "sjres",
+    "number": 209,
+    "label": "S.J.Res. 209",
+    "id": "sjres209-119"
+   },
+   "totals": {
+    "yea": 51,
+    "nay": 48,
+    "present": 0,
+    "not_voting": 1
+   },
+   "source_url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00287.xml"
+  },
+  {
+   "vote_id": "senate-119-2-286",
+   "date": "2026-12-02",
+   "vote": "Not Voting",
+   "kind": "procedural",
+   "question": "On the Motion to Table",
+   "result": "Motion to Table Agreed to (52-47)",
+   "bill": {
+    "type": "sjres",
+    "number": 209,
+    "label": "S.J.Res. 209",
+    "id": "sjres209-119"
+   },
+   "totals": {
+    "yea": 52,
+    "nay": 47,
+    "present": 0,
+    "not_voting": 1
+   },
+   "source_url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00286.xml"
+  },
+  {
+   "vote_id": "senate-119-2-285",
+   "date": "2026-12-02",
+   "vote": "Not Voting",
+   "kind": "procedural",
+   "question": "On the Motion to Proceed",
+   "result": "Motion to Proceed Rejected (46-52)",
+   "bill": {
+    "type": "sjres",
+    "number": 213,
+    "label": "S.J.Res. 213",
+    "id": "sjres213-119"
+   },
+   "totals": {
+    "yea": 46,
+    "nay": 52,
+    "present": 0,
+    "not_voting": 2
+   },
+   "source_url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00285.xml"
+  },
+  {
+   "vote_id": "senate-119-2-284",
+   "date": "2026-12-02",
+   "vote": "Not Voting",
+   "kind": "nomination",
+   "question": "On the Nomination",
+   "result": "Nomination Confirmed (52-45)",
+   "bill": null,
+   "totals": {
+    "yea": 52,
+    "nay": 45,
+    "present": 0,
+    "not_voting": 3
+   },
+   "source_url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00284.xml"
+  },
+  {
+   "vote_id": "senate-119-2-283",
+   "date": "2026-12-02",
+   "vote": "Not Voting",
+   "kind": "nomination",
+   "question": "On the Nomination",
+   "result": "Nomination Confirmed (56-43)",
+   "bill": null,
+   "totals": {
+    "yea": 56,
+    "nay": 43,
+    "present": 0,
+    "not_voting": 1
+   },
+   "source_url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00283.xml"
+  },
+  {
    "vote_id": "senate-119-2-282",
    "date": "2026-12-01",
    "vote": "Not Voting",

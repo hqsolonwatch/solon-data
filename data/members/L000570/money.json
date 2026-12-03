@@ -2490,46 +2490,46 @@
    ]
   ],
   "donor_states": {
-   "itemized_total": 3038021.58,
+   "itemized_total": 3032465.58,
    "home_state": "NM",
-   "home_state_total": 604392.34,
+   "home_state_total": 605340.34,
    "home_state_share": 20,
    "top": [
     {
      "state": "NM",
      "state_full": "New Mexico",
-     "total": 604392.34,
-     "count": 6552
+     "total": 605340.34,
+     "count": 6520
     },
     {
      "state": "CA",
      "state_full": "California",
-     "total": 573463.19,
-     "count": 4369
+     "total": 573357.19,
+     "count": 4375
     },
     {
      "state": "DC",
      "state_full": "District Of Columbia",
-     "total": 286500.0,
-     "count": 349
+     "total": 280500.0,
+     "count": 344
     },
     {
      "state": "TX",
      "state_full": "Texas",
-     "total": 252829.5,
-     "count": 1488
+     "total": 245499.5,
+     "count": 1506
     },
     {
      "state": "NY",
      "state_full": "New York",
-     "total": 193865.44,
-     "count": 1824
+     "total": 196365.44,
+     "count": 1825
     },
     {
      "state": "MD",
      "state_full": "Maryland",
-     "total": 127101.83,
-     "count": 924
+     "total": 126101.83,
+     "count": 923
     },
     {
      "state": "IL",
@@ -2540,8 +2540,8 @@
     {
      "state": "VA",
      "state_full": "Virginia",
-     "total": 101346.62,
-     "count": 445
+     "total": 102996.62,
+     "count": 463
     },
     {
      "state": "MA",
@@ -2571,6 +2571,11 @@
      "count": 6
     },
     {
+     "employer": "BGR GROUP",
+     "total": 20500.0,
+     "count": 22
+    },
+    {
      "employer": "OPENAI",
      "total": 19000.0,
      "count": 8
@@ -2579,6 +2584,11 @@
      "employer": "CORNERSTONE GOVERNMENT AFFAIRS",
      "total": 18250.0,
      "count": 16
+    },
+    {
+     "employer": "TIBER CREEK GROUP",
+     "total": 18000.0,
+     "count": 14
     },
     {
      "employer": "MICROSOFT CORPORATION",
@@ -2591,30 +2601,20 @@
      "count": 5
     },
     {
-     "employer": "THE DASCHLE GROUP",
-     "total": 15500.0,
-     "count": 10
-    },
-    {
-     "employer": "BGR GROUP",
-     "total": 14500.0,
-     "count": 16
+     "employer": "CLIFFORD LAW OFFICES",
+     "total": 14000.0,
+     "count": 5
     },
     {
      "employer": "PATTERN ENERGY",
      "total": 14000.0,
      "count": 8
-    },
-    {
-     "employer": "CLIFFORD LAW OFFICES",
-     "total": 14000.0,
-     "count": 5
     }
    ],
    "note": "Itemized donations from individuals (over $200), grouped by the employer donors listed, as spelled in FEC records. Retired, self-employed and not-employed entries are left out."
   }
  },
- "detail_fetched_ts": 1795695697.5668972,
+ "detail_fetched_ts": 1796304748.9878907,
  "sources": {
   "summary": "FEC candidate summary file (weball)",
   "pac_contributions": "FEC contributions from committees to candidates (pas2), direct and in-kind contributions; outside spending from independent expenditures in the same file",

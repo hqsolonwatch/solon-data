@@ -636,7 +636,7 @@
   {
    "committee_id": "C00225342",
    "name": "MCGUIREWOODS FEDERAL PAC",
-   "connected_org": "NONE",
+   "connected_org": null,
    "total": 1000.0
   },
   {
@@ -924,34 +924,34 @@
    ]
   ],
   "donor_states": {
-   "itemized_total": 677614.41,
+   "itemized_total": 766980.4,
    "home_state": "MD",
-   "home_state_total": 553844.66,
-   "home_state_share": 82,
+   "home_state_total": 634985.65,
+   "home_state_share": 83,
    "top": [
     {
      "state": "MD",
      "state_full": "Maryland",
-     "total": 553844.66,
-     "count": 661
+     "total": 634985.65,
+     "count": 799
     },
     {
      "state": "FL",
      "state_full": "Florida",
-     "total": 27099.75,
-     "count": 13
+     "total": 28074.75,
+     "count": 15
     },
     {
      "state": "DC",
      "state_full": "District Of Columbia",
-     "total": 21000.0,
-     "count": 31
+     "total": 21500.0,
+     "count": 32
     },
     {
      "state": "VA",
      "state_full": "Virginia",
-     "total": 20520.0,
-     "count": 17
+     "total": 20770.0,
+     "count": 18
     },
     {
      "state": "MA",
@@ -962,8 +962,14 @@
     {
      "state": "DE",
      "state_full": "Delaware",
-     "total": 8750.0,
-     "count": 6
+     "total": 8850.0,
+     "count": 7
+    },
+    {
+     "state": "PA",
+     "state_full": "Pennsylvania",
+     "total": 7650.0,
+     "count": 5
     },
     {
      "state": "WA",
@@ -982,12 +988,6 @@
      "state_full": "New York",
      "total": 5125.0,
      "count": 6
-    },
-    {
-     "state": "KY",
-     "state_full": "Kentucky",
-     "total": 5000.0,
-     "count": 12
     }
    ],
    "note": "Itemized donations from individuals (over $200), by the donor's state."
@@ -1001,8 +1001,13 @@
     },
     {
      "employer": "PERRY JACOBSON",
-     "total": 10000.0,
-     "count": 7
+     "total": 10500.0,
+     "count": 8
+    },
+    {
+     "employer": "GALLAGHER EVELIUS & JONES LLP",
+     "total": 9000.0,
+     "count": 4
     },
     {
      "employer": "BROWN ADVISORY",
@@ -1010,12 +1015,17 @@
      "count": 3
     },
     {
-     "employer": "ST. JOHN PROPERTIES, INC.",
-     "total": 7000.0,
-     "count": 2
+     "employer": "BALTIMORE RECYCLING CENTER, LLC",
+     "total": 8450.0,
+     "count": 3
     },
     {
-     "employer": "DRAFTKINGS",
+     "employer": "PARK CIRCLE INVESTMENTS",
+     "total": 7250.0,
+     "count": 4
+    },
+    {
+     "employer": "SAUL EWING LLP",
      "total": 7000.0,
      "count": 2
     },
@@ -1025,22 +1035,12 @@
      "count": 2
     },
     {
-     "employer": "BROWN ADVISRORY",
+     "employer": "CAPITAL FUNDING GROUP",
      "total": 7000.0,
      "count": 2
     },
     {
-     "employer": "SAUL EWING LLP",
-     "total": 7000.0,
-     "count": 2
-    },
-    {
-     "employer": "PROUD MOMENTS MSO LLC",
-     "total": 7000.0,
-     "count": 2
-    },
-    {
-     "employer": "CORDISH COMPANIES",
+     "employer": "DRAFTKINGS",
      "total": 7000.0,
      "count": 2
     }
@@ -1048,7 +1048,7 @@
    "note": "Itemized donations from individuals (over $200), grouped by the employer donors listed, as spelled in FEC records. Retired, self-employed and not-employed entries are left out."
   }
  },
- "detail_fetched_ts": 1795695697.5668972,
+ "detail_fetched_ts": 1796304748.9878907,
  "sources": {
   "summary": "FEC candidate summary file (weball)",
   "pac_contributions": "FEC contributions from committees to candidates (pas2), direct and in-kind contributions; outside spending from independent expenditures in the same file",

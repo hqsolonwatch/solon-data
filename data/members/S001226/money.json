@@ -1574,20 +1574,20 @@
   "donor_states": {
    "itemized_total": 895627.6,
    "home_state": "OR",
-   "home_state_total": 477370.06,
+   "home_state_total": 476670.06,
    "home_state_share": 53,
    "top": [
     {
      "state": "OR",
      "state_full": "Oregon",
-     "total": 477370.06,
-     "count": 2479
+     "total": 476670.06,
+     "count": 2477
     },
     {
      "state": "CA",
      "state_full": "California",
-     "total": 86615.33,
-     "count": 202
+     "total": 87115.33,
+     "count": 203
     },
     {
      "state": "DC",
@@ -1610,8 +1610,8 @@
     {
      "state": "WA",
      "state_full": "Washington",
-     "total": 32157.0,
-     "count": 118
+     "total": 32357.0,
+     "count": 119
     },
     {
      "state": "VA",
@@ -1648,27 +1648,17 @@
      "count": 3
     },
     {
-     "employer": "METRO WEST AMBULANCE",
-     "total": 8000.0,
-     "count": 4
-    },
-    {
      "employer": "HKM EMPLOYMENT ATTORNEYS LLP",
      "total": 8000.0,
      "count": 4
     },
     {
-     "employer": "LINKEDIN",
-     "total": 7000.0,
-     "count": 3
+     "employer": "METRO WEST AMBULANCE",
+     "total": 8000.0,
+     "count": 4
     },
     {
-     "employer": "Q PRIME INC",
-     "total": 7000.0,
-     "count": 2
-    },
-    {
-     "employer": "KALSHI",
+     "employer": "MARQUIS ENERGY INC",
      "total": 7000.0,
      "count": 2
     },
@@ -1678,7 +1668,17 @@
      "count": 2
     },
     {
-     "employer": "MARQUIS ENERGY INC",
+     "employer": "LINKEDIN",
+     "total": 7000.0,
+     "count": 3
+    },
+    {
+     "employer": "KALSHI",
+     "total": 7000.0,
+     "count": 2
+    },
+    {
+     "employer": "Q PRIME INC",
      "total": 7000.0,
      "count": 2
     },
@@ -1696,7 +1696,7 @@
    "note": "Itemized donations from individuals (over $200), grouped by the employer donors listed, as spelled in FEC records. Retired, self-employed and not-employed entries are left out."
   }
  },
- "detail_fetched_ts": 1795695697.5668972,
+ "detail_fetched_ts": 1796304748.9878907,
  "sources": {
   "summary": "FEC candidate summary file (weball)",
   "pac_contributions": "FEC contributions from committees to candidates (pas2), direct and in-kind contributions; outside spending from independent expenditures in the same file",

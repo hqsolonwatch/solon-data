@@ -1248,70 +1248,70 @@
    ]
   ],
   "donor_states": {
-   "itemized_total": 1013890.98,
+   "itemized_total": 1225319.0,
    "home_state": "MI",
-   "home_state_total": 742600.98,
-   "home_state_share": 73,
+   "home_state_total": 886279.0,
+   "home_state_share": 72,
    "top": [
     {
      "state": "MI",
      "state_full": "Michigan",
-     "total": 742600.98,
-     "count": 707
+     "total": 886279.0,
+     "count": 843
     },
     {
      "state": "CA",
      "state_full": "California",
-     "total": 92000.0,
-     "count": 40
+     "total": 98500.0,
+     "count": 44
     },
     {
      "state": "DC",
      "state_full": "District Of Columbia",
-     "total": 44755.0,
-     "count": 41
+     "total": 47005.0,
+     "count": 45
     },
     {
      "state": "VA",
      "state_full": "Virginia",
-     "total": 26680.0,
-     "count": 31
+     "total": 39430.0,
+     "count": 39
     },
     {
      "state": "FL",
      "state_full": "Florida",
-     "total": 21250.0,
-     "count": 21
-    },
-    {
-     "state": "OH",
-     "state_full": "Ohio",
-     "total": 11300.0,
-     "count": 9
+     "total": 24750.0,
+     "count": 24
     },
     {
      "state": "TX",
      "state_full": "Texas",
-     "total": 10500.0,
-     "count": 5
+     "total": 21000.0,
+     "count": 12
+    },
+    {
+     "state": "OH",
+     "state_full": "Ohio",
+     "total": 17300.0,
+     "count": 14
+    },
+    {
+     "state": "IN",
+     "state_full": "Indiana",
+     "total": 13500.0,
+     "count": 12
     },
     {
      "state": "NY",
      "state_full": "New York",
-     "total": 8500.0,
-     "count": 4
-    },
-    {
-     "state": "OK",
-     "state_full": "Oklahoma",
-     "total": 7500.0,
+     "total": 12000.0,
      "count": 5
     },
     {
      "state": "MN",
      "state_full": "Minnesota",
-     "total": 7500.0,
-     "count": 6
+     "total": 7750.0,
+     "count": 7
     }
    ],
    "note": "Itemized donations from individuals (over $200), by the donor's state."
@@ -1339,8 +1339,18 @@
      "count": 5
     },
     {
+     "employer": "CADILLAC CASTINGS, INC.",
+     "total": 13000.0,
+     "count": 7
+    },
+    {
      "employer": "MUSKEGON DEVELOPMENT COMPANY",
      "total": 12000.0,
+     "count": 6
+    },
+    {
+     "employer": "MICHIGAN RESEARCH INSTITUTE",
+     "total": 11500.0,
      "count": 6
     },
     {
@@ -1357,22 +1367,12 @@
      "employer": "BREEZE SMOKE",
      "total": 10500.0,
      "count": 17
-    },
-    {
-     "employer": "THE KIRLIN COMPANY",
-     "total": 7500.0,
-     "count": 6
-    },
-    {
-     "employer": "HOME ACRES BUILDING SUPPLY CO.",
-     "total": 7000.0,
-     "count": 4
     }
    ],
    "note": "Itemized donations from individuals (over $200), grouped by the employer donors listed, as spelled in FEC records. Retired, self-employed and not-employed entries are left out."
   }
  },
- "detail_fetched_ts": 1795695697.5668972,
+ "detail_fetched_ts": 1796304748.9878907,
  "sources": {
   "summary": "FEC candidate summary file (weball)",
   "pac_contributions": "FEC contributions from committees to candidates (pas2), direct and in-kind contributions; outside spending from independent expenditures in the same file",

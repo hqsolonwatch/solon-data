@@ -479,46 +479,52 @@
    ]
   ],
   "donor_states": {
-   "itemized_total": 203000.01,
+   "itemized_total": 250545.01,
    "home_state": "MA",
-   "home_state_total": 173750.01,
-   "home_state_share": 86,
+   "home_state_total": 193995.01,
+   "home_state_share": 77,
    "top": [
     {
      "state": "MA",
      "state_full": "Massachusetts",
-     "total": 173750.01,
-     "count": 488
+     "total": 193995.01,
+     "count": 540
     },
     {
      "state": "DC",
      "state_full": "District Of Columbia",
-     "total": 12000.0,
-     "count": 11
+     "total": 23300.0,
+     "count": 17
     },
     {
      "state": "MD",
      "state_full": "Maryland",
-     "total": 6250.0,
-     "count": 5
+     "total": 8750.0,
+     "count": 7
     },
     {
      "state": "VA",
      "state_full": "Virginia",
-     "total": 4000.0,
-     "count": 6
+     "total": 8000.0,
+     "count": 8
     },
     {
      "state": "TX",
      "state_full": "Texas",
-     "total": 3000.0,
-     "count": 2
+     "total": 6500.0,
+     "count": 3
     },
     {
      "state": "FL",
      "state_full": "Florida",
+     "total": 4500.0,
+     "count": 4
+    },
+    {
+     "state": "KY",
+     "state_full": "Kentucky",
      "total": 2000.0,
-     "count": 3
+     "count": 1
     },
     {
      "state": "CT",
@@ -527,15 +533,15 @@
      "count": 2
     },
     {
-     "state": "IL",
-     "state_full": "Illinois",
-     "total": 250.0,
+     "state": "PA",
+     "state_full": "Pennsylvania",
+     "total": 1000.0,
      "count": 1
     },
     {
-     "state": "CA",
-     "state_full": "California",
-     "total": 250.0,
+     "state": "NC",
+     "state_full": "North Carolina",
+     "total": 500.0,
      "count": 1
     }
    ],
@@ -554,6 +560,16 @@
      "count": 5
     },
     {
+     "employer": "JETRAN",
+     "total": 5500.0,
+     "count": 2
+    },
+    {
+     "employer": "SRC SALES INC",
+     "total": 5500.0,
+     "count": 2
+    },
+    {
      "employer": "CHARTWELL STRATEGY GROUP",
      "total": 4500.0,
      "count": 2
@@ -564,40 +580,30 @@
      "count": 3
     },
     {
+     "employer": "INVARIANT",
+     "total": 4500.0,
+     "count": 3
+    },
+    {
+     "employer": "EASTWOOD TRADING CO",
+     "total": 4000.0,
+     "count": 2
+    },
+    {
      "employer": "TYCHO AI",
      "total": 3500.01,
      "count": 4
     },
     {
-     "employer": "THE CASUAL GOURMET",
-     "total": 3000.0,
-     "count": 2
-    },
-    {
-     "employer": "ABRAHAM & ASSOCIATES",
-     "total": 2700.0,
+     "employer": "MZ ADVISING LLC",
+     "total": 3500.0,
      "count": 1
-    },
-    {
-     "employer": "HERITAGE BUSINESS INTERNATIONAL",
-     "total": 2500.0,
-     "count": 2
-    },
-    {
-     "employer": "WINDJAMMER CONSTRUCTION",
-     "total": 2350.0,
-     "count": 4
-    },
-    {
-     "employer": "THORNTON LAW FIRM",
-     "total": 2010.0,
-     "count": 2
     }
    ],
    "note": "Itemized donations from individuals (over $200), grouped by the employer donors listed, as spelled in FEC records. Retired, self-employed and not-employed entries are left out."
   }
  },
- "detail_fetched_ts": 1795695697.5668972,
+ "detail_fetched_ts": 1796304748.9878907,
  "sources": {
   "summary": "FEC candidate summary file (weball)",
   "pac_contributions": "FEC contributions from committees to candidates (pas2), direct and in-kind contributions; outside spending from independent expenditures in the same file",

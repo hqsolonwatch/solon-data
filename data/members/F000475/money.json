@@ -1750,40 +1750,40 @@
    ]
   ],
   "donor_states": {
-   "itemized_total": 981048.93,
+   "itemized_total": 1242690.46,
    "home_state": "MN",
-   "home_state_total": 687772.06,
-   "home_state_share": 70,
+   "home_state_total": 813982.49,
+   "home_state_share": 66,
    "top": [
     {
      "state": "MN",
      "state_full": "Minnesota",
-     "total": 687772.06,
-     "count": 1011
+     "total": 813982.49,
+     "count": 1302
     },
     {
      "state": "IL",
      "state_full": "Illinois",
-     "total": 43318.25,
-     "count": 17
+     "total": 87752.06,
+     "count": 33
     },
     {
      "state": "FL",
      "state_full": "Florida",
-     "total": 42756.54,
-     "count": 36
+     "total": 60655.73,
+     "count": 54
     },
     {
      "state": "TX",
      "state_full": "Texas",
-     "total": 35491.97,
-     "count": 26
+     "total": 53692.39,
+     "count": 42
     },
     {
      "state": "VA",
      "state_full": "Virginia",
-     "total": 31697.37,
-     "count": 34
+     "total": 38364.04,
+     "count": 43
     },
     {
      "state": "NE",
@@ -1792,28 +1792,28 @@
      "count": 9
     },
     {
+     "state": "SD",
+     "state_full": "South Dakota",
+     "total": 26143.56,
+     "count": 13
+    },
+    {
      "state": "DC",
      "state_full": "District Of Columbia",
-     "total": 20791.02,
-     "count": 20
+     "total": 24291.02,
+     "count": 24
     },
     {
      "state": "CA",
      "state_full": "California",
-     "total": 16764.71,
-     "count": 10
+     "total": 20048.43,
+     "count": 13
     },
     {
      "state": "MD",
      "state_full": "Maryland",
-     "total": 11946.02,
-     "count": 16
-    },
-    {
-     "state": "SD",
-     "state_full": "South Dakota",
-     "total": 11143.56,
-     "count": 8
+     "total": 17128.02,
+     "count": 22
     }
    ],
    "note": "Itemized donations from individuals (over $200), by the donor's state."
@@ -1821,14 +1821,14 @@
   "donor_employers": {
    "top": [
     {
+     "employer": "MARQUIS MANAGEMENT INC",
+     "total": 42000.0,
+     "count": 17
+    },
+    {
      "employer": "ANNO.AI",
      "total": 21410.16,
      "count": 13
-    },
-    {
-     "employer": "MARQUIS MANAGEMENT INC",
-     "total": 21000.0,
-     "count": 9
     },
     {
      "employer": "CHRISTENSEN FARMS",
@@ -1836,12 +1836,17 @@
      "count": 6
     },
     {
-     "employer": "STARKEY",
+     "employer": "ULINE",
      "total": 14000.0,
      "count": 4
     },
     {
      "employer": "STARKEY HEARING TECHNOLOGIES",
+     "total": 14000.0,
+     "count": 4
+    },
+    {
+     "employer": "STARKEY",
      "total": 14000.0,
      "count": 4
     },
@@ -1856,25 +1861,20 @@
      "count": 4
     },
     {
-     "employer": "ULINE",
-     "total": 14000.0,
-     "count": 4
-    },
-    {
      "employer": "NEW FASHION PORK",
      "total": 12000.0,
      "count": 6
     },
     {
-     "employer": "DOWNS FOOD GROUP",
-     "total": 12000.0,
-     "count": 5
+     "employer": "BURWELL ENTERPRISES",
+     "total": 10643.56,
+     "count": 6
     }
    ],
    "note": "Itemized donations from individuals (over $200), grouped by the employer donors listed, as spelled in FEC records. Retired, self-employed and not-employed entries are left out."
   }
  },
- "detail_fetched_ts": 1795695697.5668972,
+ "detail_fetched_ts": 1796304748.9878907,
  "sources": {
   "summary": "FEC candidate summary file (weball)",
   "pac_contributions": "FEC contributions from committees to candidates (pas2), direct and in-kind contributions; outside spending from independent expenditures in the same file",

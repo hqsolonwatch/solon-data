@@ -755,16 +755,16 @@
    ]
   ],
   "donor_states": {
-   "itemized_total": 473900.0,
+   "itemized_total": 532800.0,
    "home_state": "KY",
-   "home_state_total": 304450.0,
-   "home_state_share": 64,
+   "home_state_total": 345700.0,
+   "home_state_share": 65,
    "top": [
     {
      "state": "KY",
      "state_full": "Kentucky",
-     "total": 304450.0,
-     "count": 263
+     "total": 345700.0,
+     "count": 293
     },
     {
      "state": "VA",
@@ -775,30 +775,36 @@
     {
      "state": "DC",
      "state_full": "District Of Columbia",
-     "total": 32250.0,
-     "count": 32
+     "total": 33000.0,
+     "count": 35
     },
     {
      "state": "CA",
      "state_full": "California",
-     "total": 15500.0,
-     "count": 5
+     "total": 22500.0,
+     "count": 7
     },
     {
      "state": "FL",
      "state_full": "Florida",
-     "total": 8000.0,
-     "count": 7
+     "total": 12000.0,
+     "count": 9
     },
     {
-     "state": "OH",
-     "state_full": "Ohio",
-     "total": 7000.0,
-     "count": 3
+     "state": "TN",
+     "state_full": "Tennessee",
+     "total": 8400.0,
+     "count": 4
     },
     {
      "state": "NV",
      "state_full": "Nevada",
+     "total": 7000.0,
+     "count": 3
+    },
+    {
+     "state": "OH",
+     "state_full": "Ohio",
      "total": 7000.0,
      "count": 3
     },
@@ -809,16 +815,10 @@
      "count": 14
     },
     {
-     "state": "TN",
-     "state_full": "Tennessee",
-     "total": 6000.0,
-     "count": 3
-    },
-    {
-     "state": "NC",
-     "state_full": "North Carolina",
-     "total": 5500.0,
-     "count": 4
+     "state": "OT",
+     "state_full": "Other",
+     "total": 5550.0,
+     "count": 9
     }
    ],
    "note": "Itemized donations from individuals (over $200), by the donor's state."
@@ -851,6 +851,11 @@
      "count": 5
     },
     {
+     "employer": "CHILDERS OIL",
+     "total": 8000.0,
+     "count": 5
+    },
+    {
      "employer": "CLARK'S PUMP N SHOP",
      "total": 7500.0,
      "count": 3
@@ -869,17 +874,12 @@
      "employer": "S-3 GROUP",
      "total": 7000.0,
      "count": 2
-    },
-    {
-     "employer": "MARTIN'S PETERHILT",
-     "total": 7000.0,
-     "count": 2
     }
    ],
    "note": "Itemized donations from individuals (over $200), grouped by the employer donors listed, as spelled in FEC records. Retired, self-employed and not-employed entries are left out."
   }
  },
- "detail_fetched_ts": 1795695697.5668972,
+ "detail_fetched_ts": 1796304748.9878907,
  "sources": {
   "summary": "FEC candidate summary file (weball)",
   "pac_contributions": "FEC contributions from committees to candidates (pas2), direct and in-kind contributions; outside spending from independent expenditures in the same file",

@@ -1056,7 +1056,7 @@
   {
    "committee_id": "C00225342",
    "name": "MCGUIREWOODS FEDERAL PAC",
-   "connected_org": "NONE",
+   "connected_org": null,
    "total": 1500.0
   },
   {
@@ -1454,46 +1454,52 @@
    ]
   ],
   "donor_states": {
-   "itemized_total": 408840.0,
+   "itemized_total": 491688.48,
    "home_state": "OH",
-   "home_state_total": 281513.0,
-   "home_state_share": 69,
+   "home_state_total": 307837.98,
+   "home_state_share": 63,
    "top": [
     {
      "state": "OH",
      "state_full": "Ohio",
-     "total": 281513.0,
-     "count": 402
+     "total": 307837.98,
+     "count": 455
     },
     {
      "state": "FL",
      "state_full": "Florida",
-     "total": 25970.0,
-     "count": 36
+     "total": 31470.0,
+     "count": 39
     },
     {
      "state": "DC",
      "state_full": "District Of Columbia",
-     "total": 17000.0,
-     "count": 23
+     "total": 29250.0,
+     "count": 34
     },
     {
      "state": "VA",
      "state_full": "Virginia",
-     "total": 15550.0,
-     "count": 14
+     "total": 26750.0,
+     "count": 25
     },
     {
      "state": "CO",
      "state_full": "Colorado",
-     "total": 10500.0,
-     "count": 5
+     "total": 15000.0,
+     "count": 7
     },
     {
      "state": "MD",
      "state_full": "Maryland",
-     "total": 8305.0,
-     "count": 50
+     "total": 12467.5,
+     "count": 68
+    },
+    {
+     "state": "IL",
+     "state_full": "Illinois",
+     "total": 7750.0,
+     "count": 7
     },
     {
      "state": "OR",
@@ -1505,12 +1511,6 @@
      "state": "PA",
      "state_full": "Pennsylvania",
      "total": 7500.0,
-     "count": 6
-    },
-    {
-     "state": "IL",
-     "state_full": "Illinois",
-     "total": 7250.0,
      "count": 6
     },
     {
@@ -1535,22 +1535,12 @@
      "count": 6
     },
     {
-     "employer": "BLUE POINT CAPITAL",
-     "total": 7000.0,
-     "count": 2
-    },
-    {
-     "employer": "SELF EEMPLOYED",
-     "total": 7000.0,
-     "count": 2
-    },
-    {
-     "employer": "THE NRP GROUP LLC",
-     "total": 7000.0,
-     "count": 3
-    },
-    {
      "employer": "MCCAULLEY & COMPANY",
+     "total": 7000.0,
+     "count": 2
+    },
+    {
+     "employer": "BLUE POINT CAPITAL",
      "total": 7000.0,
      "count": 2
     },
@@ -1560,7 +1550,17 @@
      "count": 5
     },
     {
+     "employer": "SELF EEMPLOYED",
+     "total": 7000.0,
+     "count": 2
+    },
+    {
      "employer": "RIVERSIDE",
+     "total": 7000.0,
+     "count": 3
+    },
+    {
+     "employer": "THE NRP GROUP LLC",
      "total": 7000.0,
      "count": 3
     },
@@ -1578,7 +1578,7 @@
    "note": "Itemized donations from individuals (over $200), grouped by the employer donors listed, as spelled in FEC records. Retired, self-employed and not-employed entries are left out."
   }
  },
- "detail_fetched_ts": 1795695697.5668972,
+ "detail_fetched_ts": 1796304748.9878907,
  "sources": {
   "summary": "FEC candidate summary file (weball)",
   "pac_contributions": "FEC contributions from committees to candidates (pas2), direct and in-kind contributions; outside spending from independent expenditures in the same file",

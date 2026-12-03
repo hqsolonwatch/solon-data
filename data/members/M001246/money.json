@@ -712,70 +712,70 @@
    ]
   ],
   "donor_states": {
-   "itemized_total": 819920.61,
+   "itemized_total": 1000880.14,
    "home_state": "NJ",
-   "home_state_total": 382316.0,
-   "home_state_share": 47,
+   "home_state_total": 491757.53,
+   "home_state_share": 49,
    "top": [
     {
      "state": "NJ",
      "state_full": "New Jersey",
-     "total": 382316.0,
-     "count": 828
+     "total": 491757.53,
+     "count": 1082
     },
     {
      "state": "NY",
      "state_full": "New York",
-     "total": 97801.0,
-     "count": 161
+     "total": 125051.0,
+     "count": 195
     },
     {
      "state": "CA",
      "state_full": "California",
-     "total": 82439.26,
-     "count": 127
+     "total": 97776.26,
+     "count": 170
     },
     {
      "state": "DC",
      "state_full": "District Of Columbia",
-     "total": 66781.0,
-     "count": 94
+     "total": 68531.0,
+     "count": 97
     },
     {
      "state": "IL",
      "state_full": "Illinois",
-     "total": 32085.0,
-     "count": 40
-    },
-    {
-     "state": "MD",
-     "state_full": "Maryland",
-     "total": 22120.0,
-     "count": 56
+     "total": 33165.0,
+     "count": 49
     },
     {
      "state": "TX",
      "state_full": "Texas",
-     "total": 21558.0,
-     "count": 26
+     "total": 24133.0,
+     "count": 34
+    },
+    {
+     "state": "MD",
+     "state_full": "Maryland",
+     "total": 23470.0,
+     "count": 61
     },
     {
      "state": "VA",
      "state_full": "Virginia",
-     "total": 17379.0,
-     "count": 26
+     "total": 17870.0,
+     "count": 38
     },
     {
      "state": "FL",
      "state_full": "Florida",
-     "total": 14700.0,
-     "count": 15
+     "total": 15650.0,
+     "count": 22
     },
     {
      "state": "MA",
      "state_full": "Massachusetts",
-     "total": 10646.0,
-     "count": 33
+     "total": 12301.0,
+     "count": 45
     }
    ],
    "note": "Itemized donations from individuals (over $200), by the donor's state."
@@ -784,12 +784,22 @@
    "top": [
     {
      "employer": "5000 BROADWAY PRODUCTIONS",
-     "total": 10500.0,
-     "count": 3
+     "total": 14000.0,
+     "count": 4
     },
     {
      "employer": "KESSLER SCHNEIDER",
      "total": 10500.0,
+     "count": 3
+    },
+    {
+     "employer": "WOODLAND PARK PEDS",
+     "total": 9500.0,
+     "count": 7
+    },
+    {
+     "employer": "HSBC",
+     "total": 7016.0,
      "count": 3
     },
     {
@@ -803,40 +813,30 @@
      "count": 2
     },
     {
+     "employer": "THE HELLER GROUP",
+     "total": 7000.0,
+     "count": 2
+    },
+    {
+     "employer": "MINERVA UNIVERSITY",
+     "total": 7000.0,
+     "count": 3
+    },
+    {
      "employer": "STONE SOUP",
      "total": 6500.0,
      "count": 4
     },
     {
-     "employer": "WOODLAND PARK PEDS",
+     "employer": "LANCA SALES INC.",
      "total": 6000.0,
-     "count": 6
-    },
-    {
-     "employer": "MINERVA UNIVERSITY",
-     "total": 5500.0,
      "count": 2
-    },
-    {
-     "employer": "BOWERY RESIDENTS COMMITTEE",
-     "total": 5250.0,
-     "count": 6
-    },
-    {
-     "employer": "POPULAR DEMOCRACY",
-     "total": 5050.0,
-     "count": 8
-    },
-    {
-     "employer": "TER SERVICES",
-     "total": 4700.0,
-     "count": 3
     }
    ],
    "note": "Itemized donations from individuals (over $200), grouped by the employer donors listed, as spelled in FEC records. Retired, self-employed and not-employed entries are left out."
   }
  },
- "detail_fetched_ts": 1795695697.5668972,
+ "detail_fetched_ts": 1796304748.9878907,
  "sources": {
   "summary": "FEC candidate summary file (weball)",
   "pac_contributions": "FEC contributions from committees to candidates (pas2), direct and in-kind contributions; outside spending from independent expenditures in the same file",
