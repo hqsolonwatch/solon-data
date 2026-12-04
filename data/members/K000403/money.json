@@ -4,15 +4,15 @@
  "cycle": 2026,
  "candidate_id": "H4UT03260",
  "summary": {
-  "receipts": 1209378.05,
-  "individual_contributions": 511437.71,
-  "pac_contributions": 644250.0,
+  "receipts": 1294351.63,
+  "individual_contributions": 538802.36,
+  "pac_contributions": 686914.32,
   "party_contributions": 0.0,
   "candidate_contributions": 0.0,
   "candidate_loans": 0.0,
-  "transfers_from_authorized": 50295.34,
-  "cash_on_hand": 448818.25,
-  "coverage_end": "10/14/2026"
+  "transfers_from_authorized": 64239.95,
+  "cash_on_hand": 433162.27,
+  "coverage_end": "11/23/2026"
  },
  "pac_contributions": [
   {
@@ -558,7 +558,7 @@
   {
    "committee_id": "C00267849",
    "name": "ALLIED PILOTS ASSOCIATION POLITICAL ACTION COMMITTEE",
-   "connected_org": null,
+   "connected_org": "ALLIED PILOTS ASSOCIATION",
    "total": 2500.0
   },
   {
@@ -714,7 +714,7 @@
   {
    "committee_id": "C00339655",
    "name": "US ONCOLOGY INC. NETWORK POLITICAL ACTION COMMITTEE",
-   "connected_org": null,
+   "connected_org": "US ONCOLOGY, INC.",
    "total": 2000.0
   },
   {
@@ -744,7 +744,7 @@
   {
    "committee_id": "C00872473",
    "name": "BRIAN JACK FOR CONGRESS",
-   "connected_org": "TEAM BRIAN JACK",
+   "connected_org": null,
    "total": 2000.0
   },
   {
@@ -1224,24 +1224,24 @@
   "committee_id": "C00864488",
   "committee_name": "MIKE KENNEDY FOR UTAH",
   "coverage_start": "2025-01-01T00:00:00",
-  "coverage_end": "2026-10-14T00:00:00",
-  "receipts": 1209378.05,
+  "coverage_end": "2026-11-23T00:00:00",
+  "receipts": 1294351.63,
   "amounts": {
-   "individuals_200_or_less": 5840.17,
-   "individuals_over_200": 505597.54,
-   "pacs_and_parties": 644250.0,
+   "individuals_200_or_less": 6520.25,
+   "individuals_over_200": 532282.11,
+   "pacs_and_parties": 686914.32,
    "candidate_own": 0.0,
-   "transfers_from_authorized": 50295.34,
-   "other_receipts": 3300.0
+   "transfers_from_authorized": 64239.95,
+   "other_receipts": 4300.0
   },
   "types": [
    [
     "Individuals giving $200 or less",
-    0
+    1
    ],
    [
     "Individuals giving more than $200",
-    44
+    43
    ],
    [
     "PACs and party committees",
@@ -1377,7 +1377,7 @@
    "note": "Itemized donations from individuals (over $200), grouped by the employer donors listed, as spelled in FEC records. Retired, self-employed and not-employed entries are left out."
   }
  },
- "detail_fetched_ts": 1795781980.5237372,
+ "detail_fetched_ts": 1796387185.9490902,
  "sources": {
   "summary": "FEC candidate summary file (weball)",
   "pac_contributions": "FEC contributions from committees to candidates (pas2), direct and in-kind contributions; outside spending from independent expenditures in the same file",

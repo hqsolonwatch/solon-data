@@ -624,7 +624,7 @@
   {
    "committee_id": "C00339655",
    "name": "US ONCOLOGY INC. NETWORK POLITICAL ACTION COMMITTEE",
-   "connected_org": null,
+   "connected_org": "US ONCOLOGY, INC.",
    "total": 2500.0
   },
   {
@@ -678,7 +678,7 @@
   {
    "committee_id": "C00267849",
    "name": "ALLIED PILOTS ASSOCIATION POLITICAL ACTION COMMITTEE",
-   "connected_org": null,
+   "connected_org": "ALLIED PILOTS ASSOCIATION",
    "total": 2500.0
   },
   {
@@ -1429,20 +1429,20 @@
   "committee_id": "C00660555",
   "committee_name": "SYLVIA GARCIA FOR CONGRESS",
   "coverage_start": "2025-01-01T00:00:00",
-  "coverage_end": "2026-10-14T00:00:00",
-  "receipts": 1201321.76,
+  "coverage_end": "2026-11-23T00:00:00",
+  "receipts": 1238384.37,
   "amounts": {
-   "individuals_200_or_less": 18103.38,
-   "individuals_over_200": 398100.0,
-   "pacs_and_parties": 783955.15,
+   "individuals_200_or_less": 18464.26,
+   "individuals_over_200": 402600.0,
+   "pacs_and_parties": 816145.3,
    "candidate_own": 0.0,
    "transfers_from_authorized": 0.0,
-   "other_receipts": 150.31
+   "other_receipts": 161.89
   },
   "types": [
    [
     "Individuals giving $200 or less",
-    2
+    1
    ],
    [
     "Individuals giving more than $200",
@@ -1450,7 +1450,7 @@
    ],
    [
     "PACs and party committees",
-    65
+    66
    ],
    [
     "Candidate’s own money",
@@ -1582,7 +1582,7 @@
    "note": "Itemized donations from individuals (over $200), grouped by the employer donors listed, as spelled in FEC records. Retired, self-employed and not-employed entries are left out."
   }
  },
- "detail_fetched_ts": 1795781980.5237372,
+ "detail_fetched_ts": 1796387185.9490902,
  "sources": {
   "summary": "FEC candidate summary file (weball)",
   "pac_contributions": "FEC contributions from committees to candidates (pas2), direct and in-kind contributions; outside spending from independent expenditures in the same file",

@@ -4,15 +4,15 @@
  "cycle": 2026,
  "candidate_id": "H0TN01118",
  "summary": {
-  "receipts": 1536325.23,
-  "individual_contributions": 569367.11,
-  "pac_contributions": 837750.0,
+  "receipts": 1627428.96,
+  "individual_contributions": 593882.63,
+  "pac_contributions": 897000.0,
   "party_contributions": 0.0,
   "candidate_contributions": 0.0,
   "candidate_loans": 0.0,
-  "transfers_from_authorized": 35508.49,
-  "cash_on_hand": 1898700.0,
-  "coverage_end": "10/14/2026"
+  "transfers_from_authorized": 38638.28,
+  "cash_on_hand": 1908375.22,
+  "coverage_end": "11/23/2026"
  },
  "pac_contributions": [
   {
@@ -1038,7 +1038,7 @@
   {
    "committee_id": "C00339655",
    "name": "US ONCOLOGY INC. NETWORK POLITICAL ACTION COMMITTEE",
-   "connected_org": null,
+   "connected_org": "US ONCOLOGY, INC.",
    "total": 1500.0
   },
   {
@@ -1467,24 +1467,24 @@
   "committee_id": "C00741090",
   "committee_name": "DIANA FOR CONGRESS",
   "coverage_start": "2025-01-01T00:00:00",
-  "coverage_end": "2026-10-14T00:00:00",
-  "receipts": 1536325.23,
+  "coverage_end": "2026-11-23T00:00:00",
+  "receipts": 1627428.96,
   "amounts": {
-   "individuals_200_or_less": 117255.12,
-   "individuals_over_200": 452111.99,
-   "pacs_and_parties": 837750.0,
+   "individuals_200_or_less": 126733.64,
+   "individuals_over_200": 467148.99,
+   "pacs_and_parties": 897000.0,
    "candidate_own": 0.0,
-   "transfers_from_authorized": 35508.49,
-   "other_receipts": 75240.79
+   "transfers_from_authorized": 38638.28,
+   "other_receipts": 79449.21
   },
   "types": [
    [
     "Individuals giving $200 or less",
-    8
+    9
    ],
    [
     "Individuals giving more than $200",
-    32
+    31
    ],
    [
     "PACs and party committees",
@@ -1620,7 +1620,7 @@
    "note": "Itemized donations from individuals (over $200), grouped by the employer donors listed, as spelled in FEC records. Retired, self-employed and not-employed entries are left out."
   }
  },
- "detail_fetched_ts": 1795781980.5237372,
+ "detail_fetched_ts": 1796387185.9490902,
  "sources": {
   "summary": "FEC candidate summary file (weball)",
   "pac_contributions": "FEC contributions from committees to candidates (pas2), direct and in-kind contributions; outside spending from independent expenditures in the same file",

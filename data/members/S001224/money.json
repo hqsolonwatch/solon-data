@@ -187,12 +187,12 @@
   "committee_id": "C00791293",
   "committee_name": "SELF FOR CONGRESS",
   "coverage_start": "2025-01-01T00:00:00",
-  "coverage_end": "2026-10-14T00:00:00",
-  "receipts": 887245.18,
+  "coverage_end": "2026-11-23T00:00:00",
+  "receipts": 969892.23,
   "amounts": {
-   "individuals_200_or_less": 174293.41,
-   "individuals_over_200": 475348.33,
-   "pacs_and_parties": 230923.45,
+   "individuals_200_or_less": 189252.24,
+   "individuals_over_200": 519523.23,
+   "pacs_and_parties": 254436.77,
    "candidate_own": 2229.82,
    "transfers_from_authorized": 0.0,
    "other_receipts": 0.0
@@ -216,16 +216,16 @@
    ]
   ],
   "donor_states": {
-   "itemized_total": 439777.46,
+   "itemized_total": 439746.64,
    "home_state": "TX",
-   "home_state_total": 319345.99,
+   "home_state_total": 319315.17,
    "home_state_share": 73,
    "top": [
     {
      "state": "TX",
      "state_full": "Texas",
-     "total": 319345.99,
-     "count": 1081
+     "total": 319315.17,
+     "count": 1078
     },
     {
      "state": "NY",
@@ -317,14 +317,14 @@
      "count": 3
     },
     {
-     "employer": "MENDENHALL PARTNERS LTD",
-     "total": 5500.0,
-     "count": 4
-    },
-    {
      "employer": "COLLINS-HILTON FURNITURE CO",
      "total": 5500.0,
      "count": 2
+    },
+    {
+     "employer": "MENDENHALL PARTNERS LTD",
+     "total": 5500.0,
+     "count": 4
     },
     {
      "employer": "METHODIST MEDICAL GROUP",
@@ -340,7 +340,7 @@
    "note": "Itemized donations from individuals (over $200), grouped by the employer donors listed, as spelled in FEC records. Retired, self-employed and not-employed entries are left out."
   }
  },
- "detail_fetched_ts": 1795781980.5237372,
+ "detail_fetched_ts": 1796387185.9490902,
  "sources": {
   "summary": "FEC candidate summary file (weball)",
   "pac_contributions": "FEC contributions from committees to candidates (pas2), direct and in-kind contributions; outside spending from independent expenditures in the same file",

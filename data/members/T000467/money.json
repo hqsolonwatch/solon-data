@@ -4,15 +4,15 @@
  "cycle": 2026,
  "candidate_id": "H8PA05071",
  "summary": {
-  "receipts": 2152943.64,
-  "individual_contributions": 881678.63,
-  "pac_contributions": 1194868.0,
+  "receipts": 2232307.64,
+  "individual_contributions": 912772.63,
+  "pac_contributions": 1241872.94,
   "party_contributions": 0.0,
   "candidate_contributions": 0.0,
   "candidate_loans": 0.0,
   "transfers_from_authorized": 73502.73,
-  "cash_on_hand": 703946.49,
-  "coverage_end": "10/14/2026"
+  "cash_on_hand": 547093.8,
+  "coverage_end": "11/23/2026"
  },
  "pac_contributions": [
   {
@@ -1711,20 +1711,20 @@
   "committee_id": "C00444620",
   "committee_name": "FRIENDS OF GLENN THOMPSON",
   "coverage_start": "2025-01-01T00:00:00",
-  "coverage_end": "2026-10-14T00:00:00",
-  "receipts": 2152943.64,
+  "coverage_end": "2026-11-23T00:00:00",
+  "receipts": 2232307.64,
   "amounts": {
-   "individuals_200_or_less": 50003.22,
-   "individuals_over_200": 831675.41,
-   "pacs_and_parties": 1194868.0,
+   "individuals_200_or_less": 57571.22,
+   "individuals_over_200": 855201.41,
+   "pacs_and_parties": 1241872.94,
    "candidate_own": 0.0,
    "transfers_from_authorized": 73502.73,
-   "other_receipts": 432.83
+   "other_receipts": 434.89
   },
   "types": [
    [
     "Individuals giving $200 or less",
-    2
+    3
    ],
    [
     "Individuals giving more than $200",
@@ -1732,7 +1732,7 @@
    ],
    [
     "PACs and party committees",
-    58
+    57
    ],
    [
     "Candidate’s own money",
@@ -1740,16 +1740,16 @@
    ]
   ],
   "donor_states": {
-   "itemized_total": 769532.29,
+   "itemized_total": 859353.62,
    "home_state": "PA",
-   "home_state_total": 408889.08,
-   "home_state_share": 53,
+   "home_state_total": 471960.41,
+   "home_state_share": 55,
    "top": [
     {
      "state": "PA",
      "state_full": "Pennsylvania",
-     "total": 408889.08,
-     "count": 397
+     "total": 471960.41,
+     "count": 497
     },
     {
      "state": "TX",
@@ -1766,14 +1766,14 @@
     {
      "state": "CA",
      "state_full": "California",
-     "total": 29240.0,
-     "count": 13
+     "total": 31740.0,
+     "count": 15
     },
     {
      "state": "OT",
      "state_full": "Other",
-     "total": 25492.09,
-     "count": 41
+     "total": 25742.09,
+     "count": 42
     },
     {
      "state": "IN",
@@ -1790,8 +1790,8 @@
     {
      "state": "FL",
      "state_full": "Florida",
-     "total": 20350.0,
-     "count": 11
+     "total": 20850.0,
+     "count": 12
     },
     {
      "state": "VA",
@@ -1800,10 +1800,10 @@
      "count": 16
     },
     {
-     "state": "OK",
-     "state_full": "Oklahoma",
-     "total": 12888.0,
-     "count": 8
+     "state": "DC",
+     "state_full": "District Of Columbia",
+     "total": 14000.0,
+     "count": 16
     }
    ],
    "note": "Itemized donations from individuals (over $200), by the donor's state."
@@ -1836,27 +1836,27 @@
      "count": 5
     },
     {
-     "employer": "ZIPPO MANUFACTURING",
-     "total": 7000.0,
-     "count": 2
-    },
-    {
-     "employer": "SUPERIOR TIRE AND RUBBER COMPA",
-     "total": 7000.0,
-     "count": 3
-    },
-    {
      "employer": "CLEARPATH",
      "total": 7000.0,
      "count": 2
     },
     {
-     "employer": "GREYSTONE BANK",
+     "employer": "SNYDER ASSOCIATED COMPANIES",
      "total": 7000.0,
      "count": 3
     },
     {
-     "employer": "ACCU WEATHER",
+     "employer": "ZIPPO MANUFACTURING",
+     "total": 7000.0,
+     "count": 2
+    },
+    {
+     "employer": "BELL & EVAN POULTRY",
+     "total": 7000.0,
+     "count": 2
+    },
+    {
+     "employer": "GLENN O'HAWBAKER INC",
      "total": 7000.0,
      "count": 4
     }
@@ -1864,7 +1864,7 @@
    "note": "Itemized donations from individuals (over $200), grouped by the employer donors listed, as spelled in FEC records. Retired, self-employed and not-employed entries are left out."
   }
  },
- "detail_fetched_ts": 1795781980.5237372,
+ "detail_fetched_ts": 1796387185.9490902,
  "sources": {
   "summary": "FEC candidate summary file (weball)",
   "pac_contributions": "FEC contributions from committees to candidates (pas2), direct and in-kind contributions; outside spending from independent expenditures in the same file",

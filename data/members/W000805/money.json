@@ -4,15 +4,15 @@
  "cycle": 2026,
  "candidate_id": "S6VA00093",
  "summary": {
-  "receipts": 20222105.45,
-  "individual_contributions": 10412384.21,
-  "pac_contributions": 2480990.0,
+  "receipts": 21352399.52,
+  "individual_contributions": 10688631.16,
+  "pac_contributions": 2619240.0,
   "party_contributions": 0.0,
   "candidate_contributions": 0.0,
   "candidate_loans": 0.0,
-  "transfers_from_authorized": 6434255.4,
-  "cash_on_hand": 6217677.32,
-  "coverage_end": "10/14/2026"
+  "transfers_from_authorized": 6617366.72,
+  "cash_on_hand": 4339003.69,
+  "coverage_end": "11/23/2026"
  },
  "pac_contributions": [
   {
@@ -1296,7 +1296,7 @@
   {
    "committee_id": "C00903880",
    "name": "ABUNDANCE PAC",
-   "connected_org": null,
+   "connected_org": "NONE",
    "total": 5000.0
   },
   {
@@ -1962,7 +1962,7 @@
   {
    "committee_id": "C00613521",
    "name": "SEMICONDUCTOR INDUSTRY ASSOCIATION PAC (SIA PAC)",
-   "connected_org": null,
+   "connected_org": "SEMICONDUCTOR INDUSTRY ASSOCIATION",
    "total": 2500.0
   },
   {
@@ -3363,20 +3363,20 @@
   "committee_id": "C00438713",
   "committee_name": "FRIENDS OF MARK WARNER",
   "coverage_start": "2025-01-01T00:00:00",
-  "coverage_end": "2026-10-14T00:00:00",
-  "receipts": 20222105.45,
+  "coverage_end": "2026-11-23T00:00:00",
+  "receipts": 21352399.52,
   "amounts": {
-   "individuals_200_or_less": 3275373.24,
-   "individuals_over_200": 7137010.97,
-   "pacs_and_parties": 2480990.0,
+   "individuals_200_or_less": 3340568.96,
+   "individuals_over_200": 7348062.2,
+   "pacs_and_parties": 2619240.0,
    "candidate_own": 0.0,
-   "transfers_from_authorized": 6434255.4,
-   "other_receipts": 812527.29
+   "transfers_from_authorized": 6617366.72,
+   "other_receipts": 971920.99
   },
   "types": [
    [
     "Individuals giving $200 or less",
-    26
+    25
    ],
    [
     "Individuals giving more than $200",
@@ -3384,7 +3384,7 @@
    ],
    [
     "PACs and party committees",
-    19
+    20
    ],
    [
     "Candidate’s own money",
@@ -3516,7 +3516,7 @@
    "note": "Itemized donations from individuals (over $200), grouped by the employer donors listed, as spelled in FEC records. Retired, self-employed and not-employed entries are left out."
   }
  },
- "detail_fetched_ts": 1795781980.5237372,
+ "detail_fetched_ts": 1796387185.9490902,
  "sources": {
   "summary": "FEC candidate summary file (weball)",
   "pac_contributions": "FEC contributions from committees to candidates (pas2), direct and in-kind contributions; outside spending from independent expenditures in the same file",

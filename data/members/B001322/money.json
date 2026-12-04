@@ -4,15 +4,15 @@
  "cycle": 2026,
  "candidate_id": "H4WA05234",
  "summary": {
-  "receipts": 2208414.59,
-  "individual_contributions": 1669444.44,
-  "pac_contributions": 490300.0,
+  "receipts": 2377865.78,
+  "individual_contributions": 1768395.63,
+  "pac_contributions": 535800.0,
   "party_contributions": 0.0,
   "candidate_contributions": 0.0,
   "candidate_loans": 0.0,
   "transfers_from_authorized": 45035.57,
-  "cash_on_hand": 689914.65,
-  "coverage_end": "10/14/2026"
+  "cash_on_hand": 156493.47,
+  "coverage_end": "11/23/2026"
  },
  "pac_contributions": [
   {
@@ -582,7 +582,7 @@
   {
    "committee_id": "C00872473",
    "name": "BRIAN JACK FOR CONGRESS",
-   "connected_org": "TEAM BRIAN JACK",
+   "connected_org": null,
    "total": 2000.0
   },
   {
@@ -955,12 +955,12 @@
   "committee_id": "C00870758",
   "committee_name": "VOTE BAUMGARTNER FOR CONGRESS",
   "coverage_start": "2025-01-01T00:00:00",
-  "coverage_end": "2026-10-14T00:00:00",
-  "receipts": 2208414.59,
+  "coverage_end": "2026-11-23T00:00:00",
+  "receipts": 2377865.78,
   "amounts": {
-   "individuals_200_or_less": 234179.84,
-   "individuals_over_200": 1435264.6,
-   "pacs_and_parties": 490300.0,
+   "individuals_200_or_less": 253894.78,
+   "individuals_over_200": 1514500.85,
+   "pacs_and_parties": 535800.0,
    "candidate_own": 0.0,
    "transfers_from_authorized": 45035.57,
    "other_receipts": 0.02
@@ -984,16 +984,22 @@
    ]
   ],
   "donor_states": {
-   "itemized_total": 1183732.82,
+   "itemized_total": 1428724.92,
    "home_state": "WA",
-   "home_state_total": 966478.72,
-   "home_state_share": 82,
+   "home_state_total": 1180838.2,
+   "home_state_share": 83,
    "top": [
     {
      "state": "WA",
      "state_full": "Washington",
-     "total": 966478.72,
-     "count": 1642
+     "total": 1180838.2,
+     "count": 2153
+    },
+    {
+     "state": "FL",
+     "state_full": "Florida",
+     "total": 43564.61,
+     "count": 32
     },
     {
      "state": "DE",
@@ -1004,50 +1010,44 @@
     {
      "state": "CA",
      "state_full": "California",
-     "total": 31847.14,
-     "count": 24
-    },
-    {
-     "state": "FL",
-     "state_full": "Florida",
-     "total": 29959.19,
-     "count": 24
+     "total": 31972.14,
+     "count": 26
     },
     {
      "state": "ID",
      "state_full": "Idaho",
-     "total": 25070.18,
-     "count": 13
+     "total": 27534.91,
+     "count": 20
     },
     {
      "state": "DC",
      "state_full": "District Of Columbia",
-     "total": 19020.51,
-     "count": 23
-    },
-    {
-     "state": "AZ",
-     "state_full": "Arizona",
-     "total": 12064.39,
-     "count": 12
+     "total": 20646.46,
+     "count": 27
     },
     {
      "state": "TX",
      "state_full": "Texas",
-     "total": 11865.21,
-     "count": 7
+     "total": 14115.21,
+     "count": 9
+    },
+    {
+     "state": "AZ",
+     "state_full": "Arizona",
+     "total": 13625.91,
+     "count": 13
+    },
+    {
+     "state": "NY",
+     "state_full": "New York",
+     "total": 11600.0,
+     "count": 6
     },
     {
      "state": "VA",
      "state_full": "Virginia",
      "total": 8874.99,
      "count": 14
-    },
-    {
-     "state": "OR",
-     "state_full": "Oregon",
-     "total": 8000.0,
-     "count": 3
     }
    ],
    "note": "Itemized donations from individuals (over $200), by the donor's state."
@@ -1070,14 +1070,14 @@
      "count": 3
     },
     {
+     "employer": "GLOBAL HARVEST FOODS",
+     "total": 10500.0,
+     "count": 8
+    },
+    {
      "employer": "OVERLAKE REPRODUCTIVE HEALTH",
      "total": 10000.0,
      "count": 6
-    },
-    {
-     "employer": "GLOBAL HARVEST FOODS",
-     "total": 7500.0,
-     "count": 4
     },
     {
      "employer": "GOODMAN REAL ESTATE",
@@ -1090,25 +1090,25 @@
      "count": 17
     },
     {
-     "employer": "MICROSOFT CORPORATION",
-     "total": 7000.0,
-     "count": 3
-    },
-    {
-     "employer": "QUINN AGENCY",
-     "total": 7000.0,
-     "count": 3
-    },
-    {
-     "employer": "KOELSCH COMMUNITIES",
+     "employer": "TAIYO PACIFIC PARTNERS LP",
      "total": 7000.0,
      "count": 2
+    },
+    {
+     "employer": "ANROK",
+     "total": 7000.0,
+     "count": 3
+    },
+    {
+     "employer": "ELLIOTT INVESTMENT MANAGEMENT",
+     "total": 7000.0,
+     "count": 3
     }
    ],
    "note": "Itemized donations from individuals (over $200), grouped by the employer donors listed, as spelled in FEC records. Retired, self-employed and not-employed entries are left out."
   }
  },
- "detail_fetched_ts": 1795781980.5237372,
+ "detail_fetched_ts": 1796387185.9490902,
  "sources": {
   "summary": "FEC candidate summary file (weball)",
   "pac_contributions": "FEC contributions from committees to candidates (pas2), direct and in-kind contributions; outside spending from independent expenditures in the same file",

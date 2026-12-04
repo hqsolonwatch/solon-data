@@ -4,15 +4,15 @@
  "cycle": 2026,
  "candidate_id": "H8TX27049",
  "summary": {
-  "receipts": 1219653.23,
-  "individual_contributions": 909871.29,
-  "pac_contributions": 259000.0,
+  "receipts": 1285142.39,
+  "individual_contributions": 945145.89,
+  "pac_contributions": 285800.0,
   "party_contributions": 1000.0,
   "candidate_contributions": 0.0,
   "candidate_loans": 0.0,
-  "transfers_from_authorized": 37918.93,
-  "cash_on_hand": 275804.47,
-  "coverage_end": "10/14/2026"
+  "transfers_from_authorized": 41224.22,
+  "cash_on_hand": 251126.16,
+  "coverage_end": "11/23/2026"
  },
  "pac_contributions": [
   {
@@ -625,15 +625,15 @@
   "committee_id": "C00655332",
   "committee_name": "CLOUD FOR CONGRESS",
   "coverage_start": "2025-01-01T00:00:00",
-  "coverage_end": "2026-10-14T00:00:00",
-  "receipts": 1219653.23,
+  "coverage_end": "2026-11-23T00:00:00",
+  "receipts": 1285142.39,
   "amounts": {
-   "individuals_200_or_less": 352119.86,
-   "individuals_over_200": 557751.43,
-   "pacs_and_parties": 260000.0,
+   "individuals_200_or_less": 362786.53,
+   "individuals_over_200": 582359.36,
+   "pacs_and_parties": 286800.0,
    "candidate_own": 0.0,
-   "transfers_from_authorized": 37918.93,
-   "other_receipts": 0.0
+   "transfers_from_authorized": 41224.22,
+   "other_receipts": 109.27
   },
   "types": [
    [
@@ -642,11 +642,11 @@
    ],
    [
     "Individuals giving more than $200",
-    48
+    47
    ],
    [
     "PACs and party committees",
-    22
+    23
    ],
    [
     "Candidate’s own money",
@@ -654,40 +654,40 @@
    ]
   ],
   "donor_states": {
-   "itemized_total": 525357.88,
+   "itemized_total": 599385.37,
    "home_state": "TX",
-   "home_state_total": 436415.22,
-   "home_state_share": 83,
+   "home_state_total": 488913.34,
+   "home_state_share": 82,
    "top": [
     {
      "state": "TX",
      "state_full": "Texas",
-     "total": 436415.22,
-     "count": 1383
-    },
-    {
-     "state": "VA",
-     "state_full": "Virginia",
-     "total": 18214.48,
-     "count": 94
+     "total": 488913.34,
+     "count": 1584
     },
     {
      "state": "FL",
      "state_full": "Florida",
-     "total": 13032.3,
-     "count": 409
+     "total": 19733.54,
+     "count": 477
+    },
+    {
+     "state": "VA",
+     "state_full": "Virginia",
+     "total": 18785.58,
+     "count": 112
+    },
+    {
+     "state": "CA",
+     "state_full": "California",
+     "total": 12768.81,
+     "count": 241
     },
     {
      "state": "DC",
      "state_full": "District Of Columbia",
      "total": 10250.0,
      "count": 14
-    },
-    {
-     "state": "CA",
-     "state_full": "California",
-     "total": 9490.95,
-     "count": 184
     },
     {
      "state": "OT",
@@ -702,22 +702,22 @@
      "count": 2
     },
     {
+     "state": "IN",
+     "state_full": "Indiana",
+     "total": 4448.04,
+     "count": 59
+    },
+    {
+     "state": "LA",
+     "state_full": "Louisiana",
+     "total": 3361.66,
+     "count": 40
+    },
+    {
      "state": "OK",
      "state_full": "Oklahoma",
-     "total": 2974.81,
-     "count": 22
-    },
-    {
-     "state": "NY",
-     "state_full": "New York",
-     "total": 2056.73,
-     "count": 94
-    },
-    {
-     "state": "WA",
-     "state_full": "Washington",
-     "total": 2017.03,
-     "count": 45
+     "total": 3096.39,
+     "count": 28
     }
    ],
    "note": "Itemized donations from individuals (over $200), by the donor's state."
@@ -726,8 +726,8 @@
    "top": [
     {
      "employer": "VICTORIA COLLEGE",
-     "total": 17976.42,
-     "count": 26
+     "total": 21476.42,
+     "count": 29
     },
     {
      "employer": "MAGIC INDUSTRIES INC",
@@ -755,12 +755,12 @@
      "count": 3
     },
     {
-     "employer": "PORT LAVACA FORD",
+     "employer": "CL THOMAS INC.",
      "total": 7000.0,
      "count": 2
     },
     {
-     "employer": "CL THOMAS INC.",
+     "employer": "PORT LAVACA FORD",
      "total": 7000.0,
      "count": 2
     },
@@ -778,7 +778,7 @@
    "note": "Itemized donations from individuals (over $200), grouped by the employer donors listed, as spelled in FEC records. Retired, self-employed and not-employed entries are left out."
   }
  },
- "detail_fetched_ts": 1795781980.5237372,
+ "detail_fetched_ts": 1796387185.9490902,
  "sources": {
   "summary": "FEC candidate summary file (weball)",
   "pac_contributions": "FEC contributions from committees to candidates (pas2), direct and in-kind contributions; outside spending from independent expenditures in the same file",

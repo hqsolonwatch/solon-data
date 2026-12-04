@@ -4,15 +4,15 @@
  "cycle": 2026,
  "candidate_id": "H8TX06266",
  "summary": {
-  "receipts": 5518242.29,
-  "individual_contributions": 1841855.27,
-  "pac_contributions": 984184.86,
+  "receipts": 5705980.68,
+  "individual_contributions": 1903877.12,
+  "pac_contributions": 1045184.86,
   "party_contributions": 0.0,
   "candidate_contributions": 0.0,
   "candidate_loans": 0.0,
-  "transfers_from_authorized": 2624961.27,
-  "cash_on_hand": 2604671.49,
-  "coverage_end": "10/14/2026"
+  "transfers_from_authorized": 2685363.1,
+  "cash_on_hand": 1726630.34,
+  "coverage_end": "11/23/2026"
  },
  "pac_contributions": [
   {
@@ -72,7 +72,7 @@
   {
    "committee_id": "C00267849",
    "name": "ALLIED PILOTS ASSOCIATION POLITICAL ACTION COMMITTEE",
-   "connected_org": null,
+   "connected_org": "ALLIED PILOTS ASSOCIATION",
    "total": 10000.0
   },
   {
@@ -762,7 +762,7 @@
   {
    "committee_id": "C00834747",
    "name": "HIGGINBOTHAM INSURANCE AGENCY, INC. POLITICAL ACTION COMMITTEE",
-   "connected_org": null,
+   "connected_org": "HIGGINBOTHAM INSURANCE AGENCY, INC.",
    "total": 2500.0
   },
   {
@@ -1441,15 +1441,15 @@
   "committee_id": "C00770438",
   "committee_name": "JAKE ELLZEY FOR CONGRESS",
   "coverage_start": "2025-01-01T00:00:00",
-  "coverage_end": "2026-10-14T00:00:00",
-  "receipts": 5518242.29,
+  "coverage_end": "2026-11-23T00:00:00",
+  "receipts": 5705980.68,
   "amounts": {
-   "individuals_200_or_less": 472761.98,
-   "individuals_over_200": 1369093.29,
-   "pacs_and_parties": 984184.86,
+   "individuals_200_or_less": 495401.8,
+   "individuals_over_200": 1408475.32,
+   "pacs_and_parties": 1045184.86,
    "candidate_own": 0.0,
-   "transfers_from_authorized": 2624961.27,
-   "other_receipts": 63015.52
+   "transfers_from_authorized": 2685363.1,
+   "other_receipts": 67330.23
   },
   "types": [
    [
@@ -1594,7 +1594,7 @@
    "note": "Itemized donations from individuals (over $200), grouped by the employer donors listed, as spelled in FEC records. Retired, self-employed and not-employed entries are left out."
   }
  },
- "detail_fetched_ts": 1795781980.5237372,
+ "detail_fetched_ts": 1796387185.9490902,
  "sources": {
   "summary": "FEC candidate summary file (weball)",
   "pac_contributions": "FEC contributions from committees to candidates (pas2), direct and in-kind contributions; outside spending from independent expenditures in the same file",

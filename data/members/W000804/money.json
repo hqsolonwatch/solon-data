@@ -4,15 +4,15 @@
  "cycle": 2026,
  "candidate_id": "H8VA01147",
  "summary": {
-  "receipts": 5432689.32,
-  "individual_contributions": 1949076.9,
-  "pac_contributions": 1513756.2,
+  "receipts": 6086603.11,
+  "individual_contributions": 2238928.36,
+  "pac_contributions": 1725411.49,
   "party_contributions": 0.0,
   "candidate_contributions": 0.0,
   "candidate_loans": 0.0,
-  "transfers_from_authorized": 1851147.08,
-  "cash_on_hand": 797346.03,
-  "coverage_end": "10/14/2026"
+  "transfers_from_authorized": 2002694.28,
+  "cash_on_hand": 180918.79,
+  "coverage_end": "11/23/2026"
  },
  "pac_contributions": [
   {
@@ -1656,7 +1656,7 @@
   {
    "committee_id": "C00267849",
    "name": "ALLIED PILOTS ASSOCIATION POLITICAL ACTION COMMITTEE",
-   "connected_org": null,
+   "connected_org": "ALLIED PILOTS ASSOCIATION",
    "total": 1000.0
   },
   {
@@ -1686,7 +1686,7 @@
   {
    "committee_id": "C00339655",
    "name": "US ONCOLOGY INC. NETWORK POLITICAL ACTION COMMITTEE",
-   "connected_org": null,
+   "connected_org": "US ONCOLOGY, INC.",
    "total": 1000.0
   },
   {
@@ -1770,7 +1770,7 @@
   {
    "committee_id": "C00419911",
    "name": "LUMEN TECHNOLOGIES, INC. POLITICAL ACTION COMMITTEE",
-   "connected_org": null,
+   "connected_org": "LUMEN TECHNOLOGIES, INC.",
    "total": 1000.0
   },
   {
@@ -1941,15 +1941,15 @@
   "committee_id": "C00441014",
   "committee_name": "ROB WITTMAN FOR CONGRESS",
   "coverage_start": "2025-01-01T00:00:00",
-  "coverage_end": "2026-10-14T00:00:00",
-  "receipts": 5432689.32,
+  "coverage_end": "2026-11-23T00:00:00",
+  "receipts": 6086603.11,
   "amounts": {
-   "individuals_200_or_less": 82980.81,
-   "individuals_over_200": 1869396.09,
-   "pacs_and_parties": 1510456.2,
+   "individuals_200_or_less": 93490.02,
+   "individuals_over_200": 2145438.34,
+   "pacs_and_parties": 1725411.49,
    "candidate_own": 0.0,
-   "transfers_from_authorized": 1851147.08,
-   "other_receipts": 117531.54
+   "transfers_from_authorized": 2002694.28,
+   "other_receipts": 118386.24
   },
   "types": [
    [
@@ -2094,7 +2094,7 @@
    "note": "Itemized donations from individuals (over $200), grouped by the employer donors listed, as spelled in FEC records. Retired, self-employed and not-employed entries are left out."
   }
  },
- "detail_fetched_ts": 1795781980.5237372,
+ "detail_fetched_ts": 1796387185.9490902,
  "sources": {
   "summary": "FEC candidate summary file (weball)",
   "pac_contributions": "FEC contributions from committees to candidates (pas2), direct and in-kind contributions; outside spending from independent expenditures in the same file",

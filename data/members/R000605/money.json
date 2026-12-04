@@ -4,15 +4,15 @@
  "cycle": 2026,
  "candidate_id": "S4SD00049",
  "summary": {
-  "receipts": 3810748.34,
-  "individual_contributions": 1585547.59,
-  "pac_contributions": 1634600.01,
+  "receipts": 4009215.09,
+  "individual_contributions": 1661874.43,
+  "pac_contributions": 1756700.01,
   "party_contributions": 62000.0,
   "candidate_contributions": 0.0,
   "candidate_loans": 0.0,
   "transfers_from_authorized": 435471.17,
-  "cash_on_hand": 1295542.92,
-  "coverage_end": "10/14/2026"
+  "cash_on_hand": 560397.81,
+  "coverage_end": "11/23/2026"
  },
  "pac_contributions": [
   {
@@ -1146,7 +1146,7 @@
   {
    "committee_id": "C00834747",
    "name": "HIGGINBOTHAM INSURANCE AGENCY, INC. POLITICAL ACTION COMMITTEE",
-   "connected_org": null,
+   "connected_org": "HIGGINBOTHAM INSURANCE AGENCY, INC.",
    "total": 5000.0
   },
   {
@@ -1788,7 +1788,7 @@
   {
    "committee_id": "C00419911",
    "name": "LUMEN TECHNOLOGIES, INC. POLITICAL ACTION COMMITTEE",
-   "connected_org": null,
+   "connected_org": "LUMEN TECHNOLOGIES, INC.",
    "total": 2000.0
   },
   {
@@ -2311,24 +2311,24 @@
   "committee_id": "C00532465",
   "committee_name": "ROUNDS FOR SENATE",
   "coverage_start": "2025-01-01T00:00:00",
-  "coverage_end": "2026-10-14T00:00:00",
-  "receipts": 3810748.34,
+  "coverage_end": "2026-11-23T00:00:00",
+  "receipts": 4009215.09,
   "amounts": {
-   "individuals_200_or_less": 49573.74,
-   "individuals_over_200": 1535973.85,
-   "pacs_and_parties": 1696600.01,
+   "individuals_200_or_less": 55790.28,
+   "individuals_over_200": 1606084.15,
+   "pacs_and_parties": 1818700.01,
    "candidate_own": 0.0,
    "transfers_from_authorized": 435471.17,
-   "other_receipts": 93129.57
+   "other_receipts": 93169.48
   },
   "types": [
    [
     "Individuals giving $200 or less",
-    1
+    2
    ],
    [
     "Individuals giving more than $200",
-    47
+    46
    ],
    [
     "PACs and party committees",
@@ -2464,7 +2464,7 @@
    "note": "Itemized donations from individuals (over $200), grouped by the employer donors listed, as spelled in FEC records. Retired, self-employed and not-employed entries are left out."
   }
  },
- "detail_fetched_ts": 1795781980.5237372,
+ "detail_fetched_ts": 1796387185.9490902,
  "sources": {
   "summary": "FEC candidate summary file (weball)",
   "pac_contributions": "FEC contributions from committees to candidates (pas2), direct and in-kind contributions; outside spending from independent expenditures in the same file",

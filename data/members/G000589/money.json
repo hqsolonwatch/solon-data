@@ -696,7 +696,7 @@
   {
    "committee_id": "C00339655",
    "name": "US ONCOLOGY INC. NETWORK POLITICAL ACTION COMMITTEE",
-   "connected_org": null,
+   "connected_org": "US ONCOLOGY, INC.",
    "total": 1500.0
   },
   {
@@ -1032,22 +1032,22 @@
    ]
   ],
   "donor_states": {
-   "itemized_total": 754735.0,
+   "itemized_total": 792290.0,
    "home_state": "TX",
-   "home_state_total": 511935.0,
-   "home_state_share": 68,
+   "home_state_total": 526990.0,
+   "home_state_share": 67,
    "top": [
     {
      "state": "TX",
      "state_full": "Texas",
-     "total": 511935.0,
-     "count": 191
+     "total": 526990.0,
+     "count": 204
     },
     {
      "state": "NY",
      "state_full": "New York",
-     "total": 66800.0,
-     "count": 23
+     "total": 75800.0,
+     "count": 27
     },
     {
      "state": "OT",
@@ -1056,22 +1056,22 @@
      "count": 9
     },
     {
+     "state": "VA",
+     "state_full": "Virginia",
+     "total": 26250.0,
+     "count": 21
+    },
+    {
      "state": "CA",
      "state_full": "California",
      "total": 25500.0,
      "count": 11
     },
     {
-     "state": "VA",
-     "state_full": "Virginia",
-     "total": 20750.0,
-     "count": 19
-    },
-    {
      "state": "NV",
      "state_full": "Nevada",
-     "total": 17300.0,
-     "count": 5
+     "total": 18300.0,
+     "count": 6
     },
     {
      "state": "DC",
@@ -1080,22 +1080,22 @@
      "count": 12
     },
     {
+     "state": "IL",
+     "state_full": "Illinois",
+     "total": 11500.0,
+     "count": 4
+    },
+    {
      "state": "PR",
      "state_full": "Puerto Rico",
      "total": 10000.0,
      "count": 4
     },
     {
-     "state": "FL",
-     "state_full": "Florida",
-     "total": 9800.0,
-     "count": 6
-    },
-    {
      "state": "MD",
      "state_full": "Maryland",
-     "total": 7500.0,
-     "count": 10
+     "total": 10000.0,
+     "count": 12
     }
    ],
    "note": "Itemized donations from individuals (over $200), by the donor's state."
@@ -1123,6 +1123,11 @@
      "count": 3
     },
     {
+     "employer": "WHITE & CASE",
+     "total": 10500.0,
+     "count": 3
+    },
+    {
      "employer": "GILCHRIST AUTOMOTIVE",
      "total": 9700.0,
      "count": 4
@@ -1133,22 +1138,17 @@
      "count": 3
     },
     {
-     "employer": "CADWALADER",
+     "employer": "STANTON LLP",
      "total": 7000.0,
      "count": 2
     },
     {
-     "employer": "CENTURION AMERICAN",
+     "employer": "INNOVATIVE BODY SCAN",
      "total": 7000.0,
      "count": 2
     },
     {
-     "employer": "IRON HORSE UNLIMITED",
-     "total": 7000.0,
-     "count": 2
-    },
-    {
-     "employer": "SMALL VENTURES USA",
+     "employer": "THOMAS PROTECTIVE SERVICES",
      "total": 7000.0,
      "count": 2
     }
@@ -1156,7 +1156,7 @@
    "note": "Itemized donations from individuals (over $200), grouped by the employer donors listed, as spelled in FEC records. Retired, self-employed and not-employed entries are left out."
   }
  },
- "detail_fetched_ts": 1795781980.5237372,
+ "detail_fetched_ts": 1796387185.9490902,
  "sources": {
   "summary": "FEC candidate summary file (weball)",
   "pac_contributions": "FEC contributions from committees to candidates (pas2), direct and in-kind contributions; outside spending from independent expenditures in the same file",

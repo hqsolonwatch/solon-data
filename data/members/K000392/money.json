@@ -4,15 +4,15 @@
  "cycle": 2026,
  "candidate_id": "H2TN07103",
  "summary": {
-  "receipts": 2585196.73,
-  "individual_contributions": 1215879.65,
-  "pac_contributions": 1172850.0,
+  "receipts": 2666317.25,
+  "individual_contributions": 1242647.34,
+  "pac_contributions": 1225350.0,
   "party_contributions": 0.0,
   "candidate_contributions": 0.0,
   "candidate_loans": 0.0,
   "transfers_from_authorized": 134000.0,
-  "cash_on_hand": 2719271.07,
-  "coverage_end": "10/14/2026"
+  "cash_on_hand": 2152584.28,
+  "coverage_end": "11/23/2026"
  },
  "pac_contributions": [
   {
@@ -54,7 +54,7 @@
   {
    "committee_id": "C00060087",
    "name": "STANLEY BLACK & DECKER, INC. POLITICAL ACTION COMMITTEE",
-   "connected_org": null,
+   "connected_org": "STANLEY BLACK & DECKER, INC.",
    "total": 10000.0
   },
   {
@@ -960,7 +960,7 @@
   {
    "committee_id": "C00834747",
    "name": "HIGGINBOTHAM INSURANCE AGENCY, INC. POLITICAL ACTION COMMITTEE",
-   "connected_org": null,
+   "connected_org": "HIGGINBOTHAM INSURANCE AGENCY, INC.",
    "total": 2500.0
   },
   {
@@ -1272,7 +1272,7 @@
   {
    "committee_id": "C00339655",
    "name": "US ONCOLOGY INC. NETWORK POLITICAL ACTION COMMITTEE",
-   "connected_org": null,
+   "connected_org": "US ONCOLOGY, INC.",
    "total": 1500.0
   },
   {
@@ -1644,15 +1644,15 @@
   "committee_id": "C00614826",
   "committee_name": "KUSTOFF FOR CONGRESS",
   "coverage_start": "2025-01-01T00:00:00",
-  "coverage_end": "2026-10-14T00:00:00",
-  "receipts": 2458196.73,
+  "coverage_end": "2026-11-23T00:00:00",
+  "receipts": 2539317.25,
   "amounts": {
-   "individuals_200_or_less": 7349.89,
-   "individuals_over_200": 1208529.76,
-   "pacs_and_parties": 1172850.0,
+   "individuals_200_or_less": 8468.83,
+   "individuals_over_200": 1234178.51,
+   "pacs_and_parties": 1225350.0,
    "candidate_own": 0.0,
    "transfers_from_authorized": 7000.0,
-   "other_receipts": 58866.56
+   "other_receipts": 60719.39
   },
   "types": [
    [
@@ -1661,11 +1661,11 @@
    ],
    [
     "Individuals giving more than $200",
-    51
+    50
    ],
    [
     "PACs and party committees",
-    49
+    50
    ],
    [
     "Candidate’s own money",
@@ -1673,58 +1673,58 @@
    ]
   ],
   "donor_states": {
-   "itemized_total": 1055529.76,
+   "itemized_total": 1208079.76,
    "home_state": "TN",
-   "home_state_total": 774300.0,
-   "home_state_share": 73,
+   "home_state_total": 850100.0,
+   "home_state_share": 70,
    "top": [
     {
      "state": "TN",
      "state_full": "Tennessee",
-     "total": 774300.0,
-     "count": 538
+     "total": 850100.0,
+     "count": 587
     },
     {
      "state": "NY",
      "state_full": "New York",
-     "total": 54870.33,
-     "count": 30
-    },
-    {
-     "state": "VA",
-     "state_full": "Virginia",
-     "total": 40750.0,
-     "count": 41
+     "total": 88870.33,
+     "count": 40
     },
     {
      "state": "DC",
      "state_full": "District Of Columbia",
-     "total": 35250.0,
-     "count": 25
+     "total": 47250.0,
+     "count": 33
+    },
+    {
+     "state": "VA",
+     "state_full": "Virginia",
+     "total": 45250.0,
+     "count": 43
     },
     {
      "state": "MD",
      "state_full": "Maryland",
-     "total": 30900.0,
-     "count": 21
+     "total": 32400.0,
+     "count": 22
     },
     {
      "state": "MS",
      "state_full": "Mississippi",
-     "total": 25500.0,
-     "count": 13
+     "total": 31500.0,
+     "count": 16
+    },
+    {
+     "state": "CT",
+     "state_full": "Connecticut",
+     "total": 19500.0,
+     "count": 8
     },
     {
      "state": "GA",
      "state_full": "Georgia",
      "total": 18499.0,
      "count": 11
-    },
-    {
-     "state": "CT",
-     "state_full": "Connecticut",
-     "total": 16000.0,
-     "count": 7
     },
     {
      "state": "FL",
@@ -1735,8 +1735,8 @@
     {
      "state": "AL",
      "state_full": "Alabama",
-     "total": 9334.0,
-     "count": 5
+     "total": 10334.0,
+     "count": 6
     }
    ],
    "note": "Itemized donations from individuals (over $200), by the donor's state."
@@ -1745,13 +1745,18 @@
    "top": [
     {
      "employer": "BLACKSTONE",
-     "total": 28000.0,
-     "count": 13
+     "total": 77500.0,
+     "count": 28
     },
     {
      "employer": "APOLLO GLOBAL MANAGEMENT",
      "total": 19500.0,
      "count": 9
+    },
+    {
+     "employer": "THE SWAG",
+     "total": 14000.0,
+     "count": 6
     },
     {
      "employer": "ADVANCE FINANCIAL",
@@ -1760,11 +1765,6 @@
     },
     {
      "employer": "BASKIN TRUCK PARTS, LLC",
-     "total": 14000.0,
-     "count": 6
-    },
-    {
-     "employer": "THE SWAG",
      "total": 14000.0,
      "count": 6
     },
@@ -1779,6 +1779,11 @@
      "count": 7
     },
     {
+     "employer": "WEST CLINIC",
+     "total": 10500.0,
+     "count": 3
+    },
+    {
      "employer": "FOGELMAN MANAGEMENT GROUP",
      "total": 10000.0,
      "count": 8
@@ -1787,17 +1792,12 @@
      "employer": "LEWIS THOMASON",
      "total": 9000.0,
      "count": 5
-    },
-    {
-     "employer": "TOWER VENTURES",
-     "total": 8000.0,
-     "count": 4
     }
    ],
    "note": "Itemized donations from individuals (over $200), grouped by the employer donors listed, as spelled in FEC records. Retired, self-employed and not-employed entries are left out."
   }
  },
- "detail_fetched_ts": 1795781980.5237372,
+ "detail_fetched_ts": 1796387185.9490902,
  "sources": {
   "summary": "FEC candidate summary file (weball)",
   "pac_contributions": "FEC contributions from committees to candidates (pas2), direct and in-kind contributions; outside spending from independent expenditures in the same file",

@@ -4,15 +4,15 @@
  "cycle": 2026,
  "candidate_id": "H0TX07170",
  "summary": {
-  "receipts": 2154467.93,
-  "individual_contributions": 1452679.26,
+  "receipts": 2155101.26,
+  "individual_contributions": 1453312.59,
   "pac_contributions": 166500.0,
   "party_contributions": 0.0,
   "candidate_contributions": 0.0,
   "candidate_loans": 0.0,
   "transfers_from_authorized": 439168.28,
-  "cash_on_hand": 4410.92,
-  "coverage_end": "09/30/2026"
+  "cash_on_hand": 4116.77,
+  "coverage_end": "11/23/2026"
  },
  "pac_contributions": [
   {
@@ -72,7 +72,7 @@
   {
    "committee_id": "C00267849",
    "name": "ALLIED PILOTS ASSOCIATION POLITICAL ACTION COMMITTEE",
-   "connected_org": null,
+   "connected_org": "ALLIED PILOTS ASSOCIATION",
    "total": 5000.0
   },
   {
@@ -386,11 +386,11 @@
   "committee_id": "C00701003",
   "committee_name": "HUNT FOR SENATE",
   "coverage_start": "2025-01-01T00:00:00",
-  "coverage_end": "2026-09-30T00:00:00",
-  "receipts": 2154467.93,
+  "coverage_end": "2026-11-23T00:00:00",
+  "receipts": 2155101.26,
   "amounts": {
-   "individuals_200_or_less": 753055.02,
-   "individuals_over_200": 699624.24,
+   "individuals_200_or_less": 753623.61,
+   "individuals_over_200": 699688.98,
    "pacs_and_parties": 166500.0,
    "candidate_own": 0.0,
    "transfers_from_authorized": 439168.28,
@@ -415,70 +415,70 @@
    ]
   ],
   "donor_states": {
-   "itemized_total": 1440141.43,
+   "itemized_total": 1453740.31,
    "home_state": "TX",
-   "home_state_total": 804170.28,
+   "home_state_total": 807311.37,
    "home_state_share": 56,
    "top": [
     {
      "state": "TX",
      "state_full": "Texas",
-     "total": 804170.28,
-     "count": 4829
+     "total": 807311.37,
+     "count": 4970
     },
     {
      "state": "FL",
      "state_full": "Florida",
-     "total": 141082.05,
-     "count": 3274
+     "total": 142030.81,
+     "count": 3337
     },
     {
      "state": "CA",
      "state_full": "California",
-     "total": 96790.91,
-     "count": 2325
+     "total": 99641.63,
+     "count": 2410
     },
     {
      "state": "NY",
      "state_full": "New York",
-     "total": 35416.06,
-     "count": 684
+     "total": 35145.05,
+     "count": 689
     },
     {
      "state": "MO",
      "state_full": "Missouri",
-     "total": 27318.37,
-     "count": 501
+     "total": 27569.59,
+     "count": 528
     },
     {
      "state": "VA",
      "state_full": "Virginia",
-     "total": 22834.35,
-     "count": 803
+     "total": 23156.85,
+     "count": 810
     },
     {
      "state": "AZ",
      "state_full": "Arizona",
-     "total": 21063.29,
-     "count": 643
+     "total": 21212.04,
+     "count": 660
     },
     {
      "state": "GA",
      "state_full": "Georgia",
-     "total": 20771.67,
-     "count": 709
+     "total": 21092.67,
+     "count": 716
     },
     {
      "state": "OH",
      "state_full": "Ohio",
-     "total": 19336.69,
-     "count": 723
+     "total": 19792.92,
+     "count": 746
     },
     {
      "state": "OK",
      "state_full": "Oklahoma",
-     "total": 18631.9,
-     "count": 174
+     "total": 19586.9,
+     "count": 180
     }
    ],
    "note": "Itemized donations from individuals (over $200), by the donor's state."
@@ -516,22 +516,22 @@
      "count": 3
     },
     {
-     "employer": "THRUSTMASTER OF TEXAS INC.",
+     "employer": "DXWEB",
      "total": 7000.0,
      "count": 2
     },
     {
-     "employer": "TIAGO TITLE",
-     "total": 7000.0,
-     "count": 7
-    },
-    {
-     "employer": "JEFF LOVE",
+     "employer": "HUNTSMAN CORPORATION",
      "total": 7000.0,
      "count": 2
     },
     {
-     "employer": "AMERICAN PRE-STRESS CONCRETE",
+     "employer": "561798998",
+     "total": 7000.0,
+     "count": 4
+    },
+    {
+     "employer": "IRCODE",
      "total": 7000.0,
      "count": 2
     }
@@ -539,7 +539,7 @@
    "note": "Itemized donations from individuals (over $200), grouped by the employer donors listed, as spelled in FEC records. Retired, self-employed and not-employed entries are left out."
   }
  },
- "detail_fetched_ts": 1795781980.5237372,
+ "detail_fetched_ts": 1796387185.9490902,
  "sources": {
   "summary": "FEC candidate summary file (weball)",
   "pac_contributions": "FEC contributions from committees to candidates (pas2), direct and in-kind contributions; outside spending from independent expenditures in the same file",

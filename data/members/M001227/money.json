@@ -4,15 +4,15 @@
  "cycle": 2026,
  "candidate_id": "H4VA04066",
  "summary": {
-  "receipts": 1546997.29,
-  "individual_contributions": 729617.75,
-  "pac_contributions": 814958.36,
+  "receipts": 1656268.33,
+  "individual_contributions": 794036.21,
+  "pac_contributions": 859458.36,
   "party_contributions": 0.0,
   "candidate_contributions": 0.0,
   "candidate_loans": 0.0,
   "transfers_from_authorized": 0.0,
-  "cash_on_hand": 222829.62,
-  "coverage_end": "10/14/2026"
+  "cash_on_hand": 177883.02,
+  "coverage_end": "11/23/2026"
  },
  "pac_contributions": [
   {
@@ -936,7 +936,7 @@
   {
    "committee_id": "C00339655",
    "name": "US ONCOLOGY INC. NETWORK POLITICAL ACTION COMMITTEE",
-   "connected_org": null,
+   "connected_org": "US ONCOLOGY, INC.",
    "total": 2000.0
   },
   {
@@ -1200,7 +1200,7 @@
   {
    "committee_id": "C00419911",
    "name": "LUMEN TECHNOLOGIES, INC. POLITICAL ACTION COMMITTEE",
-   "connected_org": null,
+   "connected_org": "LUMEN TECHNOLOGIES, INC.",
    "total": 1000.0
   },
   {
@@ -1422,12 +1422,12 @@
   "committee_id": "C00829812",
   "committee_name": "MCCLELLAN FOR CONGRESS",
   "coverage_start": "2025-01-01T00:00:00",
-  "coverage_end": "2026-10-14T00:00:00",
-  "receipts": 1546997.29,
+  "coverage_end": "2026-11-23T00:00:00",
+  "receipts": 1656268.33,
   "amounts": {
-   "individuals_200_or_less": 112565.3,
-   "individuals_over_200": 617052.45,
-   "pacs_and_parties": 814958.36,
+   "individuals_200_or_less": 128462.03,
+   "individuals_over_200": 665574.18,
+   "pacs_and_parties": 859458.36,
    "candidate_own": 0.0,
    "transfers_from_authorized": 0.0,
    "other_receipts": 49.65
@@ -1435,7 +1435,7 @@
   "types": [
    [
     "Individuals giving $200 or less",
-    7
+    8
    ],
    [
     "Individuals giving more than $200",
@@ -1443,7 +1443,7 @@
    ],
    [
     "PACs and party committees",
-    53
+    52
    ],
    [
     "Candidate’s own money",
@@ -1537,12 +1537,7 @@
      "count": 4
     },
     {
-     "employer": "T-MOBILE",
-     "total": 7000.0,
-     "count": 3
-    },
-    {
-     "employer": "THEGROUP",
+     "employer": "LITTLE DIFFICULT RUN",
      "total": 7000.0,
      "count": 2
     },
@@ -1552,9 +1547,14 @@
      "count": 3
     },
     {
-     "employer": "LITTLE DIFFICULT RUN",
+     "employer": "THEGROUP",
      "total": 7000.0,
      "count": 2
+    },
+    {
+     "employer": "T-MOBILE",
+     "total": 7000.0,
+     "count": 3
     },
     {
      "employer": "FRIED COMPANIES, INC.",
@@ -1575,7 +1575,7 @@
    "note": "Itemized donations from individuals (over $200), grouped by the employer donors listed, as spelled in FEC records. Retired, self-employed and not-employed entries are left out."
   }
  },
- "detail_fetched_ts": 1795781980.5237372,
+ "detail_fetched_ts": 1796387185.9490902,
  "sources": {
   "summary": "FEC candidate summary file (weball)",
   "pac_contributions": "FEC contributions from committees to candidates (pas2), direct and in-kind contributions; outside spending from independent expenditures in the same file",

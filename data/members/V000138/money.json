@@ -4,15 +4,15 @@
  "cycle": 2026,
  "candidate_id": "H4VA07234",
  "summary": {
-  "receipts": 16339333.68,
-  "individual_contributions": 14967687.45,
-  "pac_contributions": 999604.66,
+  "receipts": 17512892.99,
+  "individual_contributions": 16086234.19,
+  "pac_contributions": 1043604.66,
   "party_contributions": 5275.59,
   "candidate_contributions": 715.67,
   "candidate_loans": 0.0,
-  "transfers_from_authorized": 225445.27,
-  "cash_on_hand": 5225595.46,
-  "coverage_end": "10/14/2026"
+  "transfers_from_authorized": 226689.91,
+  "cash_on_hand": 4893565.05,
+  "coverage_end": "11/23/2026"
  },
  "pac_contributions": [
   {
@@ -726,7 +726,7 @@
   {
    "committee_id": "C00267849",
    "name": "ALLIED PILOTS ASSOCIATION POLITICAL ACTION COMMITTEE",
-   "connected_org": null,
+   "connected_org": "ALLIED PILOTS ASSOCIATION",
    "total": 2500.0
   },
   {
@@ -1877,24 +1877,24 @@
   "committee_id": "C00856955",
   "committee_name": "VINDMAN FOR CONGRESS",
   "coverage_start": "2025-01-01T00:00:00",
-  "coverage_end": "2026-10-14T00:00:00",
-  "receipts": 16339333.68,
+  "coverage_end": "2026-11-23T00:00:00",
+  "receipts": 17512892.99,
   "amounts": {
-   "individuals_200_or_less": 8496272.02,
-   "individuals_over_200": 6471415.43,
-   "pacs_and_parties": 1004880.25,
+   "individuals_200_or_less": 9171723.81,
+   "individuals_over_200": 6914510.38,
+   "pacs_and_parties": 1048880.25,
    "candidate_own": 715.67,
-   "transfers_from_authorized": 225445.27,
-   "other_receipts": 118171.2
+   "transfers_from_authorized": 226689.91,
+   "other_receipts": 127675.14
   },
   "types": [
    [
     "Individuals giving $200 or less",
-    53
+    54
    ],
    [
     "Individuals giving more than $200",
-    41
+    40
    ],
    [
     "PACs and party committees",
@@ -2030,7 +2030,7 @@
    "note": "Itemized donations from individuals (over $200), grouped by the employer donors listed, as spelled in FEC records. Retired, self-employed and not-employed entries are left out."
   }
  },
- "detail_fetched_ts": 1795781980.5237372,
+ "detail_fetched_ts": 1796387185.9490902,
  "sources": {
   "summary": "FEC candidate summary file (weball)",
   "pac_contributions": "FEC contributions from committees to candidates (pas2), direct and in-kind contributions; outside spending from independent expenditures in the same file",

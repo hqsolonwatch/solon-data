@@ -4,15 +4,15 @@
  "cycle": 2026,
  "candidate_id": "H4SC01313",
  "summary": {
-  "receipts": 706778.72,
-  "individual_contributions": 117401.02,
-  "pac_contributions": 359975.5,
+  "receipts": 769450.65,
+  "individual_contributions": 123489.93,
+  "pac_contributions": 394225.5,
   "party_contributions": 0.0,
   "candidate_contributions": 0.0,
   "candidate_loans": 0.0,
-  "transfers_from_authorized": 215946.76,
-  "cash_on_hand": 201218.0,
-  "coverage_end": "10/14/2026"
+  "transfers_from_authorized": 237826.38,
+  "cash_on_hand": 214981.58,
+  "coverage_end": "11/23/2026"
  },
  "pac_contributions": [
   {
@@ -438,7 +438,7 @@
   {
    "committee_id": "C00872473",
    "name": "BRIAN JACK FOR CONGRESS",
-   "connected_org": "TEAM BRIAN JACK",
+   "connected_org": null,
    "total": 2000.0
   },
   {
@@ -769,14 +769,14 @@
   "committee_id": "C00866426",
   "committee_name": "SHERI BIGGS FOR CONGRESS",
   "coverage_start": "2025-01-01T00:00:00",
-  "coverage_end": "2026-10-14T00:00:00",
-  "receipts": 706778.72,
+  "coverage_end": "2026-11-23T00:00:00",
+  "receipts": 769450.65,
   "amounts": {
-   "individuals_200_or_less": 8191.1,
-   "individuals_over_200": 109209.92,
-   "pacs_and_parties": 359975.5,
+   "individuals_200_or_less": 9186.94,
+   "individuals_over_200": 114302.99,
+   "pacs_and_parties": 394225.5,
    "candidate_own": 0.0,
-   "transfers_from_authorized": 215946.76,
+   "transfers_from_authorized": 237826.38,
    "other_receipts": 0.0
   },
   "types": [
@@ -786,11 +786,11 @@
    ],
    [
     "Individuals giving more than $200",
-    23
+    22
    ],
    [
     "PACs and party committees",
-    75
+    76
    ],
    [
     "Candidate’s own money",
@@ -922,7 +922,7 @@
    "note": "Itemized donations from individuals (over $200), grouped by the employer donors listed, as spelled in FEC records. Retired, self-employed and not-employed entries are left out."
   }
  },
- "detail_fetched_ts": 1795781980.5237372,
+ "detail_fetched_ts": 1796387185.9490902,
  "sources": {
   "summary": "FEC candidate summary file (weball)",
   "pac_contributions": "FEC contributions from committees to candidates (pas2), direct and in-kind contributions; outside spending from independent expenditures in the same file",

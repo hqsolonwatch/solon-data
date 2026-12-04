@@ -4,15 +4,15 @@
  "cycle": 2026,
  "candidate_id": "S0TN00169",
  "summary": {
-  "receipts": 8422210.63,
-  "individual_contributions": 4402839.68,
-  "pac_contributions": 1774000.0,
+  "receipts": 8760523.53,
+  "individual_contributions": 4612435.54,
+  "pac_contributions": 1883000.0,
   "party_contributions": 62000.0,
   "candidate_contributions": 0.0,
   "candidate_loans": 0.0,
-  "transfers_from_authorized": 2007930.29,
-  "cash_on_hand": 4956454.97,
-  "coverage_end": "10/14/2026"
+  "transfers_from_authorized": 2011425.24,
+  "cash_on_hand": 4277658.13,
+  "coverage_end": "11/23/2026"
  },
  "pac_contributions": [
   {
@@ -1644,7 +1644,7 @@
   {
    "committee_id": "C00834747",
    "name": "HIGGINBOTHAM INSURANCE AGENCY, INC. POLITICAL ACTION COMMITTEE",
-   "connected_org": null,
+   "connected_org": "HIGGINBOTHAM INSURANCE AGENCY, INC.",
    "total": 2500.0
   },
   {
@@ -2379,15 +2379,15 @@
   "committee_id": "C00718627",
   "committee_name": "TEAM HAGERTY",
   "coverage_start": "2025-01-01T00:00:00",
-  "coverage_end": "2026-10-14T00:00:00",
-  "receipts": 8422210.63,
+  "coverage_end": "2026-11-23T00:00:00",
+  "receipts": 8760523.53,
   "amounts": {
-   "individuals_200_or_less": 1098144.78,
-   "individuals_over_200": 3304694.9,
-   "pacs_and_parties": 1836000.0,
+   "individuals_200_or_less": 1169887.08,
+   "individuals_over_200": 3442548.46,
+   "pacs_and_parties": 1945000.0,
    "candidate_own": 0.0,
-   "transfers_from_authorized": 2007930.29,
-   "other_receipts": 171698.67
+   "transfers_from_authorized": 2011425.24,
+   "other_receipts": 187920.76
   },
   "types": [
    [
@@ -2396,11 +2396,11 @@
    ],
    [
     "Individuals giving more than $200",
-    53
+    52
    ],
    [
     "PACs and party committees",
-    29
+    30
    ],
    [
     "Candidate’s own money",
@@ -2532,7 +2532,7 @@
    "note": "Itemized donations from individuals (over $200), grouped by the employer donors listed, as spelled in FEC records. Retired, self-employed and not-employed entries are left out."
   }
  },
- "detail_fetched_ts": 1795781980.5237372,
+ "detail_fetched_ts": 1796387185.9490902,
  "sources": {
   "summary": "FEC candidate summary file (weball)",
   "pac_contributions": "FEC contributions from committees to candidates (pas2), direct and in-kind contributions; outside spending from independent expenditures in the same file",

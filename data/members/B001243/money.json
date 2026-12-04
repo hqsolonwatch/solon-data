@@ -222,7 +222,7 @@
   {
    "committee_id": "C00829598",
    "name": "AMERICAN DISTRIBUTED POWER PAC",
-   "connected_org": "NONE",
+   "connected_org": null,
    "total": 1500.0
   },
   {
@@ -383,70 +383,70 @@
    ]
   ],
   "donor_states": {
-   "itemized_total": 5403669.25,
+   "itemized_total": 5410779.64,
    "home_state": "TN",
-   "home_state_total": 542032.4,
+   "home_state_total": 546771.9,
    "home_state_share": 10,
    "top": [
     {
      "state": "TX",
      "state_full": "Texas",
-     "total": 599450.19,
-     "count": 33359
+     "total": 599959.44,
+     "count": 33375
     },
     {
      "state": "TN",
      "state_full": "Tennessee",
-     "total": 542032.4,
-     "count": 15267
+     "total": 546771.9,
+     "count": 15284
     },
     {
      "state": "CA",
      "state_full": "California",
-     "total": 537559.2,
-     "count": 26760
+     "total": 537715.4,
+     "count": 26772
     },
     {
      "state": "FL",
      "state_full": "Florida",
-     "total": 526276.12,
-     "count": 26816
+     "total": 526411.12,
+     "count": 26821
     },
     {
      "state": "NY",
      "state_full": "New York",
-     "total": 185661.5,
-     "count": 8065
+     "total": 185675.75,
+     "count": 8068
     },
     {
      "state": "AZ",
      "state_full": "Arizona",
-     "total": 173640.27,
-     "count": 10618
+     "total": 173642.16,
+     "count": 10624
     },
     {
      "state": "GA",
      "state_full": "Georgia",
-     "total": 168659.99,
-     "count": 10704
+     "total": 168899.74,
+     "count": 10721
     },
     {
      "state": "VA",
      "state_full": "Virginia",
-     "total": 153970.38,
-     "count": 8774
+     "total": 153971.38,
+     "count": 8775
+    },
+    {
+     "state": "OH",
+     "state_full": "Ohio",
+     "total": 139725.76,
+     "count": 7423
     },
     {
      "state": "PA",
      "state_full": "Pennsylvania",
      "total": 139717.25,
      "count": 6466
-    },
-    {
-     "state": "OH",
-     "state_full": "Ohio",
-     "total": 139695.76,
-     "count": 7420
     }
    ],
    "note": "Itemized donations from individuals (over $200), by the donor's state."
@@ -454,17 +454,7 @@
   "donor_employers": {
    "top": [
     {
-     "employer": "BLUFF POINT ASSOC",
-     "total": 7000.0,
-     "count": 2
-    },
-    {
-     "employer": "1ST FINANCIAL BANK USA",
-     "total": 7000.0,
-     "count": 2
-    },
-    {
-     "employer": "HAMILTON POINT INVESTMENTS LLC",
+     "employer": "PRESCOTT INVESTORS INC.",
      "total": 7000.0,
      "count": 2
     },
@@ -474,22 +464,17 @@
      "count": 10
     },
     {
-     "employer": "WINKLEVOSS CAPITAL MANAGEMENT",
-     "total": 7000.0,
-     "count": 3
-    },
-    {
-     "employer": "PRESCOTT INVESTORS INC.",
+     "employer": "BLUFF POINT ASSOC.",
      "total": 7000.0,
      "count": 2
     },
     {
-     "employer": "SANDERSON FARMS",
+     "employer": "CASTLE HARLAN INC",
      "total": 7000.0,
-     "count": 2
+     "count": 4
     },
     {
-     "employer": "FOUNDERS FUND",
+     "employer": "BLUFF POINT ASSOC",
      "total": 7000.0,
      "count": 2
     },
@@ -499,15 +484,30 @@
      "count": 2
     },
     {
-     "employer": "CASTLE HARLAN INC",
+     "employer": "FOUNDERS FUND",
      "total": 7000.0,
-     "count": 4
+     "count": 2
+    },
+    {
+     "employer": "WINKLEVOSS CAPITAL MANAGEMENT",
+     "total": 7000.0,
+     "count": 3
+    },
+    {
+     "employer": "SANDERSON FARMS",
+     "total": 7000.0,
+     "count": 2
+    },
+    {
+     "employer": "1ST FINANCIAL BANK USA",
+     "total": 7000.0,
+     "count": 2
     }
    ],
    "note": "Itemized donations from individuals (over $200), grouped by the employer donors listed, as spelled in FEC records. Retired, self-employed and not-employed entries are left out."
   }
  },
- "detail_fetched_ts": 1795781980.5237372,
+ "detail_fetched_ts": 1796387185.9490902,
  "sources": {
   "summary": "FEC candidate summary file (weball)",
   "pac_contributions": "FEC contributions from committees to candidates (pas2), direct and in-kind contributions; outside spending from independent expenditures in the same file",

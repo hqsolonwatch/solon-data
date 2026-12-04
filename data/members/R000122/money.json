@@ -4,15 +4,15 @@
  "cycle": 2026,
  "candidate_id": "S6RI00163",
  "summary": {
-  "receipts": 3727368.44,
-  "individual_contributions": 2276250.06,
-  "pac_contributions": 1326950.0,
+  "receipts": 3922010.36,
+  "individual_contributions": 2345918.5,
+  "pac_contributions": 1449350.0,
   "party_contributions": 0.0,
   "candidate_contributions": 0.0,
   "candidate_loans": 0.0,
   "transfers_from_authorized": 39562.81,
-  "cash_on_hand": 1883532.16,
-  "coverage_end": "10/14/2026"
+  "cash_on_hand": 950566.17,
+  "coverage_end": "11/23/2026"
  },
  "pac_contributions": [
   {
@@ -1644,7 +1644,7 @@
   {
    "committee_id": "C00419911",
    "name": "LUMEN TECHNOLOGIES, INC. POLITICAL ACTION COMMITTEE",
-   "connected_org": null,
+   "connected_org": "LUMEN TECHNOLOGIES, INC.",
    "total": 1000.0
   },
   {
@@ -1743,15 +1743,15 @@
   "committee_id": "C00238907",
   "committee_name": "THE REED COMMITTEE",
   "coverage_start": "2025-01-01T00:00:00",
-  "coverage_end": "2026-10-14T00:00:00",
-  "receipts": 3727368.44,
+  "coverage_end": "2026-11-23T00:00:00",
+  "receipts": 3922010.36,
   "amounts": {
-   "individuals_200_or_less": 35722.51,
-   "individuals_over_200": 2240527.55,
-   "pacs_and_parties": 1326950.0,
+   "individuals_200_or_less": 37355.95,
+   "individuals_over_200": 2308562.55,
+   "pacs_and_parties": 1449350.0,
    "candidate_own": 0.0,
    "transfers_from_authorized": 39562.81,
-   "other_receipts": 83623.44
+   "other_receipts": 86196.92
   },
   "types": [
    [
@@ -1760,11 +1760,11 @@
    ],
    [
     "Individuals giving more than $200",
-    62
+    61
    ],
    [
     "PACs and party committees",
-    37
+    38
    ],
    [
     "Candidate’s own money",
@@ -1896,7 +1896,7 @@
    "note": "Itemized donations from individuals (over $200), grouped by the employer donors listed, as spelled in FEC records. Retired, self-employed and not-employed entries are left out."
   }
  },
- "detail_fetched_ts": 1795781980.5237372,
+ "detail_fetched_ts": 1796387185.9490902,
  "sources": {
   "summary": "FEC candidate summary file (weball)",
   "pac_contributions": "FEC contributions from committees to candidates (pas2), direct and in-kind contributions; outside spending from independent expenditures in the same file",

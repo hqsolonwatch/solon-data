@@ -4,15 +4,15 @@
  "cycle": 2026,
  "candidate_id": "H6TX18232",
  "summary": {
-  "receipts": 3761777.28,
-  "individual_contributions": 3463952.99,
-  "pac_contributions": 292367.67,
+  "receipts": 3805429.09,
+  "individual_contributions": 3478055.96,
+  "pac_contributions": 320367.67,
   "party_contributions": 0.0,
   "candidate_contributions": 100.0,
   "candidate_loans": 0.0,
   "transfers_from_authorized": 0.0,
-  "cash_on_hand": 77685.42,
-  "coverage_end": "10/14/2026"
+  "cash_on_hand": 90183.74,
+  "coverage_end": "11/23/2026"
  },
  "pac_contributions": [
   {
@@ -423,12 +423,12 @@
   "committee_id": "C00899831",
   "committee_name": "CHRISTIAN D. MENEFEE FOR CONGRESS",
   "coverage_start": "2025-03-05T00:00:00",
-  "coverage_end": "2026-10-14T00:00:00",
-  "receipts": 3761777.28,
+  "coverage_end": "2026-11-23T00:00:00",
+  "receipts": 3805429.09,
   "amounts": {
-   "individuals_200_or_less": 714561.25,
-   "individuals_over_200": 2749391.74,
-   "pacs_and_parties": 292367.67,
+   "individuals_200_or_less": 717158.22,
+   "individuals_over_200": 2760897.74,
+   "pacs_and_parties": 320367.67,
    "candidate_own": 100.0,
    "transfers_from_authorized": 0.0,
    "other_receipts": 0.0
@@ -452,28 +452,28 @@
    ]
   ],
   "donor_states": {
-   "itemized_total": 2686099.08,
+   "itemized_total": 2720324.08,
    "home_state": "TX",
-   "home_state_total": 2239678.32,
+   "home_state_total": 2257428.32,
    "home_state_share": 83,
    "top": [
     {
      "state": "TX",
      "state_full": "Texas",
-     "total": 2239678.32,
-     "count": 2541
+     "total": 2257428.32,
+     "count": 2578
     },
     {
      "state": "CA",
      "state_full": "California",
-     "total": 100298.06,
-     "count": 200
+     "total": 107398.06,
+     "count": 206
     },
     {
      "state": "IL",
      "state_full": "Illinois",
-     "total": 43225.0,
-     "count": 57
+     "total": 44375.0,
+     "count": 59
     },
     {
      "state": "NY",
@@ -484,8 +484,14 @@
     {
      "state": "MA",
      "state_full": "Massachusetts",
-     "total": 28008.5,
-     "count": 60
+     "total": 28258.5,
+     "count": 61
+    },
+    {
+     "state": "VA",
+     "state_full": "Virginia",
+     "total": 26916.26,
+     "count": 44
     },
     {
      "state": "FL",
@@ -494,22 +500,16 @@
      "count": 59
     },
     {
-     "state": "VA",
-     "state_full": "Virginia",
-     "total": 24666.26,
-     "count": 41
+     "state": "MD",
+     "state_full": "Maryland",
+     "total": 21250.0,
+     "count": 47
     },
     {
      "state": "CO",
      "state_full": "Colorado",
-     "total": 20300.0,
-     "count": 34
-    },
-    {
-     "state": "MD",
-     "state_full": "Maryland",
-     "total": 19725.0,
-     "count": 37
+     "total": 20500.0,
+     "count": 36
     },
     {
      "state": "CT",
@@ -529,8 +529,8 @@
     },
     {
      "employer": "KIRKLAND & ELLIS LLP",
-     "total": 46360.0,
-     "count": 51
+     "total": 46860.0,
+     "count": 53
     },
     {
      "employer": "NORTON ROSE FULBRIGHT US LLP",
@@ -576,7 +576,7 @@
    "note": "Itemized donations from individuals (over $200), grouped by the employer donors listed, as spelled in FEC records. Retired, self-employed and not-employed entries are left out."
   }
  },
- "detail_fetched_ts": 1795781980.5237372,
+ "detail_fetched_ts": 1796387185.9490902,
  "sources": {
   "summary": "FEC candidate summary file (weball)",
   "pac_contributions": "FEC contributions from committees to candidates (pas2), direct and in-kind contributions; outside spending from independent expenditures in the same file",

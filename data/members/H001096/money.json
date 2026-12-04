@@ -4,15 +4,15 @@
  "cycle": 2026,
  "candidate_id": "H2WY00166",
  "summary": {
-  "receipts": 2810753.95,
-  "individual_contributions": 1473761.71,
-  "pac_contributions": 659446.24,
+  "receipts": 3083740.87,
+  "individual_contributions": 1567784.52,
+  "pac_contributions": 728946.24,
   "party_contributions": 62000.0,
   "candidate_contributions": 0.0,
   "candidate_loans": 0.0,
-  "transfers_from_authorized": 565559.36,
-  "cash_on_hand": 439421.69,
-  "coverage_end": "10/14/2026"
+  "transfers_from_authorized": 674319.24,
+  "cash_on_hand": 92214.4,
+  "coverage_end": "11/23/2026"
  },
  "pac_contributions": [
   {
@@ -483,20 +483,20 @@
   "committee_id": "C00788943",
   "committee_name": "HAGEMAN FOR WYOMING",
   "coverage_start": "2025-01-01T00:00:00",
-  "coverage_end": "2026-10-14T00:00:00",
-  "receipts": 2810753.95,
+  "coverage_end": "2026-11-23T00:00:00",
+  "receipts": 3083740.87,
   "amounts": {
-   "individuals_200_or_less": 626186.39,
-   "individuals_over_200": 847575.32,
-   "pacs_and_parties": 721446.24,
+   "individuals_200_or_less": 636872.26,
+   "individuals_over_200": 930912.26,
+   "pacs_and_parties": 790946.24,
    "candidate_own": 0.0,
-   "transfers_from_authorized": 565559.36,
-   "other_receipts": 42515.38
+   "transfers_from_authorized": 674319.24,
+   "other_receipts": 42869.05
   },
   "types": [
    [
     "Individuals giving $200 or less",
-    28
+    27
    ],
    [
     "Individuals giving more than $200",
@@ -504,7 +504,7 @@
    ],
    [
     "PACs and party committees",
-    33
+    34
    ],
    [
     "Candidate’s own money",
@@ -512,70 +512,70 @@
    ]
   ],
   "donor_states": {
-   "itemized_total": 1450961.95,
+   "itemized_total": 1572794.9,
    "home_state": "WY",
-   "home_state_total": 305225.39,
-   "home_state_share": 21,
+   "home_state_total": 308598.49,
+   "home_state_share": 20,
    "top": [
     {
      "state": "WY",
      "state_full": "Wyoming",
-     "total": 305225.39,
-     "count": 499
+     "total": 308598.49,
+     "count": 534
     },
     {
      "state": "TX",
      "state_full": "Texas",
-     "total": 192130.92,
-     "count": 2452
+     "total": 208010.98,
+     "count": 2535
     },
     {
      "state": "FL",
      "state_full": "Florida",
-     "total": 167652.97,
-     "count": 2016
+     "total": 191336.13,
+     "count": 2154
     },
     {
      "state": "CA",
      "state_full": "California",
-     "total": 120694.17,
-     "count": 1817
+     "total": 147160.87,
+     "count": 1929
     },
     {
      "state": "VA",
      "state_full": "Virginia",
-     "total": 79119.15,
-     "count": 574
+     "total": 80950.94,
+     "count": 599
     },
     {
      "state": "NY",
      "state_full": "New York",
-     "total": 51781.65,
-     "count": 513
+     "total": 62620.83,
+     "count": 540
     },
     {
      "state": "CO",
      "state_full": "Colorado",
-     "total": 49347.36,
-     "count": 269
+     "total": 49649.74,
+     "count": 282
     },
     {
      "state": "IL",
      "state_full": "Illinois",
-     "total": 46638.1,
-     "count": 541
+     "total": 48924.78,
+     "count": 562
     },
     {
      "state": "AZ",
      "state_full": "Arizona",
-     "total": 42720.74,
-     "count": 668
+     "total": 43957.07,
+     "count": 689
     },
     {
      "state": "DC",
      "state_full": "District Of Columbia",
-     "total": 32582.04,
-     "count": 51
+     "total": 37000.15,
+     "count": 56
     }
    ],
    "note": "Itemized donations from individuals (over $200), by the donor's state."
@@ -584,8 +584,8 @@
    "top": [
     {
      "employer": "ENTREPRENEUR",
-     "total": 19445.25,
-     "count": 20
+     "total": 26445.25,
+     "count": 22
     },
     {
      "employer": "THE BERNHARDT GROUP",
@@ -598,32 +598,7 @@
      "count": 8
     },
     {
-     "employer": "TW LEWIS CO",
-     "total": 7000.0,
-     "count": 2
-    },
-    {
-     "employer": "BARTLETT AND CO",
-     "total": 7000.0,
-     "count": 2
-    },
-    {
-     "employer": "MILLER STRATEGIES LLC",
-     "total": 7000.0,
-     "count": 2
-    },
-    {
-     "employer": "DUCHOSSOIS CAPITAL MANAGEMENT",
-     "total": 7000.0,
-     "count": 2
-    },
-    {
-     "employer": "21ST CENTURE ONCOLOGY",
-     "total": 7000.0,
-     "count": 2
-    },
-    {
-     "employer": "CHARLES SCHWAB CORPORATION",
+     "employer": "AUDAX GROUP",
      "total": 7000.0,
      "count": 2
     },
@@ -631,12 +606,37 @@
      "employer": "GCP CAPITAL PARTNERS LLC",
      "total": 7000.0,
      "count": 2
+    },
+    {
+     "employer": "MP MATERIALS",
+     "total": 7000.0,
+     "count": 3
+    },
+    {
+     "employer": "ACQUEST",
+     "total": 7000.0,
+     "count": 2
+    },
+    {
+     "employer": "BRIDGER PIPELINE",
+     "total": 7000.0,
+     "count": 4
+    },
+    {
+     "employer": "THE ANSCHUTZ CORPORATION",
+     "total": 7000.0,
+     "count": 2
+    },
+    {
+     "employer": "TW LEWIS CO",
+     "total": 7000.0,
+     "count": 2
     }
    ],
    "note": "Itemized donations from individuals (over $200), grouped by the employer donors listed, as spelled in FEC records. Retired, self-employed and not-employed entries are left out."
   }
  },
- "detail_fetched_ts": 1795781980.5237372,
+ "detail_fetched_ts": 1796387185.9490902,
  "sources": {
   "summary": "FEC candidate summary file (weball)",
   "pac_contributions": "FEC contributions from committees to candidates (pas2), direct and in-kind contributions; outside spending from independent expenditures in the same file",

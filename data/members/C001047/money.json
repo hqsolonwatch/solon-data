@@ -4,15 +4,15 @@
  "cycle": 2026,
  "candidate_id": "S4WV00159",
  "summary": {
-  "receipts": 5449866.0,
-  "individual_contributions": 2887813.71,
-  "pac_contributions": 2047937.02,
+  "receipts": 5679431.97,
+  "individual_contributions": 3012799.14,
+  "pac_contributions": 2114437.02,
   "party_contributions": 62050.0,
   "candidate_contributions": 0.0,
   "candidate_loans": 0.0,
-  "transfers_from_authorized": 451989.03,
-  "cash_on_hand": 3071076.35,
-  "coverage_end": "10/14/2026"
+  "transfers_from_authorized": 490069.57,
+  "cash_on_hand": 2723864.26,
+  "coverage_end": "11/23/2026"
  },
  "pac_contributions": [
   {
@@ -594,7 +594,7 @@
   {
    "committee_id": "C00267849",
    "name": "ALLIED PILOTS ASSOCIATION POLITICAL ACTION COMMITTEE",
-   "connected_org": null,
+   "connected_org": "ALLIED PILOTS ASSOCIATION",
    "total": 6000.0
   },
   {
@@ -2790,7 +2790,7 @@
   {
    "committee_id": "C00295097",
    "name": "AMERICAN IRON AND STEEL INSTITUTE POLITICAL ACTION COMMITTEE (STEEL PAC)",
-   "connected_org": "AMERICAN IRON AND STEEL INSTITUTE",
+   "connected_org": null,
    "total": 1000.0
   },
   {
@@ -3006,7 +3006,7 @@
   {
    "committee_id": "C00149948",
    "name": "SMALL BUSINESS COUNCIL OF AMERICA-PAC, INC.",
-   "connected_org": "SMALL BUSINESS COUNCIL OF AMERICA",
+   "connected_org": null,
    "total": 1000.0
   },
   {
@@ -3205,14 +3205,14 @@
   "committee_id": "C00539825",
   "committee_name": "CAPITO FOR WEST VIRGINIA",
   "coverage_start": "2025-01-01T00:00:00",
-  "coverage_end": "2026-10-14T00:00:00",
-  "receipts": 5449866.0,
+  "coverage_end": "2026-11-23T00:00:00",
+  "receipts": 5679431.97,
   "amounts": {
-   "individuals_200_or_less": 141989.0,
-   "individuals_over_200": 2745824.71,
-   "pacs_and_parties": 2109987.02,
+   "individuals_200_or_less": 173573.96,
+   "individuals_over_200": 2839225.18,
+   "pacs_and_parties": 2176487.02,
    "candidate_own": 0.0,
-   "transfers_from_authorized": 451989.03,
+   "transfers_from_authorized": 490069.57,
    "other_receipts": 76.24
   },
   "types": [
@@ -3358,7 +3358,7 @@
    "note": "Itemized donations from individuals (over $200), grouped by the employer donors listed, as spelled in FEC records. Retired, self-employed and not-employed entries are left out."
   }
  },
- "detail_fetched_ts": 1795781980.5237372,
+ "detail_fetched_ts": 1796387185.9490902,
  "sources": {
   "summary": "FEC candidate summary file (weball)",
   "pac_contributions": "FEC contributions from committees to candidates (pas2), direct and in-kind contributions; outside spending from independent expenditures in the same file",

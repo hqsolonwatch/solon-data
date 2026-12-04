@@ -4,15 +4,15 @@
  "cycle": 2026,
  "candidate_id": "H0WA02080",
  "summary": {
-  "receipts": 2625476.25,
-  "individual_contributions": 1045886.87,
-  "pac_contributions": 1536825.0,
+  "receipts": 2845798.91,
+  "individual_contributions": 1140209.53,
+  "pac_contributions": 1642825.0,
   "party_contributions": 0.0,
   "candidate_contributions": 0.0,
   "candidate_loans": 0.0,
   "transfers_from_authorized": 0.0,
-  "cash_on_hand": 537475.94,
-  "coverage_end": "10/14/2026"
+  "cash_on_hand": 513653.67,
+  "coverage_end": "11/23/2026"
  },
  "pac_contributions": [
   {
@@ -102,7 +102,7 @@
   {
    "committee_id": "C00267849",
    "name": "ALLIED PILOTS ASSOCIATION POLITICAL ACTION COMMITTEE",
-   "connected_org": null,
+   "connected_org": "ALLIED PILOTS ASSOCIATION",
    "total": 10000.0
   },
   {
@@ -1728,7 +1728,7 @@
   {
    "committee_id": "C00419911",
    "name": "LUMEN TECHNOLOGIES, INC. POLITICAL ACTION COMMITTEE",
-   "connected_org": null,
+   "connected_org": "LUMEN TECHNOLOGIES, INC.",
    "total": 1000.0
   },
   {
@@ -1977,15 +1977,15 @@
   "committee_id": "C00345546",
   "committee_name": "CITIZENS TO ELECT RICK LARSEN",
   "coverage_start": "2025-01-01T00:00:00",
-  "coverage_end": "2026-10-14T00:00:00",
-  "receipts": 2625476.25,
+  "coverage_end": "2026-11-23T00:00:00",
+  "receipts": 2845798.91,
   "amounts": {
-   "individuals_200_or_less": 137499.17,
-   "individuals_over_200": 908387.7,
-   "pacs_and_parties": 1536825.0,
+   "individuals_200_or_less": 145131.63,
+   "individuals_over_200": 995077.9,
+   "pacs_and_parties": 1642825.0,
    "candidate_own": 0.0,
    "transfers_from_authorized": 0.0,
-   "other_receipts": 240.71
+   "other_receipts": 20240.71
   },
   "types": [
    [
@@ -1994,11 +1994,11 @@
    ],
    [
     "Individuals giving more than $200",
-    35
+    36
    ],
    [
     "PACs and party committees",
-    60
+    59
    ],
    [
     "Candidate’s own money",
@@ -2130,7 +2130,7 @@
    "note": "Itemized donations from individuals (over $200), grouped by the employer donors listed, as spelled in FEC records. Retired, self-employed and not-employed entries are left out."
   }
  },
- "detail_fetched_ts": 1795781980.5237372,
+ "detail_fetched_ts": 1796387185.9490902,
  "sources": {
   "summary": "FEC candidate summary file (weball)",
   "pac_contributions": "FEC contributions from committees to candidates (pas2), direct and in-kind contributions; outside spending from independent expenditures in the same file",

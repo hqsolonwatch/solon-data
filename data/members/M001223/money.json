@@ -4,15 +4,15 @@
  "cycle": 2026,
  "candidate_id": "H2RI02184",
  "summary": {
-  "receipts": 1612494.98,
-  "individual_contributions": 897642.68,
-  "pac_contributions": 619000.0,
+  "receipts": 1691943.15,
+  "individual_contributions": 923486.68,
+  "pac_contributions": 667500.0,
   "party_contributions": 0.0,
   "candidate_contributions": 0.0,
   "candidate_loans": 0.0,
   "transfers_from_authorized": 20120.76,
-  "cash_on_hand": 1580193.79,
-  "coverage_end": "10/14/2026"
+  "cash_on_hand": 1506166.11,
+  "coverage_end": "11/23/2026"
  },
  "pac_contributions": [
   {
@@ -96,7 +96,7 @@
   {
    "committee_id": "C00903880",
    "name": "ABUNDANCE PAC",
-   "connected_org": null,
+   "connected_org": "NONE",
    "total": 10000.0
   },
   {
@@ -528,7 +528,7 @@
   {
    "committee_id": "C00267849",
    "name": "ALLIED PILOTS ASSOCIATION POLITICAL ACTION COMMITTEE",
-   "connected_org": null,
+   "connected_org": "ALLIED PILOTS ASSOCIATION",
    "total": 2500.0
   },
   {
@@ -1086,15 +1086,15 @@
   "committee_id": "C00802504",
   "committee_name": "MAGAZINER FOR CONGRESS",
   "coverage_start": "2025-01-01T00:00:00",
-  "coverage_end": "2026-10-14T00:00:00",
-  "receipts": 1612494.98,
+  "coverage_end": "2026-11-23T00:00:00",
+  "receipts": 1691943.15,
   "amounts": {
-   "individuals_200_or_less": 62759.26,
-   "individuals_over_200": 834883.42,
-   "pacs_and_parties": 619000.0,
+   "individuals_200_or_less": 65852.26,
+   "individuals_over_200": 857634.42,
+   "pacs_and_parties": 667500.0,
    "candidate_own": 0.0,
    "transfers_from_authorized": 20120.76,
-   "other_receipts": 71120.23
+   "other_receipts": 75428.72
   },
   "types": [
    [
@@ -1103,11 +1103,11 @@
    ],
    [
     "Individuals giving more than $200",
-    55
+    54
    ],
    [
     "PACs and party committees",
-    41
+    42
    ],
    [
     "Candidate’s own money",
@@ -1115,40 +1115,46 @@
    ]
   ],
   "donor_states": {
-   "itemized_total": 749176.42,
+   "itemized_total": 828138.42,
    "home_state": "RI",
-   "home_state_total": 524270.0,
-   "home_state_share": 70,
+   "home_state_total": 563887.0,
+   "home_state_share": 68,
    "top": [
     {
      "state": "RI",
      "state_full": "Rhode Island",
-     "total": 524270.0,
-     "count": 953
+     "total": 563887.0,
+     "count": 1090
     },
     {
      "state": "MA",
      "state_full": "Massachusetts",
-     "total": 59800.0,
-     "count": 51
+     "total": 62300.0,
+     "count": 56
     },
     {
      "state": "FL",
      "state_full": "Florida",
-     "total": 51635.0,
-     "count": 66
-    },
-    {
-     "state": "NY",
-     "state_full": "New York",
-     "total": 26675.0,
-     "count": 32
+     "total": 51915.0,
+     "count": 69
     },
     {
      "state": "CA",
      "state_full": "California",
-     "total": 15500.0,
-     "count": 10
+     "total": 36600.0,
+     "count": 17
+    },
+    {
+     "state": "NY",
+     "state_full": "New York",
+     "total": 30440.0,
+     "count": 35
+    },
+    {
+     "state": "DC",
+     "state_full": "District Of Columbia",
+     "total": 13250.0,
+     "count": 18
     },
     {
      "state": "VA",
@@ -1157,16 +1163,10 @@
      "count": 7
     },
     {
-     "state": "DC",
-     "state_full": "District Of Columbia",
-     "total": 7250.0,
-     "count": 12
-    },
-    {
      "state": "CT",
      "state_full": "Connecticut",
-     "total": 6971.42,
-     "count": 2
+     "total": 7471.42,
+     "count": 3
     },
     {
      "state": "CO",
@@ -1201,22 +1201,7 @@
      "count": 2
     },
     {
-     "employer": "EVERWATCH",
-     "total": 7000.0,
-     "count": 3
-    },
-    {
-     "employer": "METROPOLITAN WEALTH MANAGEMENT",
-     "total": 7000.0,
-     "count": 2
-    },
-    {
-     "employer": "BLUEWATER WIRELESS",
-     "total": 7000.0,
-     "count": 2
-    },
-    {
-     "employer": "J. GOODISON COMPANY, INC.",
+     "employer": "TRAJECTORY LABS",
      "total": 7000.0,
      "count": 2
     },
@@ -1226,20 +1211,35 @@
      "count": 2
     },
     {
+     "employer": "PLANT CITY",
+     "total": 7000.0,
+     "count": 3
+    },
+    {
+     "employer": "J. GOODISON COMPANY, INC.",
+     "total": 7000.0,
+     "count": 2
+    },
+    {
+     "employer": "ANTHROPIC PBC",
+     "total": 7000.0,
+     "count": 2
+    },
+    {
      "employer": "ARC ADVISORY SERVICES",
      "total": 7000.0,
      "count": 2
     },
     {
-     "employer": "PLANT CITY",
+     "employer": "ANTHROPIC",
      "total": 7000.0,
-     "count": 3
+     "count": 2
     }
    ],
    "note": "Itemized donations from individuals (over $200), grouped by the employer donors listed, as spelled in FEC records. Retired, self-employed and not-employed entries are left out."
   }
  },
- "detail_fetched_ts": 1795781980.5237372,
+ "detail_fetched_ts": 1796387185.9490902,
  "sources": {
   "summary": "FEC candidate summary file (weball)",
   "pac_contributions": "FEC contributions from committees to candidates (pas2), direct and in-kind contributions; outside spending from independent expenditures in the same file",

@@ -4,15 +4,15 @@
  "cycle": 2026,
  "candidate_id": "H0TN04195",
  "summary": {
-  "receipts": 667181.2,
-  "individual_contributions": 287375.07,
-  "pac_contributions": 378750.0,
+  "receipts": 719577.45,
+  "individual_contributions": 315688.18,
+  "pac_contributions": 402833.14,
   "party_contributions": 0.0,
   "candidate_contributions": 0.0,
   "candidate_loans": 0.0,
   "transfers_from_authorized": 0.0,
-  "cash_on_hand": 525033.64,
-  "coverage_end": "10/14/2026"
+  "cash_on_hand": 364296.92,
+  "coverage_end": "11/23/2026"
  },
  "pac_contributions": [
   {
@@ -553,12 +553,12 @@
   "committee_id": "C00464073",
   "committee_name": "FRIENDS OF SCOTT DESJARLAIS",
   "coverage_start": "2025-01-01T00:00:00",
-  "coverage_end": "2026-10-14T00:00:00",
-  "receipts": 667181.2,
+  "coverage_end": "2026-11-23T00:00:00",
+  "receipts": 719577.45,
   "amounts": {
-   "individuals_200_or_less": 1890.07,
-   "individuals_over_200": 285485.0,
-   "pacs_and_parties": 378750.0,
+   "individuals_200_or_less": 11403.18,
+   "individuals_over_200": 304285.0,
+   "pacs_and_parties": 402833.14,
    "candidate_own": 0.0,
    "transfers_from_authorized": 0.0,
    "other_receipts": 0.0
@@ -566,15 +566,15 @@
   "types": [
    [
     "Individuals giving $200 or less",
-    0
+    2
    ],
    [
     "Individuals giving more than $200",
-    43
+    42
    ],
    [
     "PACs and party committees",
-    57
+    56
    ],
    [
     "Candidate’s own money",
@@ -706,7 +706,7 @@
    "note": "Itemized donations from individuals (over $200), grouped by the employer donors listed, as spelled in FEC records. Retired, self-employed and not-employed entries are left out."
   }
  },
- "detail_fetched_ts": 1795781980.5237372,
+ "detail_fetched_ts": 1796387185.9490902,
  "sources": {
   "summary": "FEC candidate summary file (weball)",
   "pac_contributions": "FEC contributions from committees to candidates (pas2), direct and in-kind contributions; outside spending from independent expenditures in the same file",

@@ -1,0 +1,491 @@
+{
+ "bill": "hr3495-119",
+ "filing_years": [
+  2025,
+  2026
+ ],
+ "fetched_ts": 1796388055,
+ "report_count": 31,
+ "clients": [
+  {
+   "client": "NATIONAL ASSOCIATION OF REALTORS",
+   "display_name": "National Association of Realtors",
+   "reports": 5,
+   "latest_report_amount": 27400000.0,
+   "latest_report": "42cee678-7b46-4fec-bcc9-d67a7b34c86e",
+   "latest_report_period": "2026 third_quarter",
+   "pac_ids": [
+    "C00030718",
+    "C00363986"
+   ],
+   "pac_names": [
+    "NATIONAL ASSOCIATION OF REALTORS POLITICAL ACTION COMMITTEE",
+    "TEXAS ASSOCIATION OF REALTORS FEDERAL POLITICAL ACTION COMMITTEE-FEDPAC"
+   ]
+  },
+  {
+   "client": "ALTICOR INC",
+   "display_name": "Alticor",
+   "reports": 6,
+   "latest_report_amount": 155000.0,
+   "latest_report": "54d63365-22a2-444d-84ae-419e11d3e4a5",
+   "latest_report_period": "2026 third_quarter",
+   "pac_ids": [
+    "C00034884"
+   ],
+   "pac_names": [
+    "ALTICOR, INC. POLITICAL ACTION COMMITTEE ALTIPAC"
+   ]
+  },
+  {
+   "client": "CALIFORNIA ASSOCIATION OF REALTORS",
+   "display_name": "California Association of Realtors",
+   "reports": 6,
+   "latest_report_amount": 40805.0,
+   "latest_report": "a6deb92c-9392-43df-805f-6a34cb72e91f",
+   "latest_report_period": "2026 third_quarter",
+   "pac_ids": [
+    "C00083279"
+   ],
+   "pac_names": [
+    "CALIFORNIA REAL ESTATE POLITICAL ACTION COMMITTEE/FEDERAL - CALIFORNIA ASSOCIATION OF REALTORS"
+   ]
+  },
+  {
+   "client": "USANA HEALTH SCIENCES INC.",
+   "display_name": "Usana Health Sciences",
+   "reports": 4,
+   "latest_report_amount": 20000.0,
+   "latest_report": "13fb4427-db2a-4358-9f52-c2645349a70e",
+   "latest_report_period": "2026 third_quarter",
+   "pac_ids": [
+    "C00709295"
+   ],
+   "pac_names": [
+    "USANA HEALTH SCIENCES, INC PAC"
+   ]
+  },
+  {
+   "client": "DOTERRA INTERNATIONAL LLC",
+   "display_name": "Doterra International",
+   "reports": 3,
+   "latest_report_amount": 10000.0,
+   "latest_report": "c1dcfa36-8fd6-42ab-a1b3-4ce8aa7fcbe1",
+   "latest_report_period": "2026 third_quarter",
+   "pac_ids": [],
+   "pac_names": []
+  },
+  {
+   "client": "DOTERRA",
+   "display_name": "Doterra",
+   "reports": 2,
+   "latest_report_amount": 10000.0,
+   "latest_report": "31c46ad4-2fdc-458d-812b-8f1302fa96aa",
+   "latest_report_period": "2026 third_quarter",
+   "pac_ids": [],
+   "pac_names": []
+  },
+  {
+   "client": "DIRECT SELLING ASSOCIATION",
+   "display_name": "Direct Selling Association",
+   "reports": 5,
+   "latest_report_amount": null,
+   "latest_report": "f6a39fd1-b408-42e8-ad9c-002a0fc12195",
+   "latest_report_period": "2026 third_quarter",
+   "pac_ids": [
+    "C00078535"
+   ],
+   "pac_names": [
+    "DIRECT SELLING ASSOCIATION POLITICAL ACTION COMMITTEE"
+   ]
+  }
+ ],
+ "groups_shown": [
+  {
+   "client": "NATIONAL ASSOCIATION OF REALTORS",
+   "display_name": "National Association of Realtors",
+   "reports": 5,
+   "latest_report_amount": 27400000.0,
+   "latest_report": "42cee678-7b46-4fec-bcc9-d67a7b34c86e",
+   "latest_report_period": "2026 third_quarter",
+   "pac_ids": [
+    "C00030718",
+    "C00363986"
+   ],
+   "pac_names": [
+    "NATIONAL ASSOCIATION OF REALTORS POLITICAL ACTION COMMITTEE",
+    "TEXAS ASSOCIATION OF REALTORS FEDERAL POLITICAL ACTION COMMITTEE-FEDPAC"
+   ]
+  },
+  {
+   "client": "ALTICOR INC",
+   "display_name": "Alticor",
+   "reports": 6,
+   "latest_report_amount": 155000.0,
+   "latest_report": "54d63365-22a2-444d-84ae-419e11d3e4a5",
+   "latest_report_period": "2026 third_quarter",
+   "pac_ids": [
+    "C00034884"
+   ],
+   "pac_names": [
+    "ALTICOR, INC. POLITICAL ACTION COMMITTEE ALTIPAC"
+   ]
+  },
+  {
+   "client": "CALIFORNIA ASSOCIATION OF REALTORS",
+   "display_name": "California Association of Realtors",
+   "reports": 6,
+   "latest_report_amount": 40805.0,
+   "latest_report": "a6deb92c-9392-43df-805f-6a34cb72e91f",
+   "latest_report_period": "2026 third_quarter",
+   "pac_ids": [
+    "C00083279"
+   ],
+   "pac_names": [
+    "CALIFORNIA REAL ESTATE POLITICAL ACTION COMMITTEE/FEDERAL - CALIFORNIA ASSOCIATION OF REALTORS"
+   ]
+  },
+  {
+   "client": "USANA HEALTH SCIENCES INC.",
+   "display_name": "Usana Health Sciences",
+   "reports": 4,
+   "latest_report_amount": 20000.0,
+   "latest_report": "13fb4427-db2a-4358-9f52-c2645349a70e",
+   "latest_report_period": "2026 third_quarter",
+   "pac_ids": [
+    "C00709295"
+   ],
+   "pac_names": [
+    "USANA HEALTH SCIENCES, INC PAC"
+   ]
+  },
+  {
+   "client": "DIRECT SELLING ASSOCIATION",
+   "display_name": "Direct Selling Association",
+   "reports": 5,
+   "latest_report_amount": null,
+   "latest_report": "f6a39fd1-b408-42e8-ad9c-002a0fc12195",
+   "latest_report_period": "2026 third_quarter",
+   "pac_ids": [
+    "C00078535"
+   ],
+   "pac_names": [
+    "DIRECT SELLING ASSOCIATION POLITICAL ACTION COMMITTEE"
+   ]
+  }
+ ],
+ "rule": "Groups shown: up to 5 groups that have a federal PAC, ranked by the lobbying amount on their latest report naming the bill.",
+ "filings": [
+  {
+   "filing_uuid": "72497a1d-2191-47f4-9a54-aa2c14220fa1",
+   "year": 2025,
+   "period": "second_quarter",
+   "posted": "2025-07-17T10:44:22-04:00",
+   "amount": 155000.0,
+   "registrant": "ALTICOR INC.",
+   "client": "ALTICOR INC",
+   "url": "https://lda.gov/filings/public/filing/72497a1d-2191-47f4-9a54-aa2c14220fa1/print/"
+  },
+  {
+   "filing_uuid": "9bcf547b-7c3a-463e-b7ad-837936a780de",
+   "year": 2025,
+   "period": "second_quarter",
+   "posted": "2025-07-18T13:04:42-04:00",
+   "amount": 81682.0,
+   "registrant": "CALIFORNIA ASSOCIATION OF REALTORS",
+   "client": "CALIFORNIA ASSOCIATION OF REALTORS",
+   "url": "https://lda.gov/filings/public/filing/9bcf547b-7c3a-463e-b7ad-837936a780de/print/"
+  },
+  {
+   "filing_uuid": "a8986cb6-a6bb-4ab7-910a-5e88adcf29aa",
+   "year": 2025,
+   "period": "third_quarter",
+   "posted": "2025-10-14T17:16:53-04:00",
+   "amount": 7625.0,
+   "registrant": "CALIFORNIA ASSOCIATION OF REALTORS",
+   "client": "CALIFORNIA ASSOCIATION OF REALTORS",
+   "url": "https://lda.gov/filings/public/filing/a8986cb6-a6bb-4ab7-910a-5e88adcf29aa/print/"
+  },
+  {
+   "filing_uuid": "e211c869-b8d4-4d4a-890a-35bc46df5d8d",
+   "year": 2025,
+   "period": "third_quarter",
+   "posted": "2025-10-20T18:47:00-04:00",
+   "amount": 10980000.0,
+   "registrant": "NATIONAL ASSOCIATION OF REALTORS",
+   "client": "NATIONAL ASSOCIATION OF REALTORS",
+   "url": "https://lda.gov/filings/public/filing/e211c869-b8d4-4d4a-890a-35bc46df5d8d/print/"
+  },
+  {
+   "filing_uuid": "ff97812c-e764-40d3-91e1-0ea2f1df0411",
+   "year": 2025,
+   "period": "third_quarter",
+   "posted": "2025-11-06T12:35:55-05:00",
+   "amount": 155000.0,
+   "registrant": "ALTICOR INC.",
+   "client": "ALTICOR INC",
+   "url": "https://lda.gov/filings/public/filing/ff97812c-e764-40d3-91e1-0ea2f1df0411/print/"
+  },
+  {
+   "filing_uuid": "b9dd9d1b-ba66-4883-a47e-9c1c33b5ea20",
+   "year": 2025,
+   "period": "fourth_quarter",
+   "posted": "2026-01-20T11:37:52-05:00",
+   "amount": 155000.0,
+   "registrant": "ALTICOR INC.",
+   "client": "ALTICOR INC",
+   "url": "https://lda.gov/filings/public/filing/b9dd9d1b-ba66-4883-a47e-9c1c33b5ea20/print/"
+  },
+  {
+   "filing_uuid": "24cbf4da-1588-4f09-90be-142a399d250b",
+   "year": 2025,
+   "period": "fourth_quarter",
+   "posted": "2026-01-20T16:35:33-05:00",
+   "amount": 15850000.0,
+   "registrant": "NATIONAL ASSOCIATION OF REALTORS",
+   "client": "NATIONAL ASSOCIATION OF REALTORS",
+   "url": "https://lda.gov/filings/public/filing/24cbf4da-1588-4f09-90be-142a399d250b/print/"
+  },
+  {
+   "filing_uuid": "7159973c-7914-4853-886f-80a16df35476",
+   "year": 2025,
+   "period": "fourth_quarter",
+   "posted": "2026-01-20T19:25:38-05:00",
+   "amount": 20000.0,
+   "registrant": "MICHAEL BEST STRATEGIES LLC",
+   "client": "USANA HEALTH SCIENCES INC.",
+   "url": "https://lda.gov/filings/public/filing/7159973c-7914-4853-886f-80a16df35476/print/"
+  },
+  {
+   "filing_uuid": "022d1dc7-0ed7-44e9-a2ef-e26fde06bb04",
+   "year": 2025,
+   "period": "fourth_quarter",
+   "posted": "2026-01-21T11:30:52-05:00",
+   "amount": 80000.0,
+   "registrant": "CALIFORNIA ASSOCIATION OF REALTORS",
+   "client": "CALIFORNIA ASSOCIATION OF REALTORS",
+   "url": "https://lda.gov/filings/public/filing/022d1dc7-0ed7-44e9-a2ef-e26fde06bb04/print/"
+  },
+  {
+   "filing_uuid": "e688f16c-99d9-45f3-b944-f85a282282b0",
+   "year": 2025,
+   "period": "third_quarter",
+   "posted": "2025-10-15T21:49:08-04:00",
+   "amount": null,
+   "registrant": "DIRECT SELLING ASSOCIATION",
+   "client": "DIRECT SELLING ASSOCIATION",
+   "url": "https://lda.gov/filings/public/filing/e688f16c-99d9-45f3-b944-f85a282282b0/print/"
+  },
+  {
+   "filing_uuid": "84bdfeac-bc20-450c-94c4-97ba07e27309",
+   "year": 2025,
+   "period": "fourth_quarter",
+   "posted": "2026-01-09T15:08:47-05:00",
+   "amount": null,
+   "registrant": "DIRECT SELLING ASSOCIATION",
+   "client": "DIRECT SELLING ASSOCIATION",
+   "url": "https://lda.gov/filings/public/filing/84bdfeac-bc20-450c-94c4-97ba07e27309/print/"
+  },
+  {
+   "filing_uuid": "75c1b26f-d5c1-4fb7-b98d-0b0cb1fb5c90",
+   "year": 2026,
+   "period": "first_quarter",
+   "posted": "2026-04-17T15:46:14-04:00",
+   "amount": 72885.0,
+   "registrant": "CALIFORNIA ASSOCIATION OF REALTORS",
+   "client": "CALIFORNIA ASSOCIATION OF REALTORS",
+   "url": "https://lda.gov/filings/public/filing/75c1b26f-d5c1-4fb7-b98d-0b0cb1fb5c90/print/"
+  },
+  {
+   "filing_uuid": "41d2d272-6094-49db-b5d5-65afd012daf1",
+   "year": 2026,
+   "period": "first_quarter",
+   "posted": "2026-04-20T16:30:23-04:00",
+   "amount": 15460000.0,
+   "registrant": "NATIONAL ASSOCIATION OF REALTORS",
+   "client": "NATIONAL ASSOCIATION OF REALTORS",
+   "url": "https://lda.gov/filings/public/filing/41d2d272-6094-49db-b5d5-65afd012daf1/print/"
+  },
+  {
+   "filing_uuid": "02b823dc-2596-41c7-ae0a-afa0b964961a",
+   "year": 2026,
+   "period": "first_quarter",
+   "posted": "2026-04-20T19:23:42-04:00",
+   "amount": 20000.0,
+   "registrant": "MICHAEL BEST STRATEGIES LLC",
+   "client": "USANA HEALTH SCIENCES INC.",
+   "url": "https://lda.gov/filings/public/filing/02b823dc-2596-41c7-ae0a-afa0b964961a/print/"
+  },
+  {
+   "filing_uuid": "d84886a6-3407-47e3-86bc-c70fe613c968",
+   "year": 2026,
+   "period": "first_quarter",
+   "posted": "2026-04-21T14:25:02-04:00",
+   "amount": 155000.0,
+   "registrant": "ALTICOR INC.",
+   "client": "ALTICOR INC",
+   "url": "https://lda.gov/filings/public/filing/d84886a6-3407-47e3-86bc-c70fe613c968/print/"
+  },
+  {
+   "filing_uuid": "9e3759f0-f238-4b24-9db8-26ad37bdecda",
+   "year": 2026,
+   "period": "second_quarter",
+   "posted": "2026-07-16T18:26:39-04:00",
+   "amount": 70762.0,
+   "registrant": "CALIFORNIA ASSOCIATION OF REALTORS",
+   "client": "CALIFORNIA ASSOCIATION OF REALTORS",
+   "url": "https://lda.gov/filings/public/filing/9e3759f0-f238-4b24-9db8-26ad37bdecda/print/"
+  },
+  {
+   "filing_uuid": "e8477631-df4c-4d40-8758-eca64b37b515",
+   "year": 2026,
+   "period": "second_quarter",
+   "posted": "2026-07-20T14:40:36-04:00",
+   "amount": 155000.0,
+   "registrant": "ALTICOR INC.",
+   "client": "ALTICOR INC",
+   "url": "https://lda.gov/filings/public/filing/e8477631-df4c-4d40-8758-eca64b37b515/print/"
+  },
+  {
+   "filing_uuid": "f87c36b2-3ce4-45cf-be60-b3c9722b08c3",
+   "year": 2026,
+   "period": "second_quarter",
+   "posted": "2026-07-20T15:57:57-04:00",
+   "amount": 14580000.0,
+   "registrant": "NATIONAL ASSOCIATION OF REALTORS",
+   "client": "NATIONAL ASSOCIATION OF REALTORS",
+   "url": "https://lda.gov/filings/public/filing/f87c36b2-3ce4-45cf-be60-b3c9722b08c3/print/"
+  },
+  {
+   "filing_uuid": "3215dc52-c810-41fc-a58b-c178c7e0b285",
+   "year": 2026,
+   "period": "second_quarter",
+   "posted": "2026-07-20T19:13:10-04:00",
+   "amount": 20000.0,
+   "registrant": "MICHAEL BEST STRATEGIES LLC",
+   "client": "USANA HEALTH SCIENCES INC.",
+   "url": "https://lda.gov/filings/public/filing/3215dc52-c810-41fc-a58b-c178c7e0b285/print/"
+  },
+  {
+   "filing_uuid": "54d63365-22a2-444d-84ae-419e11d3e4a5",
+   "year": 2026,
+   "period": "third_quarter",
+   "posted": "2026-10-20T09:20:29-04:00",
+   "amount": 155000.0,
+   "registrant": "ALTICOR INC.",
+   "client": "ALTICOR INC",
+   "url": "https://lda.gov/filings/public/filing/54d63365-22a2-444d-84ae-419e11d3e4a5/print/"
+  },
+  {
+   "filing_uuid": "a6deb92c-9392-43df-805f-6a34cb72e91f",
+   "year": 2026,
+   "period": "third_quarter",
+   "posted": "2026-10-20T12:30:09-04:00",
+   "amount": 40805.0,
+   "registrant": "CALIFORNIA ASSOCIATION OF REALTORS",
+   "client": "CALIFORNIA ASSOCIATION OF REALTORS",
+   "url": "https://lda.gov/filings/public/filing/a6deb92c-9392-43df-805f-6a34cb72e91f/print/"
+  },
+  {
+   "filing_uuid": "42cee678-7b46-4fec-bcc9-d67a7b34c86e",
+   "year": 2026,
+   "period": "third_quarter",
+   "posted": "2026-10-20T16:54:49-04:00",
+   "amount": 27400000.0,
+   "registrant": "NATIONAL ASSOCIATION OF REALTORS",
+   "client": "NATIONAL ASSOCIATION OF REALTORS",
+   "url": "https://lda.gov/filings/public/filing/42cee678-7b46-4fec-bcc9-d67a7b34c86e/print/"
+  },
+  {
+   "filing_uuid": "13fb4427-db2a-4358-9f52-c2645349a70e",
+   "year": 2026,
+   "period": "third_quarter",
+   "posted": "2026-10-20T19:44:43-04:00",
+   "amount": 20000.0,
+   "registrant": "MICHAEL BEST STRATEGIES LLC",
+   "client": "USANA HEALTH SCIENCES INC.",
+   "url": "https://lda.gov/filings/public/filing/13fb4427-db2a-4358-9f52-c2645349a70e/print/"
+  },
+  {
+   "filing_uuid": "2c1df85e-5ce8-4f4a-9de6-f01173ef1d29",
+   "year": 2026,
+   "period": "first_quarter",
+   "posted": "2026-04-17T10:14:33-04:00",
+   "amount": 10000.0,
+   "registrant": "VAN SCOYOC ASSOCIATES",
+   "client": "DOTERRA INTERNATIONAL LLC",
+   "url": "https://lda.gov/filings/public/filing/2c1df85e-5ce8-4f4a-9de6-f01173ef1d29/print/"
+  },
+  {
+   "filing_uuid": "90ff8fe7-391a-4b6f-90ed-9dce687d34db",
+   "year": 2026,
+   "period": "second_quarter",
+   "posted": "2026-07-17T08:40:57-04:00",
+   "amount": 20000.0,
+   "registrant": "VAN SCOYOC ASSOCIATES",
+   "client": "DOTERRA INTERNATIONAL LLC",
+   "url": "https://lda.gov/filings/public/filing/90ff8fe7-391a-4b6f-90ed-9dce687d34db/print/"
+  },
+  {
+   "filing_uuid": "c4bc1ecc-4a41-43bb-ad5a-246c271daa6d",
+   "year": 2026,
+   "period": "second_quarter",
+   "posted": "2026-07-19T17:55:48-04:00",
+   "amount": 10000.0,
+   "registrant": "ALBA CONSULTING",
+   "client": "DOTERRA",
+   "url": "https://lda.gov/filings/public/filing/c4bc1ecc-4a41-43bb-ad5a-246c271daa6d/print/"
+  },
+  {
+   "filing_uuid": "c1dcfa36-8fd6-42ab-a1b3-4ce8aa7fcbe1",
+   "year": 2026,
+   "period": "third_quarter",
+   "posted": "2026-10-19T16:40:39-04:00",
+   "amount": 10000.0,
+   "registrant": "VAN SCOYOC ASSOCIATES",
+   "client": "DOTERRA INTERNATIONAL LLC",
+   "url": "https://lda.gov/filings/public/filing/c1dcfa36-8fd6-42ab-a1b3-4ce8aa7fcbe1/print/"
+  },
+  {
+   "filing_uuid": "31c46ad4-2fdc-458d-812b-8f1302fa96aa",
+   "year": 2026,
+   "period": "third_quarter",
+   "posted": "2026-10-20T11:28:02-04:00",
+   "amount": 10000.0,
+   "registrant": "ALBA CONSULTING",
+   "client": "DOTERRA",
+   "url": "https://lda.gov/filings/public/filing/31c46ad4-2fdc-458d-812b-8f1302fa96aa/print/"
+  },
+  {
+   "filing_uuid": "95249975-9a28-4f43-9a5e-6ccebe99956b",
+   "year": 2026,
+   "period": "first_quarter",
+   "posted": "2026-04-01T13:30:04-04:00",
+   "amount": null,
+   "registrant": "DIRECT SELLING ASSOCIATION",
+   "client": "DIRECT SELLING ASSOCIATION",
+   "url": "https://lda.gov/filings/public/filing/95249975-9a28-4f43-9a5e-6ccebe99956b/print/"
+  },
+  {
+   "filing_uuid": "d5229646-46ab-4310-b494-f7b2bfca2f82",
+   "year": 2026,
+   "period": "second_quarter",
+   "posted": "2026-07-15T08:58:19-04:00",
+   "amount": null,
+   "registrant": "DIRECT SELLING ASSOCIATION",
+   "client": "DIRECT SELLING ASSOCIATION",
+   "url": "https://lda.gov/filings/public/filing/d5229646-46ab-4310-b494-f7b2bfca2f82/print/"
+  },
+  {
+   "filing_uuid": "f6a39fd1-b408-42e8-ad9c-002a0fc12195",
+   "year": 2026,
+   "period": "third_quarter",
+   "posted": "2026-10-05T12:37:39-04:00",
+   "amount": null,
+   "registrant": "DIRECT SELLING ASSOCIATION",
+   "client": "DIRECT SELLING ASSOCIATION",
+   "url": "https://lda.gov/filings/public/filing/f6a39fd1-b408-42e8-ad9c-002a0fc12195/print/"
+  }
+ ],
+ "source": "Lobbying Disclosure Act reports, lda.gov; PACs from the FEC committee file"
+}

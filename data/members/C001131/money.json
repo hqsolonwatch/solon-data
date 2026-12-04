@@ -4,15 +4,15 @@
  "cycle": 2026,
  "candidate_id": "H2TX35144",
  "summary": {
-  "receipts": 1382791.38,
-  "individual_contributions": 1028401.32,
-  "pac_contributions": 304220.0,
+  "receipts": 1473524.43,
+  "individual_contributions": 1062384.37,
+  "pac_contributions": 344220.0,
   "party_contributions": 0.0,
   "candidate_contributions": 0.0,
   "candidate_loans": 0.0,
-  "transfers_from_authorized": 40050.0,
-  "cash_on_hand": 544085.42,
-  "coverage_end": "10/14/2026"
+  "transfers_from_authorized": 56800.0,
+  "cash_on_hand": 556688.4,
+  "coverage_end": "11/23/2026"
  },
  "pac_contributions": [
   {
@@ -489,14 +489,14 @@
   "committee_id": "C00791897",
   "committee_name": "GREG CASAR FOR CONGRESS",
   "coverage_start": "2025-01-01T00:00:00",
-  "coverage_end": "2026-10-14T00:00:00",
-  "receipts": 1382791.38,
+  "coverage_end": "2026-11-23T00:00:00",
+  "receipts": 1473524.43,
   "amounts": {
-   "individuals_200_or_less": 286307.62,
-   "individuals_over_200": 742093.7,
-   "pacs_and_parties": 304220.0,
+   "individuals_200_or_less": 293208.97,
+   "individuals_over_200": 769175.4,
+   "pacs_and_parties": 344220.0,
    "candidate_own": 0.0,
-   "transfers_from_authorized": 40050.0,
+   "transfers_from_authorized": 56800.0,
    "other_receipts": 0.0
   },
   "types": [
@@ -506,11 +506,11 @@
    ],
    [
     "Individuals giving more than $200",
-    56
+    55
    ],
    [
     "PACs and party committees",
-    23
+    24
    ],
    [
     "Candidate’s own money",
@@ -642,7 +642,7 @@
    "note": "Itemized donations from individuals (over $200), grouped by the employer donors listed, as spelled in FEC records. Retired, self-employed and not-employed entries are left out."
   }
  },
- "detail_fetched_ts": 1795781980.5237372,
+ "detail_fetched_ts": 1796387185.9490902,
  "sources": {
   "summary": "FEC candidate summary file (weball)",
   "pac_contributions": "FEC contributions from committees to candidates (pas2), direct and in-kind contributions; outside spending from independent expenditures in the same file",

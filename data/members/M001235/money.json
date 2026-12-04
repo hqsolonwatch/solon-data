@@ -4,15 +4,15 @@
  "cycle": 2026,
  "candidate_id": "H4WV02205",
  "summary": {
-  "receipts": 1617727.47,
-  "individual_contributions": 554861.51,
-  "pac_contributions": 677650.0,
+  "receipts": 1665534.24,
+  "individual_contributions": 573158.78,
+  "pac_contributions": 707150.0,
   "party_contributions": 0.0,
   "candidate_contributions": 0.0,
   "candidate_loans": 0.0,
   "transfers_from_authorized": 384958.48,
-  "cash_on_hand": 580624.92,
-  "coverage_end": "10/14/2026"
+  "cash_on_hand": 425926.62,
+  "coverage_end": "11/23/2026"
  },
  "pac_contributions": [
   {
@@ -126,7 +126,7 @@
   {
    "committee_id": "C00351270",
    "name": "SIDLEY AUSTIN LLP GOOD GOVERNMENT FUND",
-   "connected_org": "NONE",
+   "connected_org": null,
    "total": 10000.0
   },
   {
@@ -708,7 +708,7 @@
   {
    "committee_id": "C00872473",
    "name": "BRIAN JACK FOR CONGRESS",
-   "connected_org": "TEAM BRIAN JACK",
+   "connected_org": null,
    "total": 2000.0
   },
   {
@@ -1081,12 +1081,12 @@
   "committee_id": "C00828947",
   "committee_name": "MOORE FOR WEST VIRGINIA, INC.",
   "coverage_start": "2025-01-01T00:00:00",
-  "coverage_end": "2026-10-14T00:00:00",
-  "receipts": 1617727.47,
+  "coverage_end": "2026-11-23T00:00:00",
+  "receipts": 1665534.24,
   "amounts": {
-   "individuals_200_or_less": 231788.43,
-   "individuals_over_200": 323073.08,
-   "pacs_and_parties": 677650.0,
+   "individuals_200_or_less": 238830.28,
+   "individuals_over_200": 334328.5,
+   "pacs_and_parties": 707150.0,
    "candidate_own": 0.0,
    "transfers_from_authorized": 384958.48,
    "other_receipts": 0.0
@@ -1110,46 +1110,46 @@
    ]
   ],
   "donor_states": {
-   "itemized_total": 652244.62,
+   "itemized_total": 750521.69,
    "home_state": "WV",
-   "home_state_total": 286551.84,
-   "home_state_share": 44,
+   "home_state_total": 301851.84,
+   "home_state_share": 40,
    "top": [
     {
      "state": "WV",
      "state_full": "West Virginia",
-     "total": 286551.84,
-     "count": 197
-    },
-    {
-     "state": "OH",
-     "state_full": "Ohio",
-     "total": 66808.08,
-     "count": 245
-    },
-    {
-     "state": "VA",
-     "state_full": "Virginia",
-     "total": 53767.1,
-     "count": 98
-    },
-    {
-     "state": "PA",
-     "state_full": "Pennsylvania",
-     "total": 46308.0,
-     "count": 47
+     "total": 301851.84,
+     "count": 213
     },
     {
      "state": "CA",
      "state_full": "California",
-     "total": 45834.03,
-     "count": 179
+     "total": 84295.84,
+     "count": 299
+    },
+    {
+     "state": "OH",
+     "state_full": "Ohio",
+     "total": 77235.58,
+     "count": 285
+    },
+    {
+     "state": "VA",
+     "state_full": "Virginia",
+     "total": 61895.14,
+     "count": 141
+    },
+    {
+     "state": "PA",
+     "state_full": "Pennsylvania",
+     "total": 49898.0,
+     "count": 60
     },
     {
      "state": "FL",
      "state_full": "Florida",
-     "total": 18750.1,
-     "count": 280
+     "total": 21040.16,
+     "count": 365
     },
     {
      "state": "KY",
@@ -1160,20 +1160,20 @@
     {
      "state": "MS",
      "state_full": "Mississippi",
-     "total": 14350.0,
-     "count": 6
+     "total": 14359.5,
+     "count": 9
     },
     {
-     "state": "TX",
-     "state_full": "Texas",
-     "total": 12287.45,
-     "count": 284
+     "state": "NY",
+     "state_full": "New York",
+     "total": 14214.37,
+     "count": 79
     },
     {
      "state": "MD",
      "state_full": "Maryland",
-     "total": 11680.0,
-     "count": 9
+     "total": 12680.0,
+     "count": 10
     }
    ],
    "note": "Itemized donations from individuals (over $200), by the donor's state."
@@ -1181,14 +1181,14 @@
   "donor_employers": {
    "top": [
     {
-     "employer": "COMMUNICARE",
-     "total": 14000.0,
-     "count": 4
-    },
-    {
      "employer": "WVU MEDICINE",
      "total": 14000.0,
      "count": 12
+    },
+    {
+     "employer": "COMMUNICARE",
+     "total": 14000.0,
+     "count": 4
     },
     {
      "employer": "ERGON",
@@ -1221,20 +1221,20 @@
      "count": 2
     },
     {
-     "employer": "INKIT",
+     "employer": "VIBRINT",
      "total": 7000.0,
-     "count": 2
+     "count": 3
     },
     {
-     "employer": "WVU HEALTH SYSTEM",
+     "employer": "RAMACO COAL LLC",
      "total": 7000.0,
-     "count": 2
+     "count": 3
     }
    ],
    "note": "Itemized donations from individuals (over $200), grouped by the employer donors listed, as spelled in FEC records. Retired, self-employed and not-employed entries are left out."
   }
  },
- "detail_fetched_ts": 1795781980.5237372,
+ "detail_fetched_ts": 1796387185.9490902,
  "sources": {
   "summary": "FEC candidate summary file (weball)",
   "pac_contributions": "FEC contributions from committees to candidates (pas2), direct and in-kind contributions; outside spending from independent expenditures in the same file",

@@ -4,15 +4,15 @@
  "cycle": 2026,
  "candidate_id": "H2WI02124",
  "summary": {
-  "receipts": 1025262.83,
-  "individual_contributions": 434511.13,
-  "pac_contributions": 540160.0,
+  "receipts": 1106024.06,
+  "individual_contributions": 450239.44,
+  "pac_contributions": 605160.0,
   "party_contributions": 0.0,
   "candidate_contributions": 0.0,
   "candidate_loans": 0.0,
   "transfers_from_authorized": 0.0,
-  "cash_on_hand": 881636.41,
-  "coverage_end": "10/14/2026"
+  "cash_on_hand": 927763.35,
+  "coverage_end": "11/23/2026"
  },
  "pac_contributions": [
   {
@@ -426,7 +426,7 @@
   {
    "committee_id": "C00267849",
    "name": "ALLIED PILOTS ASSOCIATION POLITICAL ACTION COMMITTEE",
-   "connected_org": null,
+   "connected_org": "ALLIED PILOTS ASSOCIATION",
    "total": 2500.0
   },
   {
@@ -755,12 +755,12 @@
   "committee_id": "C00502179",
   "committee_name": "MARK POCAN FOR CONGRESS",
   "coverage_start": "2025-01-01T00:00:00",
-  "coverage_end": "2026-10-14T00:00:00",
-  "receipts": 1025262.83,
+  "coverage_end": "2026-11-23T00:00:00",
+  "receipts": 1106024.06,
   "amounts": {
-   "individuals_200_or_less": 144136.53,
-   "individuals_over_200": 290374.6,
-   "pacs_and_parties": 540160.0,
+   "individuals_200_or_less": 149790.84,
+   "individuals_over_200": 300448.6,
+   "pacs_and_parties": 605160.0,
    "candidate_own": 0.0,
    "transfers_from_authorized": 0.0,
    "other_receipts": 49616.94
@@ -768,15 +768,15 @@
   "types": [
    [
     "Individuals giving $200 or less",
-    15
+    14
    ],
    [
     "Individuals giving more than $200",
-    30
+    29
    ],
    [
     "PACs and party committees",
-    55
+    57
    ],
    [
     "Candidate’s own money",
@@ -890,17 +890,17 @@
      "count": 5
     },
     {
-     "employer": "HAYAT PHARMACY",
+     "employer": "KESSLER SCHNEIDER",
      "total": 3500.0,
      "count": 1
     },
     {
-     "employer": "KASIETA LEGAL GROUP, LLC",
+     "employer": "ARENBERG HOLDINGS",
      "total": 3500.0,
-     "count": 4
+     "count": 1
     },
     {
-     "employer": "KESSLER SCHNEIDER",
+     "employer": "CSA PARTNERS",
      "total": 3500.0,
      "count": 1
     }
@@ -908,7 +908,7 @@
    "note": "Itemized donations from individuals (over $200), grouped by the employer donors listed, as spelled in FEC records. Retired, self-employed and not-employed entries are left out."
   }
  },
- "detail_fetched_ts": 1795781980.5237372,
+ "detail_fetched_ts": 1796387185.9490902,
  "sources": {
   "summary": "FEC candidate summary file (weball)",
   "pac_contributions": "FEC contributions from committees to candidates (pas2), direct and in-kind contributions; outside spending from independent expenditures in the same file",

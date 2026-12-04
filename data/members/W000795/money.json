@@ -4,15 +4,15 @@
  "cycle": 2026,
  "candidate_id": "H2SC02059",
  "summary": {
-  "receipts": 1017185.81,
-  "individual_contributions": 428831.29,
-  "pac_contributions": 359500.0,
+  "receipts": 1122450.06,
+  "individual_contributions": 508012.28,
+  "pac_contributions": 384500.0,
   "party_contributions": 0.0,
   "candidate_contributions": 0.0,
   "candidate_loans": 200000.0,
-  "transfers_from_authorized": 24130.08,
-  "cash_on_hand": 137248.89,
-  "coverage_end": "10/14/2026"
+  "transfers_from_authorized": 25213.22,
+  "cash_on_hand": 197279.23,
+  "coverage_end": "11/23/2026"
  },
  "pac_contributions": [
   {
@@ -696,15 +696,15 @@
   "committee_id": "C00368522",
   "committee_name": "JOE WILSON FOR CONGRESS",
   "coverage_start": "2025-01-01T00:00:00",
-  "coverage_end": "2026-10-14T00:00:00",
-  "receipts": 1017185.81,
+  "coverage_end": "2026-11-23T00:00:00",
+  "receipts": 1122450.06,
   "amounts": {
-   "individuals_200_or_less": 17269.02,
-   "individuals_over_200": 411562.27,
-   "pacs_and_parties": 359500.0,
+   "individuals_200_or_less": 17768.06,
+   "individuals_over_200": 490244.22,
+   "pacs_and_parties": 384500.0,
    "candidate_own": 200000.0,
-   "transfers_from_authorized": 24130.08,
-   "other_receipts": 2.44
+   "transfers_from_authorized": 25213.22,
+   "other_receipts": 2.56
   },
   "types": [
    [
@@ -713,15 +713,15 @@
    ],
    [
     "Individuals giving more than $200",
-    42
+    45
    ],
    [
     "PACs and party committees",
-    36
+    35
    ],
    [
     "Candidate’s own money",
-    20
+    18
    ]
   ],
   "donor_states": {
@@ -849,7 +849,7 @@
    "note": "Itemized donations from individuals (over $200), grouped by the employer donors listed, as spelled in FEC records. Retired, self-employed and not-employed entries are left out."
   }
  },
- "detail_fetched_ts": 1795781980.5237372,
+ "detail_fetched_ts": 1796387185.9490902,
  "sources": {
   "summary": "FEC candidate summary file (weball)",
   "pac_contributions": "FEC contributions from committees to candidates (pas2), direct and in-kind contributions; outside spending from independent expenditures in the same file",

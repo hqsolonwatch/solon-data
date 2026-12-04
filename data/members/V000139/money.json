@@ -390,7 +390,7 @@
   {
    "committee_id": "C00872473",
    "name": "BRIAN JACK FOR CONGRESS",
-   "connected_org": "TEAM BRIAN JACK",
+   "connected_org": null,
    "total": 4000.0
   },
   {
@@ -1173,20 +1173,20 @@
   "committee_id": "C00908202",
   "committee_name": "MATT VAN EPPS FOR CONGRESS",
   "coverage_start": "2025-04-01T00:00:00",
-  "coverage_end": "2026-10-14T00:00:00",
-  "receipts": 2646914.76,
+  "coverage_end": "2026-11-23T00:00:00",
+  "receipts": 2725834.8,
   "amounts": {
-   "individuals_200_or_less": 424788.6,
-   "individuals_over_200": 1431167.17,
-   "pacs_and_parties": 701105.0,
+   "individuals_200_or_less": 428977.68,
+   "individuals_over_200": 1470519.5,
+   "pacs_and_parties": 725105.0,
    "candidate_own": 0.0,
-   "transfers_from_authorized": 85353.53,
+   "transfers_from_authorized": 96732.16,
    "other_receipts": 0.0
   },
   "types": [
    [
     "Individuals giving $200 or less",
-    17
+    16
    ],
    [
     "Individuals giving more than $200",
@@ -1194,7 +1194,7 @@
    ],
    [
     "PACs and party committees",
-    27
+    28
    ],
    [
     "Candidate’s own money",
@@ -1202,70 +1202,70 @@
    ]
   ],
   "donor_states": {
-   "itemized_total": 1319528.62,
+   "itemized_total": 1518837.81,
    "home_state": "TN",
-   "home_state_total": 1004803.91,
+   "home_state_total": 1159880.75,
    "home_state_share": 76,
    "top": [
     {
      "state": "TN",
      "state_full": "Tennessee",
-     "total": 1004803.91,
-     "count": 803
+     "total": 1159880.75,
+     "count": 917
     },
     {
      "state": "FL",
      "state_full": "Florida",
-     "total": 51318.88,
-     "count": 248
-    },
-    {
-     "state": "VA",
-     "state_full": "Virginia",
-     "total": 41391.96,
-     "count": 177
+     "total": 60855.09,
+     "count": 364
     },
     {
      "state": "TX",
      "state_full": "Texas",
-     "total": 39961.72,
-     "count": 211
+     "total": 47604.14,
+     "count": 333
+    },
+    {
+     "state": "VA",
+     "state_full": "Virginia",
+     "total": 45914.33,
+     "count": 201
     },
     {
      "state": "CA",
      "state_full": "California",
-     "total": 29435.8,
-     "count": 193
-    },
-    {
-     "state": "IN",
-     "state_full": "Indiana",
-     "total": 12030.0,
-     "count": 32
+     "total": 35680.1,
+     "count": 309
     },
     {
      "state": "DC",
      "state_full": "District Of Columbia",
-     "total": 11500.0,
-     "count": 13
+     "total": 13000.0,
+     "count": 15
+    },
+    {
+     "state": "IN",
+     "state_full": "Indiana",
+     "total": 12227.7,
+     "count": 51
     },
     {
      "state": "NC",
      "state_full": "North Carolina",
-     "total": 11207.75,
-     "count": 75
+     "total": 11481.7,
+     "count": 94
     },
     {
      "state": "PA",
      "state_full": "Pennsylvania",
-     "total": 11034.77,
-     "count": 39
+     "total": 11340.57,
+     "count": 58
     },
     {
      "state": "OH",
      "state_full": "Ohio",
-     "total": 10460.81,
-     "count": 73
+     "total": 11145.26,
+     "count": 104
     }
    ],
    "note": "Itemized donations from individuals (over $200), by the donor's state."
@@ -1284,8 +1284,8 @@
     },
     {
      "employer": "STATE OF TENNESSEE",
-     "total": 18153.81,
-     "count": 19
+     "total": 19153.81,
+     "count": 20
     },
     {
      "employer": "BEAMAN VENTURES",
@@ -1293,19 +1293,14 @@
      "count": 8
     },
     {
-     "employer": "LIPMAN BROTHERS",
-     "total": 14000.0,
+     "employer": "INGRAM BARGE COMPANY",
+     "total": 15041.02,
      "count": 4
     },
     {
-     "employer": "CRABBE HOMES",
+     "employer": "LIPMAN BROTHERS",
      "total": 14000.0,
-     "count": 5
-    },
-    {
-     "employer": "CHARLES SCHWAB CORP.",
-     "total": 14000.0,
-     "count": 9
+     "count": 4
     },
     {
      "employer": "CURB RECORDS INC.",
@@ -1313,20 +1308,25 @@
      "count": 4
     },
     {
+     "employer": "CHARLES SCHWAB CORP.",
+     "total": 14000.0,
+     "count": 9
+    },
+    {
+     "employer": "CRABBE HOMES",
+     "total": 14000.0,
+     "count": 5
+    },
+    {
      "employer": "CORECIVIC INC.",
      "total": 13500.0,
      "count": 4
-    },
-    {
-     "employer": "RYE ENGINEERING PLC",
-     "total": 12000.0,
-     "count": 16
     }
    ],
    "note": "Itemized donations from individuals (over $200), grouped by the employer donors listed, as spelled in FEC records. Retired, self-employed and not-employed entries are left out."
   }
  },
- "detail_fetched_ts": 1795781980.5237372,
+ "detail_fetched_ts": 1796387185.9490902,
  "sources": {
   "summary": "FEC candidate summary file (weball)",
   "pac_contributions": "FEC contributions from committees to candidates (pas2), direct and in-kind contributions; outside spending from independent expenditures in the same file",

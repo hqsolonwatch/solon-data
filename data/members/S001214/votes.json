@@ -23,6 +23,27 @@
  },
  "votes": [
   {
+   "vote_id": "house-119-2-339",
+   "date": "2026-12-03",
+   "vote": "Not Voting",
+   "kind": "passage",
+   "question": "On Passage",
+   "result": "Passed",
+   "bill": {
+    "type": "hr",
+    "number": 3495,
+    "label": "H.R. 3495",
+    "id": "hr3495-119"
+   },
+   "totals": {
+    "yea": 237,
+    "nay": 180,
+    "present": 0,
+    "not_voting": 15
+   },
+   "source_url": "https://clerk.house.gov/evs/2026/roll339.xml"
+  },
+  {
    "vote_id": "house-119-2-338",
    "date": "2026-12-02",
    "vote": "Yea",

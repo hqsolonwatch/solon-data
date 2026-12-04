@@ -984,7 +984,7 @@
   {
    "committee_id": "C00684126",
    "name": "AKEBIA THERAPEUTICS INC POLITICAL ACTION COMMITTEE",
-   "connected_org": "AKEBIA THERAPEUTICS INC.",
+   "connected_org": null,
    "total": 3500.0
   },
   {
@@ -1410,7 +1410,7 @@
   {
    "committee_id": "C00295097",
    "name": "AMERICAN IRON AND STEEL INSTITUTE POLITICAL ACTION COMMITTEE (STEEL PAC)",
-   "connected_org": "AMERICAN IRON AND STEEL INSTITUTE",
+   "connected_org": null,
    "total": 2000.0
   },
   {
@@ -1644,7 +1644,7 @@
   {
    "committee_id": "C00339655",
    "name": "US ONCOLOGY INC. NETWORK POLITICAL ACTION COMMITTEE",
-   "connected_org": null,
+   "connected_org": "US ONCOLOGY, INC.",
    "total": 2000.0
   },
   {
@@ -1908,7 +1908,7 @@
   {
    "committee_id": "C00419911",
    "name": "LUMEN TECHNOLOGIES, INC. POLITICAL ACTION COMMITTEE",
-   "connected_org": null,
+   "connected_org": "LUMEN TECHNOLOGIES, INC.",
    "total": 1000.0
   },
   {
@@ -2544,28 +2544,28 @@
    ]
   ],
   "donor_states": {
-   "itemized_total": 505203.29,
+   "itemized_total": 537453.29,
    "home_state": "WV",
-   "home_state_total": 173100.0,
-   "home_state_share": 34,
+   "home_state_total": 178350.0,
+   "home_state_share": 33,
    "top": [
     {
      "state": "WV",
      "state_full": "West Virginia",
-     "total": 173100.0,
-     "count": 138
+     "total": 178350.0,
+     "count": 141
     },
     {
      "state": "VA",
      "state_full": "Virginia",
-     "total": 73544.29,
-     "count": 86
+     "total": 80044.29,
+     "count": 93
     },
     {
      "state": "DC",
      "state_full": "District Of Columbia",
-     "total": 39250.0,
-     "count": 53
+     "total": 47250.0,
+     "count": 62
     },
     {
      "state": "FL",
@@ -2582,20 +2582,20 @@
     {
      "state": "CA",
      "state_full": "California",
-     "total": 22000.0,
-     "count": 13
+     "total": 25500.0,
+     "count": 14
     },
     {
      "state": "IL",
      "state_full": "Illinois",
-     "total": 21500.0,
-     "count": 7
+     "total": 22500.0,
+     "count": 8
     },
     {
      "state": "MD",
      "state_full": "Maryland",
-     "total": 17375.0,
-     "count": 19
+     "total": 19375.0,
+     "count": 21
     },
     {
      "state": "NY",
@@ -2630,7 +2630,7 @@
      "count": 3
     },
     {
-     "employer": "PAYROLL & INSURANCE GROUP",
+     "employer": "CLEAR PATH",
      "total": 7000.0,
      "count": 2
     },
@@ -2640,7 +2640,17 @@
      "count": 2
     },
     {
-     "employer": "SERVICE PUMP AND SUPPLY",
+     "employer": "CROSSROADS STRATEGIES",
+     "total": 7000.0,
+     "count": 7
+    },
+    {
+     "employer": "PAYROLL & INSURANCE GROUP",
+     "total": 7000.0,
+     "count": 2
+    },
+    {
+     "employer": "ERGON INC.",
      "total": 7000.0,
      "count": 2
     },
@@ -2650,17 +2660,7 @@
      "count": 4
     },
     {
-     "employer": "ERGON INC.",
-     "total": 7000.0,
-     "count": 2
-    },
-    {
-     "employer": "CLEAR PATH",
-     "total": 7000.0,
-     "count": 2
-    },
-    {
-     "employer": "HALL STRATEGIES LLC",
+     "employer": "SERVICE PUMP AND SUPPLY",
      "total": 7000.0,
      "count": 2
     }
@@ -2668,7 +2668,7 @@
    "note": "Itemized donations from individuals (over $200), grouped by the employer donors listed, as spelled in FEC records. Retired, self-employed and not-employed entries are left out."
   }
  },
- "detail_fetched_ts": 1795781980.5237372,
+ "detail_fetched_ts": 1796387185.9490902,
  "sources": {
   "summary": "FEC candidate summary file (weball)",
   "pac_contributions": "FEC contributions from committees to candidates (pas2), direct and in-kind contributions; outside spending from independent expenditures in the same file",

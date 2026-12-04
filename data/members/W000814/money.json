@@ -1065,14 +1065,14 @@
   "committee_id": "C00502229",
   "committee_name": "WEBER FOR CONGRESS",
   "coverage_start": "2025-01-01T00:00:00",
-  "coverage_end": "2026-10-14T00:00:00",
-  "receipts": 1132031.98,
+  "coverage_end": "2026-11-23T00:00:00",
+  "receipts": 1227539.34,
   "amounts": {
-   "individuals_200_or_less": 2650.03,
-   "individuals_over_200": 278103.0,
-   "pacs_and_parties": 550411.1,
+   "individuals_200_or_less": 3327.97,
+   "individuals_over_200": 298803.0,
+   "pacs_and_parties": 600846.85,
    "candidate_own": 0.0,
-   "transfers_from_authorized": 233110.85,
+   "transfers_from_authorized": 256758.75,
    "other_receipts": 63345.92
   },
   "types": [
@@ -1082,11 +1082,11 @@
    ],
    [
     "Individuals giving more than $200",
-    34
+    33
    ],
    [
     "PACs and party committees",
-    66
+    67
    ],
    [
     "Candidate’s own money",
@@ -1218,7 +1218,7 @@
    "note": "Itemized donations from individuals (over $200), grouped by the employer donors listed, as spelled in FEC records. Retired, self-employed and not-employed entries are left out."
   }
  },
- "detail_fetched_ts": 1795781980.5237372,
+ "detail_fetched_ts": 1796387185.9490902,
  "sources": {
   "summary": "FEC candidate summary file (weball)",
   "pac_contributions": "FEC contributions from committees to candidates (pas2), direct and in-kind contributions; outside spending from independent expenditures in the same file",

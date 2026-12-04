@@ -4,15 +4,15 @@
  "cycle": 2026,
  "candidate_id": "H2SC07280",
  "summary": {
-  "receipts": 1985244.19,
-  "individual_contributions": 858795.68,
-  "pac_contributions": 857163.82,
+  "receipts": 2151973.01,
+  "individual_contributions": 924251.97,
+  "pac_contributions": 910663.82,
   "party_contributions": 250.0,
   "candidate_contributions": 0.0,
   "candidate_loans": 0.0,
-  "transfers_from_authorized": 258941.62,
-  "cash_on_hand": 159187.48,
-  "coverage_end": "10/14/2026"
+  "transfers_from_authorized": 306714.15,
+  "cash_on_hand": 231015.81,
+  "coverage_end": "11/23/2026"
  },
  "pac_contributions": [
   {
@@ -1501,24 +1501,24 @@
   "committee_id": "C00786657",
   "committee_name": "FRY FOR CONGRESS",
   "coverage_start": "2025-01-01T00:00:00",
-  "coverage_end": "2026-10-14T00:00:00",
-  "receipts": 1985244.19,
+  "coverage_end": "2026-11-23T00:00:00",
+  "receipts": 2151973.01,
   "amounts": {
-   "individuals_200_or_less": 95837.9,
-   "individuals_over_200": 762957.78,
-   "pacs_and_parties": 857413.82,
+   "individuals_200_or_less": 102693.0,
+   "individuals_over_200": 821558.97,
+   "pacs_and_parties": 910913.82,
    "candidate_own": 0.0,
-   "transfers_from_authorized": 258941.62,
+   "transfers_from_authorized": 306714.15,
    "other_receipts": 10040.38
   },
   "types": [
    [
     "Individuals giving $200 or less",
-    6
+    5
    ],
    [
     "Individuals giving more than $200",
-    44
+    45
    ],
    [
     "PACs and party committees",
@@ -1530,28 +1530,28 @@
    ]
   ],
   "donor_states": {
-   "itemized_total": 918796.9,
+   "itemized_total": 998647.03,
    "home_state": "SC",
-   "home_state_total": 590524.18,
-   "home_state_share": 64,
+   "home_state_total": 617872.12,
+   "home_state_share": 62,
    "top": [
     {
      "state": "SC",
      "state_full": "South Carolina",
-     "total": 590524.18,
-     "count": 388
+     "total": 617872.12,
+     "count": 410
     },
     {
      "state": "FL",
      "state_full": "Florida",
-     "total": 62265.61,
-     "count": 99
+     "total": 67220.61,
+     "count": 120
     },
     {
      "state": "DC",
      "state_full": "District Of Columbia",
-     "total": 51398.05,
-     "count": 64
+     "total": 56407.26,
+     "count": 68
     },
     {
      "state": "NC",
@@ -1562,38 +1562,38 @@
     {
      "state": "VA",
      "state_full": "Virginia",
-     "total": 35605.76,
-     "count": 46
-    },
-    {
-     "state": "TX",
-     "state_full": "Texas",
-     "total": 25504.68,
-     "count": 62
+     "total": 38305.76,
+     "count": 50
     },
     {
      "state": "CA",
      "state_full": "California",
-     "total": 22850.72,
-     "count": 26
+     "total": 37975.02,
+     "count": 35
+    },
+    {
+     "state": "TX",
+     "state_full": "Texas",
+     "total": 33549.43,
+     "count": 82
     },
     {
      "state": "MD",
      "state_full": "Maryland",
-     "total": 17760.25,
-     "count": 15
+     "total": 22010.25,
+     "count": 18
     },
     {
      "state": "NY",
      "state_full": "New York",
-     "total": 10565.36,
-     "count": 14
+     "total": 14364.29,
+     "count": 17
     },
     {
      "state": "NJ",
      "state_full": "New Jersey",
-     "total": 8011.0,
-     "count": 4
+     "total": 8876.0,
+     "count": 6
     }
    ],
    "note": "Itemized donations from individuals (over $200), by the donor's state."
@@ -1607,6 +1607,11 @@
     },
     {
      "employer": "SILVER COMPANIES",
+     "total": 14000.0,
+     "count": 4
+    },
+    {
+     "employer": "ANTHROPIC",
      "total": 14000.0,
      "count": 4
     },
@@ -1626,27 +1631,22 @@
      "count": 3
     },
     {
+     "employer": "THE PICARD GROUP",
+     "total": 7000.0,
+     "count": 3
+    },
+    {
      "employer": "CAROLINA BLOCK",
      "total": 7000.0,
      "count": 2
     },
     {
-     "employer": "DEBORAH B. SILVER ENTERTAINMENT",
+     "employer": "BURROUGHS BROTHERS PROPERTIES",
      "total": 7000.0,
      "count": 2
     },
     {
-     "employer": "CHARLES INGRAM LUMBER",
-     "total": 7000.0,
-     "count": 2
-    },
-    {
-     "employer": "SOUTH CAROLINA OFFICE OF APPELLATE DEF",
-     "total": 7000.0,
-     "count": 2
-    },
-    {
-     "employer": "MARLBORO ELECTRIC COOPERATIVE.",
+     "employer": "QUIXOTE HOSPITALITY",
      "total": 7000.0,
      "count": 2
     }
@@ -1654,7 +1654,7 @@
    "note": "Itemized donations from individuals (over $200), grouped by the employer donors listed, as spelled in FEC records. Retired, self-employed and not-employed entries are left out."
   }
  },
- "detail_fetched_ts": 1795781980.5237372,
+ "detail_fetched_ts": 1796387185.9490902,
  "sources": {
   "summary": "FEC candidate summary file (weball)",
   "pac_contributions": "FEC contributions from committees to candidates (pas2), direct and in-kind contributions; outside spending from independent expenditures in the same file",

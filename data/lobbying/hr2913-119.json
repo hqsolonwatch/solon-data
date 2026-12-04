@@ -1,0 +1,135 @@
+{
+ "bill": "hr2913-119",
+ "filing_years": [
+  2025,
+  2026
+ ],
+ "fetched_ts": 1796388055,
+ "report_count": 6,
+ "clients": [
+  {
+   "client": "NUCLEAR ENERGY INSTITUTE, INC",
+   "display_name": "Nuclear Energy Institute",
+   "reports": 2,
+   "latest_report_amount": 600000.0,
+   "latest_report": "70166a9f-457b-4517-a9c0-86cdb1bbed4b",
+   "latest_report_period": "2026 third_quarter",
+   "pac_ids": [
+    "C00239848"
+   ],
+   "pac_names": [
+    "NUCLEAR ENERGY INSTITUTE FEDERAL POLITICAL ACTION COMMITTEE"
+   ]
+  },
+  {
+   "client": "HERITAGE ACTION FOR AMERICA",
+   "display_name": "Heritage Action for America",
+   "reports": 1,
+   "latest_report_amount": 140000.0,
+   "latest_report": "a1d2bda7-de74-428c-ba4b-e58ee3e56ba1",
+   "latest_report_period": "2026 second_quarter",
+   "pac_ids": [],
+   "pac_names": []
+  },
+  {
+   "client": "RAZOM, INC.",
+   "display_name": "Razom",
+   "reports": 1,
+   "latest_report_amount": 50000.0,
+   "latest_report": "35d65781-4efb-4dab-9013-18ebdd79561e",
+   "latest_report_period": "2026 second_quarter",
+   "pac_ids": [],
+   "pac_names": []
+  },
+  {
+   "client": "COUNCIL ON RADIONUCLIDES AND RADIOPHARMACEUTICALS",
+   "display_name": "Council on Radionuclides and Radiopharmaceuticals",
+   "reports": 2,
+   "latest_report_amount": 50000.0,
+   "latest_report": "ce279428-a57e-49e9-9b06-ca2751ced4b4",
+   "latest_report_period": "2026 third_quarter",
+   "pac_ids": [],
+   "pac_names": []
+  }
+ ],
+ "groups_shown": [
+  {
+   "client": "NUCLEAR ENERGY INSTITUTE, INC",
+   "display_name": "Nuclear Energy Institute",
+   "reports": 2,
+   "latest_report_amount": 600000.0,
+   "latest_report": "70166a9f-457b-4517-a9c0-86cdb1bbed4b",
+   "latest_report_period": "2026 third_quarter",
+   "pac_ids": [
+    "C00239848"
+   ],
+   "pac_names": [
+    "NUCLEAR ENERGY INSTITUTE FEDERAL POLITICAL ACTION COMMITTEE"
+   ]
+  }
+ ],
+ "rule": "Groups shown: up to 5 groups that have a federal PAC, ranked by the lobbying amount on their latest report naming the bill.",
+ "filings": [
+  {
+   "filing_uuid": "35d65781-4efb-4dab-9013-18ebdd79561e",
+   "year": 2026,
+   "period": "second_quarter",
+   "posted": "2026-07-17T16:09:49-04:00",
+   "amount": 50000.0,
+   "registrant": "RAZOM, INC.",
+   "client": "RAZOM, INC.",
+   "url": "https://lda.gov/filings/public/filing/35d65781-4efb-4dab-9013-18ebdd79561e/print/"
+  },
+  {
+   "filing_uuid": "d1808e13-e573-4ebb-9288-7dd302c9234b",
+   "year": 2026,
+   "period": "second_quarter",
+   "posted": "2026-07-17T13:43:14-04:00",
+   "amount": 50000.0,
+   "registrant": "JIM MASSIE & PARTNERS, LLC",
+   "client": "COUNCIL ON RADIONUCLIDES AND RADIOPHARMACEUTICALS",
+   "url": "https://lda.gov/filings/public/filing/d1808e13-e573-4ebb-9288-7dd302c9234b/print/"
+  },
+  {
+   "filing_uuid": "7eeff025-8697-4a14-a04f-57c53b2e23e7",
+   "year": 2026,
+   "period": "second_quarter",
+   "posted": "2026-07-20T17:43:12-04:00",
+   "amount": 560000.0,
+   "registrant": "NUCLEAR ENERGY INSTITUTE, INC.",
+   "client": "NUCLEAR ENERGY INSTITUTE, INC",
+   "url": "https://lda.gov/filings/public/filing/7eeff025-8697-4a14-a04f-57c53b2e23e7/print/"
+  },
+  {
+   "filing_uuid": "ce279428-a57e-49e9-9b06-ca2751ced4b4",
+   "year": 2026,
+   "period": "third_quarter",
+   "posted": "2026-10-20T10:30:23-04:00",
+   "amount": 50000.0,
+   "registrant": "JIM MASSIE & PARTNERS, LLC",
+   "client": "COUNCIL ON RADIONUCLIDES AND RADIOPHARMACEUTICALS",
+   "url": "https://lda.gov/filings/public/filing/ce279428-a57e-49e9-9b06-ca2751ced4b4/print/"
+  },
+  {
+   "filing_uuid": "70166a9f-457b-4517-a9c0-86cdb1bbed4b",
+   "year": 2026,
+   "period": "third_quarter",
+   "posted": "2026-10-20T17:40:06-04:00",
+   "amount": 600000.0,
+   "registrant": "NUCLEAR ENERGY INSTITUTE, INC.",
+   "client": "NUCLEAR ENERGY INSTITUTE, INC",
+   "url": "https://lda.gov/filings/public/filing/70166a9f-457b-4517-a9c0-86cdb1bbed4b/print/"
+  },
+  {
+   "filing_uuid": "a1d2bda7-de74-428c-ba4b-e58ee3e56ba1",
+   "year": 2026,
+   "period": "second_quarter",
+   "posted": "2026-07-16T16:49:58-04:00",
+   "amount": 140000.0,
+   "registrant": "HERITAGE ACTION FOR AMERICA",
+   "client": "HERITAGE ACTION FOR AMERICA",
+   "url": "https://lda.gov/filings/public/filing/a1d2bda7-de74-428c-ba4b-e58ee3e56ba1/print/"
+  }
+ ],
+ "source": "Lobbying Disclosure Act reports, lda.gov; PACs from the FEC committee file"
+}

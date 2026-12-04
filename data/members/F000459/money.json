@@ -720,7 +720,7 @@
   {
    "committee_id": "C00267849",
    "name": "ALLIED PILOTS ASSOCIATION POLITICAL ACTION COMMITTEE",
-   "connected_org": null,
+   "connected_org": "ALLIED PILOTS ASSOCIATION",
    "total": 2500.0
   },
   {
@@ -1262,15 +1262,15 @@
   "committee_id": "C00461822",
   "committee_name": "CHUCK FLEISCHMANN FOR CONGRESS COMMITTEE, INC.",
   "coverage_start": "2025-01-01T00:00:00",
-  "coverage_end": "2026-10-14T00:00:00",
-  "receipts": 2728033.85,
+  "coverage_end": "2026-11-23T00:00:00",
+  "receipts": 2807691.02,
   "amounts": {
-   "individuals_200_or_less": 6046.3,
-   "individuals_over_200": 1695414.75,
-   "pacs_and_parties": 783500.0,
+   "individuals_200_or_less": 6335.23,
+   "individuals_over_200": 1713914.75,
+   "pacs_and_parties": 832000.0,
    "candidate_own": 0.0,
    "transfers_from_authorized": 0.0,
-   "other_receipts": 242589.8
+   "other_receipts": 254958.04
   },
   "types": [
    [
@@ -1279,11 +1279,11 @@
    ],
    [
     "Individuals giving more than $200",
-    68
+    67
    ],
    [
     "PACs and party committees",
-    32
+    33
    ],
    [
     "Candidate’s own money",
@@ -1291,16 +1291,16 @@
    ]
   ],
   "donor_states": {
-   "itemized_total": 1693914.75,
+   "itemized_total": 1703414.75,
    "home_state": "TN",
-   "home_state_total": 797580.0,
+   "home_state_total": 804580.0,
    "home_state_share": 47,
    "top": [
     {
      "state": "TN",
      "state_full": "Tennessee",
-     "total": 797580.0,
-     "count": 368
+     "total": 804580.0,
+     "count": 370
     },
     {
      "state": "VA",
@@ -1347,8 +1347,8 @@
     {
      "state": "NY",
      "state_full": "New York",
-     "total": 30250.0,
-     "count": 16
+     "total": 32750.0,
+     "count": 17
     },
     {
      "state": "GA",
@@ -1407,7 +1407,7 @@
      "count": 6
     },
     {
-     "employer": "MCKEE BAKERY",
+     "employer": "NAVARRO",
      "total": 14000.0,
      "count": 4
     }
@@ -1415,7 +1415,7 @@
    "note": "Itemized donations from individuals (over $200), grouped by the employer donors listed, as spelled in FEC records. Retired, self-employed and not-employed entries are left out."
   }
  },
- "detail_fetched_ts": 1795781980.5237372,
+ "detail_fetched_ts": 1796387185.9490902,
  "sources": {
   "summary": "FEC candidate summary file (weball)",
   "pac_contributions": "FEC contributions from committees to candidates (pas2), direct and in-kind contributions; outside spending from independent expenditures in the same file",

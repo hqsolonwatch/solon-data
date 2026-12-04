@@ -219,22 +219,22 @@
    ]
   ],
   "donor_states": {
-   "itemized_total": 67306.67,
+   "itemized_total": 74032.67,
    "home_state": "VT",
-   "home_state_total": 13777.96,
-   "home_state_share": 20,
+   "home_state_total": 19757.96,
+   "home_state_share": 27,
    "top": [
-    {
-     "state": "MA",
-     "state_full": "Massachusetts",
-     "total": 17306.0,
-     "count": 17
-    },
     {
      "state": "VT",
      "state_full": "Vermont",
-     "total": 13777.96,
-     "count": 224
+     "total": 19757.96,
+     "count": 270
+    },
+    {
+     "state": "MA",
+     "state_full": "Massachusetts",
+     "total": 17556.0,
+     "count": 18
     },
     {
      "state": "IL",
@@ -290,14 +290,14 @@
   "donor_employers": {
    "top": [
     {
-     "employer": "TDS",
-     "total": 7000.0,
-     "count": 2
-    },
-    {
      "employer": "COMPREHENSIVE UROLOGY",
      "total": 7000.0,
      "count": 7
+    },
+    {
+     "employer": "TDS",
+     "total": 7000.0,
+     "count": 2
     },
     {
      "employer": "PIONEER VALLEY UROLOGY",
@@ -330,12 +330,12 @@
      "count": 1
     },
     {
-     "employer": "SOLARIS",
+     "employer": "MICHAEL ZAVASKI",
      "total": 1000.0,
-     "count": 2
+     "count": 1
     },
     {
-     "employer": "MEEHAN BOYLE BLACK & BOGDANOW",
+     "employer": "ELEANOR CROOK FOUNDATION",
      "total": 1000.0,
      "count": 1
     }
@@ -343,7 +343,7 @@
    "note": "Itemized donations from individuals (over $200), grouped by the employer donors listed, as spelled in FEC records. Retired, self-employed and not-employed entries are left out."
   }
  },
- "detail_fetched_ts": 1795781980.5237372,
+ "detail_fetched_ts": 1796387185.9490902,
  "sources": {
   "summary": "FEC candidate summary file (weball)",
   "pac_contributions": "FEC contributions from committees to candidates (pas2), direct and in-kind contributions; outside spending from independent expenditures in the same file",

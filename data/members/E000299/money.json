@@ -4,15 +4,15 @@
  "cycle": 2026,
  "candidate_id": "H8TX16109",
  "summary": {
-  "receipts": 1068096.19,
-  "individual_contributions": 564112.76,
-  "pac_contributions": 503109.43,
+  "receipts": 1119140.51,
+  "individual_contributions": 573157.08,
+  "pac_contributions": 545109.43,
   "party_contributions": 0.0,
   "candidate_contributions": 0.0,
   "candidate_loans": 0.0,
   "transfers_from_authorized": 0.0,
-  "cash_on_hand": 216768.02,
-  "coverage_end": "10/14/2026"
+  "cash_on_hand": 218439.97,
+  "coverage_end": "11/23/2026"
  },
  "pac_contributions": [
   {
@@ -858,12 +858,12 @@
   "committee_id": "C00653923",
   "committee_name": "VERONICA ESCOBAR FOR CONGRESS",
   "coverage_start": "2025-01-01T00:00:00",
-  "coverage_end": "2026-10-14T00:00:00",
-  "receipts": 1068096.19,
+  "coverage_end": "2026-11-23T00:00:00",
+  "receipts": 1119140.51,
   "amounts": {
-   "individuals_200_or_less": 25853.17,
-   "individuals_over_200": 538259.59,
-   "pacs_and_parties": 503109.43,
+   "individuals_200_or_less": 26861.1,
+   "individuals_over_200": 546295.98,
+   "pacs_and_parties": 545109.43,
    "candidate_own": 0.0,
    "transfers_from_authorized": 0.0,
    "other_receipts": 0.0
@@ -875,11 +875,11 @@
    ],
    [
     "Individuals giving more than $200",
-    51
+    49
    ],
    [
     "PACs and party committees",
-    47
+    49
    ],
    [
     "Candidate’s own money",
@@ -1011,7 +1011,7 @@
    "note": "Itemized donations from individuals (over $200), grouped by the employer donors listed, as spelled in FEC records. Retired, self-employed and not-employed entries are left out."
   }
  },
- "detail_fetched_ts": 1795781980.5237372,
+ "detail_fetched_ts": 1796387185.9490902,
  "sources": {
   "summary": "FEC candidate summary file (weball)",
   "pac_contributions": "FEC contributions from committees to candidates (pas2), direct and in-kind contributions; outside spending from independent expenditures in the same file",

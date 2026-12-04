@@ -4,15 +4,15 @@
  "cycle": 2026,
  "candidate_id": "H4RI01265",
  "summary": {
-  "receipts": 1952763.16,
-  "individual_contributions": 1158788.06,
-  "pac_contributions": 771921.85,
+  "receipts": 2155120.83,
+  "individual_contributions": 1237245.06,
+  "pac_contributions": 894421.85,
   "party_contributions": 0.0,
   "candidate_contributions": 0.0,
   "candidate_loans": 0.0,
   "transfers_from_authorized": 0.0,
-  "cash_on_hand": 1998865.12,
-  "coverage_end": "10/14/2026"
+  "cash_on_hand": 2151897.46,
+  "coverage_end": "11/23/2026"
  },
  "pac_contributions": [
   {
@@ -1494,15 +1494,15 @@
   "committee_id": "C00838060",
   "committee_name": "GABE AMO FOR CONGRESS",
   "coverage_start": "2025-01-01T00:00:00",
-  "coverage_end": "2026-10-14T00:00:00",
-  "receipts": 1952763.16,
+  "coverage_end": "2026-11-23T00:00:00",
+  "receipts": 2155120.83,
   "amounts": {
-   "individuals_200_or_less": 39648.72,
-   "individuals_over_200": 1119139.34,
-   "pacs_and_parties": 771921.85,
+   "individuals_200_or_less": 44188.72,
+   "individuals_over_200": 1193056.34,
+   "pacs_and_parties": 894421.85,
    "candidate_own": 0.0,
    "transfers_from_authorized": 0.0,
-   "other_receipts": 17275.29
+   "other_receipts": 18267.56
   },
   "types": [
    [
@@ -1511,11 +1511,11 @@
    ],
    [
     "Individuals giving more than $200",
-    58
+    56
    ],
    [
     "PACs and party committees",
-    40
+    42
    ],
    [
     "Candidate’s own money",
@@ -1523,76 +1523,81 @@
    ]
   ],
   "donor_states": {
-   "itemized_total": 1012358.34,
+   "itemized_total": 1105800.34,
    "home_state": "RI",
-   "home_state_total": 479600.0,
-   "home_state_share": 47,
+   "home_state_total": 498005.0,
+   "home_state_share": 45,
    "top": [
     {
      "state": "RI",
      "state_full": "Rhode Island",
-     "total": 479600.0,
-     "count": 938
+     "total": 498005.0,
+     "count": 991
     },
     {
      "state": "DC",
      "state_full": "District Of Columbia",
-     "total": 130368.75,
-     "count": 200
+     "total": 150118.75,
+     "count": 225
     },
     {
      "state": "MA",
      "state_full": "Massachusetts",
-     "total": 99215.0,
-     "count": 113
+     "total": 100515.0,
+     "count": 119
     },
     {
      "state": "NY",
      "state_full": "New York",
-     "total": 76381.25,
-     "count": 66
+     "total": 85881.25,
+     "count": 73
     },
     {
      "state": "MD",
      "state_full": "Maryland",
-     "total": 48755.0,
-     "count": 62
+     "total": 50955.0,
+     "count": 69
     },
     {
      "state": "VA",
      "state_full": "Virginia",
-     "total": 41000.0,
-     "count": 47
+     "total": 48250.0,
+     "count": 54
     },
     {
      "state": "CA",
      "state_full": "California",
-     "total": 26300.0,
-     "count": 22
+     "total": 39800.0,
+     "count": 27
     },
     {
      "state": "TX",
      "state_full": "Texas",
-     "total": 19200.0,
-     "count": 33
+     "total": 31450.0,
+     "count": 51
     },
     {
      "state": "CT",
      "state_full": "Connecticut",
-     "total": 16250.0,
-     "count": 6
+     "total": 17500.0,
+     "count": 8
     },
     {
-     "state": "FL",
-     "state_full": "Florida",
-     "total": 12000.0,
-     "count": 14
+     "state": "IL",
+     "state_full": "Illinois",
+     "total": 15200.0,
+     "count": 28
     }
    ],
    "note": "Itemized donations from individuals (over $200), by the donor's state."
   },
   "donor_employers": {
    "top": [
+    {
+     "employer": "ANTHROPIC",
+     "total": 14000.0,
+     "count": 4
+    },
     {
      "employer": "CAPITOL CITY GROUP",
      "total": 12000.0,
@@ -1609,24 +1614,14 @@
      "count": 3
     },
     {
+     "employer": "THE MESSINA GROUP",
+     "total": 9000.0,
+     "count": 6
+    },
+    {
      "employer": "PALANTIR TECHNOLOGIES",
      "total": 7750.0,
      "count": 7
-    },
-    {
-     "employer": "NIXON PEABODY",
-     "total": 7000.0,
-     "count": 2
-    },
-    {
-     "employer": "LONE PINE CAPITAL",
-     "total": 7000.0,
-     "count": 2
-    },
-    {
-     "employer": "BAUPOST",
-     "total": 7000.0,
-     "count": 2
     },
     {
      "employer": "BLOOMBERG INC.",
@@ -1639,7 +1634,12 @@
      "count": 2
     },
     {
-     "employer": "BLUEWATER WIRELESS",
+     "employer": "NIXON PEABODY",
+     "total": 7000.0,
+     "count": 2
+    },
+    {
+     "employer": "BAUPOST",
      "total": 7000.0,
      "count": 2
     }
@@ -1647,7 +1647,7 @@
    "note": "Itemized donations from individuals (over $200), grouped by the employer donors listed, as spelled in FEC records. Retired, self-employed and not-employed entries are left out."
   }
  },
- "detail_fetched_ts": 1795781980.5237372,
+ "detail_fetched_ts": 1796387185.9490902,
  "sources": {
   "summary": "FEC candidate summary file (weball)",
   "pac_contributions": "FEC contributions from committees to candidates (pas2), direct and in-kind contributions; outside spending from independent expenditures in the same file",

@@ -4,15 +4,15 @@
  "cycle": 2026,
  "candidate_id": "H0TX04219",
  "summary": {
-  "receipts": 1024466.07,
-  "individual_contributions": 316060.13,
-  "pac_contributions": 433880.0,
+  "receipts": 1094849.2,
+  "individual_contributions": 331325.6,
+  "pac_contributions": 460380.0,
   "party_contributions": 0.0,
   "candidate_contributions": 0.0,
   "candidate_loans": 0.0,
-  "transfers_from_authorized": 274184.27,
-  "cash_on_hand": 1099394.54,
-  "coverage_end": "10/14/2026"
+  "transfers_from_authorized": 302801.93,
+  "cash_on_hand": 1103654.15,
+  "coverage_end": "11/23/2026"
  },
  "pac_contributions": [
   {
@@ -396,7 +396,7 @@
   {
    "committee_id": "C00267849",
    "name": "ALLIED PILOTS ASSOCIATION POLITICAL ACTION COMMITTEE",
-   "connected_org": null,
+   "connected_org": "ALLIED PILOTS ASSOCIATION",
    "total": 2500.0
   },
   {
@@ -805,24 +805,24 @@
   "committee_id": "C00750307",
   "committee_name": "FALLON FOR CONGRESS",
   "coverage_start": "2025-01-01T00:00:00",
-  "coverage_end": "2026-10-14T00:00:00",
-  "receipts": 1024466.07,
+  "coverage_end": "2026-11-23T00:00:00",
+  "receipts": 1094849.2,
   "amounts": {
-   "individuals_200_or_less": 3438.45,
-   "individuals_over_200": 312621.68,
-   "pacs_and_parties": 433880.0,
+   "individuals_200_or_less": 3843.96,
+   "individuals_over_200": 327481.64,
+   "pacs_and_parties": 460380.0,
    "candidate_own": 0.0,
-   "transfers_from_authorized": 274184.27,
+   "transfers_from_authorized": 302801.93,
    "other_receipts": 0.0
   },
   "types": [
    [
     "Individuals giving $200 or less",
-    0
+    1
    ],
    [
     "Individuals giving more than $200",
-    42
+    41
    ],
    [
     "PACs and party committees",
@@ -834,28 +834,28 @@
    ]
   ],
   "donor_states": {
-   "itemized_total": 464756.06,
+   "itemized_total": 495009.69,
    "home_state": "TX",
-   "home_state_total": 315356.3,
+   "home_state_total": 337359.93,
    "home_state_share": 68,
    "top": [
     {
      "state": "TX",
      "state_full": "Texas",
-     "total": 315356.3,
-     "count": 181
+     "total": 337359.93,
+     "count": 196
     },
     {
      "state": "VA",
      "state_full": "Virginia",
-     "total": 38020.51,
-     "count": 29
+     "total": 40020.51,
+     "count": 33
     },
     {
      "state": "CA",
      "state_full": "California",
-     "total": 33110.76,
-     "count": 13
+     "total": 35110.76,
+     "count": 14
     },
     {
      "state": "IN",
@@ -890,8 +890,8 @@
     {
      "state": "DC",
      "state_full": "District Of Columbia",
-     "total": 7359.78,
-     "count": 11
+     "total": 7609.78,
+     "count": 12
     },
     {
      "state": "MD",
@@ -915,31 +915,6 @@
      "count": 2
     },
     {
-     "employer": "CHANDLER CABINETS, INC.",
-     "total": 7000.0,
-     "count": 2
-    },
-    {
-     "employer": "HUNT COMPANIES, INC.",
-     "total": 7000.0,
-     "count": 2
-    },
-    {
-     "employer": "DOUGLASS DISTRIBUTING",
-     "total": 7000.0,
-     "count": 2
-    },
-    {
-     "employer": "AES RESTAURANT GROUP",
-     "total": 7000.0,
-     "count": 2
-    },
-    {
-     "employer": "INNOFLIGHT",
-     "total": 7000.0,
-     "count": 2
-    },
-    {
      "employer": "ADVANCED FIXTURES INC",
      "total": 7000.0,
      "count": 2
@@ -950,7 +925,32 @@
      "count": 2
     },
     {
-     "employer": "BEAL BANK",
+     "employer": "BLACKRIDGE",
+     "total": 7000.0,
+     "count": 3
+    },
+    {
+     "employer": "AIRBORNE ASPECT",
+     "total": 7000.0,
+     "count": 2
+    },
+    {
+     "employer": "AES RESTAURANT GROUP",
+     "total": 7000.0,
+     "count": 2
+    },
+    {
+     "employer": "DOUGLASS DISTRIBUTING",
+     "total": 7000.0,
+     "count": 2
+    },
+    {
+     "employer": "INNOFLIGHT",
+     "total": 7000.0,
+     "count": 2
+    },
+    {
+     "employer": "HUNT COMPANIES, INC.",
      "total": 7000.0,
      "count": 2
     }
@@ -958,7 +958,7 @@
    "note": "Itemized donations from individuals (over $200), grouped by the employer donors listed, as spelled in FEC records. Retired, self-employed and not-employed entries are left out."
   }
  },
- "detail_fetched_ts": 1795781980.5237372,
+ "detail_fetched_ts": 1796387185.9490902,
  "sources": {
   "summary": "FEC candidate summary file (weball)",
   "pac_contributions": "FEC contributions from committees to candidates (pas2), direct and in-kind contributions; outside spending from independent expenditures in the same file",

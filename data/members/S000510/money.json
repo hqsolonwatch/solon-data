@@ -4,15 +4,15 @@
  "cycle": 2026,
  "candidate_id": "H6WA09025",
  "summary": {
-  "receipts": 2202050.79,
-  "individual_contributions": 1493580.21,
-  "pac_contributions": 707000.0,
+  "receipts": 2306733.56,
+  "individual_contributions": 1548643.22,
+  "pac_contributions": 754000.0,
   "party_contributions": 165.44,
   "candidate_contributions": 0.0,
   "candidate_loans": 0.0,
   "transfers_from_authorized": 0.0,
-  "cash_on_hand": 627352.11,
-  "coverage_end": "10/14/2026"
+  "cash_on_hand": 598214.12,
+  "coverage_end": "11/23/2026"
  },
  "pac_contributions": [
   {
@@ -486,7 +486,7 @@
   {
    "committee_id": "C00267849",
    "name": "ALLIED PILOTS ASSOCIATION POLITICAL ACTION COMMITTEE",
-   "connected_org": null,
+   "connected_org": "ALLIED PILOTS ASSOCIATION",
    "total": 2500.0
   },
   {
@@ -612,7 +612,7 @@
   {
    "committee_id": "C00417493",
    "name": "PROGRESSIVE AMERICANS FOR DEMOCRACY",
-   "connected_org": null,
+   "connected_org": "DFC COMMITTEE",
    "total": 2500.0
   },
   {
@@ -756,7 +756,7 @@
   {
    "committee_id": "C00419911",
    "name": "LUMEN TECHNOLOGIES, INC. POLITICAL ACTION COMMITTEE",
-   "connected_org": null,
+   "connected_org": "LUMEN TECHNOLOGIES, INC.",
    "total": 1000.0
   },
   {
@@ -937,15 +937,15 @@
   "committee_id": "C00304709",
   "committee_name": "ADAM SMITH FOR CONGRESS COMMITTEE",
   "coverage_start": "2025-01-01T00:00:00",
-  "coverage_end": "2026-10-14T00:00:00",
-  "receipts": 2202050.79,
+  "coverage_end": "2026-11-23T00:00:00",
+  "receipts": 2306733.56,
   "amounts": {
-   "individuals_200_or_less": 115560.24,
-   "individuals_over_200": 1378019.97,
-   "pacs_and_parties": 707165.44,
+   "individuals_200_or_less": 122330.29,
+   "individuals_over_200": 1426312.93,
+   "pacs_and_parties": 754165.44,
    "candidate_own": 0.0,
    "transfers_from_authorized": 0.0,
-   "other_receipts": 655.14
+   "other_receipts": 3274.9
   },
   "types": [
    [
@@ -954,11 +954,11 @@
    ],
    [
     "Individuals giving more than $200",
-    63
+    62
    ],
    [
     "PACs and party committees",
-    32
+    33
    ],
    [
     "Candidate’s own money",
@@ -966,28 +966,34 @@
    ]
   ],
   "donor_states": {
-   "itemized_total": 1222913.09,
+   "itemized_total": 1353937.97,
    "home_state": "WA",
-   "home_state_total": 519289.67,
-   "home_state_share": 42,
+   "home_state_total": 606515.55,
+   "home_state_share": 45,
    "top": [
     {
      "state": "WA",
      "state_full": "Washington",
-     "total": 519289.67,
-     "count": 1186
+     "total": 606515.55,
+     "count": 1512
     },
     {
      "state": "CA",
      "state_full": "California",
-     "total": 192819.91,
-     "count": 95
+     "total": 203619.91,
+     "count": 102
     },
     {
      "state": "VA",
      "state_full": "Virginia",
-     "total": 87400.0,
-     "count": 77
+     "total": 99650.0,
+     "count": 86
+    },
+    {
+     "state": "NY",
+     "state_full": "New York",
+     "total": 65328.51,
+     "count": 37
     },
     {
      "state": "MA",
@@ -996,34 +1002,28 @@
      "count": 35
     },
     {
-     "state": "NY",
-     "state_full": "New York",
-     "total": 55828.51,
-     "count": 33
-    },
-    {
      "state": "DC",
      "state_full": "District Of Columbia",
-     "total": 50900.0,
-     "count": 51
+     "total": 52900.0,
+     "count": 54
     },
     {
      "state": "MD",
      "state_full": "Maryland",
-     "total": 48225.0,
-     "count": 41
+     "total": 49725.0,
+     "count": 43
     },
     {
      "state": "FL",
      "state_full": "Florida",
-     "total": 33550.0,
-     "count": 22
+     "total": 34050.0,
+     "count": 23
     },
     {
      "state": "TX",
      "state_full": "Texas",
-     "total": 27000.0,
-     "count": 16
+     "total": 31999.0,
+     "count": 19
     },
     {
      "state": "PA",
@@ -1053,8 +1053,13 @@
     },
     {
      "employer": "LOCKHEED MARTIN",
-     "total": 28500.0,
-     "count": 28
+     "total": 31500.0,
+     "count": 31
+    },
+    {
+     "employer": "ROSEN PARTNERS",
+     "total": 21000.0,
+     "count": 6
     },
     {
      "employer": "KRATOS DEFENSE & SECURITY SOLUTIONS",
@@ -1068,8 +1073,8 @@
     },
     {
      "employer": "BLUE ORIGIN",
-     "total": 17500.0,
-     "count": 19
+     "total": 17535.0,
+     "count": 22
     },
     {
      "employer": "BOEING",
@@ -1080,17 +1085,12 @@
      "employer": "BAE SYSTEMS",
      "total": 15000.0,
      "count": 14
-    },
-    {
-     "employer": "ANDREESSEN HOROWITZ",
-     "total": 14000.0,
-     "count": 6
     }
    ],
    "note": "Itemized donations from individuals (over $200), grouped by the employer donors listed, as spelled in FEC records. Retired, self-employed and not-employed entries are left out."
   }
  },
- "detail_fetched_ts": 1795781980.5237372,
+ "detail_fetched_ts": 1796387185.9490902,
  "sources": {
   "summary": "FEC candidate summary file (weball)",
   "pac_contributions": "FEC contributions from committees to candidates (pas2), direct and in-kind contributions; outside spending from independent expenditures in the same file",

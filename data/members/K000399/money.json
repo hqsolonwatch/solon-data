@@ -4,15 +4,15 @@
  "cycle": 2026,
  "candidate_id": "H2VA02064",
  "summary": {
-  "receipts": 7589812.06,
-  "individual_contributions": 4090699.97,
-  "pac_contributions": 1545805.68,
+  "receipts": 8130028.45,
+  "individual_contributions": 4399695.06,
+  "pac_contributions": 1687605.68,
   "party_contributions": 11530.0,
   "candidate_contributions": 0.0,
   "candidate_loans": 0.0,
-  "transfers_from_authorized": 1929169.29,
-  "cash_on_hand": 1292408.37,
-  "coverage_end": "10/14/2026"
+  "transfers_from_authorized": 2018590.59,
+  "cash_on_hand": 68600.33,
+  "coverage_end": "11/23/2026"
  },
  "pac_contributions": [
   {
@@ -126,7 +126,7 @@
   {
    "committee_id": "C00267849",
    "name": "ALLIED PILOTS ASSOCIATION POLITICAL ACTION COMMITTEE",
-   "connected_org": null,
+   "connected_org": "ALLIED PILOTS ASSOCIATION",
    "total": 10000.0
   },
   {
@@ -2172,7 +2172,7 @@
   {
    "committee_id": "C00339655",
    "name": "US ONCOLOGY INC. NETWORK POLITICAL ACTION COMMITTEE",
-   "connected_org": null,
+   "connected_org": "US ONCOLOGY, INC.",
    "total": 1000.0
   },
   {
@@ -2376,7 +2376,7 @@
   {
    "committee_id": "C00872473",
    "name": "BRIAN JACK FOR CONGRESS",
-   "connected_org": "TEAM BRIAN JACK",
+   "connected_org": null,
    "total": 0.0
   },
   {
@@ -2531,14 +2531,14 @@
   "committee_id": "C00776120",
   "committee_name": "KIGGANS FOR CONGRESS",
   "coverage_start": "2025-01-01T00:00:00",
-  "coverage_end": "2026-10-14T00:00:00",
-  "receipts": 7589812.06,
+  "coverage_end": "2026-11-23T00:00:00",
+  "receipts": 8130028.45,
   "amounts": {
-   "individuals_200_or_less": 981615.15,
-   "individuals_over_200": 3109084.82,
-   "pacs_and_parties": 1557335.68,
+   "individuals_200_or_less": 1040725.74,
+   "individuals_over_200": 3358969.32,
+   "pacs_and_parties": 1699135.68,
    "candidate_own": 0.0,
-   "transfers_from_authorized": 1929169.29,
+   "transfers_from_authorized": 2018590.59,
    "other_receipts": 0.0
   },
   "types": [
@@ -2684,7 +2684,7 @@
    "note": "Itemized donations from individuals (over $200), grouped by the employer donors listed, as spelled in FEC records. Retired, self-employed and not-employed entries are left out."
   }
  },
- "detail_fetched_ts": 1795781980.5237372,
+ "detail_fetched_ts": 1796387185.9490902,
  "sources": {
   "summary": "FEC candidate summary file (weball)",
   "pac_contributions": "FEC contributions from committees to candidates (pas2), direct and in-kind contributions; outside spending from independent expenditures in the same file",

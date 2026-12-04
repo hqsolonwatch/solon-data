@@ -4,15 +4,15 @@
  "cycle": 2026,
  "candidate_id": "H8SC04250",
  "summary": {
-  "receipts": 1774179.99,
-  "individual_contributions": 327053.62,
-  "pac_contributions": 777750.0,
+  "receipts": 1820351.08,
+  "individual_contributions": 330224.71,
+  "pac_contributions": 820750.0,
   "party_contributions": 0.0,
   "candidate_contributions": 0.0,
   "candidate_loans": 650000.0,
   "transfers_from_authorized": 16901.02,
-  "cash_on_hand": 85603.37,
-  "coverage_end": "10/14/2026"
+  "cash_on_hand": 51187.21,
+  "coverage_end": "11/23/2026"
  },
  "pac_contributions": [
   {
@@ -1171,12 +1171,12 @@
   "committee_id": "C00668491",
   "committee_name": "WILLIAM TIMMONS FOR CONGRESS",
   "coverage_start": "2025-01-01T00:00:00",
-  "coverage_end": "2026-10-14T00:00:00",
-  "receipts": 1774179.99,
+  "coverage_end": "2026-11-23T00:00:00",
+  "receipts": 1820351.08,
   "amounts": {
-   "individuals_200_or_less": 2872.12,
-   "individuals_over_200": 324181.5,
-   "pacs_and_parties": 777750.0,
+   "individuals_200_or_less": 3033.21,
+   "individuals_over_200": 327191.5,
+   "pacs_and_parties": 820750.0,
    "candidate_own": 650000.0,
    "transfers_from_authorized": 16901.02,
    "other_receipts": 1000.0
@@ -1188,28 +1188,34 @@
    ],
    [
     "Individuals giving more than $200",
-    19
+    18
    ],
    [
     "PACs and party committees",
-    44
+    46
    ],
    [
     "Candidate’s own money",
-    37
+    36
    ]
   ],
   "donor_states": {
-   "itemized_total": 316591.5,
+   "itemized_total": 340591.5,
    "home_state": "SC",
-   "home_state_total": 138834.0,
-   "home_state_share": 44,
+   "home_state_total": 142834.0,
+   "home_state_share": 42,
    "top": [
     {
      "state": "SC",
      "state_full": "South Carolina",
-     "total": 138834.0,
-     "count": 97
+     "total": 142834.0,
+     "count": 99
+    },
+    {
+     "state": "DC",
+     "state_full": "District Of Columbia",
+     "total": 25507.5,
+     "count": 32
     },
     {
      "state": "GA",
@@ -1220,14 +1226,8 @@
     {
      "state": "VA",
      "state_full": "Virginia",
-     "total": 23000.0,
-     "count": 18
-    },
-    {
-     "state": "DC",
-     "state_full": "District Of Columbia",
-     "total": 21007.5,
-     "count": 28
+     "total": 23500.0,
+     "count": 19
     },
     {
      "state": "NY",
@@ -1245,7 +1245,7 @@
      "state": "CO",
      "state_full": "Colorado",
      "total": 13000.0,
-     "count": 4
+     "count": 6
     },
     {
      "state": "MD",
@@ -1276,24 +1276,9 @@
      "count": 4
     },
     {
-     "employer": "SOLANA LABS, INC.",
-     "total": 9500.0,
-     "count": 3
-    },
-    {
      "employer": "MINDSET",
      "total": 8007.5,
      "count": 11
-    },
-    {
-     "employer": "BLACKSTONE",
-     "total": 7000.0,
-     "count": 2
-    },
-    {
-     "employer": "1607 STRATEGIES",
-     "total": 7000.0,
-     "count": 2
     },
     {
      "employer": "HAMILTON CAPITAL PARTNERS, LLC",
@@ -1306,9 +1291,24 @@
      "count": 2
     },
     {
+     "employer": "1607 STRATEGIES",
+     "total": 7000.0,
+     "count": 2
+    },
+    {
+     "employer": "BLACKSTONE",
+     "total": 7000.0,
+     "count": 2
+    },
+    {
      "employer": "FAIRWAY FORD INC.",
      "total": 6500.0,
      "count": 4
+    },
+    {
+     "employer": "THORN RUN PARTNERS",
+     "total": 6000.0,
+     "count": 5
     },
     {
      "employer": "COLASSAL",
@@ -1316,15 +1316,15 @@
      "count": 2
     },
     {
-     "employer": "THORN RUN PARTNERS",
+     "employer": "SOLANA LABS, INC.",
      "total": 6000.0,
-     "count": 5
+     "count": 4
     }
    ],
    "note": "Itemized donations from individuals (over $200), grouped by the employer donors listed, as spelled in FEC records. Retired, self-employed and not-employed entries are left out."
   }
  },
- "detail_fetched_ts": 1795781980.5237372,
+ "detail_fetched_ts": 1796387185.9490902,
  "sources": {
   "summary": "FEC candidate summary file (weball)",
   "pac_contributions": "FEC contributions from committees to candidates (pas2), direct and in-kind contributions; outside spending from independent expenditures in the same file",
