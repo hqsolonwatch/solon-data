@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04",
+ "updated": "2026-12-05",
  "house": [
   {
    "bill": {
@@ -858,6 +858,61 @@
    "description": "EARLY Act Reauthorization of 2025",
    "category": "",
    "week_of": "2026-12-07"
+  },
+  {
+   "bill": {
+    "type": "s",
+    "number": 4395,
+    "label": "S. 4395",
+    "id": "s4395-119"
+   },
+   "description": "Terrorism Risk Insurance Program Reauthorization Act of 2026",
+   "category": "",
+   "week_of": "2026-12-07"
+  },
+  {
+   "bill": {
+    "type": "s",
+    "number": 388,
+    "label": "S. 388",
+    "id": "s388-119"
+   },
+   "description": "Promoting Resilient Buildings Act",
+   "category": "",
+   "week_of": "2026-12-07"
+  },
+  {
+   "bill": {
+    "type": "s",
+    "number": 2934,
+    "label": "S. 2934",
+    "id": "s2934-119"
+   },
+   "description": "Protecting Americans from Russian Litigation Act of 2025",
+   "category": "",
+   "week_of": "2026-12-07"
+  },
+  {
+   "bill": {
+    "type": "hr",
+    "number": 8463,
+    "label": "H.R. 8463",
+    "id": "hr8463-119"
+   },
+   "description": "Pre-Payment Fraud Prevention and Treasury Data Access Act",
+   "category": "",
+   "week_of": "2026-12-07"
+  },
+  {
+   "bill": {
+    "type": "hr",
+    "number": 11236,
+    "label": "H.R. 11236",
+    "id": "hr11236-119"
+   },
+   "description": "Banning Congressional, Presidential and Judicial Stock Trading Act",
+   "category": "",
+   "week_of": "2026-12-07"
   }
  ],
  "senate": [
@@ -879,7 +934,7 @@
     "label": "H.R. 2913",
     "id": "hr2913-119"
    },
-   "description": "Ukraine Support Act. Latest action, December 3: Cloture motion on the motion to proceed to the measure presented in Senate.",
+   "description": "Ukraine Support Act. Latest action, December 3: Cloture motion on the motion to proceed to the measure presented in Senate. (CR S5932)",
    "category": "expected",
    "basis": "congress.gov action"
   }

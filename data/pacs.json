@@ -1741,7 +1741,7 @@
   {
    "id": "C00040949",
    "name": "BOILERMAKERS BLACKSMITHS FORGERS AND HELPERS OF AMERICA LOCAL 169 BOILERMAKERS PAC",
-   "connected_org": null,
+   "connected_org": "NONE",
    "org_type": "L",
    "type": "Q",
    "designation": "U"
@@ -4405,7 +4405,7 @@
   {
    "id": "C00134742",
    "name": "PLASTERERS' AND CEMENT MASONS' ACTION COMMITTEE",
-   "connected_org": "OPCMIA",
+   "connected_org": "OPERATIVE PLASTERERS' & CEMENT MASONS' INTERNATIONAL ASSOCIATION OF THE UNITED STATES & CANADA",
    "org_type": "L",
    "type": "Q",
    "designation": "U"
@@ -13165,7 +13165,7 @@
   {
    "id": "C00371948",
    "name": "BRIDGESTONE AMERICAS INC. PAC",
-   "connected_org": "BRIDGESTONE AMERICAS INC.",
+   "connected_org": null,
    "org_type": "C",
    "type": "Q",
    "designation": "B"
@@ -14701,7 +14701,7 @@
   {
    "id": "C00395889",
    "name": "ILLINOIS TENTH CONGRESSIONAL DISTRICT DEMOCRATS",
-   "connected_org": "NONE",
+   "connected_org": null,
    "org_type": null,
    "type": "Q",
    "designation": "U"
@@ -21221,10 +21221,10 @@
   {
    "id": "C00493221",
    "name": "THE GUARDIAN FUND",
-   "connected_org": "JACK BEGMAN",
+   "connected_org": null,
    "org_type": null,
    "type": "Q",
-   "designation": "J"
+   "designation": "D"
   },
   {
    "id": "C00493270",
@@ -22133,7 +22133,7 @@
   {
    "id": "C00507699",
    "name": "NATIONAL INDEPENDENT AUTOMOBILE DEALERS ASSOCIATION PAC FUND",
-   "connected_org": null,
+   "connected_org": "NATIONAL INDEPENDENT AUTOMOBILE DEALERS ASSOCIATION PAC FUND",
    "org_type": "T",
    "type": "Q",
    "designation": "U"
@@ -25133,7 +25133,7 @@
   {
    "id": "C00560599",
    "name": "BLACK CONSERVATIVES FUND",
-   "connected_org": null,
+   "connected_org": "NONE",
    "org_type": null,
    "type": "W",
    "designation": "U"
@@ -28517,7 +28517,7 @@
   {
    "id": "C00625111",
    "name": "STRENGTHENING VIRGINIA'S WORKING FAMILIES PAC",
-   "connected_org": null,
+   "connected_org": "SCOTT",
    "org_type": null,
    "type": "N",
    "designation": "D"
@@ -29309,7 +29309,7 @@
   {
    "id": "C00634261",
    "name": "DEFEND US PAC",
-   "connected_org": "NONE",
+   "connected_org": null,
    "org_type": null,
    "type": "O",
    "designation": "U"
@@ -32565,7 +32565,7 @@
   {
    "id": "C00687582",
    "name": "GIDDY UP PAC",
-   "connected_org": null,
+   "connected_org": "HICKENLOOPER",
    "org_type": null,
    "type": "Q",
    "designation": "D"
@@ -38845,7 +38845,7 @@
   {
    "id": "C00762369",
    "name": "SUMMITT PAC",
-   "connected_org": null,
+   "connected_org": "CRAIG",
    "org_type": null,
    "type": "Q",
    "designation": "U"
@@ -39373,7 +39373,7 @@
   {
    "id": "C00765701",
    "name": "WAGNER FOR MISSOURI",
-   "connected_org": "NONE",
+   "connected_org": null,
    "org_type": null,
    "type": "N",
    "designation": "J"
@@ -41533,7 +41533,7 @@
   {
    "id": "C00785998",
    "name": "SAFEGUARD LIBERTY PAC",
-   "connected_org": "NONE",
+   "connected_org": null,
    "org_type": null,
    "type": "O",
    "designation": "U"
@@ -42789,7 +42789,7 @@
   {
    "id": "C00800016",
    "name": "BLUEGRASS FREEDOM FUND, INC.",
-   "connected_org": "NONE",
+   "connected_org": "FRIENDS OF ANDY BARR COMMITTEE",
    "org_type": null,
    "type": "O",
    "designation": "U"
@@ -43187,6 +43187,38 @@
    "designation": "U"
   },
   {
+   "id": "C00800101",
+   "name": "COMMITTEE FOR PROGRESS AND RESULTS",
+   "connected_org": "WIENER",
+   "org_type": null,
+   "type": "N",
+   "designation": "D"
+  },
+  {
+   "id": "C00800103",
+   "name": "COLOM MISSISSIPPI VICTORY FUND",
+   "connected_org": "NONE",
+   "org_type": null,
+   "type": "N",
+   "designation": "J"
+  },
+  {
+   "id": "C00800104",
+   "name": "THE COUNTERPOINT",
+   "connected_org": "NONE",
+   "org_type": null,
+   "type": "N",
+   "designation": "U"
+  },
+  {
+   "id": "C00800106",
+   "name": "SILENCER SHOP POLITICAL ACTION COMMITTEE",
+   "connected_org": "NONE",
+   "org_type": null,
+   "type": "N",
+   "designation": "U"
+  },
+  {
    "id": "C00800227",
    "name": "DC STATEHOOD PAC",
    "connected_org": null,
@@ -43421,7 +43453,7 @@
   {
    "id": "C00803957",
    "name": "TRUE MICHIGAN PAC",
-   "connected_org": "NONE",
+   "connected_org": null,
    "org_type": null,
    "type": "O",
    "designation": "U"
@@ -44805,7 +44837,7 @@
   {
    "id": "C00815589",
    "name": "NEVADA 1ST PAC",
-   "connected_org": "NONE",
+   "connected_org": null,
    "org_type": null,
    "type": "O",
    "designation": "U"
@@ -45653,7 +45685,7 @@
   {
    "id": "C00820357",
    "name": "JOBS & PROSPERITY PAC",
-   "connected_org": "MAX MILLER VICTORY",
+   "connected_org": null,
    "org_type": null,
    "type": "O",
    "designation": "U"
@@ -48501,7 +48533,7 @@
   {
    "id": "C00833947",
    "name": "NEW YORK MAJORITY MAKERS",
-   "connected_org": "NONE",
+   "connected_org": null,
    "org_type": null,
    "type": "N",
    "designation": "J"
@@ -50581,7 +50613,7 @@
   {
    "id": "C00846626",
    "name": "OHIO REPUBLICAN LEADERSHIP FUND",
-   "connected_org": "NONE",
+   "connected_org": null,
    "org_type": null,
    "type": "O",
    "designation": "U"
@@ -52269,7 +52301,7 @@
   {
    "id": "C00855155",
    "name": "CONSERVATIVES COME HOME PAC",
-   "connected_org": "NONE",
+   "connected_org": null,
    "org_type": null,
    "type": "O",
    "designation": "U"
@@ -52277,7 +52309,7 @@
   {
    "id": "C00855163",
    "name": "COME HOME CONSERVATIVES",
-   "connected_org": "NONE",
+   "connected_org": null,
    "org_type": null,
    "type": "O",
    "designation": "U"
@@ -52733,7 +52765,7 @@
   {
    "id": "C00857862",
    "name": "TRUE MISSOURI VALUES",
-   "connected_org": "NONE",
+   "connected_org": null,
    "org_type": null,
    "type": "O",
    "designation": "U"
@@ -52789,7 +52821,7 @@
   {
    "id": "C00858126",
    "name": "EDUCATED WE STAND",
-   "connected_org": null,
+   "connected_org": "NONE",
    "org_type": null,
    "type": "V",
    "designation": "U"
@@ -53789,7 +53821,7 @@
   {
    "id": "C00865758",
    "name": "UNITE WA PAC",
-   "connected_org": "NONE",
+   "connected_org": null,
    "org_type": null,
    "type": "O",
    "designation": "U"
@@ -57447,7 +57479,7 @@
    "name": "NYC-DSA FEDERAL {PAC",
    "connected_org": null,
    "org_type": null,
-   "type": "N",
+   "type": "Q",
    "designation": "U"
   },
   {
@@ -57741,7 +57773,7 @@
   {
    "id": "C00880518",
    "name": "BITCOIN VOTER PAC",
-   "connected_org": "NONE",
+   "connected_org": null,
    "org_type": null,
    "type": "V",
    "designation": "U"
@@ -58773,9 +58805,9 @@
   {
    "id": "C00882571",
    "name": "STATE BUILDING & CONSTRUCTION TRADES COUNCIL OF CALIFORNIA FEDERAL PAC",
-   "connected_org": "LOS ANGELES/ORANGE COUNTIES BUILDING AND CONSTRUCTION TRADES COUNCIL FEDERAL POLITICAL ACT",
+   "connected_org": null,
    "org_type": null,
-   "type": "N",
+   "type": "Q",
    "designation": "U"
   },
   {
@@ -58885,7 +58917,7 @@
   {
    "id": "C00882977",
    "name": "TENNESSEANS FOR ECONOMIC FREEDOM PAC",
-   "connected_org": "NONE",
+   "connected_org": null,
    "org_type": null,
    "type": "O",
    "designation": "U"
@@ -59829,7 +59861,7 @@
   {
    "id": "C00885111",
    "name": "BETTER WEST VIRGINIA PAC",
-   "connected_org": "NONE",
+   "connected_org": null,
    "org_type": null,
    "type": "O",
    "designation": "U"
@@ -59941,7 +59973,7 @@
   {
    "id": "C00885475",
    "name": "CONSERVATIVES FOR AMERICAN GREATNESS",
-   "connected_org": "NONE",
+   "connected_org": null,
    "org_type": null,
    "type": "O",
    "designation": "U"
@@ -66853,7 +66885,7 @@
   {
    "id": "C00903559",
    "name": "BUCKEYE PROSPERITY PAC",
-   "connected_org": "CAREY VICTORY FUND",
+   "connected_org": null,
    "org_type": null,
    "type": "O",
    "designation": "U"
@@ -66864,6 +66896,14 @@
    "connected_org": null,
    "org_type": null,
    "type": "N",
+   "designation": "U"
+  },
+  {
+   "id": "C00903641",
+   "name": "STOP DATACENTERS",
+   "connected_org": "NONE",
+   "org_type": null,
+   "type": "V",
    "designation": "U"
   },
   {
@@ -69013,7 +69053,7 @@
   {
    "id": "C00912170",
    "name": "CAROLINA COURAGE",
-   "connected_org": "NONE",
+   "connected_org": null,
    "org_type": null,
    "type": "O",
    "designation": "U"
@@ -70229,7 +70269,7 @@
   {
    "id": "C00916569",
    "name": "PRESERVING FREEDOM FOR AMERICANS",
-   "connected_org": "NONE",
+   "connected_org": null,
    "org_type": null,
    "type": "O",
    "designation": "U"
@@ -72221,7 +72261,7 @@
   {
    "id": "C00924423",
    "name": "CITIZENS FOR AMERICAN STRENGTH",
-   "connected_org": "NONE",
+   "connected_org": null,
    "org_type": null,
    "type": "O",
    "designation": "U"
@@ -73349,7 +73389,7 @@
   {
    "id": "C00928820",
    "name": "PEACE THROUGH STRENGTH PAC",
-   "connected_org": "NONE",
+   "connected_org": null,
    "org_type": null,
    "type": "O",
    "designation": "U"
@@ -75557,7 +75597,7 @@
   {
    "id": "C00937573",
    "name": "HARRY DUNN'S DEMOCRACY DEFENDERS",
-   "connected_org": null,
+   "connected_org": "NONE",
    "org_type": null,
    "type": "N",
    "designation": "U"
@@ -76941,7 +76981,7 @@
   {
    "id": "C00942623",
    "name": "THE DEMOCRATIC BENCH FUND",
-   "connected_org": "NONE",
+   "connected_org": null,
    "org_type": null,
    "type": "N",
    "designation": "J"
@@ -78181,7 +78221,7 @@
   {
    "id": "C00946186",
    "name": "AMERICANS FOR AN EFFICIENT GOVERNMENT PAC",
-   "connected_org": "NONE",
+   "connected_org": null,
    "org_type": null,
    "type": "O",
    "designation": "U"
@@ -79149,7 +79189,7 @@
   {
    "id": "C00948786",
    "name": "FINISH THE FIGHT FUND",
-   "connected_org": "NONE",
+   "connected_org": null,
    "org_type": null,
    "type": "N",
    "designation": "J"
@@ -80589,7 +80629,7 @@
   {
    "id": "C00952838",
    "name": "FRIENDS OF THE COLONEL",
-   "connected_org": "NONE",
+   "connected_org": null,
    "org_type": null,
    "type": "O",
    "designation": "U"
@@ -82989,7 +83029,7 @@
   {
    "id": "C00957985",
    "name": "PUT OKLAHOMA 1ST PAC",
-   "connected_org": "NONE",
+   "connected_org": null,
    "org_type": null,
    "type": "O",
    "designation": "U"
@@ -86309,7 +86349,7 @@
   {
    "id": "C00963876",
    "name": "READY FOR 2028",
-   "connected_org": "NONE",
+   "connected_org": null,
    "org_type": null,
    "type": "V",
    "designation": "U"
@@ -86405,7 +86445,7 @@
   {
    "id": "C00964023",
    "name": "AMERICA WORKS FUND PAC",
-   "connected_org": "NONE",
+   "connected_org": null,
    "org_type": null,
    "type": "O",
    "designation": "U"

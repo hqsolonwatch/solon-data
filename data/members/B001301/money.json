@@ -186,7 +186,7 @@
   {
    "committee_id": "C00493221",
    "name": "THE GUARDIAN FUND",
-   "connected_org": "JACK BEGMAN",
+   "connected_org": null,
    "total": 10000.0
   },
   {
@@ -1365,11 +1365,7 @@
   },
   {
    "type": "Leadership PACs (run by other politicians)",
-   "total": 104525.0
-  },
-  {
-   "type": "Other PACs",
-   "total": 74600.0
+   "total": 114525.0
   },
   {
    "type": "Membership group PACs",
@@ -1378,6 +1374,10 @@
   {
    "type": "Labor union PACs",
    "total": 68000.0
+  },
+  {
+   "type": "Other PACs",
+   "total": 64600.0
   },
   {
    "type": "Other candidates’ campaigns",
