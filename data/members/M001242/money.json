@@ -322,12 +322,6 @@
    "total": 2500.0
   },
   {
-   "committee_id": "C00236778",
-   "name": "OWNER-OPERATOR INDEPENDENT DRIVERS ASSN INC POLITICAL ACTION COMMITTEE (AKA OOIDA-PAC)",
-   "connected_org": "OWNER OPERATOR INDEPENDENT DRIVERS ASSOCIATION",
-   "total": 2500.0
-  },
-  {
    "committee_id": "C00443168",
    "name": "INTERCONTINENTAL EXCHANGE INC PAC",
    "connected_org": "INTERCONTINENTALEXCHANGE INC.",
@@ -464,6 +458,12 @@
    "name": "HEALTH CAROUSEL POLITICAL ACTION COMMITTEE (HEALTH CAROUSEL PAC)",
    "connected_org": "HEALTH CAROUSEL",
    "total": 1800.0
+  },
+  {
+   "committee_id": "C00236778",
+   "name": "OWNER-OPERATOR INDEPENDENT DRIVERS ASSN INC POLITICAL ACTION COMMITTEE (AKA OOIDA-PAC)",
+   "connected_org": "OWNER OPERATOR INDEPENDENT DRIVERS ASSOCIATION",
+   "total": 1500.0
   },
   {
    "committee_id": "C00339499",
@@ -616,12 +616,6 @@
    "total": 1000.0
   },
   {
-   "committee_id": "C00316455",
-   "name": "OHIO GUN COLLECTORS ASSOCIATION POLITICAL ACTION COMMITTEE (SSF)",
-   "connected_org": "OHIO GUN COLLECTORS ASSOCIATION",
-   "total": 400.0
-  },
-  {
    "committee_id": "C00165589",
    "name": "HUNTINGTON BANCSHARES INC. POLITICAL ACTION COMMITTEE  (HBI-PAC)",
    "connected_org": "HUNTINGTON BANCSHARES INC.",
@@ -643,6 +637,12 @@
    "committee_id": "C00502906",
    "name": "META PLATFORMS, INC. PAC",
    "connected_org": "META PLATFORMS, INC.",
+   "total": 0.0
+  },
+  {
+   "committee_id": "C00316455",
+   "name": "OHIO GUN COLLECTORS ASSOCIATION POLITICAL ACTION COMMITTEE (SSF)",
+   "connected_org": "OHIO GUN COLLECTORS ASSOCIATION",
    "total": 0.0
   },
   {
@@ -671,11 +671,11 @@
   },
   {
    "type": "Trade association PACs",
-   "total": 56500.0
+   "total": 55500.0
   },
   {
    "type": "Other PACs",
-   "total": 28900.0
+   "total": 28500.0
   },
   {
    "type": "Leadership PACs (run by other politicians)",

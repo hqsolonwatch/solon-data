@@ -58,6 +58,12 @@
    "total": 10000.0
   },
   {
+   "committee_id": "C00004036",
+   "name": "SEIU COPE (SERVICE EMPLOYEES INTERNATIONAL UNION COMMITTEE ON POLITICAL EDUCATION)",
+   "connected_org": "SERVICE EMPLOYEES INTERNATIONAL UNION",
+   "total": 10000.0
+  },
+  {
    "committee_id": "C00029447",
    "name": "INTERNATIONAL ASSOCIATION OF FIREFIGHTERS INTERESTED IN REGISTRATION AND EDUCATION PAC",
    "connected_org": "INTERNATIONAL ASSOCIATION OF FIRE FIGHTERS",
@@ -68,6 +74,12 @@
    "name": "CHARTER COMMUNICATIONS INC. POLITICAL ACTION COMMITTEE",
    "connected_org": "CHARTER COMMUNICATIONS INC.",
    "total": 9000.0
+  },
+  {
+   "committee_id": "C00030718",
+   "name": "NATIONAL ASSOCIATION OF REALTORS POLITICAL ACTION COMMITTEE",
+   "connected_org": "NATIONAL ASSOCIATION OF REALTORS",
+   "total": 8000.0
   },
   {
    "committee_id": "C00144766",
@@ -208,12 +220,6 @@
    "total": 5000.0
   },
   {
-   "committee_id": "C00004036",
-   "name": "SEIU COPE (SERVICE EMPLOYEES INTERNATIONAL UNION COMMITTEE ON POLITICAL EDUCATION)",
-   "connected_org": "SERVICE EMPLOYEES INTERNATIONAL UNION",
-   "total": 5000.0
-  },
-  {
    "committee_id": "C00027359",
    "name": "INT'L ASSOCIATION OF BRIDGE, STRUCTURAL, ORNAMENTAL AND REINFORCING IRON WORKERS (IPAL)",
    "connected_org": "INT'L ASSOCIATION OF BRIDGE, STRUCTURAL, ORNAMENTAL AND REINFORCING IRON WORKERS",
@@ -253,12 +259,6 @@
    "committee_id": "C00197749",
    "name": "TWDC ENTERPRISES 18 CORP. EMPLOYEES PAC AKA 'THE WALT DISNEY COMPANY EMPLOYEES PAC' OR 'DISNEY PAC'",
    "connected_org": "TWDC ENTERPRISES 18 CORP.",
-   "total": 4000.0
-  },
-  {
-   "committee_id": "C00030718",
-   "name": "NATIONAL ASSOCIATION OF REALTORS POLITICAL ACTION COMMITTEE",
-   "connected_org": "NATIONAL ASSOCIATION OF REALTORS",
    "total": 4000.0
   },
   {
@@ -850,6 +850,12 @@
    "total": 1000.0
   },
   {
+   "committee_id": "C00648493",
+   "name": "CASTEN FOR CONGRESS",
+   "connected_org": null,
+   "total": 1000.0
+  },
+  {
    "committee_id": "C00241380",
    "name": "ARENTFOX SCHIFF CIVIC PARTICIPATION FUND (AFSPAC)",
    "connected_org": "NONE",
@@ -874,12 +880,6 @@
    "total": 1000.0
   },
   {
-   "committee_id": "C00145342",
-   "name": "GOLDEN STATE POLITICAL ACTION COMMITTEE",
-   "connected_org": "NONE",
-   "total": 1000.0
-  },
-  {
    "committee_id": "C00142711",
    "name": "THE BOEING COMPANY PAC",
    "connected_org": "THE BOEING COMPANY",
@@ -889,6 +889,12 @@
    "committee_id": "C00412619",
    "name": "NATIONAL MUSIC PUBLISHERS' ASSOCIATION, INC. POLITICAL ACTION COMMITTEE (NMPAC)",
    "connected_org": "NATIONAL MUSIC PUBLISHERS' ASSOCIATION",
+   "total": 1000.0
+  },
+  {
+   "committee_id": "C00145342",
+   "name": "GOLDEN STATE POLITICAL ACTION COMMITTEE",
+   "connected_org": "NONE",
    "total": 1000.0
   },
   {
@@ -937,7 +943,7 @@
  "pac_by_type": [
   {
    "type": "Labor union PACs",
-   "total": 161500.0
+   "total": 166500.0
   },
   {
    "type": "Corporate PACs",
@@ -948,12 +954,12 @@
    "total": 53608.0
   },
   {
-   "type": "Other PACs",
-   "total": 45000.0
+   "type": "Membership group PACs",
+   "total": 46500.0
   },
   {
-   "type": "Membership group PACs",
-   "total": 42500.0
+   "type": "Other PACs",
+   "total": 45000.0
   },
   {
    "type": "Cooperative PACs",
@@ -965,7 +971,7 @@
   },
   {
    "type": "Other candidates’ campaigns",
-   "total": 1000.0
+   "total": 2000.0
   },
   {
    "type": "Party committees",

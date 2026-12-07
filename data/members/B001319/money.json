@@ -604,6 +604,18 @@
    "total": 2500.0
   },
   {
+   "committee_id": "C00680504",
+   "name": "BROADCOM INC. POLITICAL ACTION COMMITTEE (BROADCOM PAC)",
+   "connected_org": "BROADCOM INC.",
+   "total": 2500.0
+  },
+  {
+   "committee_id": "C00122499",
+   "name": "AMERICAN ACADEMY OF PHYSICIAN ASSOCIATES POLITICAL ACTION COMMITTEE (PA PAC)",
+   "connected_org": "AMERICAN ACADEMY OF PHYSICIAN ASSOCIATES",
+   "total": 2500.0
+  },
+  {
    "committee_id": "C00383992",
    "name": "PERATON CORP. POLITICAL ACTION COMMITTEE (A.K.A. 'PERATON PAC')",
    "connected_org": "PERATON CORP.",
@@ -988,15 +1000,15 @@
    "total": 1000.0
   },
   {
-   "committee_id": "C00849919",
-   "name": "EARLY CARE & EDUCATION CONSORTIUM POLITICAL ACTION COMMITTEE",
-   "connected_org": "EARLY CARE & EDUCATION CONSORTIUM",
-   "total": 1000.0
-  },
-  {
    "committee_id": "C00007880",
    "name": "AMERICA'S CREDIT UNIONS PAC",
    "connected_org": "AMERICA'S CREDIT UNIONS",
+   "total": 1000.0
+  },
+  {
+   "committee_id": "C00849919",
+   "name": "EARLY CARE & EDUCATION CONSORTIUM POLITICAL ACTION COMMITTEE",
+   "connected_org": "EARLY CARE & EDUCATION CONSORTIUM",
    "total": 1000.0
   },
   {
@@ -1087,7 +1099,7 @@
  "pac_by_type": [
   {
    "type": "Corporate PACs",
-   "total": 285800.0
+   "total": 288300.0
   },
   {
    "type": "Trade association PACs",
@@ -1099,7 +1111,7 @@
   },
   {
    "type": "Membership group PACs",
-   "total": 33250.0
+   "total": 35750.0
   },
   {
    "type": "Leadership PACs (run by other politicians)",

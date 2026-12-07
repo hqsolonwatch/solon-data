@@ -16,6 +16,12 @@
  },
  "pac_contributions": [
   {
+   "committee_id": "C00236489",
+   "name": "KOCH, INC. POLITICAL ACTION COMMITTEE (KOCHPAC)",
+   "connected_org": "KOCH, INC.",
+   "total": 15000.0
+  },
+  {
    "committee_id": "C00797670",
    "name": "AMERICAN ISRAEL PUBLIC AFFAIRS COMMITTEE POLITICAL ACTION COMMITTEE",
    "connected_org": null,
@@ -55,12 +61,6 @@
    "committee_id": "C00570226",
    "name": "SEAL PAC SUPPORTING ELECTING AMERICAN LEADERS PAC",
    "connected_org": null,
-   "total": 10000.0
-  },
-  {
-   "committee_id": "C00236489",
-   "name": "KOCH, INC. POLITICAL ACTION COMMITTEE (KOCHPAC)",
-   "connected_org": "KOCH, INC.",
    "total": 10000.0
   },
   {
@@ -328,12 +328,6 @@
    "total": 2000.0
   },
   {
-   "committee_id": "C00483487",
-   "name": "BRINGING REPUBLICAN EXCELLENCE TO TOWN PAC",
-   "connected_org": "GUTHRIE",
-   "total": 2000.0
-  },
-  {
    "committee_id": "C00394957",
    "name": "SCALISE FOR CONGRESS",
    "connected_org": "SCALISE LEADERSHIP FUND",
@@ -361,6 +355,12 @@
    "committee_id": "C00872473",
    "name": "BRIAN JACK FOR CONGRESS",
    "connected_org": null,
+   "total": 2000.0
+  },
+  {
+   "committee_id": "C00483487",
+   "name": "BRINGING REPUBLICAN EXCELLENCE TO TOWN PAC",
+   "connected_org": "GUTHRIE",
    "total": 2000.0
   },
   {
@@ -539,7 +539,7 @@
   },
   {
    "type": "Corporate PACs",
-   "total": 84500.0
+   "total": 89500.0
   },
   {
    "type": "Trade association PACs",

@@ -676,6 +676,12 @@
    "total": 10000.0
   },
   {
+   "committee_id": "C00068692",
+   "name": "FEDEX CORPORATION POLITICAL ACTION COMMITTEE",
+   "connected_org": "FEDEX CORPORATION",
+   "total": 10000.0
+  },
+  {
    "committee_id": "C00000422",
    "name": "AMERICAN MEDICAL ASSOCIATION POLITICAL ACTION COMMITTEE",
    "connected_org": "AMERICAN MEDICAL ASSOCIATION",
@@ -784,9 +790,21 @@
    "total": 7500.0
   },
   {
+   "committee_id": "C00479246",
+   "name": "BLACKROCK FUNDS SERVICES GROUP LLC POLITICAL ACTION COMMITTEE (BLACKROCK PAC)",
+   "connected_org": "BLACKROCK FUNDS SERVICES GROUP LLC",
+   "total": 7500.0
+  },
+  {
    "committee_id": "C00589119",
    "name": "SYNCHRONY FINANCIAL EMPLOYEES POLITICAL ACTION COMMITTEE (SYNCPAC)",
    "connected_org": "SYNCHRONY FINANCIAL",
+   "total": 7500.0
+  },
+  {
+   "committee_id": "C00122499",
+   "name": "AMERICAN ACADEMY OF PHYSICIAN ASSOCIATES POLITICAL ACTION COMMITTEE (PA PAC)",
+   "connected_org": "AMERICAN ACADEMY OF PHYSICIAN ASSOCIATES",
    "total": 7500.0
   },
   {
@@ -1312,12 +1330,6 @@
    "total": 5000.0
   },
   {
-   "committee_id": "C00068692",
-   "name": "FEDEX CORPORATION POLITICAL ACTION COMMITTEE",
-   "connected_org": "FEDEX CORPORATION",
-   "total": 5000.0
-  },
-  {
    "committee_id": "C00332833",
    "name": "CARDINAL HEALTH INC. PAC",
    "connected_org": null,
@@ -1684,12 +1696,6 @@
    "total": 2500.0
   },
   {
-   "committee_id": "C00479246",
-   "name": "BLACKROCK FUNDS SERVICES GROUP LLC POLITICAL ACTION COMMITTEE (BLACKROCK PAC)",
-   "connected_org": "BLACKROCK FUNDS SERVICES GROUP LLC",
-   "total": 2500.0
-  },
-  {
    "committee_id": "C00381459",
    "name": "SOCIETY FOR VASCULAR SURGERY POLITICAL ACTION COMMITTEE",
    "connected_org": "SOCIETY FOR VASCULAR SURGERY",
@@ -1711,12 +1717,6 @@
    "committee_id": "C00542365",
    "name": "TOYOTA MOTOR NORTH AMERICA, INC POLITICAL ACTION COMMITTEE (TOYOTA/LEXUS PAC)",
    "connected_org": "TOYOTA MOTOR NORTH AMERICA, INC",
-   "total": 2500.0
-  },
-  {
-   "committee_id": "C00122499",
-   "name": "AMERICAN ACADEMY OF PHYSICIAN ASSOCIATES POLITICAL ACTION COMMITTEE (PA PAC)",
-   "connected_org": "AMERICAN ACADEMY OF PHYSICIAN ASSOCIATES",
    "total": 2500.0
   },
   {
@@ -1993,7 +1993,7 @@
  "pac_by_type": [
   {
    "type": "Corporate PACs",
-   "total": 1204500.0
+   "total": 1214500.0
   },
   {
    "type": "Other PACs",
@@ -2005,7 +2005,7 @@
   },
   {
    "type": "Membership group PACs",
-   "total": 173394.0
+   "total": 178394.0
   },
   {
    "type": "Labor union PACs",

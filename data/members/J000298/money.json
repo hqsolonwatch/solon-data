@@ -76,6 +76,12 @@
    "total": 10000.0
   },
   {
+   "committee_id": "C00004036",
+   "name": "SEIU COPE (SERVICE EMPLOYEES INTERNATIONAL UNION COMMITTEE ON POLITICAL EDUCATION)",
+   "connected_org": "SERVICE EMPLOYEES INTERNATIONAL UNION",
+   "total": 10000.0
+  },
+  {
    "committee_id": "C00035451",
    "name": "AIR LINE PILOTS ASSOCIATION PAC",
    "connected_org": "AIR LINE PILOTS ASSOCIATION",
@@ -91,6 +97,12 @@
    "committee_id": "C00002469",
    "name": "MACHINISTS NON PARTISAN POLITICAL LEAGUE OF THE INTERNATIONAL ASSOCIATION OF MACHINISTS & AEROSPACE WORKERS",
    "connected_org": "INTERNATIONAL ASSOCIATION OF MACHINISTS AND AEROSPACE WORKERS",
+   "total": 10000.0
+  },
+  {
+   "committee_id": "C00030718",
+   "name": "NATIONAL ASSOCIATION OF REALTORS POLITICAL ACTION COMMITTEE",
+   "connected_org": "NATIONAL ASSOCIATION OF REALTORS",
    "total": 10000.0
   },
   {
@@ -142,12 +154,6 @@
    "total": 5000.0
   },
   {
-   "committee_id": "C00004036",
-   "name": "SEIU COPE (SERVICE EMPLOYEES INTERNATIONAL UNION COMMITTEE ON POLITICAL EDUCATION)",
-   "connected_org": "SERVICE EMPLOYEES INTERNATIONAL UNION",
-   "total": 5000.0
-  },
-  {
    "committee_id": "C00028860",
    "name": "AMERICAN FEDERATION OF TEACHERS, AFL-CIO COMMITTEE ON POLITICAL EDUCATION",
    "connected_org": null,
@@ -184,21 +190,15 @@
    "total": 5000.0
   },
   {
-   "committee_id": "C00030718",
-   "name": "NATIONAL ASSOCIATION OF REALTORS POLITICAL ACTION COMMITTEE",
-   "connected_org": "NATIONAL ASSOCIATION OF REALTORS",
+   "committee_id": "C00829671",
+   "name": "IMMIGRANT INVESTORS ASSOCIATION, INC./INVEST IN THE USA PAC (IIUSA PAC)",
+   "connected_org": null,
    "total": 5000.0
   },
   {
    "committee_id": "C00341396",
    "name": "MOVEON.ORG POLITICAL ACTION",
    "connected_org": "NONE",
-   "total": 5000.0
-  },
-  {
-   "committee_id": "C00829671",
-   "name": "IMMIGRANT INVESTORS ASSOCIATION, INC./INVEST IN THE USA PAC (IIUSA PAC)",
-   "connected_org": null,
    "total": 5000.0
   },
   {
@@ -439,7 +439,7 @@
  "pac_by_type": [
   {
    "type": "Labor union PACs",
-   "total": 203500.0
+   "total": 208500.0
   },
   {
    "type": "Other PACs",
@@ -447,7 +447,7 @@
   },
   {
    "type": "Membership group PACs",
-   "total": 31500.0
+   "total": 36500.0
   },
   {
    "type": "Trade association PACs",

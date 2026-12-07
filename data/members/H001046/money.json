@@ -676,6 +676,12 @@
    "total": 2000.0
   },
   {
+   "committee_id": "C00000984",
+   "name": "UNITED STATES TELECOM ASSOCIATION POLITICAL ACTION COMMITTEE (TELECOMPAC)",
+   "connected_org": "UNITED STATES TELECOM ASSOCIATION",
+   "total": 2000.0
+  },
+  {
    "committee_id": "C00040394",
    "name": "THE WILLIAMS COMPANIES, INC. POLITICAL ACTION COMMITTEE",
    "connected_org": "THE WILLIAMS COMPANIES, INC.",
@@ -1132,6 +1138,12 @@
    "total": 1000.0
   },
   {
+   "committee_id": "C00828012",
+   "name": "RHEEM MANUFACTURING COMPANY POLITICAL ACTION COMMITTEE (RHEEM PAC)",
+   "connected_org": "RHEEM MANUFACTURING COMPANY",
+   "total": 1000.0
+  },
+  {
    "committee_id": "C00362640",
    "name": "CALPINE LLC PAC",
    "connected_org": "CALPINE LLC",
@@ -1189,11 +1201,11 @@
  "pac_by_type": [
   {
    "type": "Corporate PACs",
-   "total": 321107.0
+   "total": 322107.0
   },
   {
    "type": "Trade association PACs",
-   "total": 76000.0
+   "total": 78000.0
   },
   {
    "type": "Other PACs",

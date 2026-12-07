@@ -64,6 +64,12 @@
    "total": 8000.0
   },
   {
+   "committee_id": "C00030718",
+   "name": "NATIONAL ASSOCIATION OF REALTORS POLITICAL ACTION COMMITTEE",
+   "connected_org": "NATIONAL ASSOCIATION OF REALTORS",
+   "total": 8000.0
+  },
+  {
    "committee_id": "C00235739",
    "name": "BNSF RAILWAY COMPANY RAILPAC (BNSF RAILPAC)",
    "connected_org": "BNSF RAILWAY COMPANY",
@@ -241,12 +247,6 @@
    "committee_id": "C00081414",
    "name": "AMERICAN SUGAR CANE LEAGUE OF USA, INC PAC",
    "connected_org": "AMERICAN SUGAR CANE LEAGUE OF USA, INC",
-   "total": 3000.0
-  },
-  {
-   "committee_id": "C00030718",
-   "name": "NATIONAL ASSOCIATION OF REALTORS POLITICAL ACTION COMMITTEE",
-   "connected_org": "NATIONAL ASSOCIATION OF REALTORS",
    "total": 3000.0
   },
   {
@@ -508,12 +508,6 @@
    "total": 1000.0
   },
   {
-   "committee_id": "C00053553",
-   "name": "NATIONAL RIFLE ASSOCIATION OF AMERICA POLITICAL VICTORY FUND",
-   "connected_org": null,
-   "total": 1000.0
-  },
-  {
    "committee_id": "C00360669",
    "name": "SOUTHWEST AIRLINES PILOTS ASSOCIATION POLITICAL ACTION COMMITTEE (SWAPA PAC)",
    "connected_org": null,
@@ -529,6 +523,12 @@
    "committee_id": "C00319723",
    "name": "NATIONAL BUSINESS AVIATION ASSOCIATION INC POLITICAL ACTION COMMITTEE (NBAA-PAC)",
    "connected_org": "NATIONAL BUSINESS AVIATION ASSOCIATION",
+   "total": 1000.0
+  },
+  {
+   "committee_id": "C00053553",
+   "name": "NATIONAL RIFLE ASSOCIATION OF AMERICA POLITICAL VICTORY FUND",
+   "connected_org": null,
    "total": 1000.0
   },
   {
@@ -616,6 +616,12 @@
    "total": 1000.0
   },
   {
+   "committee_id": "C00042002",
+   "name": "REYNOLDS AMERICAN INC. POLITICAL ACTION COMMITTEE; RAI PAC",
+   "connected_org": "REYNOLDS AMERICAN INC.",
+   "total": 1000.0
+  },
+  {
    "committee_id": "C00254656",
    "name": "SUGAR CANE GROWERS COOPERATIVE OF FLORIDA (PAC)",
    "connected_org": "SUGAR CANE GROWERS COOPERATIVE OF FLORIDA (PAC)",
@@ -626,30 +632,24 @@
    "name": "VOLUNTEERS FOR SHIMKUS",
    "connected_org": "NONE",
    "total": 250.0
-  },
-  {
-   "committee_id": "C00395533",
-   "name": "THE NATIONAL RIGHT TO WORK COMMITTEE PAC",
-   "connected_org": "THE NATIONAL RIGHT TO WORK COMMITTEE",
-   "total": 250.0
   }
  ],
  "pac_by_type": [
   {
    "type": "Corporate PACs",
-   "total": 131750.0
+   "total": 132500.0
   },
   {
    "type": "Trade association PACs",
    "total": 73500.0
   },
   {
-   "type": "Leadership PACs (run by other politicians)",
-   "total": 29500.0
+   "type": "Membership group PACs",
+   "total": 32494.0
   },
   {
-   "type": "Membership group PACs",
-   "total": 27494.0
+   "type": "Leadership PACs (run by other politicians)",
+   "total": 29500.0
   },
   {
    "type": "Cooperative PACs",

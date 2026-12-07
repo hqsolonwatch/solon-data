@@ -58,6 +58,12 @@
    "total": 10000.0
   },
   {
+   "committee_id": "C00004036",
+   "name": "SEIU COPE (SERVICE EMPLOYEES INTERNATIONAL UNION COMMITTEE ON POLITICAL EDUCATION)",
+   "connected_org": "SERVICE EMPLOYEES INTERNATIONAL UNION",
+   "total": 10000.0
+  },
+  {
    "committee_id": "C00005157",
    "name": "INTERNATIONAL BROTHERHOOD OF BOILERMAKERS CAMPAIGN ASSISTANCE FUND",
    "connected_org": "INTERNATIONAL BROTHERHOOD OF BOILERMAKERS, IRON SHIP BUILDERS, BLACKSMITH, FORGERS & HELPE",
@@ -124,6 +130,12 @@
    "total": 7000.0
   },
   {
+   "committee_id": "C00030718",
+   "name": "NATIONAL ASSOCIATION OF REALTORS POLITICAL ACTION COMMITTEE",
+   "connected_org": "NATIONAL ASSOCIATION OF REALTORS",
+   "total": 6000.0
+  },
+  {
    "committee_id": "C00088591",
    "name": "EMPLOYEES OF NORTHROP GRUMMAN CORPORATION PAC",
    "connected_org": "NORTHROP GRUMMAN CORPORATION",
@@ -163,12 +175,6 @@
    "committee_id": "C00404194",
    "name": "GENWORTH FINANCIAL, INC. POLITICAL ACTION COMMITTEE (GENWORTH PAC)",
    "connected_org": null,
-   "total": 5000.0
-  },
-  {
-   "committee_id": "C00004036",
-   "name": "SEIU COPE (SERVICE EMPLOYEES INTERNATIONAL UNION COMMITTEE ON POLITICAL EDUCATION)",
-   "connected_org": "SERVICE EMPLOYEES INTERNATIONAL UNION",
    "total": 5000.0
   },
   {
@@ -364,6 +370,12 @@
    "total": 2500.0
   },
   {
+   "committee_id": "C00164145",
+   "name": "UNITED SERVICES AUTOMOBILE ASSOCIATION EMPLOYEE PAC - USAA EMPLOYEE PAC",
+   "connected_org": "UNITED SERVICES AUTOMOBILE ASSOCIATION",
+   "total": 2500.0
+  },
+  {
    "committee_id": "C00210666",
    "name": "AMERICAN SPEECH-LANGUAGE-HEARING ASSOCIATION PAC (ASHA PAC)",
    "connected_org": null,
@@ -391,6 +403,12 @@
    "committee_id": "C00868752",
    "name": "AMERICAN COLLEGE OF EDUCATION, INC. POLITICAL ACTION COMMITTEE",
    "connected_org": "AMERICAN COLLEGE OF EDUCATION, INC.",
+   "total": 2000.0
+  },
+  {
+   "committee_id": "C00089136",
+   "name": "ALTRIA GROUP,  INC. POLITICAL ACTION COMMITTEE (ALTRIAPAC)",
+   "connected_org": "ALTRIA GROUP, INC.",
    "total": 2000.0
   },
   {
@@ -496,21 +514,9 @@
    "total": 1000.0
   },
   {
-   "committee_id": "C00030718",
-   "name": "NATIONAL ASSOCIATION OF REALTORS POLITICAL ACTION COMMITTEE",
-   "connected_org": "NATIONAL ASSOCIATION OF REALTORS",
-   "total": 1000.0
-  },
-  {
    "committee_id": "C00452763",
    "name": "NEW SOUTH LEADERSHIP PAC",
    "connected_org": "OLD NORTH STATE VICTORY PAC",
-   "total": 1000.0
-  },
-  {
-   "committee_id": "C00089136",
-   "name": "ALTRIA GROUP,  INC. POLITICAL ACTION COMMITTEE (ALTRIAPAC)",
-   "connected_org": "ALTRIA GROUP, INC.",
    "total": 1000.0
   },
   {
@@ -637,11 +643,11 @@
  "pac_by_type": [
   {
    "type": "Labor union PACs",
-   "total": 127500.0
+   "total": 132500.0
   },
   {
    "type": "Corporate PACs",
-   "total": 119500.0
+   "total": 123000.0
   },
   {
    "type": "Trade association PACs",
@@ -649,7 +655,7 @@
   },
   {
    "type": "Membership group PACs",
-   "total": 25000.0
+   "total": 30000.0
   },
   {
    "type": "Other PACs",

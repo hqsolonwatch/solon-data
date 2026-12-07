@@ -70,6 +70,12 @@
    "total": 10000.0
   },
   {
+   "committee_id": "C00236489",
+   "name": "KOCH, INC. POLITICAL ACTION COMMITTEE (KOCHPAC)",
+   "connected_org": "KOCH, INC.",
+   "total": 10000.0
+  },
+  {
    "committee_id": "C00009985",
    "name": "NATIONAL ASSOCIATION OF BROADCASTERS POLITICAL ACTION COMMITTEE (NABPAC)",
    "connected_org": "NATIONAL ASSOCIATION OF BROADCASTERS",
@@ -85,6 +91,12 @@
    "committee_id": "C00109546",
    "name": "VALERO ENERGY CORPORATION POLITICAL ACTION COMMITTEE",
    "connected_org": "VALERO ENERGY CORPORATION",
+   "total": 10000.0
+  },
+  {
+   "committee_id": "C00030718",
+   "name": "NATIONAL ASSOCIATION OF REALTORS POLITICAL ACTION COMMITTEE",
+   "connected_org": "NATIONAL ASSOCIATION OF REALTORS",
    "total": 10000.0
   },
   {
@@ -151,12 +163,6 @@
    "committee_id": "C00106146",
    "name": "AMERICAN HOSPITAL ASSOCIATION PAC",
    "connected_org": "AMERICAN HOSPITAL ASSOCIATION",
-   "total": 7500.0
-  },
-  {
-   "committee_id": "C00236489",
-   "name": "KOCH, INC. POLITICAL ACTION COMMITTEE (KOCHPAC)",
-   "connected_org": "KOCH, INC.",
    "total": 7500.0
   },
   {
@@ -430,12 +436,6 @@
    "total": 5000.0
   },
   {
-   "committee_id": "C00030718",
-   "name": "NATIONAL ASSOCIATION OF REALTORS POLITICAL ACTION COMMITTEE",
-   "connected_org": "NATIONAL ASSOCIATION OF REALTORS",
-   "total": 5000.0
-  },
-  {
    "committee_id": "C00563726",
    "name": "MR. SOUTHERN MISSOURIAN IN THE HOUSE PAC",
    "connected_org": "SMITH VICTORY",
@@ -574,6 +574,12 @@
    "total": 4500.0
   },
   {
+   "committee_id": "C00333427",
+   "name": "GW PAC",
+   "connected_org": null,
+   "total": 4500.0
+  },
+  {
    "committee_id": "C00113241",
    "name": "NATIONAL APARTMENT ASSOCIATION POLITICAL ACTION COMMITTEE",
    "connected_org": "NATIONAL APARTMENT ASSOCIATION",
@@ -664,15 +670,15 @@
    "total": 3500.0
   },
   {
-   "committee_id": "C00100321",
-   "name": "L3HARRIS TECHNOLOGIES, INC. PAC",
-   "connected_org": "L3HARRIS TECHNOLOGIES, INC.",
-   "total": 3500.0
-  },
-  {
    "committee_id": "C00282038",
    "name": "SONY PICTURES ENTERTAINMENT, INC. PAC",
    "connected_org": "SONY PICTURES ENTERTAINMENT, INC.",
+   "total": 3500.0
+  },
+  {
+   "committee_id": "C00100321",
+   "name": "L3HARRIS TECHNOLOGIES, INC. PAC",
+   "connected_org": "L3HARRIS TECHNOLOGIES, INC.",
    "total": 3500.0
   },
   {
@@ -722,6 +728,12 @@
    "name": "SAP AMERICA INC PAC",
    "connected_org": null,
    "total": 3500.0
+  },
+  {
+   "committee_id": "C00078451",
+   "name": "GENERAL DYNAMICS CORPORATION POLITICAL ACTION COMMITTEE (GENERAL DYNAMICS EMPLOYEE PAC)",
+   "connected_org": "GENERAL DYNAMICS CORPORATION",
+   "total": 3000.0
   },
   {
    "committee_id": "C00002972",
@@ -1060,6 +1072,12 @@
    "total": 2500.0
   },
   {
+   "committee_id": "C00680504",
+   "name": "BROADCOM INC. POLITICAL ACTION COMMITTEE (BROADCOM PAC)",
+   "connected_org": "BROADCOM INC.",
+   "total": 2500.0
+  },
+  {
    "committee_id": "C00695304",
    "name": "DROPBOX INC PAC",
    "connected_org": "DROPBOX, INC.",
@@ -1069,12 +1087,6 @@
    "committee_id": "C00027532",
    "name": "AMERICAN MARITIME OFFICERS VOLUNTARY POLITICAL ACTION FUND",
    "connected_org": "AMERICAN MARITIME OFFICERS",
-   "total": 2000.0
-  },
-  {
-   "committee_id": "C00078451",
-   "name": "GENERAL DYNAMICS CORPORATION POLITICAL ACTION COMMITTEE (GENERAL DYNAMICS EMPLOYEE PAC)",
-   "connected_org": "GENERAL DYNAMICS CORPORATION",
    "total": 2000.0
   },
   {
@@ -1378,12 +1390,6 @@
    "total": 1500.0
   },
   {
-   "committee_id": "C00529909",
-   "name": "AIR METHODS, LLC POLITICAL ACTION COMMITTEE (AMPAC)",
-   "connected_org": "AIR METHODS, LLC",
-   "total": 1500.0
-  },
-  {
    "committee_id": "C00340943",
    "name": "DAVITA INC. POLITICAL ACTION COMMITTEE (DAPAC)",
    "connected_org": "DAVITA INC.",
@@ -1393,6 +1399,12 @@
    "committee_id": "C00111880",
    "name": "CEMEX INC. EMPLOYEES PAC",
    "connected_org": null,
+   "total": 1500.0
+  },
+  {
+   "committee_id": "C00529909",
+   "name": "AIR METHODS, LLC POLITICAL ACTION COMMITTEE (AMPAC)",
+   "connected_org": "AIR METHODS, LLC",
    "total": 1500.0
   },
   {
@@ -1597,12 +1609,6 @@
    "committee_id": "C00216184",
    "name": "ANESTHESIA SERVICE MEDICAL GROUP ADVOCACY FUND",
    "connected_org": "NONE",
-   "total": 1000.0
-  },
-  {
-   "committee_id": "C00333427",
-   "name": "GW PAC",
-   "connected_org": null,
    "total": 1000.0
   },
   {
@@ -1891,7 +1897,7 @@
  "pac_by_type": [
   {
    "type": "Corporate PACs",
-   "total": 544370.0
+   "total": 550370.0
   },
   {
    "type": "Trade association PACs",
@@ -1899,11 +1905,11 @@
   },
   {
    "type": "Membership group PACs",
-   "total": 103494.0
+   "total": 108494.0
   },
   {
    "type": "Other PACs",
-   "total": 79000.0
+   "total": 82500.0
   },
   {
    "type": "Leadership PACs (run by other politicians)",

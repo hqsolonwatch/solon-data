@@ -70,6 +70,12 @@
    "total": 10000.0
   },
   {
+   "committee_id": "C00110338",
+   "name": "AMERICAN CRYSTAL SUGAR COMPANY POLITICAL ACTION COMMITTEE",
+   "connected_org": "AMERICAN CRYSTAL SUGAR COMPAY",
+   "total": 10000.0
+  },
+  {
    "committee_id": "C00255752",
    "name": "AMERICAN SOCIETY OF ANESTHESIOLOGISTS POLITICAL ACTION COMMITTEE (ASA PAC)",
    "connected_org": "AMERICAN SOCIETY OF ANESTHESIOLOGISTS",
@@ -223,12 +229,6 @@
    "committee_id": "C00558668",
    "name": "ULTRA ELECTRONICS INC POLITICAL ACTION COMMITTEE",
    "connected_org": null,
-   "total": 5000.0
-  },
-  {
-   "committee_id": "C00110338",
-   "name": "AMERICAN CRYSTAL SUGAR COMPANY POLITICAL ACTION COMMITTEE",
-   "connected_org": "AMERICAN CRYSTAL SUGAR COMPAY",
    "total": 5000.0
   },
   {
@@ -514,12 +514,6 @@
    "total": 2500.0
   },
   {
-   "committee_id": "C00483487",
-   "name": "BRINGING REPUBLICAN EXCELLENCE TO TOWN PAC",
-   "connected_org": "GUTHRIE",
-   "total": 2500.0
-  },
-  {
    "committee_id": "C00122101",
    "name": "SAFARI CLUB INTERNATIONAL PAC (SCI-PAC)",
    "connected_org": "SAFARI CLUB INTERNATIONAL",
@@ -535,6 +529,12 @@
    "committee_id": "C00023028",
    "name": "NATIONAL COTTON COUNCIL OF AMERICA COMMITTEE FOR THE ADVANCEMENT OF COTTON",
    "connected_org": "NATIONAL COTTON COUNCIL OF AMERICA",
+   "total": 2500.0
+  },
+  {
+   "committee_id": "C00483487",
+   "name": "BRINGING REPUBLICAN EXCELLENCE TO TOWN PAC",
+   "connected_org": "GUTHRIE",
    "total": 2500.0
   },
   {
@@ -814,12 +814,6 @@
    "total": 1000.0
   },
   {
-   "committee_id": "C00053553",
-   "name": "NATIONAL RIFLE ASSOCIATION OF AMERICA POLITICAL VICTORY FUND",
-   "connected_org": null,
-   "total": 1000.0
-  },
-  {
    "committee_id": "C00373696",
    "name": "AMERICAN PSYCHIATRIC ASSOCIATION POLITICAL ACTION COMMITTEE",
    "connected_org": "AMERICAN PSYCHIATRIC ASSOCIATION",
@@ -856,12 +850,6 @@
    "total": 1000.0
   },
   {
-   "committee_id": "C00529909",
-   "name": "AIR METHODS, LLC POLITICAL ACTION COMMITTEE (AMPAC)",
-   "connected_org": "AIR METHODS, LLC",
-   "total": 1000.0
-  },
-  {
    "committee_id": "C00789164",
    "name": "FOOD SOLUTIONS ACTION PAC (FSA PAC)",
    "connected_org": null,
@@ -877,6 +865,12 @@
    "committee_id": "C00319723",
    "name": "NATIONAL BUSINESS AVIATION ASSOCIATION INC POLITICAL ACTION COMMITTEE (NBAA-PAC)",
    "connected_org": "NATIONAL BUSINESS AVIATION ASSOCIATION",
+   "total": 1000.0
+  },
+  {
+   "committee_id": "C00053553",
+   "name": "NATIONAL RIFLE ASSOCIATION OF AMERICA POLITICAL VICTORY FUND",
+   "connected_org": null,
    "total": 1000.0
   },
   {
@@ -952,6 +946,18 @@
    "total": 1000.0
   },
   {
+   "committee_id": "C00308478",
+   "name": "USA RICE FEDERATION PAC",
+   "connected_org": "USA RICE FEDERATION",
+   "total": 1000.0
+  },
+  {
+   "committee_id": "C00529909",
+   "name": "AIR METHODS, LLC POLITICAL ACTION COMMITTEE (AMPAC)",
+   "connected_org": "AIR METHODS, LLC",
+   "total": 1000.0
+  },
+  {
    "committee_id": "C00104901",
    "name": "AKIN GUMP STRAUSS HAUER & FELD LLP CIVIC ACTION COMMITTEE (AKA AKIN GUMP PAC)",
    "connected_org": "NONE",
@@ -1017,7 +1023,7 @@
   },
   {
    "type": "Trade association PACs",
-   "total": 73000.0
+   "total": 74000.0
   },
   {
    "type": "Membership group PACs",
@@ -1033,7 +1039,7 @@
   },
   {
    "type": "Cooperative PACs",
-   "total": 9500.0
+   "total": 14500.0
   },
   {
    "type": "Labor union PACs",

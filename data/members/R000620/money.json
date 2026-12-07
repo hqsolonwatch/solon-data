@@ -76,6 +76,12 @@
    "total": 9994.0
   },
   {
+   "committee_id": "C00030718",
+   "name": "NATIONAL ASSOCIATION OF REALTORS POLITICAL ACTION COMMITTEE",
+   "connected_org": "NATIONAL ASSOCIATION OF REALTORS",
+   "total": 8000.0
+  },
+  {
    "committee_id": "C00024521",
    "name": "AMERICAN ASSOCIATION FOR JUSTICE POLITICAL ACTION COMMITTEE (AAJ PAC)",
    "connected_org": "AMERICAN ASSOCIATION FOR JUSTICE (AAJ)",
@@ -226,6 +232,12 @@
    "total": 4500.0
   },
   {
+   "committee_id": "C00714329",
+   "name": "TRANSDIGM GROUP INC. EMPLOYEE POLITICAL ACTION COMMITTEE",
+   "connected_org": null,
+   "total": 4500.0
+  },
+  {
    "committee_id": "C00144766",
    "name": "NATIONAL BEER WHOLESALERS ASSOCIATION POLITICAL ACTION COMMITTEE",
    "connected_org": "NATIONAL BEER WHOLESALERS ASSOCIATION",
@@ -252,12 +264,6 @@
   {
    "committee_id": "C00034488",
    "name": "ANHEUSER-BUSCH COMPANIES LLC POLITICAL ACTION COMMITTEE",
-   "connected_org": null,
-   "total": 3500.0
-  },
-  {
-   "committee_id": "C00714329",
-   "name": "TRANSDIGM GROUP INC. EMPLOYEE POLITICAL ACTION COMMITTEE",
    "connected_org": null,
    "total": 3500.0
   },
@@ -301,12 +307,6 @@
    "committee_id": "C00542365",
    "name": "TOYOTA MOTOR NORTH AMERICA, INC POLITICAL ACTION COMMITTEE (TOYOTA/LEXUS PAC)",
    "connected_org": "TOYOTA MOTOR NORTH AMERICA, INC",
-   "total": 3000.0
-  },
-  {
-   "committee_id": "C00030718",
-   "name": "NATIONAL ASSOCIATION OF REALTORS POLITICAL ACTION COMMITTEE",
-   "connected_org": "NATIONAL ASSOCIATION OF REALTORS",
    "total": 3000.0
   },
   {
@@ -772,6 +772,12 @@
    "total": 1000.0
   },
   {
+   "committee_id": "C00648493",
+   "name": "CASTEN FOR CONGRESS",
+   "connected_org": null,
+   "total": 1000.0
+  },
+  {
    "committee_id": "C00004275",
    "name": "AMERICAN BANKERS ASSOCIATION PAC (BANKPAC)",
    "connected_org": "AMERICAN BANKERS ASSOCIATION (ABA)",
@@ -796,6 +802,12 @@
    "total": 1000.0
   },
   {
+   "committee_id": "C00000984",
+   "name": "UNITED STATES TELECOM ASSOCIATION POLITICAL ACTION COMMITTEE (TELECOMPAC)",
+   "connected_org": "UNITED STATES TELECOM ASSOCIATION",
+   "total": 1000.0
+  },
+  {
    "committee_id": "C00009357",
    "name": "THE RECORDING INDUSTRY ASSOCIATION OF AMERICA, INC. POLITICAL ACTION COMMITTEE",
    "connected_org": "THE RECORDING INDUSTRY ASSOCIATION OF AMERICA, INC.",
@@ -805,6 +817,12 @@
    "committee_id": "C00227546",
    "name": "MICROSOFT CORPORATION STAKEHOLDERS VOLUNTARY PAC - MSVPAC",
    "connected_org": "MICROSOFT CORPORATION",
+   "total": 1000.0
+  },
+  {
+   "committee_id": "C00068692",
+   "name": "FEDEX CORPORATION POLITICAL ACTION COMMITTEE",
+   "connected_org": "FEDEX CORPORATION",
    "total": 1000.0
   },
   {
@@ -851,7 +869,7 @@
   },
   {
    "type": "Corporate PACs",
-   "total": 110789.0
+   "total": 112789.0
   },
   {
    "type": "Other PACs",
@@ -859,11 +877,11 @@
   },
   {
    "type": "Trade association PACs",
-   "total": 46500.0
+   "total": 47500.0
   },
   {
    "type": "Membership group PACs",
-   "total": 35594.0
+   "total": 40594.0
   },
   {
    "type": "Leadership PACs (run by other politicians)",
@@ -875,7 +893,7 @@
   },
   {
    "type": "Other candidates’ campaigns",
-   "total": 1000.0
+   "total": 2000.0
   }
  ],
  "outside_spending": {

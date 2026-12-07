@@ -34,12 +34,6 @@
    "total": 10000.0
   },
   {
-   "committee_id": "C00753947",
-   "name": "LA BAMBA PAC",
-   "connected_org": "TORRES",
-   "total": 10000.0
-  },
-  {
    "committee_id": "C00007922",
    "name": "LABORERS' INTERNATIONAL UNION OF NORTH AMERICA (LIUNA) PAC",
    "connected_org": "LABORERS' INTERNATIONAL UNION OF NORTH AMERICA",
@@ -274,6 +268,12 @@
    "total": 2000.0
   },
   {
+   "committee_id": "C00097568",
+   "name": "EMPLOYEES OF RTX CORPORATION POLITICAL ACTION COMMITTEE",
+   "connected_org": "RTX CORPORATION",
+   "total": 2000.0
+  },
+  {
    "committee_id": "C00576041",
    "name": "SALUD CARBAJAL FOR CONGRESS",
    "connected_org": "BOLD FRONTLINE DEMOCRATS",
@@ -370,6 +370,12 @@
    "total": 1000.0
   },
   {
+   "committee_id": "C00648493",
+   "name": "CASTEN FOR CONGRESS",
+   "connected_org": null,
+   "total": 1000.0
+  },
+  {
    "committee_id": "C00686949",
    "name": "PATTERN ENERGY GROUP INC. PAC",
    "connected_org": "PATTERN ENERGY GROUP INC.",
@@ -394,12 +400,12 @@
    "total": 69500.0
   },
   {
-   "type": "Leadership PACs (run by other politicians)",
-   "total": 42000.0
+   "type": "Corporate PACs",
+   "total": 40000.0
   },
   {
-   "type": "Corporate PACs",
-   "total": 38000.0
+   "type": "Leadership PACs (run by other politicians)",
+   "total": 32000.0
   },
   {
    "type": "Trade association PACs",
@@ -415,7 +421,7 @@
   },
   {
    "type": "Other candidates’ campaigns",
-   "total": 1500.0
+   "total": 2500.0
   }
  ],
  "outside_spending": {

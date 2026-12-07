@@ -256,6 +256,12 @@
    "total": 5000.0
   },
   {
+   "committee_id": "C00082792",
+   "name": "ELI LILLY AND COMPANY POLITICAL ACTION COMMITTEE",
+   "connected_org": "ELI LILLY AND COMPANY",
+   "total": 5000.0
+  },
+  {
    "committee_id": "C00448852",
    "name": "BARCLAYS GROUP US INC. POLITICAL ACTION COMMITTEE",
    "connected_org": "BARCLAYS GROUP US, INC.",
@@ -295,6 +301,12 @@
    "committee_id": "C00400705",
    "name": "PUBLIX SUPER MARKETS, INC. ASSOCIATES POLITICAL ACTION COMMITTEE",
    "connected_org": "PUBLIX SUPER MARKETS, INC.",
+   "total": 5000.0
+  },
+  {
+   "committee_id": "C00110577",
+   "name": "LINCOLN NATIONAL CORPORATION POLITICAL ACTION COMMITTEE (AKA LINCOLN FINANCIAL FEDERAL POLITICAL ACTION COMMITTEE, FEDERAL LFGPAC)",
+   "connected_org": "LINCOLN NATIONAL CORPORATION",
    "total": 5000.0
   },
   {
@@ -628,12 +640,6 @@
    "total": 2500.0
   },
   {
-   "committee_id": "C00082792",
-   "name": "ELI LILLY AND COMPANY POLITICAL ACTION COMMITTEE",
-   "connected_org": "ELI LILLY AND COMPANY",
-   "total": 2500.0
-  },
-  {
    "committee_id": "C00197095",
    "name": "THE NORTHWESTERN MUTUAL LIFE INSURANCE COMPANY POLITICAL ACTION COMMITTEE (NMPAC)",
    "connected_org": null,
@@ -727,12 +733,6 @@
    "committee_id": "C00677146",
    "name": "SUN LIFE FINANCIAL (U.S.) SERVICES COMPANY INC PAC SUN LIFE PAC",
    "connected_org": "SUN LIFE FINANCIAL (U.S.) SERVICES COMPANY INC.",
-   "total": 2500.0
-  },
-  {
-   "committee_id": "C00110577",
-   "name": "LINCOLN NATIONAL CORPORATION POLITICAL ACTION COMMITTEE (AKA LINCOLN FINANCIAL FEDERAL POLITICAL ACTION COMMITTEE, FEDERAL LFGPAC)",
-   "connected_org": "LINCOLN NATIONAL CORPORATION",
    "total": 2500.0
   },
   {
@@ -838,6 +838,12 @@
    "total": 2500.0
   },
   {
+   "committee_id": "C00279455",
+   "name": "ZENECA INC. POLITICAL ACTION COMMITTEE (AZPAC)",
+   "connected_org": "ZENECA INC.",
+   "total": 2500.0
+  },
+  {
    "committee_id": "C00074096",
    "name": "DOW INC. PAC (DOWPAC)",
    "connected_org": "DOW INC.",
@@ -889,6 +895,12 @@
    "committee_id": "C00830208",
    "name": "GE HEALTHCARE TECHNOLOGIES INC. PAC",
    "connected_org": "GE HEALTHCARE TECHNOLOGIES INC.",
+   "total": 2000.0
+  },
+  {
+   "committee_id": "C00818542",
+   "name": "FIELD OF DREAMS PAC",
+   "connected_org": "FINSTAD",
    "total": 2000.0
   },
   {
@@ -1039,7 +1051,7 @@
  "pac_by_type": [
   {
    "type": "Corporate PACs",
-   "total": 398475.0
+   "total": 405975.0
   },
   {
    "type": "Trade association PACs",
@@ -1047,7 +1059,7 @@
   },
   {
    "type": "Other PACs",
-   "total": 34500.0
+   "total": 36500.0
   },
   {
    "type": "Membership group PACs",

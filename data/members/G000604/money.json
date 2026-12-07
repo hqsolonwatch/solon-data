@@ -52,6 +52,12 @@
    "total": 10000.0
   },
   {
+   "committee_id": "C00030718",
+   "name": "NATIONAL ASSOCIATION OF REALTORS POLITICAL ACTION COMMITTEE",
+   "connected_org": "NATIONAL ASSOCIATION OF REALTORS",
+   "total": 10000.0
+  },
+  {
    "committee_id": "C00785816",
    "name": "LIFTOFF PAC",
    "connected_org": "KELLY",
@@ -151,12 +157,6 @@
    "committee_id": "C00139659",
    "name": "JOINT ACTION COMMITTEE FOR POLITICAL AFFAIRS",
    "connected_org": "NONE",
-   "total": 5000.0
-  },
-  {
-   "committee_id": "C00030718",
-   "name": "NATIONAL ASSOCIATION OF REALTORS POLITICAL ACTION COMMITTEE",
-   "connected_org": "NATIONAL ASSOCIATION OF REALTORS",
    "total": 5000.0
   },
   {
@@ -613,7 +613,7 @@
   },
   {
    "type": "Membership group PACs",
-   "total": 36069.0
+   "total": 41069.0
   },
   {
    "type": "Trade association PACs",

@@ -28,6 +28,12 @@
    "total": 15000.0
   },
   {
+   "committee_id": "C00030718",
+   "name": "NATIONAL ASSOCIATION OF REALTORS POLITICAL ACTION COMMITTEE",
+   "connected_org": "NATIONAL ASSOCIATION OF REALTORS",
+   "total": 15000.0
+  },
+  {
    "committee_id": "C00433060",
    "name": "REPUBLICAN GOVERNANCE GROUP/TUESDAY GROUP PAC",
    "connected_org": "NONE",
@@ -115,12 +121,6 @@
    "committee_id": "C00281212",
    "name": "BAE SYSTEMS INC. POLITICAL ACTION COMMITTEE (BAE SYSTEMS USA PAC)",
    "connected_org": "BAE SYSTEMS",
-   "total": 10000.0
-  },
-  {
-   "committee_id": "C00030718",
-   "name": "NATIONAL ASSOCIATION OF REALTORS POLITICAL ACTION COMMITTEE",
-   "connected_org": "NATIONAL ASSOCIATION OF REALTORS",
    "total": 10000.0
   },
   {
@@ -1486,12 +1486,6 @@
    "total": 2500.0
   },
   {
-   "committee_id": "C00312777",
-   "name": "COZEN O'CONNOR POLITICAL ACTION COMMITTEE",
-   "connected_org": "COZEN O'CONNOR",
-   "total": 2500.0
-  },
-  {
    "committee_id": "C00002261",
    "name": "FEDERATION OF AMERICAN HOSPITALS PAC",
    "connected_org": "FEDERATION OF AMERICAN HOSPITALS",
@@ -1501,6 +1495,12 @@
    "committee_id": "C00493221",
    "name": "THE GUARDIAN FUND",
    "connected_org": null,
+   "total": 2500.0
+  },
+  {
+   "committee_id": "C00312777",
+   "name": "COZEN O'CONNOR POLITICAL ACTION COMMITTEE",
+   "connected_org": "COZEN O'CONNOR",
    "total": 2500.0
   },
   {
@@ -2284,6 +2284,12 @@
    "total": 1000.0
   },
   {
+   "committee_id": "C00384602",
+   "name": "AMERICAN SOCIETY FOR RADIATION ONCOLOGY PAC (''ASTRO-PAC'')",
+   "connected_org": null,
+   "total": 1000.0
+  },
+  {
    "committee_id": "C00210526",
    "name": "AMERICAN FIDELITY CORPORATION POLITICAL ACTION COMMITTEE",
    "connected_org": "AMERICAN FIDELITY CORPORATION",
@@ -2344,12 +2350,6 @@
    "total": 500.0
   },
   {
-   "committee_id": "C00395533",
-   "name": "THE NATIONAL RIGHT TO WORK COMMITTEE PAC",
-   "connected_org": "THE NATIONAL RIGHT TO WORK COMMITTEE",
-   "total": 250.0
-  },
-  {
    "committee_id": "C00693127",
    "name": "BUILDING BRIDGES PAC",
    "connected_org": "NONE",
@@ -2389,7 +2389,7 @@
  "pac_by_type": [
   {
    "type": "Corporate PACs",
-   "total": 809250.0
+   "total": 809000.0
   },
   {
    "type": "Trade association PACs",
@@ -2397,7 +2397,7 @@
   },
   {
    "type": "Membership group PACs",
-   "total": 137744.0
+   "total": 143744.0
   },
   {
    "type": "Other PACs",

@@ -62,19 +62,19 @@ var MEMBERS = [
         ],
         [
           "Labor union PACs",
-          218500
+          226000
         ],
         [
           "Other PACs",
-          164933
+          168433
         ],
         [
           "Trade association PACs",
-          115000
+          117500
         ],
         [
           "Membership group PACs",
-          107468
+          110468
         ]
       ],
       "sectorsHeading": "PAC money by type",
@@ -140,11 +140,11 @@ var MEMBERS = [
       "sectors": [
         [
           "Corporate PACs",
-          1112363
+          1128363
         ],
         [
           "Trade association PACs",
-          574000
+          575500
         ],
         [
           "Leadership PACs (run by other politicians)",
@@ -156,7 +156,7 @@ var MEMBERS = [
         ],
         [
           "Membership group PACs",
-          190716
+          195716
         ]
       ],
       "sectorsHeading": "PAC money by type",
@@ -236,7 +236,7 @@ var MEMBERS = [
       "groups": [
         [
           "National Association of Realtors",
-          5000,
+          10000,
           27400000
         ],
         [
@@ -585,7 +585,7 @@ var ROLLCALLS = {
 };
 
 var SCHEDULE = {
-  "updated": "2026-12-06",
+  "updated": "2026-12-07",
   "house": {
     "week": "December 7",
     "rows": [

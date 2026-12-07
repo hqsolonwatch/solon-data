@@ -22,6 +22,12 @@
    "total": 10000.0
   },
   {
+   "committee_id": "C00039578",
+   "name": "THE COUNCIL OF INSURANCE AGENTS & BROKERS POLITICAL ACTION COMMITTEE",
+   "connected_org": "COUNCIL OF INSURANCE AGENTS & BROKERS",
+   "total": 10000.0
+  },
+  {
    "committee_id": "C00030809",
    "name": "NATIONAL COMMUNITY PHARMACISTS ASSOCIATION - PAC",
    "connected_org": "NATIONAL COMMUNITY PHARMACISTS ASSOCIATION",
@@ -244,6 +250,12 @@
    "total": 6000.0
   },
   {
+   "committee_id": "C00279455",
+   "name": "ZENECA INC. POLITICAL ACTION COMMITTEE (AZPAC)",
+   "connected_org": "ZENECA INC.",
+   "total": 6000.0
+  },
+  {
    "committee_id": "C00359539",
    "name": "AMERICAN ACADEMY OF DERMATOLOGY ASSOCIATION POLITICAL ACTION COMMITTEE (SKINPAC)",
    "connected_org": "AMERICAN ACADEMY OF DERMATOLOGY ASSOCIATION",
@@ -284,12 +296,6 @@
    "name": "ERNST & YOUNG POLITICAL ACTION COMMITTEE",
    "connected_org": null,
    "total": 5500.0
-  },
-  {
-   "committee_id": "C00039578",
-   "name": "THE COUNCIL OF INSURANCE AGENTS & BROKERS POLITICAL ACTION COMMITTEE",
-   "connected_org": "COUNCIL OF INSURANCE AGENTS & BROKERS",
-   "total": 5000.0
   },
   {
    "committee_id": "C00030718",
@@ -358,15 +364,15 @@
    "total": 5000.0
   },
   {
-   "committee_id": "C00040279",
-   "name": "ABBOTT LABORATORIES EMPLOYEE POLITICAL ACTION COMMITTEE",
-   "connected_org": "ABBOTT LABORATORIES",
+   "committee_id": "C00247569",
+   "name": "HEALTHCARE DISTRIBUTION ALLIANCE POLITICAL ACTION COMMITTEE",
+   "connected_org": "HEALTHCARE DISTRIBUTION ALLIANCE",
    "total": 5000.0
   },
   {
-   "committee_id": "C00279455",
-   "name": "ZENECA INC. POLITICAL ACTION COMMITTEE (AZPAC)",
-   "connected_org": "ZENECA INC.",
+   "committee_id": "C00040279",
+   "name": "ABBOTT LABORATORIES EMPLOYEE POLITICAL ACTION COMMITTEE",
+   "connected_org": "ABBOTT LABORATORIES",
    "total": 5000.0
   },
   {
@@ -460,6 +466,12 @@
    "total": 5000.0
   },
   {
+   "committee_id": "C00093054",
+   "name": "WALMART INC. PAC FOR RESPONSIBLE GOVERNMENT",
+   "connected_org": "WALMART INC.",
+   "total": 5000.0
+  },
+  {
    "committee_id": "C00332395",
    "name": "VIATRIS INC. POLITICAL ACTION COMMITTEE (VIAPAC)",
    "connected_org": "VIATRIS INC.",
@@ -517,6 +529,12 @@
    "committee_id": "C00491118",
    "name": "LUNDBECK LLC EMPLOYEE POLITICAL ACTION COMMITTEE",
    "connected_org": "LUNDBECK LLC",
+   "total": 4000.0
+  },
+  {
+   "committee_id": "C00471169",
+   "name": "ALEXION PHARMACEUTICALS INC. PAC",
+   "connected_org": null,
    "total": 4000.0
   },
   {
@@ -682,12 +700,6 @@
    "total": 2500.0
   },
   {
-   "committee_id": "C00247569",
-   "name": "HEALTHCARE DISTRIBUTION ALLIANCE POLITICAL ACTION COMMITTEE",
-   "connected_org": "HEALTHCARE DISTRIBUTION ALLIANCE",
-   "total": 2500.0
-  },
-  {
    "committee_id": "C00625988",
    "name": "FUTURE FORUM PAC",
    "connected_org": "NONE",
@@ -835,12 +847,6 @@
    "committee_id": "C00287003",
    "name": "WSP USA INC. PAC",
    "connected_org": "WSP USA INC.",
-   "total": 2500.0
-  },
-  {
-   "committee_id": "C00093054",
-   "name": "WALMART INC. PAC FOR RESPONSIBLE GOVERNMENT",
-   "connected_org": "WALMART INC.",
    "total": 2500.0
   },
   {
@@ -1038,12 +1044,6 @@
   {
    "committee_id": "C00314997",
    "name": "LABORATORY CORPORATION OF AMERICA HOLDINGS POLITICAL PARTICIPATION COMMITTEE",
-   "connected_org": null,
-   "total": 1500.0
-  },
-  {
-   "committee_id": "C00471169",
-   "name": "ALEXION PHARMACEUTICALS INC. PAC",
    "connected_org": null,
    "total": 1500.0
   },
@@ -1549,15 +1549,15 @@
  "pac_by_type": [
   {
    "type": "Corporate PACs",
-   "total": 382750.0
+   "total": 388750.0
   },
   {
    "type": "Trade association PACs",
-   "total": 164500.0
+   "total": 167000.0
   },
   {
    "type": "Membership group PACs",
-   "total": 138494.0
+   "total": 143494.0
   },
   {
    "type": "Other PACs",

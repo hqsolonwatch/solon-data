@@ -22,6 +22,12 @@
    "total": 10000.0
   },
   {
+   "committee_id": "C00110338",
+   "name": "AMERICAN CRYSTAL SUGAR COMPANY POLITICAL ACTION COMMITTEE",
+   "connected_org": "AMERICAN CRYSTAL SUGAR COMPAY",
+   "total": 10000.0
+  },
+  {
    "committee_id": "C00011114",
    "name": "AMERICAN FEDERATION OF STATE COUNTY & MUNICIPAL EMPLOYEES  P E O P L E",
    "connected_org": "AMERICAN FEDERATION OF STATE, COUNTY AND MUNICIPAL EMPLOYEES, AFL-CIO",
@@ -220,12 +226,6 @@
    "total": 5000.0
   },
   {
-   "committee_id": "C00110338",
-   "name": "AMERICAN CRYSTAL SUGAR COMPANY POLITICAL ACTION COMMITTEE",
-   "connected_org": "AMERICAN CRYSTAL SUGAR COMPAY",
-   "total": 5000.0
-  },
-  {
    "committee_id": "C00009936",
    "name": "AMERICAN FEDERATION OF GOVT. EMPL. POLITICAL ACTION COMMITTEE",
    "connected_org": "AMERICAN FEDERATION OF GOV'T EMPLOYEES",
@@ -313,6 +313,12 @@
    "committee_id": "C00012476",
    "name": "UA UNION PLUMBERS & PIPEFITTERS VOTE! PAC (UNITED ASSOCIATION OF JOURNEYMEN AND APPRENTICES OF THE PLUMBING & PIPEFITTING INDUSTRY OF THE UNITED STATES AND CANADA)",
    "connected_org": "PLUMBERS & STEAMFITTERS LOCAL 22 PAC INC",
+   "total": 5000.0
+  },
+  {
+   "committee_id": "C00029504",
+   "name": "ENGINEERS POLITICAL EDUCATION COMMITTEE (EPEC)/INTERNATIONAL UNION OF OPERATING ENGINEERS",
+   "connected_org": "INTERNATIONAL UNION OF OPERATING ENGINEERS LOCAL 965 PEF",
    "total": 5000.0
   },
   {
@@ -427,6 +433,12 @@
    "committee_id": "C00076810",
    "name": "GENERAL MOTORS COMPANY POLITICAL ACTION COMMITTEE (GM PAC)",
    "connected_org": "GENERAL MOTORS COMPANY",
+   "total": 4000.0
+  },
+  {
+   "committee_id": "C00089136",
+   "name": "ALTRIA GROUP,  INC. POLITICAL ACTION COMMITTEE (ALTRIAPAC)",
+   "connected_org": "ALTRIA GROUP, INC.",
    "total": 4000.0
   },
   {
@@ -658,12 +670,6 @@
    "total": 2500.0
   },
   {
-   "committee_id": "C00029504",
-   "name": "ENGINEERS POLITICAL EDUCATION COMMITTEE (EPEC)/INTERNATIONAL UNION OF OPERATING ENGINEERS",
-   "connected_org": "INTERNATIONAL UNION OF OPERATING ENGINEERS LOCAL 965 PEF",
-   "total": 2500.0
-  },
-  {
    "committee_id": "C00383950",
    "name": "NATIONAL ELEVATOR CONSTRUCTORS PAC/ INTN'L  UNION OF ELEVATOR CONSTRUCTORS (NEC PAC)",
    "connected_org": "INT'L UNION OF ELEVATOR CONSTRUCTORS",
@@ -712,12 +718,6 @@
    "total": 2500.0
   },
   {
-   "committee_id": "C00312777",
-   "name": "COZEN O'CONNOR POLITICAL ACTION COMMITTEE",
-   "connected_org": "COZEN O'CONNOR",
-   "total": 2500.0
-  },
-  {
    "committee_id": "C00024968",
    "name": "AMERICAN OPTOMETRIC ASSOCIATION POLITICAL ACTION COMMITTEE",
    "connected_org": "AMERICAN OPTOMETRIC ASSOCIATION",
@@ -727,6 +727,12 @@
    "committee_id": "C00066472",
    "name": "AMERICAN PROPERTY CASUALTY INSURANCE ASSOCIATION POLITICAL ACTION COMMITTEE (INSURING AMERICA PAC)",
    "connected_org": "AMERICAN PROPERTY CASUALTY INSURANCE ASSOCIATION",
+   "total": 2500.0
+  },
+  {
+   "committee_id": "C00312777",
+   "name": "COZEN O'CONNOR POLITICAL ACTION COMMITTEE",
+   "connected_org": "COZEN O'CONNOR",
    "total": 2500.0
   },
   {
@@ -757,12 +763,6 @@
    "committee_id": "C00542365",
    "name": "TOYOTA MOTOR NORTH AMERICA, INC POLITICAL ACTION COMMITTEE (TOYOTA/LEXUS PAC)",
    "connected_org": "TOYOTA MOTOR NORTH AMERICA, INC",
-   "total": 2000.0
-  },
-  {
-   "committee_id": "C00089136",
-   "name": "ALTRIA GROUP,  INC. POLITICAL ACTION COMMITTEE (ALTRIAPAC)",
-   "connected_org": "ALTRIA GROUP, INC.",
    "total": 2000.0
   },
   {
@@ -1213,11 +1213,11 @@
  "pac_by_type": [
   {
    "type": "Corporate PACs",
-   "total": 293724.0
+   "total": 295724.0
   },
   {
    "type": "Labor union PACs",
-   "total": 142500.0
+   "total": 145000.0
   },
   {
    "type": "Trade association PACs",
@@ -1233,7 +1233,7 @@
   },
   {
    "type": "Cooperative PACs",
-   "total": 9000.0
+   "total": 14000.0
   },
   {
    "type": "Leadership PACs (run by other politicians)",

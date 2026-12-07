@@ -100,6 +100,12 @@
    "total": 4500.0
   },
   {
+   "committee_id": "C00030718",
+   "name": "NATIONAL ASSOCIATION OF REALTORS POLITICAL ACTION COMMITTEE",
+   "connected_org": "NATIONAL ASSOCIATION OF REALTORS",
+   "total": 4500.0
+  },
+  {
    "committee_id": "C00822767",
    "name": "RUDY FOR INDIANA",
    "connected_org": "RUDY VICTORY FUND",
@@ -169,12 +175,6 @@
    "committee_id": "C00326439",
    "name": "HOUSE CONSERVATIVES FUND",
    "connected_org": null,
-   "total": 3000.0
-  },
-  {
-   "committee_id": "C00030718",
-   "name": "NATIONAL ASSOCIATION OF REALTORS POLITICAL ACTION COMMITTEE",
-   "connected_org": "NATIONAL ASSOCIATION OF REALTORS",
    "total": 3000.0
   },
   {
@@ -274,12 +274,6 @@
    "total": 1000.0
   },
   {
-   "committee_id": "C00053553",
-   "name": "NATIONAL RIFLE ASSOCIATION OF AMERICA POLITICAL VICTORY FUND",
-   "connected_org": null,
-   "total": 1000.0
-  },
-  {
    "committee_id": "C00480863",
    "name": "NATIONAL SHOOTING SPORTS FOUNDATION, INC. POLITICAL ACTION COMMITTEE (NSSF PAC)",
    "connected_org": "NATIONAL SHOOTING SPORTS FOUNDATION, INC.",
@@ -288,6 +282,12 @@
   {
    "committee_id": "C00392670",
    "name": "JUSTICE FREEDOM & LIBERTY PAC",
+   "connected_org": null,
+   "total": 1000.0
+  },
+  {
+   "committee_id": "C00053553",
+   "name": "NATIONAL RIFLE ASSOCIATION OF AMERICA POLITICAL VICTORY FUND",
    "connected_org": null,
    "total": 1000.0
   },
@@ -340,12 +340,6 @@
    "total": 500.0
   },
   {
-   "committee_id": "C00395533",
-   "name": "THE NATIONAL RIGHT TO WORK COMMITTEE PAC",
-   "connected_org": "THE NATIONAL RIGHT TO WORK COMMITTEE",
-   "total": 250.0
-  },
-  {
    "committee_id": "C00797670",
    "name": "AMERICAN ISRAEL PUBLIC AFFAIRS COMMITTEE POLITICAL ACTION COMMITTEE",
    "connected_org": null,
@@ -369,7 +363,7 @@
   },
   {
    "type": "Corporate PACs",
-   "total": 34250.0
+   "total": 34000.0
   },
   {
    "type": "Trade association PACs",
@@ -377,7 +371,7 @@
   },
   {
    "type": "Membership group PACs",
-   "total": 13016.0
+   "total": 14516.0
   },
   {
    "type": "Other candidates’ campaigns",

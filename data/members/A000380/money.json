@@ -40,6 +40,12 @@
    "total": 10000.0
   },
   {
+   "committee_id": "C00078451",
+   "name": "GENERAL DYNAMICS CORPORATION POLITICAL ACTION COMMITTEE (GENERAL DYNAMICS EMPLOYEE PAC)",
+   "connected_org": "GENERAL DYNAMICS CORPORATION",
+   "total": 10000.0
+  },
+  {
    "committee_id": "C00007542",
    "name": "INTERNATIONAL ASSOCIATION OF SHEET METAL, AIR, RAIL AND TRANSPORTATION WORKERS POLITICAL ACTION LEAGUE",
    "connected_org": "INTERNATIONAL ASSOCIATION OF SHEET METAL, AIR, RAIL AND TRANSPORTATION WORKERS",
@@ -61,6 +67,12 @@
    "committee_id": "C00110338",
    "name": "AMERICAN CRYSTAL SUGAR COMPANY POLITICAL ACTION COMMITTEE",
    "connected_org": "AMERICAN CRYSTAL SUGAR COMPAY",
+   "total": 10000.0
+  },
+  {
+   "committee_id": "C00030718",
+   "name": "NATIONAL ASSOCIATION OF REALTORS POLITICAL ACTION COMMITTEE",
+   "connected_org": "NATIONAL ASSOCIATION OF REALTORS",
    "total": 10000.0
   },
   {
@@ -152,12 +164,6 @@
    "name": "TEXTRON INC. POLITICAL ACTION COMMITTEE",
    "connected_org": "BEECHCRAFT INC. POLITICAL ACTION COMMITTEE (BEECHCRAFT PAC)",
    "total": 7500.0
-  },
-  {
-   "committee_id": "C00078451",
-   "name": "GENERAL DYNAMICS CORPORATION POLITICAL ACTION COMMITTEE (GENERAL DYNAMICS EMPLOYEE PAC)",
-   "connected_org": "GENERAL DYNAMICS CORPORATION",
-   "total": 7000.0
   },
   {
    "committee_id": "C00093054",
@@ -274,12 +280,6 @@
    "total": 5000.0
   },
   {
-   "committee_id": "C00030718",
-   "name": "NATIONAL ASSOCIATION OF REALTORS POLITICAL ACTION COMMITTEE",
-   "connected_org": "NATIONAL ASSOCIATION OF REALTORS",
-   "total": 5000.0
-  },
-  {
    "committee_id": "C00001016",
    "name": "CARPENTERS LEGISLATIVE IMPROVEMENT COMMITTEE UNITED BROTHERHOOD OF CARPENTERS AND JOINERS",
    "connected_org": "UNITED BROTHERHOOD OF CARPENTERS AND JOINERS OF AMERICA",
@@ -358,6 +358,12 @@
    "total": 5000.0
   },
   {
+   "committee_id": "C00012476",
+   "name": "UA UNION PLUMBERS & PIPEFITTERS VOTE! PAC (UNITED ASSOCIATION OF JOURNEYMEN AND APPRENTICES OF THE PLUMBING & PIPEFITTING INDUSTRY OF THE UNITED STATES AND CANADA)",
+   "connected_org": "PLUMBERS & STEAMFITTERS LOCAL 22 PAC INC",
+   "total": 5000.0
+  },
+  {
    "committee_id": "C00603134",
    "name": "VISIONARY PAC",
    "connected_org": null,
@@ -421,6 +427,12 @@
    "committee_id": "C00100404",
    "name": "UNITED POSTMASTERS AND MANAGERS OF AMERICA POLITICAL FUND",
    "connected_org": "NATIONAL ASSOCIATION OF POSTMASTERS OF THE UNITED STATES",
+   "total": 4000.0
+  },
+  {
+   "committee_id": "C00000885",
+   "name": "INTERNATIONAL UNION OF PAINTERS AND ALLIED TRADES POLITICAL ACTION TOGETHER POLITICAL COMMITTEE",
+   "connected_org": "INTERNATIONAL UNION OF PAINTERS AND ALLIED TRADES",
    "total": 4000.0
   },
   {
@@ -511,6 +523,12 @@
    "committee_id": "C00076810",
    "name": "GENERAL MOTORS COMPANY POLITICAL ACTION COMMITTEE (GM PAC)",
    "connected_org": "GENERAL MOTORS COMPANY",
+   "total": 3000.0
+  },
+  {
+   "committee_id": "C00109017",
+   "name": "AT&T INC. EMPLOYEE FEDERAL POLITICAL ACTION COMMITTEE (AT&T EMPLOYEE FEDERAL PAC)",
+   "connected_org": "AT&T INC.",
    "total": 3000.0
   },
   {
@@ -928,12 +946,6 @@
    "total": 1500.0
   },
   {
-   "committee_id": "C00000885",
-   "name": "INTERNATIONAL UNION OF PAINTERS AND ALLIED TRADES POLITICAL ACTION TOGETHER POLITICAL COMMITTEE",
-   "connected_org": "INTERNATIONAL UNION OF PAINTERS AND ALLIED TRADES",
-   "total": 1500.0
-  },
-  {
    "committee_id": "C00241380",
    "name": "ARENTFOX SCHIFF CIVIC PARTICIPATION FUND (AFSPAC)",
    "connected_org": "NONE",
@@ -1009,12 +1021,6 @@
    "committee_id": "C00112763",
    "name": "RETAIL INDUSTRY LEADERS ASSOCIATION POLITICAL ACTION COMMITTEE AKA RETAIL LEADERS PAC",
    "connected_org": "RETAIL INDUSTRY LEADERS ASSOCIATION",
-   "total": 1000.0
-  },
-  {
-   "committee_id": "C00109017",
-   "name": "AT&T INC. EMPLOYEE FEDERAL POLITICAL ACTION COMMITTEE (AT&T EMPLOYEE FEDERAL PAC)",
-   "connected_org": "AT&T INC.",
    "total": 1000.0
   },
   {
@@ -1453,11 +1459,11 @@
  "pac_by_type": [
   {
    "type": "Corporate PACs",
-   "total": 336000.0
+   "total": 341000.0
   },
   {
    "type": "Labor union PACs",
-   "total": 132500.0
+   "total": 140000.0
   },
   {
    "type": "Trade association PACs",
@@ -1465,7 +1471,7 @@
   },
   {
    "type": "Membership group PACs",
-   "total": 58594.0
+   "total": 63594.0
   },
   {
    "type": "Other PACs",

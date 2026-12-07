@@ -208,6 +208,12 @@
    "total": 5000.0
   },
   {
+   "committee_id": "C00557793",
+   "name": "BLUE ORIGIN LLC POLITICAL ACTION COMMITTEE (BLUE ORIGIN PAC)",
+   "connected_org": "BLUE ORIGIN, LLC",
+   "total": 5000.0
+  },
+  {
    "committee_id": "C00937508",
    "name": "PROTECT AMERICA",
    "connected_org": null,
@@ -628,15 +634,15 @@
    "total": 1500.0
   },
   {
-   "committee_id": "C00529909",
-   "name": "AIR METHODS, LLC POLITICAL ACTION COMMITTEE (AMPAC)",
-   "connected_org": "AIR METHODS, LLC",
-   "total": 1500.0
-  },
-  {
    "committee_id": "C00032979",
    "name": "D.R.I.V.E. - DEM, REP, IND VOTER ED (THE PAC OF THE INT'L BRHD OF TEAMSTERS)",
    "connected_org": "INTERNATIONAL BROTHERHOOD OF TEAMSTERS",
+   "total": 1500.0
+  },
+  {
+   "committee_id": "C00529909",
+   "name": "AIR METHODS, LLC POLITICAL ACTION COMMITTEE (AMPAC)",
+   "connected_org": "AIR METHODS, LLC",
    "total": 1500.0
   },
   {
@@ -802,12 +808,6 @@
    "total": 1000.0
   },
   {
-   "committee_id": "C00557793",
-   "name": "BLUE ORIGIN LLC POLITICAL ACTION COMMITTEE (BLUE ORIGIN PAC)",
-   "connected_org": "BLUE ORIGIN, LLC",
-   "total": 1000.0
-  },
-  {
    "committee_id": "C00480863",
    "name": "NATIONAL SHOOTING SPORTS FOUNDATION, INC. POLITICAL ACTION COMMITTEE (NSSF PAC)",
    "connected_org": "NATIONAL SHOOTING SPORTS FOUNDATION, INC.",
@@ -859,7 +859,7 @@
  "pac_by_type": [
   {
    "type": "Corporate PACs",
-   "total": 212850.0
+   "total": 216850.0
   },
   {
    "type": "Trade association PACs",

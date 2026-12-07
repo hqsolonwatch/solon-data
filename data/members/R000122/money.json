@@ -346,6 +346,12 @@
    "total": 10000.0
   },
   {
+   "committee_id": "C00030718",
+   "name": "NATIONAL ASSOCIATION OF REALTORS POLITICAL ACTION COMMITTEE",
+   "connected_org": "NATIONAL ASSOCIATION OF REALTORS",
+   "total": 9750.0
+  },
+  {
    "committee_id": "C00303024",
    "name": "LOCKHEED MARTIN CORPORATION EMPLOYEES' POLITICAL ACTION COMMITTEE",
    "connected_org": "LOCKHEED MARTIN CORPORATION",
@@ -730,16 +736,16 @@
    "total": 5000.0
   },
   {
+   "committee_id": "C00039578",
+   "name": "THE COUNCIL OF INSURANCE AGENTS & BROKERS POLITICAL ACTION COMMITTEE",
+   "connected_org": "COUNCIL OF INSURANCE AGENTS & BROKERS",
+   "total": 5000.0
+  },
+  {
    "committee_id": "C00797670",
    "name": "AMERICAN ISRAEL PUBLIC AFFAIRS COMMITTEE POLITICAL ACTION COMMITTEE",
    "connected_org": null,
    "total": 4994.0
-  },
-  {
-   "committee_id": "C00030718",
-   "name": "NATIONAL ASSOCIATION OF REALTORS POLITICAL ACTION COMMITTEE",
-   "connected_org": "NATIONAL ASSOCIATION OF REALTORS",
-   "total": 4750.0
   },
   {
    "committee_id": "C00341602",
@@ -775,6 +781,12 @@
    "committee_id": "C00103549",
    "name": "PARSONS CORPORATION POLITICAL ACTION COMMITTEE",
    "connected_org": "PARSONS CORPORATION",
+   "total": 4000.0
+  },
+  {
+   "committee_id": "C00000885",
+   "name": "INTERNATIONAL UNION OF PAINTERS AND ALLIED TRADES POLITICAL ACTION TOGETHER POLITICAL COMMITTEE",
+   "connected_org": "INTERNATIONAL UNION OF PAINTERS AND ALLIED TRADES",
    "total": 4000.0
   },
   {
@@ -955,12 +967,6 @@
    "committee_id": "C00173153",
    "name": "AMERICAN ASSOCIATION OF NURSE ANESTHETISTS SEPARATE SEGREGATED FUND (CRNA-PAC)",
    "connected_org": "AMERICAN ASSOCIATION OF NURSE ANESTHETISTS",
-   "total": 2500.0
-  },
-  {
-   "committee_id": "C00000885",
-   "name": "INTERNATIONAL UNION OF PAINTERS AND ALLIED TRADES POLITICAL ACTION TOGETHER POLITICAL COMMITTEE",
-   "connected_org": "INTERNATIONAL UNION OF PAINTERS AND ALLIED TRADES",
    "total": 2500.0
   },
   {
@@ -1360,6 +1366,12 @@
    "total": 1500.0
   },
   {
+   "committee_id": "C00135368",
+   "name": "SIERRA CLUB POLITICAL COMMITTEE",
+   "connected_org": "SIERRA CLUB INDEPENDENT ACTION",
+   "total": 1500.0
+  },
+  {
    "committee_id": "C00252940",
    "name": "LEAGUE OF CONSERVATION VOTERS ACTION FUND",
    "connected_org": "LEAGUE OF CONSERVATION VOTERS, INC",
@@ -1666,6 +1678,18 @@
    "total": 1000.0
   },
   {
+   "committee_id": "C00118208",
+   "name": "AMERICAN ROAD & TRANSPORTATION BUILDERS ASSOCIATION PAC",
+   "connected_org": "AMERICAN ROAD AND TRANSPORTATION BUILDERS ASSOC. (ARTBA)",
+   "total": 1000.0
+  },
+  {
+   "committee_id": "C00068692",
+   "name": "FEDEX CORPORATION POLITICAL ACTION COMMITTEE",
+   "connected_org": "FEDEX CORPORATION",
+   "total": 1000.0
+  },
+  {
    "committee_id": "C00811687",
    "name": "SAAB, INC. EMPLOYEES POLITICAL ACTION COMMITTEE (SAAB PAC)",
    "connected_org": "SAAB, INC.",
@@ -1699,7 +1723,7 @@
  "pac_by_type": [
   {
    "type": "Corporate PACs",
-   "total": 438200.0
+   "total": 439200.0
   },
   {
    "type": "Leadership PACs (run by other politicians)",
@@ -1707,11 +1731,11 @@
   },
   {
    "type": "Trade association PACs",
-   "total": 162500.0
+   "total": 163500.0
   },
   {
    "type": "Labor union PACs",
-   "total": 148000.0
+   "total": 149500.0
   },
   {
    "type": "Other PACs",
@@ -1719,7 +1743,7 @@
   },
   {
    "type": "Membership group PACs",
-   "total": 69894.0
+   "total": 81394.0
   },
   {
    "type": "Other candidates’ campaigns",

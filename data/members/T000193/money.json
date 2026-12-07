@@ -94,6 +94,12 @@
    "total": 10000.0
   },
   {
+   "committee_id": "C00029504",
+   "name": "ENGINEERS POLITICAL EDUCATION COMMITTEE (EPEC)/INTERNATIONAL UNION OF OPERATING ENGINEERS",
+   "connected_org": "INTERNATIONAL UNION OF OPERATING ENGINEERS LOCAL 965 PEF",
+   "total": 10000.0
+  },
+  {
    "committee_id": "C00007542",
    "name": "INTERNATIONAL ASSOCIATION OF SHEET METAL, AIR, RAIL AND TRANSPORTATION WORKERS POLITICAL ACTION LEAGUE",
    "connected_org": "INTERNATIONAL ASSOCIATION OF SHEET METAL, AIR, RAIL AND TRANSPORTATION WORKERS",
@@ -190,6 +196,12 @@
    "total": 6500.0
   },
   {
+   "committee_id": "C00093054",
+   "name": "WALMART INC. PAC FOR RESPONSIBLE GOVERNMENT",
+   "connected_org": "WALMART INC.",
+   "total": 6500.0
+  },
+  {
    "committee_id": "C00029447",
    "name": "INTERNATIONAL ASSOCIATION OF FIREFIGHTERS INTERESTED IN REGISTRATION AND EDUCATION PAC",
    "connected_org": "INTERNATIONAL ASSOCIATION OF FIRE FIGHTERS",
@@ -244,6 +256,12 @@
    "total": 5000.0
   },
   {
+   "committee_id": "C00089136",
+   "name": "ALTRIA GROUP,  INC. POLITICAL ACTION COMMITTEE (ALTRIAPAC)",
+   "connected_org": "ALTRIA GROUP, INC.",
+   "total": 5000.0
+  },
+  {
    "committee_id": "C00349373",
    "name": "GULF STATES TOYOTA INC FEDERAL POLITICAL ACTION COMMITTEE",
    "connected_org": "GULF STATES TOYOTA, INC.",
@@ -286,12 +304,6 @@
    "total": 5000.0
   },
   {
-   "committee_id": "C00093054",
-   "name": "WALMART INC. PAC FOR RESPONSIBLE GOVERNMENT",
-   "connected_org": "WALMART INC.",
-   "total": 5000.0
-  },
-  {
    "committee_id": "C00369751",
    "name": "DELL TECHNOLOGIES, INC. POLITICAL ACTION COMMITTEE",
    "connected_org": null,
@@ -319,12 +331,6 @@
    "committee_id": "C00469080",
    "name": "NATIONAL ALLIANCE OF FOREST OWNERS POLITICAL ACTION COMMITTEE (NAFO PAC)",
    "connected_org": "NATIONAL ALLIANCE OF FOREST OWNERS",
-   "total": 5000.0
-  },
-  {
-   "committee_id": "C00029504",
-   "name": "ENGINEERS POLITICAL EDUCATION COMMITTEE (EPEC)/INTERNATIONAL UNION OF OPERATING ENGINEERS",
-   "connected_org": "INTERNATIONAL UNION OF OPERATING ENGINEERS LOCAL 965 PEF",
    "total": 5000.0
   },
   {
@@ -439,12 +445,6 @@
    "committee_id": "C00106146",
    "name": "AMERICAN HOSPITAL ASSOCIATION PAC",
    "connected_org": "AMERICAN HOSPITAL ASSOCIATION",
-   "total": 4000.0
-  },
-  {
-   "committee_id": "C00089136",
-   "name": "ALTRIA GROUP,  INC. POLITICAL ACTION COMMITTEE (ALTRIAPAC)",
-   "connected_org": "ALTRIA GROUP, INC.",
    "total": 4000.0
   },
   {
@@ -676,6 +676,12 @@
    "total": 2500.0
   },
   {
+   "committee_id": "C00280909",
+   "name": "TRANSPORTATION TRADES DEPARTMENT AFL-CIO POLITICAL ACTION COMMITTEE (TTD/PAC)",
+   "connected_org": "TRANSPORTATION TRADES DEPARTMENT AFL-CIO POLITICAL ACTION COMMITTEE (TTD/PAC)",
+   "total": 2500.0
+  },
+  {
    "committee_id": "C00002972",
    "name": "NATIONAL RURAL ELECTRIC COOPERATIVE ASSOCIATION AMERICA'S ELECTRIC COOPERATIVES PAC",
    "connected_org": "NATIONAL RURAL ELECTRIC COOPERATIVE ASSOCIATION (NRECA)",
@@ -721,6 +727,18 @@
    "committee_id": "C00451757",
    "name": "RAYONIER, INC. GOOD GOVERNMENT COMMITTEE",
    "connected_org": null,
+   "total": 2500.0
+  },
+  {
+   "committee_id": "C00457754",
+   "name": "U.S. TRAVEL ASSOCIATION PAC",
+   "connected_org": "U.S. TRAVEL ASSOCIATION",
+   "total": 2500.0
+  },
+  {
+   "committee_id": "C00308478",
+   "name": "USA RICE FEDERATION PAC",
+   "connected_org": "USA RICE FEDERATION",
    "total": 2500.0
   },
   {
@@ -775,6 +793,12 @@
    "committee_id": "C00000422",
    "name": "AMERICAN MEDICAL ASSOCIATION POLITICAL ACTION COMMITTEE",
    "connected_org": "AMERICAN MEDICAL ASSOCIATION",
+   "total": 2000.0
+  },
+  {
+   "committee_id": "C00709816",
+   "name": "BOOZ ALLEN HAMILTON INC. PAC (BOOZ ALLEN PAC)",
+   "connected_org": null,
    "total": 2000.0
   },
   {
@@ -952,12 +976,6 @@
    "total": 1000.0
   },
   {
-   "committee_id": "C00280909",
-   "name": "TRANSPORTATION TRADES DEPARTMENT AFL-CIO POLITICAL ACTION COMMITTEE (TTD/PAC)",
-   "connected_org": "TRANSPORTATION TRADES DEPARTMENT AFL-CIO POLITICAL ACTION COMMITTEE (TTD/PAC)",
-   "total": 1000.0
-  },
-  {
    "committee_id": "C00091561",
    "name": "NATIONAL ACTIVE AND RETIRED FEDERAL EMPLOYEES ASSOCIATION POLITICAL ACTION COM (NARFE-PAC)",
    "connected_org": "NATIONAL ACTIVE AND RETIRED FEDERAL EMPLOYEES ASSOCIATION (NARFE)",
@@ -1117,15 +1135,15 @@
  "pac_by_type": [
   {
    "type": "Corporate PACs",
-   "total": 297000.0
+   "total": 301500.0
   },
   {
    "type": "Labor union PACs",
-   "total": 181000.0
+   "total": 187500.0
   },
   {
    "type": "Trade association PACs",
-   "total": 103500.0
+   "total": 108500.0
   },
   {
    "type": "Membership group PACs",

@@ -28,6 +28,12 @@
    "total": 10000.0
   },
   {
+   "committee_id": "C00078451",
+   "name": "GENERAL DYNAMICS CORPORATION POLITICAL ACTION COMMITTEE (GENERAL DYNAMICS EMPLOYEE PAC)",
+   "connected_org": "GENERAL DYNAMICS CORPORATION",
+   "total": 10000.0
+  },
+  {
    "committee_id": "C00089136",
    "name": "ALTRIA GROUP,  INC. POLITICAL ACTION COMMITTEE (ALTRIAPAC)",
    "connected_org": "ALTRIA GROUP, INC.",
@@ -43,6 +49,12 @@
    "committee_id": "C00567545",
    "name": "BOOTS POLITICAL ACTION COMMITTEE",
    "connected_org": "MULLIN VICTORY FUND",
+   "total": 10000.0
+  },
+  {
+   "committee_id": "C00097568",
+   "name": "EMPLOYEES OF RTX CORPORATION POLITICAL ACTION COMMITTEE",
+   "connected_org": "RTX CORPORATION",
    "total": 10000.0
   },
   {
@@ -286,6 +298,12 @@
    "total": 10000.0
   },
   {
+   "committee_id": "C00496307",
+   "name": "MARATHON PETROLEUM CORPORATION EMPLOYEES POLITICAL ACTION COMMITTEE (MPAC)",
+   "connected_org": "MARATHON PETROLEUM CORPORATION",
+   "total": 10000.0
+  },
+  {
    "committee_id": "C00623512",
    "name": "IN THE ARENA PAC",
    "connected_org": "TEAM HILL",
@@ -356,12 +374,6 @@
    "name": "DELOITTE POLITICAL ACTION COMMITTEE",
    "connected_org": "NONE",
    "total": 9500.0
-  },
-  {
-   "committee_id": "C00078451",
-   "name": "GENERAL DYNAMICS CORPORATION POLITICAL ACTION COMMITTEE (GENERAL DYNAMICS EMPLOYEE PAC)",
-   "connected_org": "GENERAL DYNAMICS CORPORATION",
-   "total": 8000.0
   },
   {
    "committee_id": "C00426775",
@@ -448,6 +460,12 @@
    "total": 7500.0
   },
   {
+   "committee_id": "C00866202",
+   "name": "THE ARKANSAS FARM BUREAU FEDERAL AG PAC",
+   "connected_org": null,
+   "total": 7500.0
+  },
+  {
    "committee_id": "C00035006",
    "name": "CHEVRON EMPLOYEES POLITICAL ACTION COMMITTEE - CHEVRON CORPORATION",
    "connected_org": "CHEVRON CORPORATION",
@@ -488,12 +506,6 @@
    "name": "RELYANCE BANK POLITICAL ACTION COMMITTEE - FEDERAL",
    "connected_org": "RELYANCE BANK",
    "total": 5500.0
-  },
-  {
-   "committee_id": "C00097568",
-   "name": "EMPLOYEES OF RTX CORPORATION POLITICAL ACTION COMMITTEE",
-   "connected_org": "RTX CORPORATION",
-   "total": 5000.0
   },
   {
    "committee_id": "C00121368",
@@ -718,12 +730,6 @@
    "total": 5000.0
   },
   {
-   "committee_id": "C00496307",
-   "name": "MARATHON PETROLEUM CORPORATION EMPLOYEES POLITICAL ACTION COMMITTEE (MPAC)",
-   "connected_org": "MARATHON PETROLEUM CORPORATION",
-   "total": 5000.0
-  },
-  {
    "committee_id": "C00213173",
    "name": "K&L GATES LLP POLITICAL ACTION COMMITTEE (DC)",
    "connected_org": "NONE",
@@ -913,6 +919,12 @@
    "committee_id": "C00100321",
    "name": "L3HARRIS TECHNOLOGIES, INC. PAC",
    "connected_org": "L3HARRIS TECHNOLOGIES, INC.",
+   "total": 4000.0
+  },
+  {
+   "committee_id": "C00109017",
+   "name": "AT&T INC. EMPLOYEE FEDERAL POLITICAL ACTION COMMITTEE (AT&T EMPLOYEE FEDERAL PAC)",
+   "connected_org": "AT&T INC.",
    "total": 4000.0
   },
   {
@@ -1174,12 +1186,6 @@
    "total": 2500.0
   },
   {
-   "committee_id": "C00866202",
-   "name": "THE ARKANSAS FARM BUREAU FEDERAL AG PAC",
-   "connected_org": null,
-   "total": 2500.0
-  },
-  {
    "committee_id": "C00076810",
    "name": "GENERAL MOTORS COMPANY POLITICAL ACTION COMMITTEE (GM PAC)",
    "connected_org": "GENERAL MOTORS COMPANY",
@@ -1216,15 +1222,15 @@
    "total": 2500.0
   },
   {
-   "committee_id": "C00267849",
-   "name": "ALLIED PILOTS ASSOCIATION POLITICAL ACTION COMMITTEE",
-   "connected_org": "ALLIED PILOTS ASSOCIATION",
-   "total": 2500.0
-  },
-  {
    "committee_id": "C00250753",
    "name": "AUTO CARE ASSOCIATION POLITICAL ACTION COMMITTEE",
    "connected_org": "AUTO CARE ASSOCIATION",
+   "total": 2500.0
+  },
+  {
+   "committee_id": "C00267849",
+   "name": "ALLIED PILOTS ASSOCIATION POLITICAL ACTION COMMITTEE",
+   "connected_org": "ALLIED PILOTS ASSOCIATION",
    "total": 2500.0
   },
   {
@@ -1309,12 +1315,6 @@
    "committee_id": "C00003855",
    "name": "NATIONAL CONFECTIONERS ASSOCIATION OF THE UNITED STATES, INC. POLITICAL ACTION COMMITTEE (CANDY PAC)",
    "connected_org": "NATIONAL CONFECTIONERS ASSOCIATION",
-   "total": 2000.0
-  },
-  {
-   "committee_id": "C00109017",
-   "name": "AT&T INC. EMPLOYEE FEDERAL POLITICAL ACTION COMMITTEE (AT&T EMPLOYEE FEDERAL PAC)",
-   "connected_org": "AT&T INC.",
    "total": 2000.0
   },
   {
@@ -1642,6 +1642,12 @@
    "total": 1000.0
   },
   {
+   "committee_id": "C00737114",
+   "name": "HAWKEYE 360 EMPLOYEE ACTION FUND",
+   "connected_org": "HAWKEYE 360",
+   "total": 1000.0
+  },
+  {
    "committee_id": "C00890830",
    "name": "AMERICAN RHEINMETALL DEFENSE, INC. POLITICAL ACTION COMMITTEE",
    "connected_org": null,
@@ -1699,7 +1705,7 @@
  "pac_by_type": [
   {
    "type": "Corporate PACs",
-   "total": 590000.0
+   "total": 605000.0
   },
   {
    "type": "Leadership PACs (run by other politicians)",
@@ -1707,7 +1713,7 @@
   },
   {
    "type": "Trade association PACs",
-   "total": 229000.0
+   "total": 234000.0
   },
   {
    "type": "Other PACs",

@@ -118,6 +118,12 @@
    "total": 5000.0
   },
   {
+   "committee_id": "C00829671",
+   "name": "IMMIGRANT INVESTORS ASSOCIATION, INC./INVEST IN THE USA PAC (IIUSA PAC)",
+   "connected_org": null,
+   "total": 5000.0
+  },
+  {
    "committee_id": "C00501106",
    "name": "ALCOA CORPORATION EMPLOYEES' POLITICAL ACTION COMMITTEE",
    "connected_org": null,
@@ -145,12 +151,6 @@
    "committee_id": "C00097568",
    "name": "EMPLOYEES OF RTX CORPORATION POLITICAL ACTION COMMITTEE",
    "connected_org": "RTX CORPORATION",
-   "total": 3000.0
-  },
-  {
-   "committee_id": "C00048579",
-   "name": "SALT RIVER VALLEY WATER USERS' ASSOCIATION POLITICAL INVOLVEMENT COMMITTEE ( SRPPIC)",
-   "connected_org": "SALT RIVER VALLEY WATER USERS' ASSOCIATION POLITICAL INVOLVEMENT COMMITTEE ( SRPPIC)",
    "total": 3000.0
   },
   {
@@ -295,7 +295,7 @@
  "pac_by_type": [
   {
    "type": "Corporate PACs",
-   "total": 126500.0
+   "total": 123500.0
   },
   {
    "type": "Labor union PACs",
@@ -306,12 +306,12 @@
    "total": 12500.0
   },
   {
-   "type": "Other PACs",
-   "total": 7375.0
+   "type": "Trade association PACs",
+   "total": 7500.0
   },
   {
-   "type": "Trade association PACs",
-   "total": 2500.0
+   "type": "Other PACs",
+   "total": 7375.0
   }
  ],
  "outside_spending": {

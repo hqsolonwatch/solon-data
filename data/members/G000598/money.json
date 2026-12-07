@@ -82,6 +82,12 @@
    "total": 10000.0
   },
   {
+   "committee_id": "C00030718",
+   "name": "NATIONAL ASSOCIATION OF REALTORS POLITICAL ACTION COMMITTEE",
+   "connected_org": "NATIONAL ASSOCIATION OF REALTORS",
+   "total": 10000.0
+  },
+  {
    "committee_id": "C00072025",
    "name": "NATIONAL RURAL LETTER CARRIERS' ASSOCIATION POLITICAL ACTION COMMITTEE",
    "connected_org": "NATIONAL RURAL LETTER CARRIERS' ASSOCIATION",
@@ -106,9 +112,9 @@
    "total": 10000.0
   },
   {
-   "committee_id": "C00753947",
-   "name": "LA BAMBA PAC",
-   "connected_org": "TORRES",
+   "committee_id": "C00029504",
+   "name": "ENGINEERS POLITICAL EDUCATION COMMITTEE (EPEC)/INTERNATIONAL UNION OF OPERATING ENGINEERS",
+   "connected_org": "INTERNATIONAL UNION OF OPERATING ENGINEERS LOCAL 965 PEF",
    "total": 10000.0
   },
   {
@@ -274,12 +280,6 @@
    "total": 5000.0
   },
   {
-   "committee_id": "C00030718",
-   "name": "NATIONAL ASSOCIATION OF REALTORS POLITICAL ACTION COMMITTEE",
-   "connected_org": "NATIONAL ASSOCIATION OF REALTORS",
-   "total": 5000.0
-  },
-  {
    "committee_id": "C00039578",
    "name": "THE COUNCIL OF INSURANCE AGENTS & BROKERS POLITICAL ACTION COMMITTEE",
    "connected_org": "COUNCIL OF INSURANCE AGENTS & BROKERS",
@@ -295,6 +295,12 @@
    "committee_id": "C00466094",
    "name": "FGS GLOBAL (US) LLC POLITICAL ACTION COMMITTEE",
    "connected_org": null,
+   "total": 5000.0
+  },
+  {
+   "committee_id": "C00753947",
+   "name": "LA BAMBA PAC",
+   "connected_org": "TORRES",
    "total": 5000.0
   },
   {
@@ -325,12 +331,6 @@
    "committee_id": "C00113811",
    "name": "NATIONAL ELECTRICAL CONTRACTORS ASSOCIATION POLITICAL ACTION COMMITTEE",
    "connected_org": "NATIONAL ELECTRICAL CONTRACTORS ASSOCIATION",
-   "total": 5000.0
-  },
-  {
-   "committee_id": "C00029504",
-   "name": "ENGINEERS POLITICAL EDUCATION COMMITTEE (EPEC)/INTERNATIONAL UNION OF OPERATING ENGINEERS",
-   "connected_org": "INTERNATIONAL UNION OF OPERATING ENGINEERS LOCAL 965 PEF",
    "total": 5000.0
   },
   {
@@ -385,6 +385,12 @@
    "committee_id": "C00908228",
    "name": "MCKINSEY & COMPANY, INC. UNITED STATES POLITICAL ACTION COMMITTEE (MCKINSEY PAC)",
    "connected_org": null,
+   "total": 5000.0
+  },
+  {
+   "committee_id": "C00479246",
+   "name": "BLACKROCK FUNDS SERVICES GROUP LLC POLITICAL ACTION COMMITTEE (BLACKROCK PAC)",
+   "connected_org": "BLACKROCK FUNDS SERVICES GROUP LLC",
    "total": 5000.0
   },
   {
@@ -458,6 +464,12 @@
    "name": "UNION PACIFIC CORP. FUND FOR EFFECTIVE GOVERNMENT",
    "connected_org": "UNION PACIFIC CORP.",
    "total": 3999.0
+  },
+  {
+   "committee_id": "C00457754",
+   "name": "U.S. TRAVEL ASSOCIATION PAC",
+   "connected_org": "U.S. TRAVEL ASSOCIATION",
+   "total": 3500.0
   },
   {
    "committee_id": "C00171330",
@@ -922,12 +934,6 @@
    "total": 1000.0
   },
   {
-   "committee_id": "C00457754",
-   "name": "U.S. TRAVEL ASSOCIATION PAC",
-   "connected_org": "U.S. TRAVEL ASSOCIATION",
-   "total": 1000.0
-  },
-  {
    "committee_id": "C00024349",
    "name": "ALASKA AIR GROUP INC. POLITICAL ACTION COMMITTEE",
    "connected_org": "ALASKA AIR GROUP INC.",
@@ -1267,11 +1273,11 @@
  "pac_by_type": [
   {
    "type": "Corporate PACs",
-   "total": 238999.0
+   "total": 243999.0
   },
   {
    "type": "Labor union PACs",
-   "total": 139000.0
+   "total": 144000.0
   },
   {
    "type": "Other PACs",
@@ -1279,15 +1285,15 @@
   },
   {
    "type": "Trade association PACs",
-   "total": 104000.0
+   "total": 106500.0
   },
   {
    "type": "Membership group PACs",
-   "total": 46750.0
+   "total": 51750.0
   },
   {
    "type": "Leadership PACs (run by other politicians)",
-   "total": 35000.0
+   "total": 30000.0
   },
   {
    "type": "Cooperative PACs",

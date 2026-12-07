@@ -16,12 +16,6 @@
  },
  "pac_contributions": [
   {
-   "committee_id": "C00102764",
-   "name": "AMERICAN CHIROPRACTIC ASSOCIATION POLITICAL ACTION COMMITTEE",
-   "connected_org": "AMERICAN CHIROPRACTIC ASSOCIATION",
-   "total": 17500.0
-  },
-  {
    "committee_id": "C00144766",
    "name": "NATIONAL BEER WHOLESALERS ASSOCIATION POLITICAL ACTION COMMITTEE",
    "connected_org": "NATIONAL BEER WHOLESALERS ASSOCIATION",
@@ -38,6 +32,12 @@
    "name": "GENERAL DYNAMICS CORPORATION POLITICAL ACTION COMMITTEE (GENERAL DYNAMICS EMPLOYEE PAC)",
    "connected_org": "GENERAL DYNAMICS CORPORATION",
    "total": 14000.0
+  },
+  {
+   "committee_id": "C00102764",
+   "name": "AMERICAN CHIROPRACTIC ASSOCIATION POLITICAL ACTION COMMITTEE",
+   "connected_org": "AMERICAN CHIROPRACTIC ASSOCIATION",
+   "total": 12500.0
   },
   {
    "committee_id": "C00197228",
@@ -1366,6 +1366,12 @@
    "total": 2000.0
   },
   {
+   "committee_id": "C00856237",
+   "name": "COMMITTEE TO ELECT SHOMARI FIGURES FOR CONGRESS",
+   "connected_org": "CLYBURN CLEAVER FIGURES VICTORY FUND",
+   "total": 2000.0
+  },
+  {
    "committee_id": "C00495952",
    "name": "SCHNEIDER FOR CONGRESS",
    "connected_org": "BUILDING AND REVITALIZING AMERICAN DEMOCRACY FUND",
@@ -1924,6 +1930,12 @@
    "total": 1000.0
   },
   {
+   "committee_id": "C00365536",
+   "name": "CHC BOLD PAC",
+   "connected_org": "ELECT DIVERSE DEMOCRATS PAC",
+   "total": 1000.0
+  },
+  {
    "committee_id": "C00655423",
    "name": "BRIDGE THE GAP PAC",
    "connected_org": "SCHNEIDER",
@@ -2009,15 +2021,15 @@
   },
   {
    "type": "Membership group PACs",
-   "total": 130019.0
+   "total": 125019.0
   },
   {
    "type": "Other PACs",
-   "total": 107000.0
+   "total": 108000.0
   },
   {
    "type": "Other candidates’ campaigns",
-   "total": 42000.0
+   "total": 44000.0
   },
   {
    "type": "Cooperative PACs",

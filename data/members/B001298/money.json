@@ -742,6 +742,12 @@
    "total": 2000.0
   },
   {
+   "committee_id": "C00280909",
+   "name": "TRANSPORTATION TRADES DEPARTMENT AFL-CIO POLITICAL ACTION COMMITTEE (TTD/PAC)",
+   "connected_org": "TRANSPORTATION TRADES DEPARTMENT AFL-CIO POLITICAL ACTION COMMITTEE (TTD/PAC)",
+   "total": 2000.0
+  },
+  {
    "committee_id": "C00503151",
    "name": "UPPER HAND FUND",
    "connected_org": null,
@@ -925,12 +931,6 @@
    "committee_id": "C00850339",
    "name": "SAREPTA THERAPEUTICS, INC. POLITICAL ACTION COMMITTEE (SAREPTA PAC)",
    "connected_org": null,
-   "total": 1000.0
-  },
-  {
-   "committee_id": "C00280909",
-   "name": "TRANSPORTATION TRADES DEPARTMENT AFL-CIO POLITICAL ACTION COMMITTEE (TTD/PAC)",
-   "connected_org": "TRANSPORTATION TRADES DEPARTMENT AFL-CIO POLITICAL ACTION COMMITTEE (TTD/PAC)",
    "total": 1000.0
   },
   {
@@ -1150,12 +1150,12 @@
    "total": 129000.0
   },
   {
-   "type": "Corporate PACs",
+   "type": "Labor union PACs",
    "total": 95000.0
   },
   {
-   "type": "Labor union PACs",
-   "total": 94000.0
+   "type": "Corporate PACs",
+   "total": 95000.0
   },
   {
    "type": "Trade association PACs",

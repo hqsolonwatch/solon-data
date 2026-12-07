@@ -16,6 +16,12 @@
  },
  "pac_contributions": [
   {
+   "committee_id": "C00089136",
+   "name": "ALTRIA GROUP,  INC. POLITICAL ACTION COMMITTEE (ALTRIAPAC)",
+   "connected_org": "ALTRIA GROUP, INC.",
+   "total": 10000.0
+  },
+  {
    "committee_id": "C00284885",
    "name": "THE HOME DEPOT INC. POLITICAL ACTION COMMITTEE",
    "connected_org": "THE HOME DEPOT INC.",
@@ -70,6 +76,12 @@
    "total": 10000.0
   },
   {
+   "committee_id": "C00199711",
+   "name": "HEALTH CARE SERVICE CORPORATION EMPLOYEES' POLITICAL ACTION COMMITTEE",
+   "connected_org": "HEALTH CARE SERVICE CORPORATION",
+   "total": 10000.0
+  },
+  {
    "committee_id": "C00312785",
    "name": "SWISHER INTERNATIONAL INC PAC FUND",
    "connected_org": "SWISHER INTERNATIONAL INC",
@@ -79,6 +91,12 @@
    "committee_id": "C00012476",
    "name": "UA UNION PLUMBERS & PIPEFITTERS VOTE! PAC (UNITED ASSOCIATION OF JOURNEYMEN AND APPRENTICES OF THE PLUMBING & PIPEFITTING INDUSTRY OF THE UNITED STATES AND CANADA)",
    "connected_org": "PLUMBERS & STEAMFITTERS LOCAL 22 PAC INC",
+   "total": 10000.0
+  },
+  {
+   "committee_id": "C00029504",
+   "name": "ENGINEERS POLITICAL EDUCATION COMMITTEE (EPEC)/INTERNATIONAL UNION OF OPERATING ENGINEERS",
+   "connected_org": "INTERNATIONAL UNION OF OPERATING ENGINEERS LOCAL 965 PEF",
    "total": 10000.0
   },
   {
@@ -122,12 +140,6 @@
    "name": "HONEYWELL INTERNATIONAL INC. TECHNOLOGIES PUBLIC AFFAIRS COUNCIL (HONPAC)",
    "connected_org": "HONEYWELL INTERNATIONAL INC.",
    "total": 9000.0
-  },
-  {
-   "committee_id": "C00089136",
-   "name": "ALTRIA GROUP,  INC. POLITICAL ACTION COMMITTEE (ALTRIAPAC)",
-   "connected_org": "ALTRIA GROUP, INC.",
-   "total": 8500.0
   },
   {
    "committee_id": "C00199257",
@@ -238,12 +250,6 @@
    "total": 7500.0
   },
   {
-   "committee_id": "C00199711",
-   "name": "HEALTH CARE SERVICE CORPORATION EMPLOYEES' POLITICAL ACTION COMMITTEE",
-   "connected_org": "HEALTH CARE SERVICE CORPORATION",
-   "total": 7500.0
-  },
-  {
    "committee_id": "C00587543",
    "name": "ITG HOLDINGS U.S.A. INC. POLITICAL ACTION COMMITTEE (AKA ITG PAC)",
    "connected_org": null,
@@ -259,6 +265,12 @@
    "committee_id": "C00024968",
    "name": "AMERICAN OPTOMETRIC ASSOCIATION POLITICAL ACTION COMMITTEE",
    "connected_org": "AMERICAN OPTOMETRIC ASSOCIATION",
+   "total": 7000.0
+  },
+  {
+   "committee_id": "C00109017",
+   "name": "AT&T INC. EMPLOYEE FEDERAL POLITICAL ACTION COMMITTEE (AT&T EMPLOYEE FEDERAL PAC)",
+   "connected_org": "AT&T INC.",
    "total": 7000.0
   },
   {
@@ -367,12 +379,6 @@
    "committee_id": "C00110338",
    "name": "AMERICAN CRYSTAL SUGAR COMPANY POLITICAL ACTION COMMITTEE",
    "connected_org": "AMERICAN CRYSTAL SUGAR COMPAY",
-   "total": 5000.0
-  },
-  {
-   "committee_id": "C00109017",
-   "name": "AT&T INC. EMPLOYEE FEDERAL POLITICAL ACTION COMMITTEE (AT&T EMPLOYEE FEDERAL PAC)",
-   "connected_org": "AT&T INC.",
    "total": 5000.0
   },
   {
@@ -529,12 +535,6 @@
    "committee_id": "C00500256",
    "name": "WHO DAT PAC",
    "connected_org": "NONE",
-   "total": 5000.0
-  },
-  {
-   "committee_id": "C00029504",
-   "name": "ENGINEERS POLITICAL EDUCATION COMMITTEE (EPEC)/INTERNATIONAL UNION OF OPERATING ENGINEERS",
-   "connected_org": "INTERNATIONAL UNION OF OPERATING ENGINEERS LOCAL 965 PEF",
    "total": 5000.0
   },
   {
@@ -1138,9 +1138,21 @@
    "total": 2500.0
   },
   {
+   "committee_id": "C00021295",
+   "name": "BRACEPAC",
+   "connected_org": "NONE",
+   "total": 2500.0
+  },
+  {
    "committee_id": "C00216895",
    "name": "ARNOLD & PORTER KAYE SCHOLER LLP (APKS) PARTNERS POLITICAL ACTION COMMITTEE",
    "connected_org": "NONE",
+   "total": 2500.0
+  },
+  {
+   "committee_id": "C00006080",
+   "name": "AMERICAN HEALTH CARE ASSOCIATION POLITICAL ACTION COMMITTEE",
+   "connected_org": "AMERICAN HEALTH CARE ASSOCIATION",
    "total": 2500.0
   },
   {
@@ -2008,6 +2020,18 @@
    "total": 1000.0
   },
   {
+   "committee_id": "C00118208",
+   "name": "AMERICAN ROAD & TRANSPORTATION BUILDERS ASSOCIATION PAC",
+   "connected_org": "AMERICAN ROAD AND TRANSPORTATION BUILDERS ASSOC. (ARTBA)",
+   "total": 1000.0
+  },
+  {
+   "committee_id": "C00062646",
+   "name": "GENERAL MILLS, INC. POLITICAL ACTION COMMITTEE",
+   "connected_org": "GENERAL MILLS INC.",
+   "total": 1000.0
+  },
+  {
    "committee_id": "C00257329",
    "name": "THE PROCTER & GAMBLE COMPANY GOOD GOVERNMENT FUND",
    "connected_org": "THE PROCTER & GAMBLE COMPANY",
@@ -2065,19 +2089,19 @@
  "pac_by_type": [
   {
    "type": "Corporate PACs",
-   "total": 623500.0
+   "total": 630500.0
   },
   {
    "type": "Trade association PACs",
-   "total": 207500.0
+   "total": 211000.0
   },
   {
    "type": "Other PACs",
-   "total": 98366.0
+   "total": 100866.0
   },
   {
    "type": "Labor union PACs",
-   "total": 79107.0
+   "total": 84107.0
   },
   {
    "type": "Membership group PACs",

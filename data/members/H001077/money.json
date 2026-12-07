@@ -130,6 +130,12 @@
    "total": 3000.0
   },
   {
+   "committee_id": "C00097568",
+   "name": "EMPLOYEES OF RTX CORPORATION POLITICAL ACTION COMMITTEE",
+   "connected_org": "RTX CORPORATION",
+   "total": 3000.0
+  },
+  {
    "committee_id": "C00607721",
    "name": "LAND OF OPPORTUNITY PAC",
    "connected_org": "WESTERMAN VICTORY FUND",
@@ -187,6 +193,12 @@
    "committee_id": "C00166348",
    "name": "SOUTHERN MINNESOTA BEET SUGAR COOPERATIVE POLITICAL ACTION COMMITTEE",
    "connected_org": "SOUTHERN MINNESOTA BEET SUGAR COOPERATIVE",
+   "total": 2000.0
+  },
+  {
+   "committee_id": "C00416594",
+   "name": "JIM JORDAN FOR CONGRESS",
+   "connected_org": "BUCKEYE VICTORY FUND",
    "total": 2000.0
   },
   {
@@ -361,7 +373,7 @@
  "pac_by_type": [
   {
    "type": "Corporate PACs",
-   "total": 42500.0
+   "total": 45500.0
   },
   {
    "type": "Trade association PACs",
@@ -385,7 +397,7 @@
   },
   {
    "type": "Other candidates’ campaigns",
-   "total": 8000.0
+   "total": 10000.0
   }
  ],
  "outside_spending": {

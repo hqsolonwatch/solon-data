@@ -136,6 +136,12 @@
    "total": 6000.0
   },
   {
+   "committee_id": "C00030718",
+   "name": "NATIONAL ASSOCIATION OF REALTORS POLITICAL ACTION COMMITTEE",
+   "connected_org": "NATIONAL ASSOCIATION OF REALTORS",
+   "total": 6000.0
+  },
+  {
    "committee_id": "C00375360",
    "name": "AMERICAN COLLEGE OF CARDIOLOGY PAC (HEARTPAC)",
    "connected_org": "AMERICAN COLLEGE OF CARDIOLOGY",
@@ -412,12 +418,6 @@
    "total": 3000.0
   },
   {
-   "committee_id": "C00030718",
-   "name": "NATIONAL ASSOCIATION OF REALTORS POLITICAL ACTION COMMITTEE",
-   "connected_org": "NATIONAL ASSOCIATION OF REALTORS",
-   "total": 3000.0
-  },
-  {
    "committee_id": "C00010124",
    "name": "ASSOCIATED EQUIPMENT DISTRIBUTORS POLITICAL ACTION COMMITTEE",
    "connected_org": "ASSOCIATED EQUIPMENT DISTRIBUTORS",
@@ -559,6 +559,12 @@
    "committee_id": "C00267849",
    "name": "ALLIED PILOTS ASSOCIATION POLITICAL ACTION COMMITTEE",
    "connected_org": "ALLIED PILOTS ASSOCIATION",
+   "total": 2500.0
+  },
+  {
+   "committee_id": "C00395723",
+   "name": "ALSTON & BIRD PAC",
+   "connected_org": null,
    "total": 2500.0
   },
   {
@@ -739,6 +745,12 @@
    "committee_id": "C00004812",
    "name": "MORTGAGE BANKERS ASSOCIATION POLITICAL ACTION COMMITTEE (MORPAC)",
    "connected_org": "MORTGAGE BANKERS ASSOCIATION",
+   "total": 2000.0
+  },
+  {
+   "committee_id": "C00416594",
+   "name": "JIM JORDAN FOR CONGRESS",
+   "connected_org": "BUCKEYE VICTORY FUND",
    "total": 2000.0
   },
   {
@@ -1120,9 +1132,21 @@
    "total": 1000.0
   },
   {
+   "committee_id": "C00097568",
+   "name": "EMPLOYEES OF RTX CORPORATION POLITICAL ACTION COMMITTEE",
+   "connected_org": "RTX CORPORATION",
+   "total": 1000.0
+  },
+  {
    "committee_id": "C00210666",
    "name": "AMERICAN SPEECH-LANGUAGE-HEARING ASSOCIATION PAC (ASHA PAC)",
    "connected_org": null,
+   "total": 1000.0
+  },
+  {
+   "committee_id": "C00279455",
+   "name": "ZENECA INC. POLITICAL ACTION COMMITTEE (AZPAC)",
+   "connected_org": "ZENECA INC.",
    "total": 1000.0
   },
   {
@@ -1172,18 +1196,12 @@
    "name": "MINEPAC, A POLITICAL ACTION COMMITTEE OF THE NATIONAL MINING ASSOCIATION",
    "connected_org": "COALPAC, A POLITICAL ACTION COMMITTEE OF THE NATIONAL MINING ASSOCIATION",
    "total": 500.0
-  },
-  {
-   "committee_id": "C00395533",
-   "name": "THE NATIONAL RIGHT TO WORK COMMITTEE PAC",
-   "connected_org": "THE NATIONAL RIGHT TO WORK COMMITTEE",
-   "total": 250.0
   }
  ],
  "pac_by_type": [
   {
    "type": "Corporate PACs",
-   "total": 193750.0
+   "total": 195500.0
   },
   {
    "type": "Trade association PACs",
@@ -1191,11 +1209,11 @@
   },
   {
    "type": "Membership group PACs",
-   "total": 80000.0
+   "total": 83000.0
   },
   {
    "type": "Other PACs",
-   "total": 63500.0
+   "total": 66000.0
   },
   {
    "type": "Leadership PACs (run by other politicians)",
@@ -1203,7 +1221,7 @@
   },
   {
    "type": "Other candidates’ campaigns",
-   "total": 19000.0
+   "total": 21000.0
   },
   {
    "type": "Labor union PACs",

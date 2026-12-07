@@ -22,6 +22,12 @@
    "total": 10000.0
   },
   {
+   "committee_id": "C00097568",
+   "name": "EMPLOYEES OF RTX CORPORATION POLITICAL ACTION COMMITTEE",
+   "connected_org": "RTX CORPORATION",
+   "total": 10000.0
+  },
+  {
    "committee_id": "C00089458",
    "name": "NATIONAL STONE, SAND & GRAVEL ASSOCIATION ROCKPAC",
    "connected_org": "NATIONAL STONE, SAND AND GRAVEL ASSOCIATION",
@@ -247,12 +253,6 @@
    "committee_id": "C00303024",
    "name": "LOCKHEED MARTIN CORPORATION EMPLOYEES' POLITICAL ACTION COMMITTEE",
    "connected_org": "LOCKHEED MARTIN CORPORATION",
-   "total": 8000.0
-  },
-  {
-   "committee_id": "C00097568",
-   "name": "EMPLOYEES OF RTX CORPORATION POLITICAL ACTION COMMITTEE",
-   "connected_org": "RTX CORPORATION",
    "total": 8000.0
   },
   {
@@ -730,6 +730,12 @@
    "total": 4000.0
   },
   {
+   "committee_id": "C00709816",
+   "name": "BOOZ ALLEN HAMILTON INC. PAC (BOOZ ALLEN PAC)",
+   "connected_org": null,
+   "total": 4000.0
+  },
+  {
    "committee_id": "C00394957",
    "name": "SCALISE FOR CONGRESS",
    "connected_org": "SCALISE LEADERSHIP FUND",
@@ -1090,6 +1096,12 @@
    "total": 2500.0
   },
   {
+   "committee_id": "C00279455",
+   "name": "ZENECA INC. POLITICAL ACTION COMMITTEE (AZPAC)",
+   "connected_org": "ZENECA INC.",
+   "total": 2500.0
+  },
+  {
    "committee_id": "C00429712",
    "name": "BRICK INDUSTRY ASSOCIATION'S BRICK PAC FOR A STRONGER AMERICA (BRICK PAC)",
    "connected_org": "BRICK INDUSTRY ASSOCIATION",
@@ -1258,12 +1270,6 @@
    "total": 2000.0
   },
   {
-   "committee_id": "C00053553",
-   "name": "NATIONAL RIFLE ASSOCIATION OF AMERICA POLITICAL VICTORY FUND",
-   "connected_org": null,
-   "total": 2000.0
-  },
-  {
    "committee_id": "C00588657",
    "name": "TEXANS FOR JODEY ARRINGTON",
    "connected_org": "ARRINGTON VICTORY COMMITTEE",
@@ -1288,6 +1294,12 @@
    "total": 2000.0
   },
   {
+   "committee_id": "C00053553",
+   "name": "NATIONAL RIFLE ASSOCIATION OF AMERICA POLITICAL VICTORY FUND",
+   "connected_org": null,
+   "total": 2000.0
+  },
+  {
    "committee_id": "C00383992",
    "name": "PERATON CORP. POLITICAL ACTION COMMITTEE (A.K.A. 'PERATON PAC')",
    "connected_org": "PERATON CORP.",
@@ -1309,12 +1321,6 @@
    "committee_id": "C00038604",
    "name": "AMERICAN FINANCIAL SERVICES ASSOCIATION PAC",
    "connected_org": "AMERICAN FINANCIAL SERVICES ASSOCIATION",
-   "total": 2000.0
-  },
-  {
-   "committee_id": "C00709816",
-   "name": "BOOZ ALLEN HAMILTON INC. PAC (BOOZ ALLEN PAC)",
-   "connected_org": null,
    "total": 2000.0
   },
   {
@@ -1354,9 +1360,27 @@
    "total": 2000.0
   },
   {
+   "committee_id": "C00039503",
+   "name": "SHELL USA, INC. EMPLOYEE POLITICAL AWARENESS COMMITTEE",
+   "connected_org": "SHELL",
+   "total": 2000.0
+  },
+  {
+   "committee_id": "C00416594",
+   "name": "JIM JORDAN FOR CONGRESS",
+   "connected_org": "BUCKEYE VICTORY FUND",
+   "total": 2000.0
+  },
+  {
    "committee_id": "C00346726",
    "name": "FIRST AMERICAN FINANCIAL CORPORATION PAC",
    "connected_org": null,
+   "total": 2000.0
+  },
+  {
+   "committee_id": "C00351924",
+   "name": "BOK FINANCIAL CORPORATION POLITICAL ACTION COMMITTEE",
+   "connected_org": "BOK FINANCIAL CORP.",
    "total": 2000.0
   },
   {
@@ -1678,12 +1702,6 @@
    "total": 1000.0
   },
   {
-   "committee_id": "C00338020",
-   "name": "ARGENTUM'S SILVER PAC",
-   "connected_org": "ARGENTUM",
-   "total": 1000.0
-  },
-  {
    "committee_id": "C00296822",
    "name": "ROLLS-ROYCE NORTH AMERICA HOLDINGS INC. PAC (ROLLS-ROYCE NORTH AMERICA PAC)",
    "connected_org": "ROLLS-ROYCE NORTH AMERICA HOLDINGS INC.",
@@ -1711,12 +1729,6 @@
    "committee_id": "C00319723",
    "name": "NATIONAL BUSINESS AVIATION ASSOCIATION INC POLITICAL ACTION COMMITTEE (NBAA-PAC)",
    "connected_org": "NATIONAL BUSINESS AVIATION ASSOCIATION",
-   "total": 1000.0
-  },
-  {
-   "committee_id": "C00039503",
-   "name": "SHELL USA, INC. EMPLOYEE POLITICAL AWARENESS COMMITTEE",
-   "connected_org": "SHELL",
    "total": 1000.0
   },
   {
@@ -1762,12 +1774,6 @@
    "total": 1000.0
   },
   {
-   "committee_id": "C00850883",
-   "name": "THE STATE CHAMBER OF OKLAHOMA PAC, INC.",
-   "connected_org": "NONE",
-   "total": 1000.0
-  },
-  {
    "committee_id": "C00824128",
    "name": "BRISTOW GROUP INC. POLITICAL ACTION COMMITTEE (BRISTOW PAC OR BG PAC)",
    "connected_org": "BRISTOW GROUP INC.",
@@ -1783,6 +1789,18 @@
    "committee_id": "C00411553",
    "name": "AMERICAN ACADEMY OF FAMILY PHYSICIANS POLITICAL ACTION COMMITTEE (FAMMEDPAC)",
    "connected_org": "AMERICAN ACADEMY OF FAMILY PHYSICIANS",
+   "total": 1000.0
+  },
+  {
+   "committee_id": "C00338020",
+   "name": "ARGENTUM'S SILVER PAC",
+   "connected_org": "ARGENTUM",
+   "total": 1000.0
+  },
+  {
+   "committee_id": "C00850883",
+   "name": "THE STATE CHAMBER OF OKLAHOMA PAC, INC.",
+   "connected_org": "NONE",
    "total": 1000.0
   },
   {
@@ -1822,10 +1840,10 @@
    "total": 500.0
   },
   {
-   "committee_id": "C00395533",
-   "name": "THE NATIONAL RIGHT TO WORK COMMITTEE PAC",
-   "connected_org": "THE NATIONAL RIGHT TO WORK COMMITTEE",
-   "total": 250.0
+   "committee_id": "C00000984",
+   "name": "UNITED STATES TELECOM ASSOCIATION POLITICAL ACTION COMMITTEE (TELECOMPAC)",
+   "connected_org": "UNITED STATES TELECOM ASSOCIATION",
+   "total": 500.0
   },
   {
    "committee_id": "C00098061",
@@ -1837,11 +1855,11 @@
  "pac_by_type": [
   {
    "type": "Corporate PACs",
-   "total": 589750.0
+   "total": 599000.0
   },
   {
    "type": "Trade association PACs",
-   "total": 276000.0
+   "total": 276500.0
   },
   {
    "type": "Membership group PACs",
@@ -1865,7 +1883,7 @@
   },
   {
    "type": "Other candidates’ campaigns",
-   "total": 14000.0
+   "total": 16000.0
   }
  ],
  "outside_spending": {

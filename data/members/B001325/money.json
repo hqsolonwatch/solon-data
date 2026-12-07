@@ -34,6 +34,12 @@
    "total": 10000.0
   },
   {
+   "committee_id": "C00030718",
+   "name": "NATIONAL ASSOCIATION OF REALTORS POLITICAL ACTION COMMITTEE",
+   "connected_org": "NATIONAL ASSOCIATION OF REALTORS",
+   "total": 10000.0
+  },
+  {
    "committee_id": "C00693796",
    "name": "BUCKEYE LIBERTY POLITICAL ACTION COMMITTEE",
    "connected_org": "BUCKEYE VICTORY FUND",
@@ -88,12 +94,6 @@
    "total": 5500.0
   },
   {
-   "committee_id": "C00030718",
-   "name": "NATIONAL ASSOCIATION OF REALTORS POLITICAL ACTION COMMITTEE",
-   "connected_org": "NATIONAL ASSOCIATION OF REALTORS",
-   "total": 5000.0
-  },
-  {
    "committee_id": "C00563726",
    "name": "MR. SOUTHERN MISSOURIAN IN THE HOUSE PAC",
    "connected_org": "SMITH VICTORY",
@@ -115,6 +115,12 @@
    "committee_id": "C00590315",
    "name": "SAMSUNG ELECTRONICS AMERICA INC POLITICAL ACTION COMMITTEE",
    "connected_org": null,
+   "total": 5000.0
+  },
+  {
+   "committee_id": "C00236489",
+   "name": "KOCH, INC. POLITICAL ACTION COMMITTEE (KOCHPAC)",
+   "connected_org": "KOCH, INC.",
    "total": 5000.0
   },
   {
@@ -268,12 +274,6 @@
    "total": 3000.0
   },
   {
-   "committee_id": "C00236489",
-   "name": "KOCH, INC. POLITICAL ACTION COMMITTEE (KOCHPAC)",
-   "connected_org": "KOCH, INC.",
-   "total": 3000.0
-  },
-  {
    "committee_id": "C00379628",
    "name": "NUCOR CORPORATION POLITICAL ACTION COMMITTEE",
    "connected_org": "NUCOR CORPORATION",
@@ -388,14 +388,14 @@
    "total": 2000.0
   },
   {
-   "committee_id": "C00053553",
-   "name": "NATIONAL RIFLE ASSOCIATION OF AMERICA POLITICAL VICTORY FUND",
+   "committee_id": "C00589994",
+   "name": "BUILDING RENEWAL IN AMERICA NOW PAC",
    "connected_org": null,
    "total": 2000.0
   },
   {
-   "committee_id": "C00589994",
-   "name": "BUILDING RENEWAL IN AMERICA NOW PAC",
+   "committee_id": "C00053553",
+   "name": "NATIONAL RIFLE ASSOCIATION OF AMERICA POLITICAL VICTORY FUND",
    "connected_org": null,
    "total": 2000.0
   },
@@ -682,12 +682,6 @@
    "total": 500.0
   },
   {
-   "committee_id": "C00395533",
-   "name": "THE NATIONAL RIGHT TO WORK COMMITTEE PAC",
-   "connected_org": "THE NATIONAL RIGHT TO WORK COMMITTEE",
-   "total": 250.0
-  },
-  {
    "committee_id": "C00369058",
    "name": "VAN SCOYOC ASSOCIATES, INC. PAC",
    "connected_org": "VAN SCOYOC ASSOCIATES",
@@ -721,19 +715,19 @@
  "pac_by_type": [
   {
    "type": "Corporate PACs",
-   "total": 88975.0
+   "total": 90725.0
   },
   {
    "type": "Trade association PACs",
    "total": 76000.0
   },
   {
-   "type": "Leadership PACs (run by other politicians)",
-   "total": 56000.0
+   "type": "Membership group PACs",
+   "total": 57494.0
   },
   {
-   "type": "Membership group PACs",
-   "total": 52494.0
+   "type": "Leadership PACs (run by other politicians)",
+   "total": 56000.0
   },
   {
    "type": "Other PACs",

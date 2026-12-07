@@ -46,6 +46,12 @@
    "total": 10000.0
   },
   {
+   "committee_id": "C00236489",
+   "name": "KOCH, INC. POLITICAL ACTION COMMITTEE (KOCHPAC)",
+   "connected_org": "KOCH, INC.",
+   "total": 10000.0
+  },
+  {
    "committee_id": "C00607721",
    "name": "LAND OF OPPORTUNITY PAC",
    "connected_org": "WESTERMAN VICTORY FUND",
@@ -61,6 +67,12 @@
    "committee_id": "C00144766",
    "name": "NATIONAL BEER WHOLESALERS ASSOCIATION POLITICAL ACTION COMMITTEE",
    "connected_org": "NATIONAL BEER WHOLESALERS ASSOCIATION",
+   "total": 10000.0
+  },
+  {
+   "committee_id": "C00110338",
+   "name": "AMERICAN CRYSTAL SUGAR COMPANY POLITICAL ACTION COMMITTEE",
+   "connected_org": "AMERICAN CRYSTAL SUGAR COMPAY",
    "total": 10000.0
   },
   {
@@ -220,12 +232,6 @@
    "total": 5000.0
   },
   {
-   "committee_id": "C00236489",
-   "name": "KOCH, INC. POLITICAL ACTION COMMITTEE (KOCHPAC)",
-   "connected_org": "KOCH, INC.",
-   "total": 5000.0
-  },
-  {
    "committee_id": "C00786202",
    "name": "CROSSPARTISAN PAC II",
    "connected_org": null,
@@ -259,12 +265,6 @@
    "committee_id": "C00002972",
    "name": "NATIONAL RURAL ELECTRIC COOPERATIVE ASSOCIATION AMERICA'S ELECTRIC COOPERATIVES PAC",
    "connected_org": "NATIONAL RURAL ELECTRIC COOPERATIVE ASSOCIATION (NRECA)",
-   "total": 5000.0
-  },
-  {
-   "committee_id": "C00110338",
-   "name": "AMERICAN CRYSTAL SUGAR COMPANY POLITICAL ACTION COMMITTEE",
-   "connected_org": "AMERICAN CRYSTAL SUGAR COMPAY",
    "total": 5000.0
   },
   {
@@ -1264,6 +1264,12 @@
    "total": 1000.0
   },
   {
+   "committee_id": "C00078451",
+   "name": "GENERAL DYNAMICS CORPORATION POLITICAL ACTION COMMITTEE (GENERAL DYNAMICS EMPLOYEE PAC)",
+   "connected_org": "GENERAL DYNAMICS CORPORATION",
+   "total": 1000.0
+  },
+  {
    "committee_id": "C00034157",
    "name": "AFLAC POLITICAL ACTION COMMITTEE (AFLAC PAC)",
    "connected_org": null,
@@ -1315,7 +1321,7 @@
  "pac_by_type": [
   {
    "type": "Corporate PACs",
-   "total": 204500.0
+   "total": 210500.0
   },
   {
    "type": "Trade association PACs",
@@ -1343,7 +1349,7 @@
   },
   {
    "type": "Cooperative PACs",
-   "total": 17000.0
+   "total": 22000.0
   }
  ],
  "outside_spending": {

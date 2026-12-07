@@ -136,6 +136,12 @@
    "total": 5000.0
   },
   {
+   "committee_id": "C00568410",
+   "name": "ERICSSON INC. U.S. EMPLOYEES POLITICAL ACTION COMMITTEE ('ERICSSON PAC')",
+   "connected_org": "ERICSSON INC.",
+   "total": 5000.0
+  },
+  {
    "committee_id": "C00672733",
    "name": "BULLDOG PAC",
    "connected_org": null,
@@ -217,6 +223,12 @@
    "committee_id": "C00888255",
    "name": "TIGER PAC",
    "connected_org": "ONDER",
+   "total": 5000.0
+  },
+  {
+   "committee_id": "C00236489",
+   "name": "KOCH, INC. POLITICAL ACTION COMMITTEE (KOCHPAC)",
+   "connected_org": "KOCH, INC.",
    "total": 5000.0
   },
   {
@@ -454,12 +466,6 @@
    "total": 2500.0
   },
   {
-   "committee_id": "C00568410",
-   "name": "ERICSSON INC. U.S. EMPLOYEES POLITICAL ACTION COMMITTEE ('ERICSSON PAC')",
-   "connected_org": "ERICSSON INC.",
-   "total": 2000.0
-  },
-  {
    "committee_id": "C00503680",
    "name": "CROP INSURANCE PROFESSIONALS ASSOCIATION PAC-CIPA PAC",
    "connected_org": null,
@@ -484,12 +490,6 @@
    "total": 2000.0
   },
   {
-   "committee_id": "C00053553",
-   "name": "NATIONAL RIFLE ASSOCIATION OF AMERICA POLITICAL VICTORY FUND",
-   "connected_org": null,
-   "total": 2000.0
-  },
-  {
    "committee_id": "C00889386",
    "name": "NB3 PAC",
    "connected_org": null,
@@ -499,6 +499,12 @@
    "committee_id": "C00101105",
    "name": "NATIONAL FEDERATION OF INDEPENDENT BUSINESS FEDERAL POLITICAL ACTION COMMITTEE",
    "connected_org": "NATIONAL FEDERATION OF INDEPENDENT BUSINESS",
+   "total": 2000.0
+  },
+  {
+   "committee_id": "C00053553",
+   "name": "NATIONAL RIFLE ASSOCIATION OF AMERICA POLITICAL VICTORY FUND",
+   "connected_org": null,
    "total": 2000.0
   },
   {
@@ -616,15 +622,15 @@
    "total": 1000.0
   },
   {
-   "committee_id": "C00009985",
-   "name": "NATIONAL ASSOCIATION OF BROADCASTERS POLITICAL ACTION COMMITTEE (NABPAC)",
-   "connected_org": "NATIONAL ASSOCIATION OF BROADCASTERS",
-   "total": 1000.0
-  },
-  {
    "committee_id": "C00607721",
    "name": "LAND OF OPPORTUNITY PAC",
    "connected_org": "WESTERMAN VICTORY FUND",
+   "total": 1000.0
+  },
+  {
+   "committee_id": "C00009985",
+   "name": "NATIONAL ASSOCIATION OF BROADCASTERS POLITICAL ACTION COMMITTEE (NABPAC)",
+   "connected_org": "NATIONAL ASSOCIATION OF BROADCASTERS",
    "total": 1000.0
   },
   {
@@ -730,12 +736,6 @@
    "total": 1000.0
   },
   {
-   "committee_id": "C00236489",
-   "name": "KOCH, INC. POLITICAL ACTION COMMITTEE (KOCHPAC)",
-   "connected_org": "KOCH, INC.",
-   "total": 1000.0
-  },
-  {
    "committee_id": "C00342766",
    "name": "HF SINCLAIR CORPORATION POLITICAL ACTION COMMITTEE (DINO PAC)",
    "connected_org": "HF SINCLAIR  CORPORATION",
@@ -820,12 +820,6 @@
    "total": 250.0
   },
   {
-   "committee_id": "C00395533",
-   "name": "THE NATIONAL RIGHT TO WORK COMMITTEE PAC",
-   "connected_org": "THE NATIONAL RIGHT TO WORK COMMITTEE",
-   "total": 250.0
-  },
-  {
    "committee_id": "C00266585",
    "name": "GREENBERG TRAURIG, P.A. PAC",
    "connected_org": "GREENBERG TRAURIG P.A.",
@@ -846,12 +840,12 @@
  ],
  "pac_by_type": [
   {
-   "type": "Leadership PACs (run by other politicians)",
-   "total": 108500.0
+   "type": "Corporate PACs",
+   "total": 111000.0
   },
   {
-   "type": "Corporate PACs",
-   "total": 104250.0
+   "type": "Leadership PACs (run by other politicians)",
+   "total": 108500.0
   },
   {
    "type": "Trade association PACs",

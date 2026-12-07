@@ -160,6 +160,12 @@
    "total": 10000.0
   },
   {
+   "committee_id": "C00110338",
+   "name": "AMERICAN CRYSTAL SUGAR COMPANY POLITICAL ACTION COMMITTEE",
+   "connected_org": "AMERICAN CRYSTAL SUGAR COMPAY",
+   "total": 10000.0
+  },
+  {
    "committee_id": "C00201871",
    "name": "NATIONAL PORK PRODUCERS COUNCIL PORK PAC",
    "connected_org": "NATIONAL PORK PRODUCERS COUNCIL",
@@ -260,6 +266,12 @@
    "name": "NETJETS ASSOCIATION OF SHARED AIRCRAFT PILOTS PAC; NJASAP PAC",
    "connected_org": null,
    "total": 8500.0
+  },
+  {
+   "committee_id": "C00078451",
+   "name": "GENERAL DYNAMICS CORPORATION POLITICAL ACTION COMMITTEE (GENERAL DYNAMICS EMPLOYEE PAC)",
+   "connected_org": "GENERAL DYNAMICS CORPORATION",
+   "total": 8000.0
   },
   {
    "committee_id": "C00010470",
@@ -442,6 +454,12 @@
    "total": 6500.0
   },
   {
+   "committee_id": "C00097568",
+   "name": "EMPLOYEES OF RTX CORPORATION POLITICAL ACTION COMMITTEE",
+   "connected_org": "RTX CORPORATION",
+   "total": 6000.0
+  },
+  {
    "committee_id": "C00406801",
    "name": "AVANGRID POLITICAL ACTION COMMITTEE",
    "connected_org": "AVANGRID",
@@ -490,12 +508,6 @@
    "total": 6000.0
   },
   {
-   "committee_id": "C00078451",
-   "name": "GENERAL DYNAMICS CORPORATION POLITICAL ACTION COMMITTEE (GENERAL DYNAMICS EMPLOYEE PAC)",
-   "connected_org": "GENERAL DYNAMICS CORPORATION",
-   "total": 5500.0
-  },
-  {
    "committee_id": "C00082917",
    "name": "ASSOCIATED GENERAL CONTRACTORS OF AMERICA POLITICAL ACTION COMMITTEE",
    "connected_org": "ASSOCIATED GENERAL CONTRACTORS OF AMERICA",
@@ -505,12 +517,6 @@
    "committee_id": "C00105981",
    "name": "INVESTMENT COMPANY INSTITUTE POLITICAL ACTION COMMITTEE (ICI PAC)",
    "connected_org": "INVESTMENT COMPANY INSTITUTE",
-   "total": 5000.0
-  },
-  {
-   "committee_id": "C00097568",
-   "name": "EMPLOYEES OF RTX CORPORATION POLITICAL ACTION COMMITTEE",
-   "connected_org": "RTX CORPORATION",
    "total": 5000.0
   },
   {
@@ -598,15 +604,15 @@
    "total": 5000.0
   },
   {
-   "committee_id": "C00034488",
-   "name": "ANHEUSER-BUSCH COMPANIES LLC POLITICAL ACTION COMMITTEE",
-   "connected_org": null,
+   "committee_id": "C00308478",
+   "name": "USA RICE FEDERATION PAC",
+   "connected_org": "USA RICE FEDERATION",
    "total": 5000.0
   },
   {
-   "committee_id": "C00110338",
-   "name": "AMERICAN CRYSTAL SUGAR COMPANY POLITICAL ACTION COMMITTEE",
-   "connected_org": "AMERICAN CRYSTAL SUGAR COMPAY",
+   "committee_id": "C00034488",
+   "name": "ANHEUSER-BUSCH COMPANIES LLC POLITICAL ACTION COMMITTEE",
+   "connected_org": null,
    "total": 5000.0
   },
   {
@@ -1033,12 +1039,6 @@
    "committee_id": "C00140061",
    "name": "NATIONAL EMERGENCY MEDICINE POLITICAL ACTION COMMITTEE / AMERICAN COLLEGE OF EMERGENCY PHYSICIANS",
    "connected_org": "AMERICAN COLLEGE OF EMERGENCY PHYSICIANS",
-   "total": 3000.0
-  },
-  {
-   "committee_id": "C00308478",
-   "name": "USA RICE FEDERATION PAC",
-   "connected_org": "USA RICE FEDERATION",
    "total": 3000.0
   },
   {
@@ -1546,12 +1546,6 @@
    "total": 2000.0
   },
   {
-   "committee_id": "C00053553",
-   "name": "NATIONAL RIFLE ASSOCIATION OF AMERICA POLITICAL VICTORY FUND",
-   "connected_org": null,
-   "total": 2000.0
-  },
-  {
    "committee_id": "C00279216",
    "name": "IHEARTMEDIA, INC. PAC",
    "connected_org": "IHEARTMEDIA, INC.",
@@ -1572,6 +1566,12 @@
   {
    "committee_id": "C00589994",
    "name": "BUILDING RENEWAL IN AMERICA NOW PAC",
+   "connected_org": null,
+   "total": 2000.0
+  },
+  {
+   "committee_id": "C00053553",
+   "name": "NATIONAL RIFLE ASSOCIATION OF AMERICA POLITICAL VICTORY FUND",
    "connected_org": null,
    "total": 2000.0
   },
@@ -1630,6 +1630,12 @@
    "total": 2000.0
   },
   {
+   "committee_id": "C00416594",
+   "name": "JIM JORDAN FOR CONGRESS",
+   "connected_org": "BUCKEYE VICTORY FUND",
+   "total": 2000.0
+  },
+  {
    "committee_id": "C00358440",
    "name": "BALCH AND BINGHAM LLP FEDERAL POLITICAL COMMITTEE",
    "connected_org": "NONE",
@@ -1657,6 +1663,12 @@
    "committee_id": "C00299404",
    "name": "FRELINGHUYSEN FOR CONGRESS",
    "connected_org": "NONE",
+   "total": 2000.0
+  },
+  {
+   "committee_id": "C00477240",
+   "name": "MORGAN GRIFFITH FOR CONGRESS",
+   "connected_org": "GRIFFITH VICTORY FUND",
    "total": 2000.0
   },
   {
@@ -2080,9 +2092,9 @@
    "total": 1000.0
   },
   {
-   "committee_id": "C00145342",
-   "name": "GOLDEN STATE POLITICAL ACTION COMMITTEE",
-   "connected_org": "NONE",
+   "committee_id": "C00238311",
+   "name": "AIR TRANSPORT SERVICES GROUP, INC. PAC",
+   "connected_org": "AIR TRANSPORT SERVICES GROUP, INC.",
    "total": 1000.0
   },
   {
@@ -2101,6 +2113,12 @@
    "committee_id": "C00000422",
    "name": "AMERICAN MEDICAL ASSOCIATION POLITICAL ACTION COMMITTEE",
    "connected_org": "AMERICAN MEDICAL ASSOCIATION",
+   "total": 1000.0
+  },
+  {
+   "committee_id": "C00145342",
+   "name": "GOLDEN STATE POLITICAL ACTION COMMITTEE",
+   "connected_org": "NONE",
    "total": 1000.0
   },
   {
@@ -2128,26 +2146,26 @@
    "total": 500.0
   },
   {
-   "committee_id": "C00395533",
-   "name": "THE NATIONAL RIGHT TO WORK COMMITTEE PAC",
-   "connected_org": "THE NATIONAL RIGHT TO WORK COMMITTEE",
-   "total": 500.0
-  },
-  {
    "committee_id": "C00806513",
    "name": "THE REAL ESTATE BOARD OF NEW YORK, INC. FEDERAL POLITICAL ACTION COMMITTEE",
    "connected_org": "THE REAL ESTATE BOARD OF NEW YORK, INC.",
+   "total": 500.0
+  },
+  {
+   "committee_id": "C00495481",
+   "name": "COMMUNITY ASSOCIATIONS INSTITUTE PAC CAI-PAC",
+   "connected_org": "COMMUNITY ASSOCIATIONS INSTITUTE   PAC CAI-PAC",
    "total": 500.0
   }
  ],
  "pac_by_type": [
   {
    "type": "Corporate PACs",
-   "total": 618800.0
+   "total": 622800.0
   },
   {
    "type": "Trade association PACs",
-   "total": 463500.0
+   "total": 466000.0
   },
   {
    "type": "Membership group PACs",
@@ -2167,11 +2185,11 @@
   },
   {
    "type": "Cooperative PACs",
-   "total": 20500.0
+   "total": 25500.0
   },
   {
    "type": "Other candidates’ campaigns",
-   "total": 14000.0
+   "total": 18000.0
   }
  ],
  "outside_spending": {

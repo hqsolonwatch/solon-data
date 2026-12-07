@@ -70,6 +70,12 @@
    "total": 15000.0
   },
   {
+   "committee_id": "C00004036",
+   "name": "SEIU COPE (SERVICE EMPLOYEES INTERNATIONAL UNION COMMITTEE ON POLITICAL EDUCATION)",
+   "connected_org": "SERVICE EMPLOYEES INTERNATIONAL UNION",
+   "total": 15000.0
+  },
+  {
    "committee_id": "C00011114",
    "name": "AMERICAN FEDERATION OF STATE COUNTY & MUNICIPAL EMPLOYEES  P E O P L E",
    "connected_org": "AMERICAN FEDERATION OF STATE, COUNTY AND MUNICIPAL EMPLOYEES, AFL-CIO",
@@ -109,6 +115,12 @@
    "committee_id": "C00040998",
    "name": "NATIONAL AUTOMOBILE DEALERS ASSOCIATION POLITICAL ACTION COMMITTEE",
    "connected_org": "NATIONAL AUTOMOBILE DEALERS ASSOCIATION",
+   "total": 15000.0
+  },
+  {
+   "committee_id": "C00030718",
+   "name": "NATIONAL ASSOCIATION OF REALTORS POLITICAL ACTION COMMITTEE",
+   "connected_org": "NATIONAL ASSOCIATION OF REALTORS",
    "total": 15000.0
   },
   {
@@ -172,15 +184,15 @@
    "total": 10000.0
   },
   {
-   "committee_id": "C00004036",
-   "name": "SEIU COPE (SERVICE EMPLOYEES INTERNATIONAL UNION COMMITTEE ON POLITICAL EDUCATION)",
-   "connected_org": "SERVICE EMPLOYEES INTERNATIONAL UNION",
-   "total": 10000.0
-  },
-  {
    "committee_id": "C00088591",
    "name": "EMPLOYEES OF NORTHROP GRUMMAN CORPORATION PAC",
    "connected_org": "NORTHROP GRUMMAN CORPORATION",
+   "total": 10000.0
+  },
+  {
+   "committee_id": "C00029504",
+   "name": "ENGINEERS POLITICAL EDUCATION COMMITTEE (EPEC)/INTERNATIONAL UNION OF OPERATING ENGINEERS",
+   "connected_org": "INTERNATIONAL UNION OF OPERATING ENGINEERS LOCAL 965 PEF",
    "total": 10000.0
   },
   {
@@ -193,6 +205,12 @@
    "committee_id": "C00113811",
    "name": "NATIONAL ELECTRICAL CONTRACTORS ASSOCIATION POLITICAL ACTION COMMITTEE",
    "connected_org": "NATIONAL ELECTRICAL CONTRACTORS ASSOCIATION",
+   "total": 10000.0
+  },
+  {
+   "committee_id": "C00078451",
+   "name": "GENERAL DYNAMICS CORPORATION POLITICAL ACTION COMMITTEE (GENERAL DYNAMICS EMPLOYEE PAC)",
+   "connected_org": "GENERAL DYNAMICS CORPORATION",
    "total": 10000.0
   },
   {
@@ -211,12 +229,6 @@
    "committee_id": "C00012245",
    "name": "UBS AMERICAS INC. POLITICAL ACTION COMMITTEE (UBS PAC)",
    "connected_org": "UBS AMERICAS INC.",
-   "total": 10000.0
-  },
-  {
-   "committee_id": "C00030718",
-   "name": "NATIONAL ASSOCIATION OF REALTORS POLITICAL ACTION COMMITTEE",
-   "connected_org": "NATIONAL ASSOCIATION OF REALTORS",
    "total": 10000.0
   },
   {
@@ -301,18 +313,6 @@
    "committee_id": "C00007922",
    "name": "LABORERS' INTERNATIONAL UNION OF NORTH AMERICA (LIUNA) PAC",
    "connected_org": "LABORERS' INTERNATIONAL UNION OF NORTH AMERICA",
-   "total": 7500.0
-  },
-  {
-   "committee_id": "C00029504",
-   "name": "ENGINEERS POLITICAL EDUCATION COMMITTEE (EPEC)/INTERNATIONAL UNION OF OPERATING ENGINEERS",
-   "connected_org": "INTERNATIONAL UNION OF OPERATING ENGINEERS LOCAL 965 PEF",
-   "total": 7500.0
-  },
-  {
-   "committee_id": "C00078451",
-   "name": "GENERAL DYNAMICS CORPORATION POLITICAL ACTION COMMITTEE (GENERAL DYNAMICS EMPLOYEE PAC)",
-   "connected_org": "GENERAL DYNAMICS CORPORATION",
    "total": 7500.0
   },
   {
@@ -550,6 +550,12 @@
    "total": 4000.0
   },
   {
+   "committee_id": "C00109017",
+   "name": "AT&T INC. EMPLOYEE FEDERAL POLITICAL ACTION COMMITTEE (AT&T EMPLOYEE FEDERAL PAC)",
+   "connected_org": "AT&T INC.",
+   "total": 4000.0
+  },
+  {
    "committee_id": "C00339499",
    "name": "PITNEY BOWES INC. POLITICAL ACTION COMMITTEE",
    "connected_org": "PITNEY BOWES INC.",
@@ -631,12 +637,6 @@
    "committee_id": "C00097568",
    "name": "EMPLOYEES OF RTX CORPORATION POLITICAL ACTION COMMITTEE",
    "connected_org": "RTX CORPORATION",
-   "total": 3000.0
-  },
-  {
-   "committee_id": "C00109017",
-   "name": "AT&T INC. EMPLOYEE FEDERAL POLITICAL ACTION COMMITTEE (AT&T EMPLOYEE FEDERAL PAC)",
-   "connected_org": "AT&T INC.",
    "total": 3000.0
   },
   {
@@ -922,6 +922,12 @@
    "total": 1500.0
   },
   {
+   "committee_id": "C00384602",
+   "name": "AMERICAN SOCIETY FOR RADIATION ONCOLOGY PAC (''ASTRO-PAC'')",
+   "connected_org": null,
+   "total": 1500.0
+  },
+  {
    "committee_id": "C00530865",
    "name": "TURKISH AMERICAN COALITION PAC- TAC-PAC",
    "connected_org": "NONE",
@@ -1186,6 +1192,12 @@
    "total": 1000.0
   },
   {
+   "committee_id": "C00216127",
+   "name": "DENTONS US LLP PAC",
+   "connected_org": null,
+   "total": 1000.0
+  },
+  {
    "committee_id": "C00107300",
    "name": "AMERICAN AIRLINES INC. POLITICAL ACTION COMMITTEE (AAPAC)",
    "connected_org": "AMERICAN AIRLINES INC.",
@@ -1195,6 +1207,12 @@
    "committee_id": "C00032995",
    "name": "AMALGAMATED TRANSIT UNION - COPE",
    "connected_org": "AMALGAMATED TRANSIT UNION",
+   "total": 1000.0
+  },
+  {
+   "committee_id": "C00274944",
+   "name": "COLLEGE OF AMERICAN PATHOLOGISTS POLITICAL ACTION COMMITTEE",
+   "connected_org": "COLLEGE OF AMERICAN PATHOLOGISTS",
    "total": 1000.0
   },
   {
@@ -1249,11 +1267,11 @@
  "pac_by_type": [
   {
    "type": "Corporate PACs",
-   "total": 357500.0
+   "total": 361000.0
   },
   {
    "type": "Labor union PACs",
-   "total": 282000.0
+   "total": 289500.0
   },
   {
    "type": "Trade association PACs",
@@ -1261,15 +1279,15 @@
   },
   {
    "type": "Other PACs",
-   "total": 115500.0
+   "total": 116500.0
+  },
+  {
+   "type": "Membership group PACs",
+   "total": 61818.0
   },
   {
    "type": "Leadership PACs (run by other politicians)",
    "total": 59000.0
-  },
-  {
-   "type": "Membership group PACs",
-   "total": 54318.0
   },
   {
    "type": "Cooperative PACs",

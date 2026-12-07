@@ -226,6 +226,12 @@
    "total": 4000.0
   },
   {
+   "committee_id": "C00709816",
+   "name": "BOOZ ALLEN HAMILTON INC. PAC (BOOZ ALLEN PAC)",
+   "connected_org": null,
+   "total": 4000.0
+  },
+  {
    "committee_id": "C00769810",
    "name": "ACCENDRA HEALTH, INC. POLITICAL ACTION COMMITTEE (ACCENDRA HEALTH PAC)",
    "connected_org": "ACCENDRA HEALTH, INC.",
@@ -445,12 +451,6 @@
    "committee_id": "C00039578",
    "name": "THE COUNCIL OF INSURANCE AGENTS & BROKERS POLITICAL ACTION COMMITTEE",
    "connected_org": "COUNCIL OF INSURANCE AGENTS & BROKERS",
-   "total": 2500.0
-  },
-  {
-   "committee_id": "C00709816",
-   "name": "BOOZ ALLEN HAMILTON INC. PAC (BOOZ ALLEN PAC)",
-   "connected_org": null,
    "total": 2500.0
   },
   {
@@ -913,7 +913,7 @@
  "pac_by_type": [
   {
    "type": "Corporate PACs",
-   "total": 250500.0
+   "total": 252000.0
   },
   {
    "type": "Trade association PACs",

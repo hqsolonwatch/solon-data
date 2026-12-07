@@ -100,6 +100,12 @@
    "total": 10000.0
   },
   {
+   "committee_id": "C00030718",
+   "name": "NATIONAL ASSOCIATION OF REALTORS POLITICAL ACTION COMMITTEE",
+   "connected_org": "NATIONAL ASSOCIATION OF REALTORS",
+   "total": 9000.0
+  },
+  {
    "committee_id": "C00574970",
    "name": "FAIR SHOT PAC",
    "connected_org": "CLARK",
@@ -346,6 +352,12 @@
    "total": 5000.0
   },
   {
+   "committee_id": "C00029504",
+   "name": "ENGINEERS POLITICAL EDUCATION COMMITTEE (EPEC)/INTERNATIONAL UNION OF OPERATING ENGINEERS",
+   "connected_org": "INTERNATIONAL UNION OF OPERATING ENGINEERS LOCAL 965 PEF",
+   "total": 5000.0
+  },
+  {
    "committee_id": "C00469080",
    "name": "NATIONAL ALLIANCE OF FOREST OWNERS POLITICAL ACTION COMMITTEE (NAFO PAC)",
    "connected_org": "NATIONAL ALLIANCE OF FOREST OWNERS",
@@ -430,10 +442,10 @@
    "total": 4500.0
   },
   {
-   "committee_id": "C00030718",
-   "name": "NATIONAL ASSOCIATION OF REALTORS POLITICAL ACTION COMMITTEE",
-   "connected_org": "NATIONAL ASSOCIATION OF REALTORS",
-   "total": 4000.0
+   "committee_id": "C00373696",
+   "name": "AMERICAN PSYCHIATRIC ASSOCIATION POLITICAL ACTION COMMITTEE",
+   "connected_org": "AMERICAN PSYCHIATRIC ASSOCIATION",
+   "total": 4500.0
   },
   {
    "committee_id": "C00768408",
@@ -499,12 +511,6 @@
    "committee_id": "C00174367",
    "name": "NORTHWEST NATURAL HOLDINGS POLITICAL ACTION COMMITTEE",
    "connected_org": null,
-   "total": 3500.0
-  },
-  {
-   "committee_id": "C00373696",
-   "name": "AMERICAN PSYCHIATRIC ASSOCIATION POLITICAL ACTION COMMITTEE",
-   "connected_org": "AMERICAN PSYCHIATRIC ASSOCIATION",
    "total": 3500.0
   },
   {
@@ -697,12 +703,6 @@
    "committee_id": "C00536573",
    "name": "ABBVIE POLITICAL ACTION COMMITTEE",
    "connected_org": "ABBVIE",
-   "total": 2500.0
-  },
-  {
-   "committee_id": "C00029504",
-   "name": "ENGINEERS POLITICAL EDUCATION COMMITTEE (EPEC)/INTERNATIONAL UNION OF OPERATING ENGINEERS",
-   "connected_org": "INTERNATIONAL UNION OF OPERATING ENGINEERS LOCAL 965 PEF",
    "total": 2500.0
   },
   {
@@ -1096,12 +1096,6 @@
    "total": 1000.0
   },
   {
-   "committee_id": "C00412619",
-   "name": "NATIONAL MUSIC PUBLISHERS' ASSOCIATION, INC. POLITICAL ACTION COMMITTEE (NMPAC)",
-   "connected_org": "NATIONAL MUSIC PUBLISHERS' ASSOCIATION",
-   "total": 1000.0
-  },
-  {
    "committee_id": "C00084491",
    "name": "INTERNATIONAL FRANCHISE ASSOCIATION FRANCHISING POLITICAL ACTION COMMITTEE INC",
    "connected_org": null,
@@ -1159,6 +1153,12 @@
    "committee_id": "C00040725",
    "name": "INTERNATIONAL FRESH PRODUCE ASSOCIATION FRESH POLITICAL ACTION COMMITTEE (FRESH PAC)",
    "connected_org": "INTERNATIONAL FRESH PRODUCE ASSOCIATION",
+   "total": 1000.0
+  },
+  {
+   "committee_id": "C00412619",
+   "name": "NATIONAL MUSIC PUBLISHERS' ASSOCIATION, INC. POLITICAL ACTION COMMITTEE (NMPAC)",
+   "connected_org": "NATIONAL MUSIC PUBLISHERS' ASSOCIATION",
    "total": 1000.0
   },
   {
@@ -1493,11 +1493,11 @@
   },
   {
    "type": "Trade association PACs",
-   "total": 135750.0
+   "total": 136750.0
   },
   {
    "type": "Labor union PACs",
-   "total": 115000.0
+   "total": 117500.0
   },
   {
    "type": "Leadership PACs (run by other politicians)",
@@ -1505,7 +1505,7 @@
   },
   {
    "type": "Membership group PACs",
-   "total": 80728.0
+   "total": 85728.0
   },
   {
    "type": "Other PACs",

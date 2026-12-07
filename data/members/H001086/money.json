@@ -34,6 +34,12 @@
    "total": 10000.0
   },
   {
+   "committee_id": "C00030718",
+   "name": "NATIONAL ASSOCIATION OF REALTORS POLITICAL ACTION COMMITTEE",
+   "connected_org": "NATIONAL ASSOCIATION OF REALTORS",
+   "total": 10000.0
+  },
+  {
    "committee_id": "C00558452",
    "name": "PROFESSIONAL COMPOUNDING CENTERS OF AMERICA POLITICAL ACTION COMMITTEE",
    "connected_org": null,
@@ -94,21 +100,27 @@
    "total": 10000.0
   },
   {
+   "committee_id": "C00236489",
+   "name": "KOCH, INC. POLITICAL ACTION COMMITTEE (KOCHPAC)",
+   "connected_org": "KOCH, INC.",
+   "total": 10000.0
+  },
+  {
    "committee_id": "C00719971",
    "name": "SENATE EAGLE PAC",
    "connected_org": "TEAM HAGERTY VICTORY",
    "total": 10000.0
   },
   {
-   "committee_id": "C00483487",
-   "name": "BRINGING REPUBLICAN EXCELLENCE TO TOWN PAC",
-   "connected_org": "GUTHRIE",
-   "total": 10000.0
-  },
-  {
    "committee_id": "C00693796",
    "name": "BUCKEYE LIBERTY POLITICAL ACTION COMMITTEE",
    "connected_org": "BUCKEYE VICTORY FUND",
+   "total": 10000.0
+  },
+  {
+   "committee_id": "C00483487",
+   "name": "BRINGING REPUBLICAN EXCELLENCE TO TOWN PAC",
+   "connected_org": "GUTHRIE",
    "total": 10000.0
   },
   {
@@ -262,12 +274,6 @@
    "total": 5000.0
   },
   {
-   "committee_id": "C00030718",
-   "name": "NATIONAL ASSOCIATION OF REALTORS POLITICAL ACTION COMMITTEE",
-   "connected_org": "NATIONAL ASSOCIATION OF REALTORS",
-   "total": 5000.0
-  },
-  {
    "committee_id": "C00284885",
    "name": "THE HOME DEPOT INC. POLITICAL ACTION COMMITTEE",
    "connected_org": "THE HOME DEPOT INC.",
@@ -346,12 +352,6 @@
    "total": 5000.0
   },
   {
-   "committee_id": "C00236489",
-   "name": "KOCH, INC. POLITICAL ACTION COMMITTEE (KOCHPAC)",
-   "connected_org": "KOCH, INC.",
-   "total": 5000.0
-  },
-  {
    "committee_id": "C00122101",
    "name": "SAFARI CLUB INTERNATIONAL PAC (SCI-PAC)",
    "connected_org": "SAFARI CLUB INTERNATIONAL",
@@ -415,6 +415,12 @@
    "committee_id": "C00089136",
    "name": "ALTRIA GROUP,  INC. POLITICAL ACTION COMMITTEE (ALTRIAPAC)",
    "connected_org": "ALTRIA GROUP, INC.",
+   "total": 4000.0
+  },
+  {
+   "committee_id": "C00109017",
+   "name": "AT&T INC. EMPLOYEE FEDERAL POLITICAL ACTION COMMITTEE (AT&T EMPLOYEE FEDERAL PAC)",
+   "connected_org": "AT&T INC.",
    "total": 4000.0
   },
   {
@@ -892,12 +898,6 @@
    "total": 2000.0
   },
   {
-   "committee_id": "C00109017",
-   "name": "AT&T INC. EMPLOYEE FEDERAL POLITICAL ACTION COMMITTEE (AT&T EMPLOYEE FEDERAL PAC)",
-   "connected_org": "AT&T INC.",
-   "total": 2000.0
-  },
-  {
    "committee_id": "C00480863",
    "name": "NATIONAL SHOOTING SPORTS FOUNDATION, INC. POLITICAL ACTION COMMITTEE (NSSF PAC)",
    "connected_org": "NATIONAL SHOOTING SPORTS FOUNDATION, INC.",
@@ -922,12 +922,6 @@
    "total": 2000.0
   },
   {
-   "committee_id": "C00053553",
-   "name": "NATIONAL RIFLE ASSOCIATION OF AMERICA POLITICAL VICTORY FUND",
-   "connected_org": null,
-   "total": 2000.0
-  },
-  {
    "committee_id": "C00897470",
    "name": "ACADIA HEALTHCARE COMPANY, INC. PAC",
    "connected_org": null,
@@ -937,6 +931,12 @@
    "committee_id": "C00350884",
    "name": "RESOLUTE FOREST PRODUCTS INC. POLITICAL ACTION COMMITTEE AKA DOMTAR PAC",
    "connected_org": "RESOLUTE FOREST PRODUCTS INC.",
+   "total": 2000.0
+  },
+  {
+   "committee_id": "C00053553",
+   "name": "NATIONAL RIFLE ASSOCIATION OF AMERICA POLITICAL VICTORY FUND",
+   "connected_org": null,
    "total": 2000.0
   },
   {
@@ -1288,12 +1288,6 @@
    "total": 1000.0
   },
   {
-   "committee_id": "C00236778",
-   "name": "OWNER-OPERATOR INDEPENDENT DRIVERS ASSN INC POLITICAL ACTION COMMITTEE (AKA OOIDA-PAC)",
-   "connected_org": "OWNER OPERATOR INDEPENDENT DRIVERS ASSOCIATION",
-   "total": 1000.0
-  },
-  {
    "committee_id": "C00823351",
    "name": "REPUBLICANS UNITED TO DEFEND YOU PAC",
    "connected_org": "YAKYM",
@@ -1390,12 +1384,6 @@
    "total": 500.0
   },
   {
-   "committee_id": "C00395533",
-   "name": "THE NATIONAL RIGHT TO WORK COMMITTEE PAC",
-   "connected_org": "THE NATIONAL RIGHT TO WORK COMMITTEE",
-   "total": 250.0
-  },
-  {
    "committee_id": "C00336743",
    "name": "ASIAN AMERICAN HOTEL OWNERS ASSOCIATION PAC (AAHOA PAC)",
    "connected_org": "ASIAN AMERICAN HOTEL OWNERS ASSOCIATION",
@@ -1417,15 +1405,15 @@
  "pac_by_type": [
   {
    "type": "Corporate PACs",
-   "total": 368750.0
+   "total": 375500.0
   },
   {
    "type": "Trade association PACs",
-   "total": 177000.0
+   "total": 176000.0
   },
   {
    "type": "Membership group PACs",
-   "total": 117994.0
+   "total": 122994.0
   },
   {
    "type": "Other PACs",

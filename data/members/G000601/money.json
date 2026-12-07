@@ -526,9 +526,21 @@
    "total": 3500.0
   },
   {
+   "committee_id": "C00089136",
+   "name": "ALTRIA GROUP,  INC. POLITICAL ACTION COMMITTEE (ALTRIAPAC)",
+   "connected_org": "ALTRIA GROUP, INC.",
+   "total": 3500.0
+  },
+  {
    "committee_id": "C00123612",
    "name": "TEXTRON INC. POLITICAL ACTION COMMITTEE",
    "connected_org": "BEECHCRAFT INC. POLITICAL ACTION COMMITTEE (BEECHCRAFT PAC)",
+   "total": 3500.0
+  },
+  {
+   "committee_id": "C00093054",
+   "name": "WALMART INC. PAC FOR RESPONSIBLE GOVERNMENT",
+   "connected_org": "WALMART INC.",
    "total": 3500.0
   },
   {
@@ -655,12 +667,6 @@
    "committee_id": "C00693002",
    "name": "FOX CORPORATION POLITICAL ACTION COMMITTEE (FOX PAC)",
    "connected_org": null,
-   "total": 2500.0
-  },
-  {
-   "committee_id": "C00089136",
-   "name": "ALTRIA GROUP,  INC. POLITICAL ACTION COMMITTEE (ALTRIAPAC)",
-   "connected_org": "ALTRIA GROUP, INC.",
    "total": 2500.0
   },
   {
@@ -907,6 +913,12 @@
    "committee_id": "C00326439",
    "name": "HOUSE CONSERVATIVES FUND",
    "connected_org": null,
+   "total": 2000.0
+  },
+  {
+   "committee_id": "C00416594",
+   "name": "JIM JORDAN FOR CONGRESS",
+   "connected_org": "BUCKEYE VICTORY FUND",
    "total": 2000.0
   },
   {
@@ -1168,12 +1180,6 @@
    "total": 1000.0
   },
   {
-   "committee_id": "C00053553",
-   "name": "NATIONAL RIFLE ASSOCIATION OF AMERICA POLITICAL VICTORY FUND",
-   "connected_org": null,
-   "total": 1000.0
-  },
-  {
    "committee_id": "C00389403",
    "name": "SPECIALTY EQUIPMENT MARKET ASSOCIATION & PERFORMANCE RACING, INC. PAC (SEMA & PRI PAC)",
    "connected_org": "SPECIALTY EQUIPMENT MARKET ASSOCIATION & PERFORMANCE RACING, INC.",
@@ -1213,6 +1219,12 @@
    "committee_id": "C00340943",
    "name": "DAVITA INC. POLITICAL ACTION COMMITTEE (DAPAC)",
    "connected_org": "DAVITA INC.",
+   "total": 1000.0
+  },
+  {
+   "committee_id": "C00053553",
+   "name": "NATIONAL RIFLE ASSOCIATION OF AMERICA POLITICAL VICTORY FUND",
+   "connected_org": null,
    "total": 1000.0
   },
   {
@@ -1270,12 +1282,6 @@
    "total": 1000.0
   },
   {
-   "committee_id": "C00093054",
-   "name": "WALMART INC. PAC FOR RESPONSIBLE GOVERNMENT",
-   "connected_org": "WALMART INC.",
-   "total": 1000.0
-  },
-  {
    "committee_id": "C00567388",
    "name": "NEXSTAR MEDIA GROUP, INC. POLITICAL ACTION COMMITTEE (NEXSTAR PAC)",
    "connected_org": "NEXSTAR MEDIA GROUP, INC.",
@@ -1330,12 +1336,6 @@
    "total": 500.0
   },
   {
-   "committee_id": "C00395533",
-   "name": "THE NATIONAL RIGHT TO WORK COMMITTEE PAC",
-   "connected_org": "THE NATIONAL RIGHT TO WORK COMMITTEE",
-   "total": 250.0
-  },
-  {
    "committee_id": "C00096156",
    "name": "HONEYWELL INTERNATIONAL INC. TECHNOLOGIES PUBLIC AFFAIRS COUNCIL (HONPAC)",
    "connected_org": "HONEYWELL INTERNATIONAL INC.",
@@ -1345,7 +1345,7 @@
  "pac_by_type": [
   {
    "type": "Corporate PACs",
-   "total": 345798.0
+   "total": 349048.0
   },
   {
    "type": "Trade association PACs",
@@ -1365,7 +1365,7 @@
   },
   {
    "type": "Other candidates’ campaigns",
-   "total": 13000.0
+   "total": 15000.0
   },
   {
    "type": "Cooperative PACs",

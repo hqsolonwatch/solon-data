@@ -34,6 +34,12 @@
    "total": 10000.0
   },
   {
+   "committee_id": "C00030718",
+   "name": "NATIONAL ASSOCIATION OF REALTORS POLITICAL ACTION COMMITTEE",
+   "connected_org": "NATIONAL ASSOCIATION OF REALTORS",
+   "total": 8000.0
+  },
+  {
    "committee_id": "C00552851",
    "name": "FREEDOM CAUCUS FUND",
    "connected_org": "NONE",
@@ -73,12 +79,6 @@
    "committee_id": "C00822767",
    "name": "RUDY FOR INDIANA",
    "connected_org": "RUDY VICTORY FUND",
-   "total": 4000.0
-  },
-  {
-   "committee_id": "C00030718",
-   "name": "NATIONAL ASSOCIATION OF REALTORS POLITICAL ACTION COMMITTEE",
-   "connected_org": "NATIONAL ASSOCIATION OF REALTORS",
    "total": 4000.0
   },
   {
@@ -152,12 +152,6 @@
    "name": "NATIONAL RIFLE ASSOCIATION OF AMERICA POLITICAL VICTORY FUND",
    "connected_org": null,
    "total": 1000.0
-  },
-  {
-   "committee_id": "C00395533",
-   "name": "THE NATIONAL RIGHT TO WORK COMMITTEE PAC",
-   "connected_org": "THE NATIONAL RIGHT TO WORK COMMITTEE",
-   "total": 250.0
   }
  ],
  "pac_by_type": [
@@ -170,6 +164,10 @@
    "total": 17070.0
   },
   {
+   "type": "Membership group PACs",
+   "total": 13000.0
+  },
+  {
    "type": "Trade association PACs",
    "total": 11500.0
   },
@@ -178,12 +176,8 @@
    "total": 10000.0
   },
   {
-   "type": "Membership group PACs",
-   "total": 9000.0
-  },
-  {
    "type": "Corporate PACs",
-   "total": 4250.0
+   "total": 4000.0
   }
  ],
  "outside_spending": {

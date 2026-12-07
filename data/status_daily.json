@@ -1,5 +1,5 @@
 {
- "started": "2026-12-06 12:08:13 UTC",
+ "started": "2026-12-07 12:25:57 UTC",
  "run": "daily",
  "steps": {
   "members": {
@@ -8,23 +8,23 @@
   },
   "votes": {
    "ok": true,
-   "seconds": 10
+   "seconds": 9
   },
   "upcoming": {
    "ok": true,
-   "seconds": 112
+   "seconds": 15
   },
   "money": {
    "ok": true,
-   "seconds": 6
+   "seconds": 5
   },
   "bills": {
    "ok": true,
-   "seconds": 217
+   "seconds": 115
   },
   "lobbying": {
    "ok": true,
-   "seconds": 1055
+   "seconds": 1107
   },
   "landing": {
    "ok": true,
@@ -40,10 +40,10 @@
   "clerk.house.gov": 6,
   "www.senate.gov": 3,
   "docs.house.gov": 4,
-  "api.congress.gov": 44,
+  "api.congress.gov": 148,
   "www.fec.gov": 3,
   "api.open.fec.gov": 5,
   "lda.gov": 900
  },
- "finished": "2026-12-06 12:31:34 UTC"
+ "finished": "2026-12-07 12:46:49 UTC"
 }

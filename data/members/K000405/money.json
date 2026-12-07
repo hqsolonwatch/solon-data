@@ -58,6 +58,12 @@
    "total": 10000.0
   },
   {
+   "committee_id": "C00039578",
+   "name": "THE COUNCIL OF INSURANCE AGENTS & BROKERS POLITICAL ACTION COMMITTEE",
+   "connected_org": "COUNCIL OF INSURANCE AGENTS & BROKERS",
+   "total": 10000.0
+  },
+  {
    "committee_id": "C00040998",
    "name": "NATIONAL AUTOMOBILE DEALERS ASSOCIATION POLITICAL ACTION COMMITTEE",
    "connected_org": "NATIONAL AUTOMOBILE DEALERS ASSOCIATION",
@@ -175,12 +181,6 @@
    "committee_id": "C00082040",
    "name": "CHAMBER OF COMMERCE OF THE UNITED STATES OF AMERICA PAC (US CHAMBER PAC)",
    "connected_org": "CHAMBER OF COMMERCE OF THE UNITED STATES OF AMERICA",
-   "total": 7500.0
-  },
-  {
-   "committee_id": "C00039578",
-   "name": "THE COUNCIL OF INSURANCE AGENTS & BROKERS POLITICAL ACTION COMMITTEE",
-   "connected_org": "COUNCIL OF INSURANCE AGENTS & BROKERS",
    "total": 7500.0
   },
   {
@@ -604,6 +604,12 @@
    "total": 3000.0
   },
   {
+   "committee_id": "C00078451",
+   "name": "GENERAL DYNAMICS CORPORATION POLITICAL ACTION COMMITTEE (GENERAL DYNAMICS EMPLOYEE PAC)",
+   "connected_org": "GENERAL DYNAMICS CORPORATION",
+   "total": 3000.0
+  },
+  {
    "committee_id": "C00300426",
    "name": "SOUTHEAST COTTON COMMITTEE (SECC) SOUTHERN COTTONGROWERS INC/SE COTTON GINNERS ASSN",
    "connected_org": "SOUTHERN COTTON GROWERS, INC.",
@@ -880,12 +886,6 @@
    "total": 2000.0
   },
   {
-   "committee_id": "C00078451",
-   "name": "GENERAL DYNAMICS CORPORATION POLITICAL ACTION COMMITTEE (GENERAL DYNAMICS EMPLOYEE PAC)",
-   "connected_org": "GENERAL DYNAMICS CORPORATION",
-   "total": 2000.0
-  },
-  {
    "committee_id": "C00040329",
    "name": "NATIONAL RETAIL FEDERATION RETAILPAC",
    "connected_org": "NATIONAL RETAIL FEDERATION",
@@ -916,14 +916,14 @@
    "total": 2000.0
   },
   {
-   "committee_id": "C00053553",
-   "name": "NATIONAL RIFLE ASSOCIATION OF AMERICA POLITICAL VICTORY FUND",
+   "committee_id": "C00280743",
+   "name": "ASSOCIATION OF AMERICAN RAILROADS POLITICAL ACTION COMMITTEE (RAILPAC)",
    "connected_org": null,
    "total": 2000.0
   },
   {
-   "committee_id": "C00280743",
-   "name": "ASSOCIATION OF AMERICAN RAILROADS POLITICAL ACTION COMMITTEE (RAILPAC)",
+   "committee_id": "C00053553",
+   "name": "NATIONAL RIFLE ASSOCIATION OF AMERICA POLITICAL VICTORY FUND",
    "connected_org": null,
    "total": 2000.0
   },
@@ -1408,6 +1408,12 @@
    "total": 1000.0
   },
   {
+   "committee_id": "C00789164",
+   "name": "FOOD SOLUTIONS ACTION PAC (FSA PAC)",
+   "connected_org": null,
+   "total": 1000.0
+  },
+  {
    "committee_id": "C00360354",
    "name": "AMAZON.COM SERVICES LLC SEPARATE SEGREGATED FUND (AMAZON PAC)",
    "connected_org": null,
@@ -1420,15 +1426,15 @@
    "total": 1000.0
   },
   {
-   "committee_id": "C00412619",
-   "name": "NATIONAL MUSIC PUBLISHERS' ASSOCIATION, INC. POLITICAL ACTION COMMITTEE (NMPAC)",
-   "connected_org": "NATIONAL MUSIC PUBLISHERS' ASSOCIATION",
-   "total": 1000.0
-  },
-  {
    "committee_id": "C00045781",
    "name": "OUTDOOR ADVERTISING ASSOCIATION OF AMERICA POLITICAL ACTION COMMITTEE",
    "connected_org": "OUTDOOR ADVERTISING ASSOCIATION OF AMERICA",
+   "total": 1000.0
+  },
+  {
+   "committee_id": "C00412619",
+   "name": "NATIONAL MUSIC PUBLISHERS' ASSOCIATION, INC. POLITICAL ACTION COMMITTEE (NMPAC)",
+   "connected_org": "NATIONAL MUSIC PUBLISHERS' ASSOCIATION",
    "total": 1000.0
   },
   {
@@ -1468,12 +1474,6 @@
    "total": 500.0
   },
   {
-   "committee_id": "C00395533",
-   "name": "THE NATIONAL RIGHT TO WORK COMMITTEE PAC",
-   "connected_org": "THE NATIONAL RIGHT TO WORK COMMITTEE",
-   "total": 250.0
-  },
-  {
    "committee_id": "C00278895",
    "name": "NELSON MULLINS RILEY & SCARBOROUGH, LLP FEDERAL POLITICAL COMMITTEE",
    "connected_org": "NONE",
@@ -1483,7 +1483,7 @@
  "pac_by_type": [
   {
    "type": "Corporate PACs",
-   "total": 330250.0
+   "total": 331000.0
   },
   {
    "type": "Trade association PACs",
@@ -1499,7 +1499,7 @@
   },
   {
    "type": "Membership group PACs",
-   "total": 53500.0
+   "total": 57000.0
   },
   {
    "type": "Labor union PACs",

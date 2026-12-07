@@ -64,6 +64,12 @@
    "total": 10000.0
   },
   {
+   "committee_id": "C00030718",
+   "name": "NATIONAL ASSOCIATION OF REALTORS POLITICAL ACTION COMMITTEE",
+   "connected_org": "NATIONAL ASSOCIATION OF REALTORS",
+   "total": 8000.0
+  },
+  {
    "committee_id": "C00433060",
    "name": "REPUBLICAN GOVERNANCE GROUP/TUESDAY GROUP PAC",
    "connected_org": "NONE",
@@ -278,12 +284,6 @@
    "name": "QUALITY PUBLIC SCHOOLS PAC",
    "connected_org": "NONE",
    "total": 3500.0
-  },
-  {
-   "committee_id": "C00030718",
-   "name": "NATIONAL ASSOCIATION OF REALTORS POLITICAL ACTION COMMITTEE",
-   "connected_org": "NATIONAL ASSOCIATION OF REALTORS",
-   "total": 3000.0
   },
   {
    "committee_id": "C00799809",
@@ -790,6 +790,12 @@
    "total": 1000.0
   },
   {
+   "committee_id": "C00078451",
+   "name": "GENERAL DYNAMICS CORPORATION POLITICAL ACTION COMMITTEE (GENERAL DYNAMICS EMPLOYEE PAC)",
+   "connected_org": "GENERAL DYNAMICS CORPORATION",
+   "total": 1000.0
+  },
+  {
    "committee_id": "C00888933",
    "name": "INDEPENDENTS WIN PAC",
    "connected_org": "NONE",
@@ -841,7 +847,7 @@
  "pac_by_type": [
   {
    "type": "Corporate PACs",
-   "total": 117000.0
+   "total": 118000.0
   },
   {
    "type": "Other PACs",
@@ -857,7 +863,7 @@
   },
   {
    "type": "Membership group PACs",
-   "total": 26497.0
+   "total": 31497.0
   },
   {
    "type": "Labor union PACs",
@@ -877,7 +883,7 @@
   }
  ],
  "outside_spending": {
-  "support_total": 1163451.0,
+  "support_total": 1231508.0,
   "oppose_total": 1318465.0,
   "spenders": [
    {
@@ -903,6 +909,12 @@
     "name": "HEALTH CARE SAVES LIVES",
     "support": 0.0,
     "oppose": 338105.0
+   },
+   {
+    "committee_id": "C00030718",
+    "name": "NATIONAL ASSOCIATION OF REALTORS POLITICAL ACTION COMMITTEE",
+    "support": 68057.0,
+    "oppose": 0.0
    },
    {
     "committee_id": "C90011172",

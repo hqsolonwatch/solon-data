@@ -190,6 +190,12 @@
    "total": 5000.0
   },
   {
+   "committee_id": "C00029504",
+   "name": "ENGINEERS POLITICAL EDUCATION COMMITTEE (EPEC)/INTERNATIONAL UNION OF OPERATING ENGINEERS",
+   "connected_org": "INTERNATIONAL UNION OF OPERATING ENGINEERS LOCAL 965 PEF",
+   "total": 5000.0
+  },
+  {
    "committee_id": "C00636753",
    "name": "ACADEMY OF RAIL LABOR ATTORNEYS POLITICAL ACTION COMMITTEE",
    "connected_org": null,
@@ -226,16 +232,16 @@
    "total": 4000.0
   },
   {
+   "committee_id": "C00078451",
+   "name": "GENERAL DYNAMICS CORPORATION POLITICAL ACTION COMMITTEE (GENERAL DYNAMICS EMPLOYEE PAC)",
+   "connected_org": "GENERAL DYNAMICS CORPORATION",
+   "total": 4000.0
+  },
+  {
    "committee_id": "C00225342",
    "name": "MCGUIREWOODS FEDERAL PAC",
    "connected_org": null,
    "total": 3500.0
-  },
-  {
-   "committee_id": "C00078451",
-   "name": "GENERAL DYNAMICS CORPORATION POLITICAL ACTION COMMITTEE (GENERAL DYNAMICS EMPLOYEE PAC)",
-   "connected_org": "GENERAL DYNAMICS CORPORATION",
-   "total": 3000.0
   },
   {
    "committee_id": "C00032979",
@@ -283,12 +289,6 @@
    "committee_id": "C00004036",
    "name": "SEIU COPE (SERVICE EMPLOYEES INTERNATIONAL UNION COMMITTEE ON POLITICAL EDUCATION)",
    "connected_org": "SERVICE EMPLOYEES INTERNATIONAL UNION",
-   "total": 2500.0
-  },
-  {
-   "committee_id": "C00029504",
-   "name": "ENGINEERS POLITICAL EDUCATION COMMITTEE (EPEC)/INTERNATIONAL UNION OF OPERATING ENGINEERS",
-   "connected_org": "INTERNATIONAL UNION OF OPERATING ENGINEERS LOCAL 965 PEF",
    "total": 2500.0
   },
   {
@@ -646,6 +646,12 @@
    "total": 1000.0
   },
   {
+   "committee_id": "C00648493",
+   "name": "CASTEN FOR CONGRESS",
+   "connected_org": null,
+   "total": 1000.0
+  },
+  {
    "committee_id": "C00097485",
    "name": "MERCK & CO., INC., EMPLOYEES POLITICAL ACTION COMMITTEE (MERCK PAC)",
    "connected_org": "MERCK & CO., INC.",
@@ -715,11 +721,11 @@
  "pac_by_type": [
   {
    "type": "Corporate PACs",
-   "total": 144500.0
+   "total": 145500.0
   },
   {
    "type": "Labor union PACs",
-   "total": 116500.0
+   "total": 119000.0
   },
   {
    "type": "Membership group PACs",
@@ -740,6 +746,10 @@
   {
    "type": "Leadership PACs (run by other politicians)",
    "total": 4500.0
+  },
+  {
+   "type": "Other candidates’ campaigns",
+   "total": 1000.0
   },
   {
    "type": "Party committees",

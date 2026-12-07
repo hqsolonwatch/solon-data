@@ -34,6 +34,12 @@
    "total": 12500.0
   },
   {
+   "committee_id": "C00078451",
+   "name": "GENERAL DYNAMICS CORPORATION POLITICAL ACTION COMMITTEE (GENERAL DYNAMICS EMPLOYEE PAC)",
+   "connected_org": "GENERAL DYNAMICS CORPORATION",
+   "total": 10000.0
+  },
+  {
    "committee_id": "C00032979",
    "name": "D.R.I.V.E. - DEM, REP, IND VOTER ED (THE PAC OF THE INT'L BRHD OF TEAMSTERS)",
    "connected_org": "INTERNATIONAL BROTHERHOOD OF TEAMSTERS",
@@ -61,6 +67,12 @@
    "committee_id": "C00639229",
    "name": "AMERICAN REVIVAL PAC",
    "connected_org": null,
+   "total": 10000.0
+  },
+  {
+   "committee_id": "C00030718",
+   "name": "NATIONAL ASSOCIATION OF REALTORS POLITICAL ACTION COMMITTEE",
+   "connected_org": "NATIONAL ASSOCIATION OF REALTORS",
    "total": 10000.0
   },
   {
@@ -358,12 +370,6 @@
    "total": 8500.0
   },
   {
-   "committee_id": "C00078451",
-   "name": "GENERAL DYNAMICS CORPORATION POLITICAL ACTION COMMITTEE (GENERAL DYNAMICS EMPLOYEE PAC)",
-   "connected_org": "GENERAL DYNAMICS CORPORATION",
-   "total": 7500.0
-  },
-  {
    "committee_id": "C00082040",
    "name": "CHAMBER OF COMMERCE OF THE UNITED STATES OF AMERICA PAC (US CHAMBER PAC)",
    "connected_org": "CHAMBER OF COMMERCE OF THE UNITED STATES OF AMERICA",
@@ -502,6 +508,12 @@
    "total": 6500.0
   },
   {
+   "committee_id": "C00693127",
+   "name": "BUILDING BRIDGES PAC",
+   "connected_org": "NONE",
+   "total": 6000.0
+  },
+  {
    "committee_id": "C00428623",
    "name": "GOOGLE LLC NETPAC",
    "connected_org": "GOOGLE LLC",
@@ -556,21 +568,9 @@
    "total": 5000.0
   },
   {
-   "committee_id": "C00693127",
-   "name": "BUILDING BRIDGES PAC",
-   "connected_org": "NONE",
-   "total": 5000.0
-  },
-  {
    "committee_id": "C00546499",
    "name": "MIKE BOST FOR CONGRESS COMMITTEE",
    "connected_org": "BOST VICTORY FUND",
-   "total": 5000.0
-  },
-  {
-   "committee_id": "C00030718",
-   "name": "NATIONAL ASSOCIATION OF REALTORS POLITICAL ACTION COMMITTEE",
-   "connected_org": "NATIONAL ASSOCIATION OF REALTORS",
    "total": 5000.0
   },
   {
@@ -866,6 +866,12 @@
    "name": "STAND TALL FOR KANSAS PAC",
    "connected_org": "SCHMIDT",
    "total": 4500.0
+  },
+  {
+   "committee_id": "C00287912",
+   "name": "LUCAS FOR CONGRESS",
+   "connected_org": "NONE",
+   "total": 4000.0
   },
   {
    "committee_id": "C00697649",
@@ -1498,12 +1504,6 @@
    "total": 2000.0
   },
   {
-   "committee_id": "C00287912",
-   "name": "LUCAS FOR CONGRESS",
-   "connected_org": "NONE",
-   "total": 2000.0
-  },
-  {
    "committee_id": "C00504019",
    "name": "RICK W. ALLEN FOR CONGRESS",
    "connected_org": "ALLEN VICTORY FUND",
@@ -1807,6 +1807,12 @@
    "committee_id": "C00857359",
    "name": "BRANDON GILL FOR TEXAS",
    "connected_org": "BRANDON GILL VICTORY FUND",
+   "total": 2000.0
+  },
+  {
+   "committee_id": "C00674259",
+   "name": "DR JOHN JOYCE FOR CONGRESS",
+   "connected_org": "TEAM JOYCE FOR PENNSYLVANIA",
    "total": 2000.0
   },
   {
@@ -2416,6 +2422,12 @@
    "total": 1000.0
   },
   {
+   "committee_id": "C00359380",
+   "name": "NATIONAL LIMOUSINE ASSOCIATION POLITICAL ACTION COMMITTEE (NLA PAC)",
+   "connected_org": null,
+   "total": 1000.0
+  },
+  {
    "committee_id": "C00695254",
    "name": "BALLARD SPAHR LLP PAC",
    "connected_org": null,
@@ -2489,7 +2501,7 @@
   },
   {
    "type": "Corporate PACs",
-   "total": 304750.0
+   "total": 307250.0
   },
   {
    "type": "Trade association PACs",
@@ -2501,15 +2513,15 @@
   },
   {
    "type": "Other PACs",
-   "total": 139500.0
+   "total": 140500.0
   },
   {
    "type": "Other candidates’ campaigns",
-   "total": 128395.0
+   "total": 132395.0
   },
   {
    "type": "Membership group PACs",
-   "total": 84994.0
+   "total": 90994.0
   },
   {
    "type": "Cooperative PACs",
@@ -2522,7 +2534,7 @@
  ],
  "outside_spending": {
   "support_total": 552226.0,
-  "oppose_total": 2725488.0,
+  "oppose_total": 2730613.0,
   "spenders": [
    {
     "committee_id": "C00495028",
@@ -2571,6 +2583,12 @@
     "name": "TOMORROW TOGETHER",
     "support": 0.0,
     "oppose": 10625.0
+   },
+   {
+    "committee_id": "C00004036",
+    "name": "SEIU COPE (SERVICE EMPLOYEES INTERNATIONAL UNION COMMITTEE ON POLITICAL EDUCATION)",
+    "support": 0.0,
+    "oppose": 5125.0
    },
    {
     "committee_id": "C00829721",

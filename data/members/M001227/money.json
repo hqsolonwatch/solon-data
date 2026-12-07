@@ -34,6 +34,12 @@
    "total": 10000.0
   },
   {
+   "committee_id": "C00089136",
+   "name": "ALTRIA GROUP,  INC. POLITICAL ACTION COMMITTEE (ALTRIAPAC)",
+   "connected_org": "ALTRIA GROUP, INC.",
+   "total": 10000.0
+  },
+  {
    "committee_id": "C00412791",
    "name": "FORWARD TOGETHER PAC",
    "connected_org": null,
@@ -67,6 +73,12 @@
    "committee_id": "C00002469",
    "name": "MACHINISTS NON PARTISAN POLITICAL LEAGUE OF THE INTERNATIONAL ASSOCIATION OF MACHINISTS & AEROSPACE WORKERS",
    "connected_org": "INTERNATIONAL ASSOCIATION OF MACHINISTS AND AEROSPACE WORKERS",
+   "total": 10000.0
+  },
+  {
+   "committee_id": "C00004036",
+   "name": "SEIU COPE (SERVICE EMPLOYEES INTERNATIONAL UNION COMMITTEE ON POLITICAL EDUCATION)",
+   "connected_org": "SERVICE EMPLOYEES INTERNATIONAL UNION",
    "total": 10000.0
   },
   {
@@ -112,10 +124,10 @@
    "total": 8500.0
   },
   {
-   "committee_id": "C00089136",
-   "name": "ALTRIA GROUP,  INC. POLITICAL ACTION COMMITTEE (ALTRIAPAC)",
-   "connected_org": "ALTRIA GROUP, INC.",
-   "total": 7500.0
+   "committee_id": "C00030718",
+   "name": "NATIONAL ASSOCIATION OF REALTORS POLITICAL ACTION COMMITTEE",
+   "connected_org": "NATIONAL ASSOCIATION OF REALTORS",
+   "total": 8000.0
   },
   {
    "committee_id": "C00361758",
@@ -205,6 +217,12 @@
    "committee_id": "C00109017",
    "name": "AT&T INC. EMPLOYEE FEDERAL POLITICAL ACTION COMMITTEE (AT&T EMPLOYEE FEDERAL PAC)",
    "connected_org": "AT&T INC.",
+   "total": 6500.0
+  },
+  {
+   "committee_id": "C00093054",
+   "name": "WALMART INC. PAC FOR RESPONSIBLE GOVERNMENT",
+   "connected_org": "WALMART INC.",
    "total": 6500.0
   },
   {
@@ -352,15 +370,15 @@
    "total": 5000.0
   },
   {
-   "committee_id": "C00004036",
-   "name": "SEIU COPE (SERVICE EMPLOYEES INTERNATIONAL UNION COMMITTEE ON POLITICAL EDUCATION)",
-   "connected_org": "SERVICE EMPLOYEES INTERNATIONAL UNION",
-   "total": 5000.0
-  },
-  {
    "committee_id": "C00211318",
    "name": "DELOITTE POLITICAL ACTION COMMITTEE",
    "connected_org": "NONE",
+   "total": 5000.0
+  },
+  {
+   "committee_id": "C00029504",
+   "name": "ENGINEERS POLITICAL EDUCATION COMMITTEE (EPEC)/INTERNATIONAL UNION OF OPERATING ENGINEERS",
+   "connected_org": "INTERNATIONAL UNION OF OPERATING ENGINEERS LOCAL 965 PEF",
    "total": 5000.0
   },
   {
@@ -373,12 +391,6 @@
    "committee_id": "C00108035",
    "name": "MCKESSON CORPORATION EMPLOYEES POLITICAL FUND",
    "connected_org": "MCKESSON CORPORATION",
-   "total": 5000.0
-  },
-  {
-   "committee_id": "C00093054",
-   "name": "WALMART INC. PAC FOR RESPONSIBLE GOVERNMENT",
-   "connected_org": "WALMART INC.",
    "total": 5000.0
   },
   {
@@ -511,12 +523,6 @@
    "committee_id": "C00567263",
    "name": "GERDAU AMERISTEEL US INC. (GERDAU PAC)",
    "connected_org": "GERDAU AMERISTEEL US INC.",
-   "total": 3000.0
-  },
-  {
-   "committee_id": "C00030718",
-   "name": "NATIONAL ASSOCIATION OF REALTORS POLITICAL ACTION COMMITTEE",
-   "connected_org": "NATIONAL ASSOCIATION OF REALTORS",
    "total": 3000.0
   },
   {
@@ -673,12 +679,6 @@
    "committee_id": "C00027359",
    "name": "INT'L ASSOCIATION OF BRIDGE, STRUCTURAL, ORNAMENTAL AND REINFORCING IRON WORKERS (IPAL)",
    "connected_org": "INT'L ASSOCIATION OF BRIDGE, STRUCTURAL, ORNAMENTAL AND REINFORCING IRON WORKERS",
-   "total": 2500.0
-  },
-  {
-   "committee_id": "C00029504",
-   "name": "ENGINEERS POLITICAL EDUCATION COMMITTEE (EPEC)/INTERNATIONAL UNION OF OPERATING ENGINEERS",
-   "connected_org": "INTERNATIONAL UNION OF OPERATING ENGINEERS LOCAL 965 PEF",
    "total": 2500.0
   },
   {
@@ -1294,6 +1294,12 @@
    "total": 1000.0
   },
   {
+   "committee_id": "C00648493",
+   "name": "CASTEN FOR CONGRESS",
+   "connected_org": null,
+   "total": 1000.0
+  },
+  {
    "committee_id": "C00000901",
    "name": "BUILD POLITICAL ACTION COMMITTEE OF THE NATIONAL ASSOCIATION OF HOME BUILDERS (BUILDPAC)",
    "connected_org": "NATIONAL ASSOCIATION OF HOME BUILDERS",
@@ -1381,7 +1387,7 @@
  "pac_by_type": [
   {
    "type": "Corporate PACs",
-   "total": 391549.0
+   "total": 395549.0
   },
   {
    "type": "Trade association PACs",
@@ -1389,11 +1395,11 @@
   },
   {
    "type": "Labor union PACs",
-   "total": 75607.0
+   "total": 83107.0
   },
   {
    "type": "Membership group PACs",
-   "total": 60300.0
+   "total": 65300.0
   },
   {
    "type": "Other PACs",
@@ -1409,7 +1415,7 @@
   },
   {
    "type": "Other candidates’ campaigns",
-   "total": 3000.0
+   "total": 4000.0
   }
  ],
  "outside_spending": {

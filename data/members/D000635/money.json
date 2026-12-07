@@ -52,6 +52,12 @@
    "total": 10000.0
   },
   {
+   "committee_id": "C00030718",
+   "name": "NATIONAL ASSOCIATION OF REALTORS POLITICAL ACTION COMMITTEE",
+   "connected_org": "NATIONAL ASSOCIATION OF REALTORS",
+   "total": 10000.0
+  },
+  {
    "committee_id": "C00032979",
    "name": "D.R.I.V.E. - DEM, REP, IND VOTER ED (THE PAC OF THE INT'L BRHD OF TEAMSTERS)",
    "connected_org": "INTERNATIONAL BROTHERHOOD OF TEAMSTERS",
@@ -202,15 +208,15 @@
    "total": 5000.0
   },
   {
-   "committee_id": "C00030718",
-   "name": "NATIONAL ASSOCIATION OF REALTORS POLITICAL ACTION COMMITTEE",
-   "connected_org": "NATIONAL ASSOCIATION OF REALTORS",
-   "total": 5000.0
-  },
-  {
    "committee_id": "C00312777",
    "name": "COZEN O'CONNOR POLITICAL ACTION COMMITTEE",
    "connected_org": "COZEN O'CONNOR",
+   "total": 5000.0
+  },
+  {
+   "committee_id": "C00029504",
+   "name": "ENGINEERS POLITICAL EDUCATION COMMITTEE (EPEC)/INTERNATIONAL UNION OF OPERATING ENGINEERS",
+   "connected_org": "INTERNATIONAL UNION OF OPERATING ENGINEERS LOCAL 965 PEF",
    "total": 5000.0
   },
   {
@@ -319,12 +325,6 @@
    "committee_id": "C00569871",
    "name": "DOING RIGHT - RESULTS ACTION UNITY LEADERSHIP PAC",
    "connected_org": null,
-   "total": 2500.0
-  },
-  {
-   "committee_id": "C00029504",
-   "name": "ENGINEERS POLITICAL EDUCATION COMMITTEE (EPEC)/INTERNATIONAL UNION OF OPERATING ENGINEERS",
-   "connected_org": "INTERNATIONAL UNION OF OPERATING ENGINEERS LOCAL 965 PEF",
    "total": 2500.0
   },
   {
@@ -454,6 +454,12 @@
    "total": 2000.0
   },
   {
+   "committee_id": "C00395723",
+   "name": "ALSTON & BIRD PAC",
+   "connected_org": null,
+   "total": 2000.0
+  },
+  {
    "committee_id": "C00510461",
    "name": "PETE AGUILAR FOR CONGRESS",
    "connected_org": "AGUILAR LEADERSHIP FUND",
@@ -493,6 +499,12 @@
    "committee_id": "C00384818",
    "name": "CVS HEALTH PAC",
    "connected_org": "CVS HEALTH",
+   "total": 2000.0
+  },
+  {
+   "committee_id": "C00093054",
+   "name": "WALMART INC. PAC FOR RESPONSIBLE GOVERNMENT",
+   "connected_org": "WALMART INC.",
    "total": 2000.0
   },
   {
@@ -652,12 +664,6 @@
    "total": 1000.0
   },
   {
-   "committee_id": "C00395723",
-   "name": "ALSTON & BIRD PAC",
-   "connected_org": null,
-   "total": 1000.0
-  },
-  {
    "committee_id": "C00235853",
    "name": "HUMAN RIGHTS CAMPAIGN PAC",
    "connected_org": "HUMAN RIGHTS CAMPAIGN",
@@ -700,12 +706,6 @@
    "total": 1000.0
   },
   {
-   "committee_id": "C00093054",
-   "name": "WALMART INC. PAC FOR RESPONSIBLE GOVERNMENT",
-   "connected_org": "WALMART INC.",
-   "total": 1000.0
-  },
-  {
    "committee_id": "C00033704",
    "name": "FMC CORPORATION GOOD GOVERNMENT PROGRAM",
    "connected_org": null,
@@ -715,6 +715,12 @@
    "committee_id": "C00545202",
    "name": "THE CENTER FOR FREETHOUGHT EQUALITY PAC",
    "connected_org": "THE CENTER FOR FREETHOUGHT EQUALITY",
+   "total": 1000.0
+  },
+  {
+   "committee_id": "C00648493",
+   "name": "CASTEN FOR CONGRESS",
+   "connected_org": null,
    "total": 1000.0
   },
   {
@@ -745,6 +751,12 @@
    "committee_id": "C00216895",
    "name": "ARNOLD & PORTER KAYE SCHOLER LLP (APKS) PARTNERS POLITICAL ACTION COMMITTEE",
    "connected_org": "NONE",
+   "total": 1000.0
+  },
+  {
+   "committee_id": "C00489419",
+   "name": "AKSM UROLOGY POLITICAL ACTION COMMITTEE 'AKSM UROLOGY PAC'",
+   "connected_org": null,
    "total": 1000.0
   },
   {
@@ -781,11 +793,11 @@
  "pac_by_type": [
   {
    "type": "Labor union PACs",
-   "total": 89500.0
+   "total": 92000.0
   },
   {
    "type": "Membership group PACs",
-   "total": 81121.0
+   "total": 86121.0
   },
   {
    "type": "Trade association PACs",
@@ -793,11 +805,11 @@
   },
   {
    "type": "Corporate PACs",
-   "total": 67750.0
+   "total": 68750.0
   },
   {
    "type": "Other PACs",
-   "total": 58000.0
+   "total": 60000.0
   },
   {
    "type": "Leadership PACs (run by other politicians)",
@@ -805,7 +817,7 @@
   },
   {
    "type": "Other candidates’ campaigns",
-   "total": 2000.0
+   "total": 3000.0
   }
  ],
  "outside_spending": {

@@ -46,9 +46,21 @@
    "total": 10000.0
   },
   {
+   "committee_id": "C00030718",
+   "name": "NATIONAL ASSOCIATION OF REALTORS POLITICAL ACTION COMMITTEE",
+   "connected_org": "NATIONAL ASSOCIATION OF REALTORS",
+   "total": 10000.0
+  },
+  {
    "committee_id": "C00161141",
    "name": "GUIDEWELL MUTUAL HOLDING CORPORATION POLITICAL ACTION COMMITTEE (GUIDEWELL PAC)",
    "connected_org": "GUIDEWELL MUTUAL HOLDING CORPORATION",
+   "total": 10000.0
+  },
+  {
+   "committee_id": "C00236489",
+   "name": "KOCH, INC. POLITICAL ACTION COMMITTEE (KOCHPAC)",
+   "connected_org": "KOCH, INC.",
    "total": 10000.0
   },
   {
@@ -202,12 +214,6 @@
    "total": 5000.0
   },
   {
-   "committee_id": "C00030718",
-   "name": "NATIONAL ASSOCIATION OF REALTORS POLITICAL ACTION COMMITTEE",
-   "connected_org": "NATIONAL ASSOCIATION OF REALTORS",
-   "total": 5000.0
-  },
-  {
    "committee_id": "C00063164",
    "name": "MCDONALDS CORPORATION POLITICAL ACTION COMMITTEE",
    "connected_org": "MCDONALDS CORPORATION",
@@ -259,12 +265,6 @@
    "committee_id": "C00067231",
    "name": "HCA HEALTHCARE, INC. GOOD GOVERNMENT FUND",
    "connected_org": "HCA HEALTHCARE, INC.",
-   "total": 5000.0
-  },
-  {
-   "committee_id": "C00236489",
-   "name": "KOCH, INC. POLITICAL ACTION COMMITTEE (KOCHPAC)",
-   "connected_org": "KOCH, INC.",
    "total": 5000.0
   },
   {
@@ -349,6 +349,18 @@
    "committee_id": "C00186288",
    "name": "VERIZON COMMUNICATIONS, INC. POLITICAL ACTION COMMITTEE (VERIZON PAC)",
    "connected_org": null,
+   "total": 4000.0
+  },
+  {
+   "committee_id": "C00199711",
+   "name": "HEALTH CARE SERVICE CORPORATION EMPLOYEES' POLITICAL ACTION COMMITTEE",
+   "connected_org": "HEALTH CARE SERVICE CORPORATION",
+   "total": 4000.0
+  },
+  {
+   "committee_id": "C00109017",
+   "name": "AT&T INC. EMPLOYEE FEDERAL POLITICAL ACTION COMMITTEE (AT&T EMPLOYEE FEDERAL PAC)",
+   "connected_org": "AT&T INC.",
    "total": 4000.0
   },
   {
@@ -505,12 +517,6 @@
    "committee_id": "C00403881",
    "name": "AMERICAN COLLEGE OF PHYSICIAN SERVICES INC PAC; AKA ACP SERVICES PAC",
    "connected_org": "AMERICAN COLLEGE OF PHYSICIAN SERVICES, INC",
-   "total": 3000.0
-  },
-  {
-   "committee_id": "C00199711",
-   "name": "HEALTH CARE SERVICE CORPORATION EMPLOYEES' POLITICAL ACTION COMMITTEE",
-   "connected_org": "HEALTH CARE SERVICE CORPORATION",
    "total": 3000.0
   },
   {
@@ -772,6 +778,12 @@
    "total": 2000.0
   },
   {
+   "committee_id": "C00103903",
+   "name": "HDR, INC. EMPLOYEE OWNERS PAC",
+   "connected_org": "HDR, INC.",
+   "total": 2000.0
+  },
+  {
    "committee_id": "C00097485",
    "name": "MERCK & CO., INC., EMPLOYEES POLITICAL ACTION COMMITTEE (MERCK PAC)",
    "connected_org": "MERCK & CO., INC.",
@@ -796,9 +808,9 @@
    "total": 2000.0
   },
   {
-   "committee_id": "C00109017",
-   "name": "AT&T INC. EMPLOYEE FEDERAL POLITICAL ACTION COMMITTEE (AT&T EMPLOYEE FEDERAL PAC)",
-   "connected_org": "AT&T INC.",
+   "committee_id": "C00089136",
+   "name": "ALTRIA GROUP,  INC. POLITICAL ACTION COMMITTEE (ALTRIAPAC)",
+   "connected_org": "ALTRIA GROUP, INC.",
    "total": 2000.0
   },
   {
@@ -838,12 +850,6 @@
    "total": 2000.0
   },
   {
-   "committee_id": "C00053553",
-   "name": "NATIONAL RIFLE ASSOCIATION OF AMERICA POLITICAL VICTORY FUND",
-   "connected_org": null,
-   "total": 2000.0
-  },
-  {
    "committee_id": "C00882068",
    "name": "HIMS & HERS HEALTH, INC, PAC",
    "connected_org": null,
@@ -853,6 +859,12 @@
    "committee_id": "C00363879",
    "name": "ENTERGY CORPORATION EMPLOYEE POLITICAL ACTION COMMITTEE (ENPAC)",
    "connected_org": "ENTERGY CORPORATION",
+   "total": 2000.0
+  },
+  {
+   "committee_id": "C00053553",
+   "name": "NATIONAL RIFLE ASSOCIATION OF AMERICA POLITICAL VICTORY FUND",
+   "connected_org": null,
    "total": 2000.0
   },
   {
@@ -895,6 +907,12 @@
    "committee_id": "C00010983",
    "name": "JOHNSON & JOHNSON POLITICAL ACTION COMMITTEE",
    "connected_org": null,
+   "total": 2000.0
+  },
+  {
+   "committee_id": "C00416594",
+   "name": "JIM JORDAN FOR CONGRESS",
+   "connected_org": "BUCKEYE VICTORY FUND",
    "total": 2000.0
   },
   {
@@ -970,6 +988,18 @@
    "total": 1500.0
   },
   {
+   "committee_id": "C00384602",
+   "name": "AMERICAN SOCIETY FOR RADIATION ONCOLOGY PAC (''ASTRO-PAC'')",
+   "connected_org": null,
+   "total": 1500.0
+  },
+  {
+   "committee_id": "C00330290",
+   "name": "LYKES BROS. INC. POLITICAL ACTION COMMITTEE",
+   "connected_org": null,
+   "total": 1500.0
+  },
+  {
    "committee_id": "C00160838",
    "name": "BACARDI U S A INC POLITICAL ACTION COMMITTEE",
    "connected_org": "BACARDI U S A INC POLITICAL ACTION COMMITTEE",
@@ -997,12 +1027,6 @@
    "committee_id": "C00109306",
    "name": "NATIONAL ASSOCIATION OF WHOLESALER-DISTRIBUTORS POLITICAL ACTION COMMITTEE",
    "connected_org": "NATIONAL ASSOCIATION OF WHOLESALER-DISTRIBUTORS",
-   "total": 1000.0
-  },
-  {
-   "committee_id": "C00103903",
-   "name": "HDR, INC. EMPLOYEE OWNERS PAC",
-   "connected_org": "HDR, INC.",
    "total": 1000.0
   },
   {
@@ -1081,12 +1105,6 @@
    "committee_id": "C00167684",
    "name": "AMERICAN SUGARBEET GROWERS ASSOCIATION PAC",
    "connected_org": "AMERICAN SUGARBEET GROWERS ASSOCIATION PAC",
-   "total": 1000.0
-  },
-  {
-   "committee_id": "C00089136",
-   "name": "ALTRIA GROUP,  INC. POLITICAL ACTION COMMITTEE (ALTRIAPAC)",
-   "connected_org": "ALTRIA GROUP, INC.",
    "total": 1000.0
   },
   {
@@ -1414,12 +1432,6 @@
    "total": 1000.0
   },
   {
-   "committee_id": "C00283572",
-   "name": "FLORIDA FARM BUREAU FEDERATION FEDPAC",
-   "connected_org": "FLORIDA FARM BUREAU FEDERATION",
-   "total": 1000.0
-  },
-  {
    "committee_id": "C00303024",
    "name": "LOCKHEED MARTIN CORPORATION EMPLOYEES' POLITICAL ACTION COMMITTEE",
    "connected_org": "LOCKHEED MARTIN CORPORATION",
@@ -1435,6 +1447,18 @@
    "committee_id": "C00022368",
    "name": "NATIONAL ASSOCIATION OF CHAIN DRUG STORES, INC. POLITICAL ACTION COMMITTEE",
    "connected_org": "NATIONAL ASSOCIATION OF CHAIN DRUG STORES, INC.",
+   "total": 1000.0
+  },
+  {
+   "committee_id": "C00274944",
+   "name": "COLLEGE OF AMERICAN PATHOLOGISTS POLITICAL ACTION COMMITTEE",
+   "connected_org": "COLLEGE OF AMERICAN PATHOLOGISTS",
+   "total": 1000.0
+  },
+  {
+   "committee_id": "C00283572",
+   "name": "FLORIDA FARM BUREAU FEDERATION FEDPAC",
+   "connected_org": "FLORIDA FARM BUREAU FEDERATION",
    "total": 1000.0
   },
   {
@@ -1492,12 +1516,6 @@
    "total": 500.0
   },
   {
-   "committee_id": "C00395533",
-   "name": "THE NATIONAL RIGHT TO WORK COMMITTEE PAC",
-   "connected_org": "THE NATIONAL RIGHT TO WORK COMMITTEE",
-   "total": 250.0
-  },
-  {
    "committee_id": "C00749481",
    "name": "RAPTOR PAC",
    "connected_org": "PFLUGER VICTORY FUND",
@@ -1507,7 +1525,7 @@
  "pac_by_type": [
   {
    "type": "Corporate PACs",
-   "total": 282750.0
+   "total": 294000.0
   },
   {
    "type": "Trade association PACs",
@@ -1515,7 +1533,7 @@
   },
   {
    "type": "Membership group PACs",
-   "total": 116494.0
+   "total": 123994.0
   },
   {
    "type": "Other PACs",
@@ -1527,7 +1545,7 @@
   },
   {
    "type": "Other candidates’ campaigns",
-   "total": 12500.0
+   "total": 14500.0
   },
   {
    "type": "Cooperative PACs",

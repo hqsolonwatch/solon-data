@@ -76,6 +76,12 @@
    "total": 10000.0
   },
   {
+   "committee_id": "C00004036",
+   "name": "SEIU COPE (SERVICE EMPLOYEES INTERNATIONAL UNION COMMITTEE ON POLITICAL EDUCATION)",
+   "connected_org": "SERVICE EMPLOYEES INTERNATIONAL UNION",
+   "total": 10000.0
+  },
+  {
    "committee_id": "C00130773",
    "name": "NATIONAL MULTIFAMILY HOUSING COUNCIL AND REAL ESTATE TECHNOLOGY AND TRANSFORMATION CENTER POLITICAL ACTION COMMITTEE (NMHC PAC)",
    "connected_org": "NATIONAL MULTIFAMILY HOUSING COUNCIL",
@@ -103,6 +109,12 @@
    "committee_id": "C00007880",
    "name": "AMERICA'S CREDIT UNIONS PAC",
    "connected_org": "AMERICA'S CREDIT UNIONS",
+   "total": 9000.0
+  },
+  {
+   "committee_id": "C00030718",
+   "name": "NATIONAL ASSOCIATION OF REALTORS POLITICAL ACTION COMMITTEE",
+   "connected_org": "NATIONAL ASSOCIATION OF REALTORS",
    "total": 9000.0
   },
   {
@@ -316,12 +328,6 @@
    "total": 5000.0
   },
   {
-   "committee_id": "C00004036",
-   "name": "SEIU COPE (SERVICE EMPLOYEES INTERNATIONAL UNION COMMITTEE ON POLITICAL EDUCATION)",
-   "connected_org": "SERVICE EMPLOYEES INTERNATIONAL UNION",
-   "total": 5000.0
-  },
-  {
    "committee_id": "C00091561",
    "name": "NATIONAL ACTIVE AND RETIRED FEDERAL EMPLOYEES ASSOCIATION POLITICAL ACTION COM (NARFE-PAC)",
    "connected_org": "NATIONAL ACTIVE AND RETIRED FEDERAL EMPLOYEES ASSOCIATION (NARFE)",
@@ -409,12 +415,6 @@
    "committee_id": "C00360354",
    "name": "AMAZON.COM SERVICES LLC SEPARATE SEGREGATED FUND (AMAZON PAC)",
    "connected_org": null,
-   "total": 4000.0
-  },
-  {
-   "committee_id": "C00030718",
-   "name": "NATIONAL ASSOCIATION OF REALTORS POLITICAL ACTION COMMITTEE",
-   "connected_org": "NATIONAL ASSOCIATION OF REALTORS",
    "total": 4000.0
   },
   {
@@ -730,6 +730,18 @@
    "total": 2500.0
   },
   {
+   "committee_id": "C00029504",
+   "name": "ENGINEERS POLITICAL EDUCATION COMMITTEE (EPEC)/INTERNATIONAL UNION OF OPERATING ENGINEERS",
+   "connected_org": "INTERNATIONAL UNION OF OPERATING ENGINEERS LOCAL 965 PEF",
+   "total": 2500.0
+  },
+  {
+   "committee_id": "C00241380",
+   "name": "ARENTFOX SCHIFF CIVIC PARTICIPATION FUND (AFSPAC)",
+   "connected_org": "NONE",
+   "total": 2000.0
+  },
+  {
    "committee_id": "C00003251",
    "name": "NEA FUND FOR CHILDREN AND PUBLIC EDUCATION",
    "connected_org": "NATIONAL EDUCATION ASSOCIATION",
@@ -919,12 +931,6 @@
    "committee_id": "C00568410",
    "name": "ERICSSON INC. U.S. EMPLOYEES POLITICAL ACTION COMMITTEE ('ERICSSON PAC')",
    "connected_org": "ERICSSON INC.",
-   "total": 1000.0
-  },
-  {
-   "committee_id": "C00241380",
-   "name": "ARENTFOX SCHIFF CIVIC PARTICIPATION FUND (AFSPAC)",
-   "connected_org": "NONE",
    "total": 1000.0
   },
   {
@@ -1234,6 +1240,12 @@
    "total": 1000.0
   },
   {
+   "committee_id": "C00648493",
+   "name": "CASTEN FOR CONGRESS",
+   "connected_org": null,
+   "total": 1000.0
+  },
+  {
    "committee_id": "C00012328",
    "name": "FLORIDA SUGAR CANE LEAGUE PAC",
    "connected_org": "FLORIDA SUGAR CANE LEAGUE",
@@ -1306,20 +1318,20 @@
    "total": 293250.0
   },
   {
+   "type": "Labor union PACs",
+   "total": 124307.0
+  },
+  {
    "type": "Trade association PACs",
    "total": 123000.0
   },
   {
-   "type": "Labor union PACs",
-   "total": 116807.0
-  },
-  {
    "type": "Membership group PACs",
-   "total": 84544.0
+   "total": 89544.0
   },
   {
    "type": "Other PACs",
-   "total": 55000.0
+   "total": 56000.0
   },
   {
    "type": "Leadership PACs (run by other politicians)",
@@ -1328,6 +1340,10 @@
   {
    "type": "Cooperative PACs",
    "total": 9500.0
+  },
+  {
+   "type": "Other candidates’ campaigns",
+   "total": 1000.0
   }
  ],
  "outside_spending": {

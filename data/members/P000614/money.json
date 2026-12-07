@@ -298,9 +298,21 @@
    "total": 2500.0
   },
   {
+   "committee_id": "C00373696",
+   "name": "AMERICAN PSYCHIATRIC ASSOCIATION POLITICAL ACTION COMMITTEE",
+   "connected_org": "AMERICAN PSYCHIATRIC ASSOCIATION",
+   "total": 2500.0
+  },
+  {
    "committee_id": "C00003251",
    "name": "NEA FUND FOR CHILDREN AND PUBLIC EDUCATION",
    "connected_org": "NATIONAL EDUCATION ASSOCIATION",
+   "total": 2000.0
+  },
+  {
+   "committee_id": "C00280909",
+   "name": "TRANSPORTATION TRADES DEPARTMENT AFL-CIO POLITICAL ACTION COMMITTEE (TTD/PAC)",
+   "connected_org": "TRANSPORTATION TRADES DEPARTMENT AFL-CIO POLITICAL ACTION COMMITTEE (TTD/PAC)",
    "total": 2000.0
   },
   {
@@ -349,12 +361,6 @@
    "committee_id": "C00708636",
    "name": "HOULAPAC",
    "connected_org": "HOULAHAN",
-   "total": 1000.0
-  },
-  {
-   "committee_id": "C00280909",
-   "name": "TRANSPORTATION TRADES DEPARTMENT AFL-CIO POLITICAL ACTION COMMITTEE (TTD/PAC)",
-   "connected_org": "TRANSPORTATION TRADES DEPARTMENT AFL-CIO POLITICAL ACTION COMMITTEE (TTD/PAC)",
    "total": 1000.0
   },
   {
@@ -433,11 +439,11 @@
  "pac_by_type": [
   {
    "type": "Labor union PACs",
-   "total": 97000.0
+   "total": 98000.0
   },
   {
    "type": "Trade association PACs",
-   "total": 77500.0
+   "total": 80000.0
   },
   {
    "type": "Other PACs",

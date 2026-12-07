@@ -178,15 +178,15 @@
    "total": 1000.0
   },
   {
-   "committee_id": "C00053553",
-   "name": "NATIONAL RIFLE ASSOCIATION OF AMERICA POLITICAL VICTORY FUND",
-   "connected_org": null,
-   "total": 1000.0
-  },
-  {
    "committee_id": "C00101105",
    "name": "NATIONAL FEDERATION OF INDEPENDENT BUSINESS FEDERAL POLITICAL ACTION COMMITTEE",
    "connected_org": "NATIONAL FEDERATION OF INDEPENDENT BUSINESS",
+   "total": 1000.0
+  },
+  {
+   "committee_id": "C00053553",
+   "name": "NATIONAL RIFLE ASSOCIATION OF AMERICA POLITICAL VICTORY FUND",
+   "connected_org": null,
    "total": 1000.0
   },
   {
@@ -266,12 +266,6 @@
    "name": "VIZIENT, INC., POLITICAL ACTION COMMITTEE",
    "connected_org": "VIZIENT, INC.",
    "total": 500.0
-  },
-  {
-   "committee_id": "C00395533",
-   "name": "THE NATIONAL RIGHT TO WORK COMMITTEE PAC",
-   "connected_org": "THE NATIONAL RIGHT TO WORK COMMITTEE",
-   "total": 250.0
   }
  ],
  "pac_by_type": [
@@ -289,7 +283,7 @@
   },
   {
    "type": "Corporate PACs",
-   "total": 13750.0
+   "total": 13500.0
   },
   {
    "type": "Labor union PACs",

@@ -256,6 +256,12 @@
    "total": 10000.0
   },
   {
+   "committee_id": "C00030718",
+   "name": "NATIONAL ASSOCIATION OF REALTORS POLITICAL ACTION COMMITTEE",
+   "connected_org": "NATIONAL ASSOCIATION OF REALTORS",
+   "total": 10000.0
+  },
+  {
    "committee_id": "C00571323",
    "name": "TOGETHER HOLDING OUR MAJORITY PAC",
    "connected_org": "NORTHEAST SENATE VICTORY COMMITTEE",
@@ -391,6 +397,12 @@
    "committee_id": "C00084491",
    "name": "INTERNATIONAL FRANCHISE ASSOCIATION FRANCHISING POLITICAL ACTION COMMITTEE INC",
    "connected_org": null,
+   "total": 8500.0
+  },
+  {
+   "committee_id": "C00479246",
+   "name": "BLACKROCK FUNDS SERVICES GROUP LLC POLITICAL ACTION COMMITTEE (BLACKROCK PAC)",
+   "connected_org": "BLACKROCK FUNDS SERVICES GROUP LLC",
    "total": 8500.0
   },
   {
@@ -964,12 +976,6 @@
    "total": 5000.0
   },
   {
-   "committee_id": "C00030718",
-   "name": "NATIONAL ASSOCIATION OF REALTORS POLITICAL ACTION COMMITTEE",
-   "connected_org": "NATIONAL ASSOCIATION OF REALTORS",
-   "total": 5000.0
-  },
-  {
    "committee_id": "C00314054",
    "name": "AMERICAN AIR LIQUIDE HOLDINGS INC PAC",
    "connected_org": "AMERICAN AIR LIQUIDE HOLDINGS INC",
@@ -1282,6 +1288,18 @@
    "total": 5000.0
   },
   {
+   "committee_id": "C00039503",
+   "name": "SHELL USA, INC. EMPLOYEE POLITICAL AWARENESS COMMITTEE",
+   "connected_org": "SHELL",
+   "total": 5000.0
+  },
+  {
+   "committee_id": "C00186064",
+   "name": "FEDERAL BIPARTISAN VOLUNTARY PUBLIC AFFAIRS COMMITTEE OF THE PNC FINANCIAL SERVICES GROUP, INC. (PNC",
+   "connected_org": "THE PNC FINANCIAL SERVICES GROUP, INC.",
+   "total": 5000.0
+  },
+  {
    "committee_id": "C00379628",
    "name": "NUCOR CORPORATION POLITICAL ACTION COMMITTEE",
    "connected_org": "NUCOR CORPORATION",
@@ -1543,12 +1561,6 @@
    "committee_id": "C00034678",
    "name": "AMERICAN WATERWAYS OPERATORS-PAC",
    "connected_org": "THE AMERICAN WATERWAYS OPERATORS",
-   "total": 3500.0
-  },
-  {
-   "committee_id": "C00479246",
-   "name": "BLACKROCK FUNDS SERVICES GROUP LLC POLITICAL ACTION COMMITTEE (BLACKROCK PAC)",
-   "connected_org": "BLACKROCK FUNDS SERVICES GROUP LLC",
    "total": 3500.0
   },
   {
@@ -1894,12 +1906,6 @@
    "total": 2500.0
   },
   {
-   "committee_id": "C00529909",
-   "name": "AIR METHODS, LLC POLITICAL ACTION COMMITTEE (AMPAC)",
-   "connected_org": "AIR METHODS, LLC",
-   "total": 2500.0
-  },
-  {
    "committee_id": "C00116020",
    "name": "VULCAN MATERIALS COMPANY POLITICAL ACTION COMMITTEE",
    "connected_org": "VULCAN MATERIALS COMPANY",
@@ -1987,6 +1993,12 @@
    "committee_id": "C00691618",
    "name": "THE SURETY & FIDELITY ASSOCIATION OF AMERICA POLITICAL ACTION COMMITTEE",
    "connected_org": "THE SURETY & FIDELITY ASSOCIATION OF AMERICA",
+   "total": 2500.0
+  },
+  {
+   "committee_id": "C00529909",
+   "name": "AIR METHODS, LLC POLITICAL ACTION COMMITTEE (AMPAC)",
+   "connected_org": "AIR METHODS, LLC",
    "total": 2500.0
   },
   {
@@ -2170,12 +2182,6 @@
    "total": 2500.0
   },
   {
-   "committee_id": "C00413955",
-   "name": "AMERICAN ASSOCIATION OF NEUROLOGICAL SURGEONS POLITICAL ACTION COMMITTEE (NEUROSURGERYPAC)",
-   "connected_org": "AMERICAN ASSOCIATION OF NEUROLOGICAL SURGEONS POLITICAL ACTION COMMITTEE (NEUROSURGERYPAC)",
-   "total": 2500.0
-  },
-  {
    "committee_id": "C00034272",
    "name": "NATIONAL CHICKEN COUNCIL POLITICAL ACTION COMMITTEE (FKA) NATIONAL BROILER COUNCIL PAC",
    "connected_org": "NATIONAL CHICKEN COUNCIL",
@@ -2184,6 +2190,12 @@
   {
    "committee_id": "C00210666",
    "name": "AMERICAN SPEECH-LANGUAGE-HEARING ASSOCIATION PAC (ASHA PAC)",
+   "connected_org": null,
+   "total": 2500.0
+  },
+  {
+   "committee_id": "C00473082",
+   "name": "BOARDWALK GP LLC PUBLIC AFFAIRS COMMITTEE (BOARDWALK PUBLIC AFFAIRS COMMITTEE)",
    "connected_org": null,
    "total": 2500.0
   },
@@ -2197,6 +2209,12 @@
    "committee_id": "C00000984",
    "name": "UNITED STATES TELECOM ASSOCIATION POLITICAL ACTION COMMITTEE (TELECOMPAC)",
    "connected_org": "UNITED STATES TELECOM ASSOCIATION",
+   "total": 2500.0
+  },
+  {
+   "committee_id": "C00413955",
+   "name": "AMERICAN ASSOCIATION OF NEUROLOGICAL SURGEONS POLITICAL ACTION COMMITTEE (NEUROSURGERYPAC)",
+   "connected_org": "AMERICAN ASSOCIATION OF NEUROLOGICAL SURGEONS POLITICAL ACTION COMMITTEE (NEUROSURGERYPAC)",
    "total": 2500.0
   },
   {
@@ -3151,7 +3169,7 @@
  "pac_by_type": [
   {
    "type": "Corporate PACs",
-   "total": 1029741.0
+   "total": 1047241.0
   },
   {
    "type": "Trade association PACs",
@@ -3167,7 +3185,7 @@
   },
   {
    "type": "Membership group PACs",
-   "total": 110494.0
+   "total": 115494.0
   },
   {
    "type": "Party committees",

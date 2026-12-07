@@ -52,6 +52,12 @@
    "total": 10000.0
   },
   {
+   "committee_id": "C00236414",
+   "name": "TRANSAMERICA CORPORATION PAC",
+   "connected_org": "TRANSAMERICA",
+   "total": 10000.0
+  },
+  {
    "committee_id": "C00107235",
    "name": "PRICEWATERHOUSECOOPERS POLITICAL ACTION COMMITTEE I",
    "connected_org": "NONE",
@@ -109,6 +115,12 @@
    "committee_id": "C00572271",
    "name": "BUILDING AMERICA'S REPUBLICAN REPRESENTATION PAC",
    "connected_org": null,
+   "total": 10000.0
+  },
+  {
+   "committee_id": "C00236489",
+   "name": "KOCH, INC. POLITICAL ACTION COMMITTEE (KOCHPAC)",
+   "connected_org": "KOCH, INC.",
    "total": 10000.0
   },
   {
@@ -181,6 +193,12 @@
    "committee_id": "C00029504",
    "name": "ENGINEERS POLITICAL EDUCATION COMMITTEE (EPEC)/INTERNATIONAL UNION OF OPERATING ENGINEERS",
    "connected_org": "INTERNATIONAL UNION OF OPERATING ENGINEERS LOCAL 965 PEF",
+   "total": 10000.0
+  },
+  {
+   "committee_id": "C00030718",
+   "name": "NATIONAL ASSOCIATION OF REALTORS POLITICAL ACTION COMMITTEE",
+   "connected_org": "NATIONAL ASSOCIATION OF REALTORS",
    "total": 10000.0
   },
   {
@@ -268,6 +286,12 @@
    "total": 7500.0
   },
   {
+   "committee_id": "C00689091",
+   "name": "THE CARLYLE GROUP INC. PAC (AKA 'CARLYLE PAC')",
+   "connected_org": "THE CARLYLE GROUP INC.",
+   "total": 7500.0
+  },
+  {
    "committee_id": "C00023028",
    "name": "NATIONAL COTTON COUNCIL OF AMERICA COMMITTEE FOR THE ADVANCEMENT OF COTTON",
    "connected_org": "NATIONAL COTTON COUNCIL OF AMERICA",
@@ -310,6 +334,12 @@
    "total": 6500.0
   },
   {
+   "committee_id": "C00093054",
+   "name": "WALMART INC. PAC FOR RESPONSIBLE GOVERNMENT",
+   "connected_org": "WALMART INC.",
+   "total": 6000.0
+  },
+  {
    "committee_id": "C00457234",
    "name": "MARSH & MCLENNAN COMPANIES, INC. POLITICAL ACTION COMMITTEE (MARSH PAC)",
    "connected_org": null,
@@ -340,21 +370,9 @@
    "total": 5750.0
   },
   {
-   "committee_id": "C00236414",
-   "name": "TRANSAMERICA CORPORATION PAC",
-   "connected_org": "TRANSAMERICA",
-   "total": 5500.0
-  },
-  {
    "committee_id": "C00197095",
    "name": "THE NORTHWESTERN MUTUAL LIFE INSURANCE COMPANY POLITICAL ACTION COMMITTEE (NMPAC)",
    "connected_org": null,
-   "total": 5500.0
-  },
-  {
-   "committee_id": "C00236489",
-   "name": "KOCH, INC. POLITICAL ACTION COMMITTEE (KOCHPAC)",
-   "connected_org": "KOCH, INC.",
    "total": 5500.0
   },
   {
@@ -379,12 +397,6 @@
    "committee_id": "C00763664",
    "name": "TRACTOR SUPPLY COMPANY POLITICAL ACTION COMMITTEE",
    "connected_org": "TRACTOR SUPPLY COMPANY",
-   "total": 5000.0
-  },
-  {
-   "committee_id": "C00093054",
-   "name": "WALMART INC. PAC FOR RESPONSIBLE GOVERNMENT",
-   "connected_org": "WALMART INC.",
    "total": 5000.0
   },
   {
@@ -658,12 +670,6 @@
    "total": 5000.0
   },
   {
-   "committee_id": "C00689091",
-   "name": "THE CARLYLE GROUP INC. PAC (AKA 'CARLYLE PAC')",
-   "connected_org": "THE CARLYLE GROUP INC.",
-   "total": 5000.0
-  },
-  {
    "committee_id": "C00770297",
    "name": "BAKER PAC",
    "connected_org": "GARBARINO VICTORY FUND",
@@ -691,12 +697,6 @@
    "committee_id": "C00752766",
    "name": "TTM TECHNOLOGIES INC. POLITICAL ACTION COMMITTEE",
    "connected_org": null,
-   "total": 5000.0
-  },
-  {
-   "committee_id": "C00030718",
-   "name": "NATIONAL ASSOCIATION OF REALTORS POLITICAL ACTION COMMITTEE",
-   "connected_org": "NATIONAL ASSOCIATION OF REALTORS",
    "total": 5000.0
   },
   {
@@ -793,6 +793,12 @@
    "committee_id": "C00239780",
    "name": "PHILIPS NORTH AMERICA LLC POLITICAL ACTION COMMITTEE",
    "connected_org": "PHILIPS NORTH AMERICA LLC",
+   "total": 4000.0
+  },
+  {
+   "committee_id": "C00102764",
+   "name": "AMERICAN CHIROPRACTIC ASSOCIATION POLITICAL ACTION COMMITTEE",
+   "connected_org": "AMERICAN CHIROPRACTIC ASSOCIATION",
    "total": 4000.0
   },
   {
@@ -901,6 +907,12 @@
    "committee_id": "C00064766",
    "name": "UNITED PARCEL SERVICE, INC. PAC (UPSPAC)",
    "connected_org": "UNITED PARCEL SERVICE, INC.",
+   "total": 3500.0
+  },
+  {
+   "committee_id": "C00089136",
+   "name": "ALTRIA GROUP,  INC. POLITICAL ACTION COMMITTEE (ALTRIAPAC)",
+   "connected_org": "ALTRIA GROUP, INC.",
    "total": 3500.0
   },
   {
@@ -1072,21 +1084,9 @@
    "total": 2500.0
   },
   {
-   "committee_id": "C00089136",
-   "name": "ALTRIA GROUP,  INC. POLITICAL ACTION COMMITTEE (ALTRIAPAC)",
-   "connected_org": "ALTRIA GROUP, INC.",
-   "total": 2500.0
-  },
-  {
    "committee_id": "C00216127",
    "name": "DENTONS US LLP PAC",
    "connected_org": null,
-   "total": 2500.0
-  },
-  {
-   "committee_id": "C00102764",
-   "name": "AMERICAN CHIROPRACTIC ASSOCIATION POLITICAL ACTION COMMITTEE",
-   "connected_org": "AMERICAN CHIROPRACTIC ASSOCIATION",
    "total": 2500.0
   },
   {
@@ -1228,12 +1228,6 @@
    "total": 2500.0
   },
   {
-   "committee_id": "C00312777",
-   "name": "COZEN O'CONNOR POLITICAL ACTION COMMITTEE",
-   "connected_org": "COZEN O'CONNOR",
-   "total": 2500.0
-  },
-  {
    "committee_id": "C00333104",
    "name": "THE AMERICAN SOCIETY OF PENSION PROFESSIONALS AND ACTUARIES POLITICAL ACTION COMMITTEE (ASPPA-NAPA PAC) A/K/A AMERICAN RETIREMENT ASSOCIATION POLITICAL ACTION COMMITTEE (ARA PAC)",
    "connected_org": null,
@@ -1249,6 +1243,12 @@
    "committee_id": "C00168070",
    "name": "AMERICAN AMBULANCE ASSOCIATION FEDERAL PAC (AKA AMBU-PAC)",
    "connected_org": "AMERICAN AMBULANCE ASSOCIATION",
+   "total": 2500.0
+  },
+  {
+   "committee_id": "C00312777",
+   "name": "COZEN O'CONNOR POLITICAL ACTION COMMITTEE",
+   "connected_org": "COZEN O'CONNOR",
    "total": 2500.0
   },
   {
@@ -1360,12 +1360,6 @@
    "total": 2000.0
   },
   {
-   "committee_id": "C00053553",
-   "name": "NATIONAL RIFLE ASSOCIATION OF AMERICA POLITICAL VICTORY FUND",
-   "connected_org": null,
-   "total": 2000.0
-  },
-  {
    "committee_id": "C00394957",
    "name": "SCALISE FOR CONGRESS",
    "connected_org": "SCALISE LEADERSHIP FUND",
@@ -1393,6 +1387,12 @@
    "committee_id": "C00274944",
    "name": "COLLEGE OF AMERICAN PATHOLOGISTS POLITICAL ACTION COMMITTEE",
    "connected_org": "COLLEGE OF AMERICAN PATHOLOGISTS",
+   "total": 2000.0
+  },
+  {
+   "committee_id": "C00053553",
+   "name": "NATIONAL RIFLE ASSOCIATION OF AMERICA POLITICAL VICTORY FUND",
+   "connected_org": null,
    "total": 2000.0
   },
   {
@@ -2158,6 +2158,12 @@
    "total": 1000.0
   },
   {
+   "committee_id": "C00384602",
+   "name": "AMERICAN SOCIETY FOR RADIATION ONCOLOGY PAC (''ASTRO-PAC'')",
+   "connected_org": null,
+   "total": 1000.0
+  },
+  {
    "committee_id": "C00101204",
    "name": "NATIONAL FISHERIES INSTITUTE (FISHPAC)",
    "connected_org": "NATIONAL FISHERIES INSTITUTE",
@@ -2209,7 +2215,7 @@
  "pac_by_type": [
   {
    "type": "Corporate PACs",
-   "total": 542538.0
+   "total": 556038.0
   },
   {
    "type": "Trade association PACs",
@@ -2225,7 +2231,7 @@
   },
   {
    "type": "Membership group PACs",
-   "total": 90800.0
+   "total": 98300.0
   },
   {
    "type": "Labor union PACs",

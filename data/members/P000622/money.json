@@ -22,6 +22,12 @@
    "total": 19994.0
   },
   {
+   "committee_id": "C00030718",
+   "name": "NATIONAL ASSOCIATION OF REALTORS POLITICAL ACTION COMMITTEE",
+   "connected_org": "NATIONAL ASSOCIATION OF REALTORS",
+   "total": 15000.0
+  },
+  {
    "committee_id": "C00467431",
    "name": "THE EYE OF THE TIGER POLITICAL ACTION COMMITTEE",
    "connected_org": "SCALISE LEADERSHIP FUND",
@@ -46,12 +52,6 @@
    "total": 10000.0
   },
   {
-   "committee_id": "C00030718",
-   "name": "NATIONAL ASSOCIATION OF REALTORS POLITICAL ACTION COMMITTEE",
-   "connected_org": "NATIONAL ASSOCIATION OF REALTORS",
-   "total": 10000.0
-  },
-  {
    "committee_id": "C00729574",
    "name": "AMERICANS4HINDUS PAC (MULTI-CANDIDATE)",
    "connected_org": "NONE",
@@ -61,6 +61,12 @@
    "committee_id": "C00234120",
    "name": "UNITED STATES SUGAR CORPORATION EMPLOYEE STOCK OWNERSHIP PLAN POLITICAL ACTION COMMITTEE,",
    "connected_org": "UNITED STATES SUGAR CORPORATION EMPLOYEE STOCK OWNERSHIP PLAN POLITICAL ACTION COMMITTEE,",
+   "total": 10000.0
+  },
+  {
+   "committee_id": "C00039578",
+   "name": "THE COUNCIL OF INSURANCE AGENTS & BROKERS POLITICAL ACTION COMMITTEE",
+   "connected_org": "COUNCIL OF INSURANCE AGENTS & BROKERS",
    "total": 10000.0
   },
   {
@@ -80,12 +86,6 @@
    "name": "RAPTOR PAC",
    "connected_org": "PFLUGER VICTORY FUND",
    "total": 8000.0
-  },
-  {
-   "committee_id": "C00039578",
-   "name": "THE COUNCIL OF INSURANCE AGENTS & BROKERS POLITICAL ACTION COMMITTEE",
-   "connected_org": "COUNCIL OF INSURANCE AGENTS & BROKERS",
-   "total": 7500.0
   },
   {
    "committee_id": "C00023028",
@@ -523,12 +523,6 @@
    "committee_id": "C00161422",
    "name": "TECO ENERGY INC EMPLOYEES' PAC",
    "connected_org": "TECO ENERGY, INC.",
-   "total": 2500.0
-  },
-  {
-   "committee_id": "C00557793",
-   "name": "BLUE ORIGIN LLC POLITICAL ACTION COMMITTEE (BLUE ORIGIN PAC)",
-   "connected_org": "BLUE ORIGIN, LLC",
    "total": 2500.0
   },
   {
@@ -992,24 +986,30 @@
    "name": "CADENCE BANK PAC",
    "connected_org": null,
    "total": 0.0
+  },
+  {
+   "committee_id": "C00557793",
+   "name": "BLUE ORIGIN LLC POLITICAL ACTION COMMITTEE (BLUE ORIGIN PAC)",
+   "connected_org": "BLUE ORIGIN, LLC",
+   "total": 0.0
   }
  ],
  "pac_by_type": [
   {
    "type": "Corporate PACs",
-   "total": 198300.0
+   "total": 195800.0
   },
   {
    "type": "Trade association PACs",
    "total": 96500.0
   },
   {
-   "type": "Leadership PACs (run by other politicians)",
-   "total": 72500.0
+   "type": "Membership group PACs",
+   "total": 74144.0
   },
   {
-   "type": "Membership group PACs",
-   "total": 66644.0
+   "type": "Leadership PACs (run by other politicians)",
+   "total": 72500.0
   },
   {
    "type": "Other PACs",

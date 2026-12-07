@@ -28,6 +28,12 @@
    "total": 10000.0
   },
   {
+   "committee_id": "C00030718",
+   "name": "NATIONAL ASSOCIATION OF REALTORS POLITICAL ACTION COMMITTEE",
+   "connected_org": "NATIONAL ASSOCIATION OF REALTORS",
+   "total": 10000.0
+  },
+  {
    "committee_id": "C00088591",
    "name": "EMPLOYEES OF NORTHROP GRUMMAN CORPORATION PAC",
    "connected_org": "NORTHROP GRUMMAN CORPORATION",
@@ -55,6 +61,12 @@
    "committee_id": "C00106146",
    "name": "AMERICAN HOSPITAL ASSOCIATION PAC",
    "connected_org": "AMERICAN HOSPITAL ASSOCIATION",
+   "total": 10000.0
+  },
+  {
+   "committee_id": "C00039578",
+   "name": "THE COUNCIL OF INSURANCE AGENTS & BROKERS POLITICAL ACTION COMMITTEE",
+   "connected_org": "COUNCIL OF INSURANCE AGENTS & BROKERS",
    "total": 10000.0
   },
   {
@@ -97,6 +109,12 @@
    "committee_id": "C00286807",
    "name": "PROFESSIONAL AVIATION SAFETY SPECIALISTS PAC",
    "connected_org": "PROFESSIONAL AVIATION SAFETY SPECIALISTS",
+   "total": 10000.0
+  },
+  {
+   "committee_id": "C00062646",
+   "name": "GENERAL MILLS, INC. POLITICAL ACTION COMMITTEE",
+   "connected_org": "GENERAL MILLS INC.",
    "total": 10000.0
   },
   {
@@ -145,12 +163,6 @@
    "committee_id": "C00024521",
    "name": "AMERICAN ASSOCIATION FOR JUSTICE POLITICAL ACTION COMMITTEE (AAJ PAC)",
    "connected_org": "AMERICAN ASSOCIATION FOR JUSTICE (AAJ)",
-   "total": 7500.0
-  },
-  {
-   "committee_id": "C00039578",
-   "name": "THE COUNCIL OF INSURANCE AGENTS & BROKERS POLITICAL ACTION COMMITTEE",
-   "connected_org": "COUNCIL OF INSURANCE AGENTS & BROKERS",
    "total": 7500.0
   },
   {
@@ -250,12 +262,6 @@
    "total": 5000.0
   },
   {
-   "committee_id": "C00030718",
-   "name": "NATIONAL ASSOCIATION OF REALTORS POLITICAL ACTION COMMITTEE",
-   "connected_org": "NATIONAL ASSOCIATION OF REALTORS",
-   "total": 5000.0
-  },
-  {
    "committee_id": "C00399196",
    "name": "BUILDING RELATIONSHIPS IN DIVERSE GEOGRAPHIC ENVIRONMENTS PAC (BRIDGE PAC)",
    "connected_org": "CLYBURN",
@@ -301,12 +307,6 @@
    "committee_id": "C00040998",
    "name": "NATIONAL AUTOMOBILE DEALERS ASSOCIATION POLITICAL ACTION COMMITTEE",
    "connected_org": "NATIONAL AUTOMOBILE DEALERS ASSOCIATION",
-   "total": 5000.0
-  },
-  {
-   "committee_id": "C00062646",
-   "name": "GENERAL MILLS, INC. POLITICAL ACTION COMMITTEE",
-   "connected_org": "GENERAL MILLS INC.",
    "total": 5000.0
   },
   {
@@ -382,6 +382,12 @@
    "total": 5000.0
   },
   {
+   "committee_id": "C00029504",
+   "name": "ENGINEERS POLITICAL EDUCATION COMMITTEE (EPEC)/INTERNATIONAL UNION OF OPERATING ENGINEERS",
+   "connected_org": "INTERNATIONAL UNION OF OPERATING ENGINEERS LOCAL 965 PEF",
+   "total": 5000.0
+  },
+  {
    "committee_id": "C00302844",
    "name": "HIGHMARK PAC OF HIGHMARK INC.",
    "connected_org": "HIGHMARK INC.",
@@ -391,6 +397,12 @@
    "committee_id": "C00197095",
    "name": "THE NORTHWESTERN MUTUAL LIFE INSURANCE COMPANY POLITICAL ACTION COMMITTEE (NMPAC)",
    "connected_org": null,
+   "total": 4500.0
+  },
+  {
+   "committee_id": "C00093054",
+   "name": "WALMART INC. PAC FOR RESPONSIBLE GOVERNMENT",
+   "connected_org": "WALMART INC.",
    "total": 4500.0
   },
   {
@@ -430,9 +442,9 @@
    "total": 3500.0
   },
   {
-   "committee_id": "C00093054",
-   "name": "WALMART INC. PAC FOR RESPONSIBLE GOVERNMENT",
-   "connected_org": "WALMART INC.",
+   "committee_id": "C00669655",
+   "name": "THE J.M. SMUCKER COMPANY PAC (SMUCKER PAC)",
+   "connected_org": "THE J.M. SMUCKER COMPANY",
    "total": 3500.0
   },
   {
@@ -646,6 +658,12 @@
    "total": 2000.0
   },
   {
+   "committee_id": "C00109017",
+   "name": "AT&T INC. EMPLOYEE FEDERAL POLITICAL ACTION COMMITTEE (AT&T EMPLOYEE FEDERAL PAC)",
+   "connected_org": "AT&T INC.",
+   "total": 2000.0
+  },
+  {
    "committee_id": "C00491142",
    "name": "COMMON SENSE DEMOCRAT PAC",
    "connected_org": "LYNCH",
@@ -742,6 +760,12 @@
    "total": 2000.0
   },
   {
+   "committee_id": "C00699744",
+   "name": "TORRES FOR CONGRESS",
+   "connected_org": "TORRES VICTORY FUND",
+   "total": 2000.0
+  },
+  {
    "committee_id": "C00082917",
    "name": "ASSOCIATED GENERAL CONTRACTORS OF AMERICA POLITICAL ACTION COMMITTEE",
    "connected_org": "ASSOCIATED GENERAL CONTRACTORS OF AMERICA",
@@ -835,12 +859,6 @@
    "committee_id": "C00022343",
    "name": "INDEPENDENT INSURANCE AGENTS & BROKERS OF AMERICA, INC. POLITICAL ACTION COMMITTEE (INSURPAC)",
    "connected_org": "INDEPENDENT INSURANCE AGENTS & BROKERS OF AMERICA, INC.",
-   "total": 1000.0
-  },
-  {
-   "committee_id": "C00109017",
-   "name": "AT&T INC. EMPLOYEE FEDERAL POLITICAL ACTION COMMITTEE (AT&T EMPLOYEE FEDERAL PAC)",
-   "connected_org": "AT&T INC.",
    "total": 1000.0
   },
   {
@@ -1153,11 +1171,11 @@
  "pac_by_type": [
   {
    "type": "Corporate PACs",
-   "total": 222000.0
+   "total": 232500.0
   },
   {
    "type": "Labor union PACs",
-   "total": 187500.0
+   "total": 192500.0
   },
   {
    "type": "Trade association PACs",
@@ -1165,7 +1183,7 @@
   },
   {
    "type": "Membership group PACs",
-   "total": 83544.0
+   "total": 91044.0
   },
   {
    "type": "Other PACs",
@@ -1181,7 +1199,7 @@
   },
   {
    "type": "Other candidates’ campaigns",
-   "total": 500.0
+   "total": 2500.0
   }
  ],
  "outside_spending": {

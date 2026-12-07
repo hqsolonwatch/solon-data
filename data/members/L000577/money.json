@@ -172,6 +172,12 @@
    "total": 4500.0
   },
   {
+   "committee_id": "C00109017",
+   "name": "AT&T INC. EMPLOYEE FEDERAL POLITICAL ACTION COMMITTEE (AT&T EMPLOYEE FEDERAL PAC)",
+   "connected_org": "AT&T INC.",
+   "total": 4000.0
+  },
+  {
    "committee_id": "C00287003",
    "name": "WSP USA INC. PAC",
    "connected_org": "WSP USA INC.",
@@ -286,15 +292,15 @@
    "total": 2500.0
   },
   {
-   "committee_id": "C00034884",
-   "name": "ALTICOR, INC. POLITICAL ACTION COMMITTEE ALTIPAC",
-   "connected_org": "ALTICOR, INC.",
-   "total": 2500.0
-  },
-  {
    "committee_id": "C00451153",
    "name": "GRIDIRON-PAC",
    "connected_org": "NONE",
+   "total": 2500.0
+  },
+  {
+   "committee_id": "C00034884",
+   "name": "ALTICOR, INC. POLITICAL ACTION COMMITTEE ALTIPAC",
+   "connected_org": "ALTICOR, INC.",
    "total": 2500.0
   },
   {
@@ -326,12 +332,6 @@
    "name": "BROADCOM INC. POLITICAL ACTION COMMITTEE (BROADCOM PAC)",
    "connected_org": "BROADCOM INC.",
    "total": 2500.0
-  },
-  {
-   "committee_id": "C00109017",
-   "name": "AT&T INC. EMPLOYEE FEDERAL POLITICAL ACTION COMMITTEE (AT&T EMPLOYEE FEDERAL PAC)",
-   "connected_org": "AT&T INC.",
-   "total": 2000.0
   },
   {
    "committee_id": "C00542365",
@@ -499,7 +499,7 @@
  "pac_by_type": [
   {
    "type": "Corporate PACs",
-   "total": 166500.0
+   "total": 168500.0
   },
   {
    "type": "Trade association PACs",

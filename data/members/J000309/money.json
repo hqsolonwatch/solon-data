@@ -130,6 +130,12 @@
    "total": 4000.0
   },
   {
+   "committee_id": "C00109017",
+   "name": "AT&T INC. EMPLOYEE FEDERAL POLITICAL ACTION COMMITTEE (AT&T EMPLOYEE FEDERAL PAC)",
+   "connected_org": "AT&T INC.",
+   "total": 4000.0
+  },
+  {
    "committee_id": "C00141218",
    "name": "EXELON CORPORATION POLITICAL ACTION COMMITTEE",
    "connected_org": "EXELON CORPORATION",
@@ -184,15 +190,15 @@
    "total": 2500.0
   },
   {
-   "committee_id": "C00284885",
-   "name": "THE HOME DEPOT INC. POLITICAL ACTION COMMITTEE",
-   "connected_org": "THE HOME DEPOT INC.",
-   "total": 2500.0
-  },
-  {
    "committee_id": "C00007880",
    "name": "AMERICA'S CREDIT UNIONS PAC",
    "connected_org": "AMERICA'S CREDIT UNIONS",
+   "total": 2500.0
+  },
+  {
+   "committee_id": "C00284885",
+   "name": "THE HOME DEPOT INC. POLITICAL ACTION COMMITTEE",
+   "connected_org": "THE HOME DEPOT INC.",
    "total": 2500.0
   },
   {
@@ -244,6 +250,12 @@
    "total": 2500.0
   },
   {
+   "committee_id": "C00099234",
+   "name": "BROTHERHOOD OF LOCOMOTIVE ENGINEERS & TRAINMEN PAC FUND",
+   "connected_org": "INTERNATIONAL BROTHERHOOD OF TEAMSTERS - DRIVE",
+   "total": 2500.0
+  },
+  {
    "committee_id": "C00024968",
    "name": "AMERICAN OPTOMETRIC ASSOCIATION POLITICAL ACTION COMMITTEE",
    "connected_org": "AMERICAN OPTOMETRIC ASSOCIATION",
@@ -262,26 +274,20 @@
    "total": 2000.0
   },
   {
-   "committee_id": "C00109017",
-   "name": "AT&T INC. EMPLOYEE FEDERAL POLITICAL ACTION COMMITTEE (AT&T EMPLOYEE FEDERAL PAC)",
-   "connected_org": "AT&T INC.",
-   "total": 2000.0
-  },
-  {
    "committee_id": "C00067884",
    "name": "CARGILL, INCORPORATED POLITICAL ACTION COMMITTEE",
    "connected_org": "CARGILL, INCORPORATED",
    "total": 2000.0
   },
   {
-   "committee_id": "C00648246",
-   "name": "HOMEOPATHIC MEDICINE PAC",
+   "committee_id": "C00868513",
+   "name": "CLEO FIELDS FOR CONGRESS",
    "connected_org": "NONE",
    "total": 2000.0
   },
   {
-   "committee_id": "C00868513",
-   "name": "CLEO FIELDS FOR CONGRESS",
+   "committee_id": "C00648246",
+   "name": "HOMEOPATHIC MEDICINE PAC",
    "connected_org": "NONE",
    "total": 2000.0
   },
@@ -394,6 +400,12 @@
    "total": 1000.0
   },
   {
+   "committee_id": "C00648493",
+   "name": "CASTEN FOR CONGRESS",
+   "connected_org": null,
+   "total": 1000.0
+  },
+  {
    "committee_id": "C00475665",
    "name": "GROWTH ENERGY PAC",
    "connected_org": null,
@@ -439,15 +451,15 @@
  "pac_by_type": [
   {
    "type": "Corporate PACs",
-   "total": 101000.0
+   "total": 103000.0
+  },
+  {
+   "type": "Labor union PACs",
+   "total": 29000.0
   },
   {
    "type": "Trade association PACs",
    "total": 29000.0
-  },
-  {
-   "type": "Labor union PACs",
-   "total": 26500.0
   },
   {
    "type": "Membership group PACs",
@@ -459,7 +471,7 @@
   },
   {
    "type": "Other candidates’ campaigns",
-   "total": 2000.0
+   "total": 3000.0
   },
   {
    "type": "Leadership PACs (run by other politicians)",

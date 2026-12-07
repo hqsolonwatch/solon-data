@@ -58,6 +58,12 @@
    "total": 8500.0
   },
   {
+   "committee_id": "C00097568",
+   "name": "EMPLOYEES OF RTX CORPORATION POLITICAL ACTION COMMITTEE",
+   "connected_org": "RTX CORPORATION",
+   "total": 8000.0
+  },
+  {
    "committee_id": "C00894717",
    "name": "ANTI-WOKE FUND",
    "connected_org": null,
@@ -88,12 +94,6 @@
    "total": 7500.0
   },
   {
-   "committee_id": "C00097568",
-   "name": "EMPLOYEES OF RTX CORPORATION POLITICAL ACTION COMMITTEE",
-   "connected_org": "RTX CORPORATION",
-   "total": 7000.0
-  },
-  {
    "committee_id": "C00078451",
    "name": "GENERAL DYNAMICS CORPORATION POLITICAL ACTION COMMITTEE (GENERAL DYNAMICS EMPLOYEE PAC)",
    "connected_org": "GENERAL DYNAMICS CORPORATION",
@@ -115,6 +115,12 @@
    "committee_id": "C00215285",
    "name": "GENERAL ATOMICS POLITICAL ACTION COMMITTEE",
    "connected_org": "GENERAL ATOMICS",
+   "total": 6000.0
+  },
+  {
+   "committee_id": "C00109017",
+   "name": "AT&T INC. EMPLOYEE FEDERAL POLITICAL ACTION COMMITTEE (AT&T EMPLOYEE FEDERAL PAC)",
+   "connected_org": "AT&T INC.",
    "total": 6000.0
   },
   {
@@ -292,15 +298,15 @@
    "total": 3500.0
   },
   {
+   "committee_id": "C00068692",
+   "name": "FEDEX CORPORATION POLITICAL ACTION COMMITTEE",
+   "connected_org": "FEDEX CORPORATION",
+   "total": 3500.0
+  },
+  {
    "committee_id": "C00186288",
    "name": "VERIZON COMMUNICATIONS, INC. POLITICAL ACTION COMMITTEE (VERIZON PAC)",
    "connected_org": null,
-   "total": 3000.0
-  },
-  {
-   "committee_id": "C00109017",
-   "name": "AT&T INC. EMPLOYEE FEDERAL POLITICAL ACTION COMMITTEE (AT&T EMPLOYEE FEDERAL PAC)",
-   "connected_org": "AT&T INC.",
    "total": 3000.0
   },
   {
@@ -409,6 +415,12 @@
    "committee_id": "C00034272",
    "name": "NATIONAL CHICKEN COUNCIL POLITICAL ACTION COMMITTEE (FKA) NATIONAL BROILER COUNCIL PAC",
    "connected_org": "NATIONAL CHICKEN COUNCIL",
+   "total": 2500.0
+  },
+  {
+   "committee_id": "C00680504",
+   "name": "BROADCOM INC. POLITICAL ACTION COMMITTEE (BROADCOM PAC)",
+   "connected_org": "BROADCOM INC.",
    "total": 2500.0
   },
   {
@@ -634,12 +646,6 @@
    "total": 1000.0
   },
   {
-   "committee_id": "C00068692",
-   "name": "FEDEX CORPORATION POLITICAL ACTION COMMITTEE",
-   "connected_org": "FEDEX CORPORATION",
-   "total": 1000.0
-  },
-  {
    "committee_id": "C00823351",
    "name": "REPUBLICANS UNITED TO DEFEND YOU PAC",
    "connected_org": "YAKYM",
@@ -757,7 +763,7 @@
  "pac_by_type": [
   {
    "type": "Corporate PACs",
-   "total": 214500.0
+   "total": 223500.0
   },
   {
    "type": "Membership group PACs",

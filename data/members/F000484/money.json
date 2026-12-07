@@ -64,6 +64,12 @@
    "total": 12000.0
   },
   {
+   "committee_id": "C00030718",
+   "name": "NATIONAL ASSOCIATION OF REALTORS POLITICAL ACTION COMMITTEE",
+   "connected_org": "NATIONAL ASSOCIATION OF REALTORS",
+   "total": 11000.0
+  },
+  {
    "committee_id": "C00010421",
    "name": "ASSOCIATED BUILDERS AND CONTRACTORS, INC. POLITICAL ACTION COMMITTEE (ABC PAC)",
    "connected_org": null,
@@ -92,12 +98,6 @@
    "name": "BUCKEYE LIBERTY POLITICAL ACTION COMMITTEE",
    "connected_org": "BUCKEYE VICTORY FUND",
    "total": 10000.0
-  },
-  {
-   "committee_id": "C00030718",
-   "name": "NATIONAL ASSOCIATION OF REALTORS POLITICAL ACTION COMMITTEE",
-   "connected_org": "NATIONAL ASSOCIATION OF REALTORS",
-   "total": 8000.0
   },
   {
    "committee_id": "C00064774",
@@ -808,12 +808,6 @@
    "total": 460.0
   },
   {
-   "committee_id": "C00395533",
-   "name": "THE NATIONAL RIGHT TO WORK COMMITTEE PAC",
-   "connected_org": "THE NATIONAL RIGHT TO WORK COMMITTEE",
-   "total": 250.0
-  },
-  {
    "committee_id": "C00495010",
    "name": "CONSERVATIVE CAMPAIGN COMMITTEE",
    "connected_org": "NONE",
@@ -847,7 +841,7 @@
  "pac_by_type": [
   {
    "type": "Corporate PACs",
-   "total": 107300.0
+   "total": 107050.0
   },
   {
    "type": "Other PACs",
@@ -859,7 +853,7 @@
   },
   {
    "type": "Membership group PACs",
-   "total": 67169.0
+   "total": 70169.0
   },
   {
    "type": "Trade association PACs",

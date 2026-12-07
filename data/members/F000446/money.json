@@ -820,12 +820,6 @@
    "total": 2000.0
   },
   {
-   "committee_id": "C00274944",
-   "name": "COLLEGE OF AMERICAN PATHOLOGISTS POLITICAL ACTION COMMITTEE",
-   "connected_org": "COLLEGE OF AMERICAN PATHOLOGISTS",
-   "total": 1750.0
-  },
-  {
    "committee_id": "C00326389",
    "name": "AMALGAMATED SUGAR COMPANY POLITICAL ACTION COMMITTEE",
    "connected_org": "AMALGAMATED SUGAR COMPANY",
@@ -1414,6 +1408,12 @@
    "total": 0.0
   },
   {
+   "committee_id": "C00274944",
+   "name": "COLLEGE OF AMERICAN PATHOLOGISTS POLITICAL ACTION COMMITTEE",
+   "connected_org": "COLLEGE OF AMERICAN PATHOLOGISTS",
+   "total": 0.0
+  },
+  {
    "committee_id": "C00246736",
    "name": "SEABOARD CORPORATION POLITICAL ACTION COMMITTEE",
    "connected_org": null,
@@ -1447,7 +1447,7 @@
   },
   {
    "type": "Membership group PACs",
-   "total": 23250.0
+   "total": 21500.0
   },
   {
    "type": "Leadership PACs (run by other politicians)",

@@ -76,6 +76,12 @@
    "total": 10000.0
   },
   {
+   "committee_id": "C00012476",
+   "name": "UA UNION PLUMBERS & PIPEFITTERS VOTE! PAC (UNITED ASSOCIATION OF JOURNEYMEN AND APPRENTICES OF THE PLUMBING & PIPEFITTING INDUSTRY OF THE UNITED STATES AND CANADA)",
+   "connected_org": "PLUMBERS & STEAMFITTERS LOCAL 22 PAC INC",
+   "total": 10000.0
+  },
+  {
    "committee_id": "C00383950",
    "name": "NATIONAL ELEVATOR CONSTRUCTORS PAC/ INTN'L  UNION OF ELEVATOR CONSTRUCTORS (NEC PAC)",
    "connected_org": "INT'L UNION OF ELEVATOR CONSTRUCTORS",
@@ -202,21 +208,15 @@
    "total": 5000.0
   },
   {
-   "committee_id": "C00341396",
-   "name": "MOVEON.ORG POLITICAL ACTION",
-   "connected_org": "NONE",
-   "total": 5000.0
-  },
-  {
    "committee_id": "C00003632",
    "name": "INT'L UNION OF BRICKLAYERS AND ALLIED CRAFTWORKERS",
    "connected_org": "INT'L UNION OF BRICKLAYERS AND ALLIED CRAFTWORKERS",
    "total": 5000.0
   },
   {
-   "committee_id": "C00012476",
-   "name": "UA UNION PLUMBERS & PIPEFITTERS VOTE! PAC (UNITED ASSOCIATION OF JOURNEYMEN AND APPRENTICES OF THE PLUMBING & PIPEFITTING INDUSTRY OF THE UNITED STATES AND CANADA)",
-   "connected_org": "PLUMBERS & STEAMFITTERS LOCAL 22 PAC INC",
+   "committee_id": "C00341396",
+   "name": "MOVEON.ORG POLITICAL ACTION",
+   "connected_org": "NONE",
    "total": 5000.0
   },
   {
@@ -445,7 +445,7 @@
  "pac_by_type": [
   {
    "type": "Labor union PACs",
-   "total": 208000.0
+   "total": 213000.0
   },
   {
    "type": "Other PACs",

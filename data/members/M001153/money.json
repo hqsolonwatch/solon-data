@@ -796,15 +796,15 @@
    "total": 1000.0
   },
   {
-   "committee_id": "C00206136",
-   "name": "AMEREN CORPORATION FEDERAL POLITICAL ACTION COMMITTEE (AMEREN FEDPAC)",
-   "connected_org": "AMEREN CORPORATION",
-   "total": 1000.0
-  },
-  {
    "committee_id": "C00008748",
    "name": "SEMPRA ENERGY EMPLOYEES POLITICAL ACTION COMMITTEE- FEDERAL",
    "connected_org": null,
+   "total": 1000.0
+  },
+  {
+   "committee_id": "C00206136",
+   "name": "AMEREN CORPORATION FEDERAL POLITICAL ACTION COMMITTEE (AMEREN FEDPAC)",
+   "connected_org": "AMEREN CORPORATION",
    "total": 1000.0
   },
   {
@@ -988,6 +988,12 @@
    "total": 500.0
   },
   {
+   "committee_id": "C00078451",
+   "name": "GENERAL DYNAMICS CORPORATION POLITICAL ACTION COMMITTEE (GENERAL DYNAMICS EMPLOYEE PAC)",
+   "connected_org": "GENERAL DYNAMICS CORPORATION",
+   "total": 500.0
+  },
+  {
    "committee_id": "C00679902",
    "name": "RECURRENT ENERGY GROUP INC. POLITICAL ACTION COMMITTEE (AKA RECURRENT ENERGY POLITICAL ACTION COMMITTEE)",
    "connected_org": "RECURRENT ENERGY GROUP INC.",
@@ -1009,7 +1015,7 @@
  "pac_by_type": [
   {
    "type": "Corporate PACs",
-   "total": 220000.0
+   "total": 220500.0
   },
   {
    "type": "Trade association PACs",
