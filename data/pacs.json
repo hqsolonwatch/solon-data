@@ -10053,7 +10053,7 @@
   {
    "id": "C00305318",
    "name": "BLUE DOG POLITICAL ACTION COMMITTEE",
-   "connected_org": null,
+   "connected_org": "NONE",
    "org_type": null,
    "type": "Q",
    "designation": "U"
@@ -10909,7 +10909,7 @@
   {
    "id": "C00330290",
    "name": "LYKES BROS. INC. POLITICAL ACTION COMMITTEE",
-   "connected_org": null,
+   "connected_org": "LYKES BROS. INC.",
    "org_type": "C",
    "type": "N",
    "designation": "U"
@@ -12677,7 +12677,7 @@
   {
    "id": "C00363945",
    "name": "SYNGENTA CORPORATION EMPLOYEE POLITICAL ACTION COMMITTEE",
-   "connected_org": null,
+   "connected_org": "SYNGENTA CORPORATION",
    "org_type": "C",
    "type": "Q",
    "designation": "B"
@@ -18733,7 +18733,7 @@
   {
    "id": "C00453563",
    "name": "MISSOURI RENEWABLE FUELS ASSOCIATION FEDERAL PAC",
-   "connected_org": "MISSOURI RENEWABLE FUELS ASSOCIATION",
+   "connected_org": null,
    "org_type": "M",
    "type": "Q",
    "designation": "U"
@@ -26613,7 +26613,7 @@
   {
    "id": "C00577908",
    "name": "R100 PAC",
-   "connected_org": null,
+   "connected_org": "NONE",
    "org_type": null,
    "type": "N",
    "designation": "U"
@@ -28981,7 +28981,7 @@
   {
    "id": "C00630285",
    "name": "OC JOBS & EDUCATION",
-   "connected_org": null,
+   "connected_org": "CORREA",
    "org_type": null,
    "type": "N",
    "designation": "D"
@@ -33789,7 +33789,7 @@
   {
    "id": "C00698894",
    "name": "FREEDOM AND PROSPERITY PAC",
-   "connected_org": "FREEDOM AND PROSPERITY PAC 2022",
+   "connected_org": null,
    "org_type": null,
    "type": "N",
    "designation": "U"
@@ -36365,7 +36365,7 @@
   {
    "id": "C00741199",
    "name": "TIFFANY VICTORY FUND",
-   "connected_org": "NONE",
+   "connected_org": null,
    "org_type": null,
    "type": "N",
    "designation": "J"
@@ -38541,7 +38541,7 @@
   {
    "id": "C00760348",
    "name": "MAKING INVESTMENTS TOWARD CONSERVATIVE HEROES PAC",
-   "connected_org": "BLUEGRASS COMMITTEE",
+   "connected_org": null,
    "org_type": null,
    "type": "N",
    "designation": "D"
@@ -40365,7 +40365,7 @@
   {
    "id": "C00774075",
    "name": "ARTHRITIS KNEE PAIN CENTERS, LLC OSTEOARTHRITIS RELIEF PAC",
-   "connected_org": "ARTHRITIS KNEE PAIN CENTERS, LLC",
+   "connected_org": null,
    "org_type": "C",
    "type": "N",
    "designation": "U"
@@ -40741,7 +40741,7 @@
   {
    "id": "C00778001",
    "name": "ENERGY COAST PAC",
-   "connected_org": "NONE",
+   "connected_org": null,
    "org_type": null,
    "type": "O",
    "designation": "U"
@@ -43216,6 +43216,46 @@
    "connected_org": "NONE",
    "org_type": null,
    "type": "N",
+   "designation": "U"
+  },
+  {
+   "id": "C00800113",
+   "name": "NO TO AOC, INC.",
+   "connected_org": "NONE",
+   "org_type": null,
+   "type": "O",
+   "designation": "U"
+  },
+  {
+   "id": "C00800114",
+   "name": "CHANGE FLAGS",
+   "connected_org": "NONE",
+   "org_type": null,
+   "type": "O",
+   "designation": "B"
+  },
+  {
+   "id": "C00800115",
+   "name": "DOCTOR PATIENT ACTION NETWORK PAC (DR. PAN PAC)",
+   "connected_org": "PAN",
+   "org_type": null,
+   "type": "N",
+   "designation": "D"
+  },
+  {
+   "id": "C00800116",
+   "name": "CONSERVATIVES FOR CHANGE",
+   "connected_org": "NONE",
+   "org_type": null,
+   "type": "O",
+   "designation": "U"
+  },
+  {
+   "id": "C00800117",
+   "name": "OUR CONSERVATIVE ROOTS",
+   "connected_org": "NONE",
+   "org_type": null,
+   "type": "O",
    "designation": "U"
   },
   {
@@ -47205,7 +47245,7 @@
   {
    "id": "C00827915",
    "name": "OKLAHOMA STRONG",
-   "connected_org": "NONE",
+   "connected_org": null,
    "org_type": null,
    "type": "N",
    "designation": "J"
@@ -48413,7 +48453,7 @@
   {
    "id": "C00833392",
    "name": "SFA ACTION",
-   "connected_org": null,
+   "connected_org": "STAND FOR AMERICA PAC",
    "org_type": null,
    "type": "Q",
    "designation": "U"
@@ -48863,7 +48903,7 @@
    "name": "VOTE SAVE AMERICA",
    "connected_org": null,
    "org_type": null,
-   "type": "Q",
+   "type": "W",
    "designation": "U"
   },
   {
@@ -62189,7 +62229,7 @@
   {
    "id": "C00890392",
    "name": "BUILDING AMERICA",
-   "connected_org": "NONE",
+   "connected_org": null,
    "org_type": null,
    "type": "O",
    "designation": "U"
@@ -64805,7 +64845,7 @@
   {
    "id": "C00897157",
    "name": "JFW FUND",
-   "connected_org": "NONE",
+   "connected_org": null,
    "org_type": null,
    "type": "N",
    "designation": "J"
@@ -65973,7 +66013,7 @@
   {
    "id": "C00900068",
    "name": "BOXCAR PAC",
-   "connected_org": null,
+   "connected_org": "NONE",
    "org_type": null,
    "type": "N",
    "designation": "U"
@@ -68597,7 +68637,7 @@
   {
    "id": "C00909945",
    "name": "TRUE VALOR PAC",
-   "connected_org": "NONE",
+   "connected_org": null,
    "org_type": null,
    "type": "O",
    "designation": "U"
@@ -69013,7 +69053,7 @@
   {
    "id": "C00912022",
    "name": "LONE STAR FUTURES",
-   "connected_org": "NONE",
+   "connected_org": null,
    "org_type": null,
    "type": "O",
    "designation": "U"
@@ -70893,7 +70933,7 @@
   {
    "id": "C00919241",
    "name": "DEFEAT FAKE CONSERVATIVES",
-   "connected_org": "NONE",
+   "connected_org": null,
    "org_type": null,
    "type": "O",
    "designation": "U"
@@ -71813,7 +71853,7 @@
   {
    "id": "C00922567",
    "name": "WYDEN FUND FOR A SENATE MAJORITY 2026",
-   "connected_org": "NONE",
+   "connected_org": null,
    "org_type": null,
    "type": "N",
    "designation": "J"
@@ -73029,7 +73069,7 @@
   {
    "id": "C00927483",
    "name": "WIN EVERYWHERE PAC, INC.",
-   "connected_org": "NONE",
+   "connected_org": null,
    "org_type": null,
    "type": "V",
    "designation": "U"
@@ -73525,7 +73565,7 @@
   {
    "id": "C00929349",
    "name": "DAN GOLDMAN NEW YORK VICTORY",
-   "connected_org": "NONE",
+   "connected_org": null,
    "org_type": null,
    "type": "N",
    "designation": "J"
@@ -73549,7 +73589,7 @@
   {
    "id": "C00929414",
    "name": "SECURE TOMORROW PAC",
-   "connected_org": "NONE",
+   "connected_org": null,
    "org_type": null,
    "type": "O",
    "designation": "U"
@@ -73693,7 +73733,7 @@
   {
    "id": "C00930248",
    "name": "MOLDER VICTORY FUND",
-   "connected_org": "NONE",
+   "connected_org": null,
    "org_type": null,
    "type": "N",
    "designation": "J"
@@ -75229,7 +75269,7 @@
   {
    "id": "C00936120",
    "name": "FIRE-FROG PAC",
-   "connected_org": "CHRIS SHEA VICTORY FUND",
+   "connected_org": null,
    "org_type": null,
    "type": "N",
    "designation": "D"
@@ -77333,7 +77373,7 @@
   {
    "id": "C00943472",
    "name": "KEYSTONE FEDERAL PAC",
-   "connected_org": "NONE",
+   "connected_org": null,
    "org_type": null,
    "type": "N",
    "designation": "U"
@@ -77349,7 +77389,7 @@
   {
    "id": "C00943498",
    "name": "PAPPAS COOPER VICTORY FUND",
-   "connected_org": "NONE",
+   "connected_org": null,
    "org_type": null,
    "type": "N",
    "designation": "J"
@@ -77445,7 +77485,7 @@
   {
    "id": "C00943910",
    "name": "MONTANA FREEDOM PAC",
-   "connected_org": "NONE",
+   "connected_org": null,
    "org_type": null,
    "type": "O",
    "designation": "U"
@@ -78805,7 +78845,7 @@
   {
    "id": "C00947739",
    "name": "HARDWORKING AMERICANS LOVE OPPORTUNITY PAC (HALO PAC)",
-   "connected_org": "O'DONNELL",
+   "connected_org": null,
    "org_type": null,
    "type": "N",
    "designation": "D"
@@ -78813,7 +78853,7 @@
   {
    "id": "C00947762",
    "name": "MOMENT OF TRUTH PAC INC.",
-   "connected_org": "NONE",
+   "connected_org": null,
    "org_type": null,
    "type": "O",
    "designation": "U"
@@ -79389,7 +79429,7 @@
   {
    "id": "C00949222",
    "name": "WALKINSHAW VICTORY FUND",
-   "connected_org": "NONE",
+   "connected_org": null,
    "org_type": null,
    "type": "N",
    "designation": "J"
@@ -81349,7 +81389,7 @@
   {
    "id": "C00954305",
    "name": "THE KEYSTONE PARTNERSHIP FUND",
-   "connected_org": "NONE",
+   "connected_org": null,
    "org_type": null,
    "type": "N",
    "designation": "J"
@@ -82583,7 +82623,7 @@
    "name": "WE THE PEOPLE...CAN'T EVEN",
    "connected_org": "NONE",
    "org_type": null,
-   "type": "O",
+   "type": "V",
    "designation": "U"
   },
   {
@@ -82861,7 +82901,7 @@
   {
    "id": "C00957605",
    "name": "MATSUI VICTORY FUND",
-   "connected_org": "NONE",
+   "connected_org": null,
    "org_type": null,
    "type": "N",
    "designation": "J"
@@ -83013,7 +83053,7 @@
   {
    "id": "C00957969",
    "name": "MAJORITY 2026 II",
-   "connected_org": "NONE",
+   "connected_org": null,
    "org_type": null,
    "type": "N",
    "designation": "J"
@@ -83485,7 +83525,7 @@
   {
    "id": "C00958777",
    "name": "TMVVV VICTORY FUND",
-   "connected_org": "NONE",
+   "connected_org": null,
    "org_type": null,
    "type": "N",
    "designation": "J"
@@ -84493,7 +84533,7 @@
   {
    "id": "C00960617",
    "name": "EDUCATORS UNITED FOR PUBLIC SCHOOLS",
-   "connected_org": "NONE",
+   "connected_org": null,
    "org_type": null,
    "type": "O",
    "designation": "U"
@@ -84517,7 +84557,7 @@
   {
    "id": "C00960641",
    "name": "CLUTCH COLLECTION PAC",
-   "connected_org": "NONE",
+   "connected_org": null,
    "org_type": null,
    "type": "O",
    "designation": "U"
@@ -85413,7 +85453,7 @@
   {
    "id": "C00962233",
    "name": "IOWANS FOR CLEAN WATER",
-   "connected_org": "NONE",
+   "connected_org": null,
    "org_type": null,
    "type": "O",
    "designation": "U"
@@ -85869,7 +85909,7 @@
   {
    "id": "C00963025",
    "name": "RED ALASKA PAC",
-   "connected_org": "NONE",
+   "connected_org": null,
    "org_type": null,
    "type": "O",
    "designation": "U"
@@ -85877,7 +85917,7 @@
   {
    "id": "C00963033",
    "name": "PATRIOT SERVICE VICTORY FUND",
-   "connected_org": "NONE",
+   "connected_org": null,
    "org_type": null,
    "type": "N",
    "designation": "J"
@@ -85989,7 +86029,7 @@
   {
    "id": "C00963223",
    "name": "LOUISIANA FREEDOM FUND PAC",
-   "connected_org": "NONE",
+   "connected_org": null,
    "org_type": null,
    "type": "O",
    "designation": "U"
@@ -86493,7 +86533,7 @@
   {
    "id": "C00964106",
    "name": "FLIP THE MAP PAC",
-   "connected_org": "NONE",
+   "connected_org": null,
    "org_type": null,
    "type": "O",
    "designation": "U"
@@ -86725,7 +86765,7 @@
   {
    "id": "C00964759",
    "name": "MURPHY VICTORY FUND",
-   "connected_org": "NONE",
+   "connected_org": null,
    "org_type": null,
    "type": "N",
    "designation": "J"

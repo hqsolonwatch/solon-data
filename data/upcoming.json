@@ -1,17 +1,6 @@
 {
- "updated": "2026-12-07",
+ "updated": "2026-12-08",
  "house": [
-  {
-   "bill": {
-    "type": "hr",
-    "number": 3334,
-    "label": "H.R. 3334",
-    "id": "hr3334-119"
-   },
-   "description": "USCP Empowerment Act of 2025, as amended",
-   "category": "",
-   "week_of": "2026-12-07"
-  },
   {
    "bill": {
     "type": "s",
@@ -627,20 +616,42 @@
    "description": "Banning Congressional, Presidential and Judicial Stock Trading Act",
    "category": "",
    "week_of": "2026-12-07"
+  },
+  {
+   "bill": {
+    "type": "s",
+    "number": 3897,
+    "label": "S. 3897",
+    "id": "s3897-119"
+   },
+   "description": "Officer John Barnes and Chief Michael Ansbro Public Safety Officers' Benefit Program Expansion Act of 2026",
+   "category": "",
+   "week_of": "2026-12-07"
+  },
+  {
+   "bill": {
+    "type": "s",
+    "number": 5848,
+    "label": "S. 5848",
+    "id": "s5848-119"
+   },
+   "description": "A bill to make technical changes to the Bipartisan American Affordability and Jobs Act of 2026 and the amendments made by that Act, and for other purposes.",
+   "category": "",
+   "week_of": "2026-12-07"
+  },
+  {
+   "bill": {
+    "type": "s",
+    "number": 4668,
+    "label": "S. 4668",
+    "id": "s4668-119"
+   },
+   "description": "Protect College Sports Act of 2026",
+   "category": "",
+   "week_of": "2026-12-07"
   }
  ],
  "senate": [
-  {
-   "bill": {
-    "type": "sres",
-    "number": 979,
-    "label": "S.Res. 979",
-    "id": "sres979-119"
-   },
-   "description": "The Senate voted 51 to 36 on December 3 to end debate on the bill. More votes on it are expected.",
-   "category": "expected",
-   "basis": "senate roll call 293"
-  },
   {
    "bill": {
     "type": "hr",

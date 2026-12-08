@@ -568,13 +568,13 @@ var ROLLCALLS = {
     [
       "Dec 2026",
       10,
-      13
+      14
     ]
   ],
   "meta": {
     "start": "January 3, 2025",
-    "through": "December 3, 2026",
-    "total": 1653,
+    "through": "December 7, 2026",
+    "total": 1654,
     "election": {
       "date": "November 3, 2026",
       "month": "Nov 2026",
@@ -585,17 +585,10 @@ var ROLLCALLS = {
 };
 
 var SCHEDULE = {
-  "updated": "2026-12-07",
+  "updated": "2026-12-08",
   "house": {
     "week": "December 7",
     "rows": [
-      {
-        "bill": "H.R. 3334",
-        "title": "USCP Empowerment Act of 2025",
-        "status": "Coming up",
-        "roll": null,
-        "url": "https://www.congress.gov/bill/119th-congress/house-bill/3334"
-      },
       {
         "bill": "S. 2682",
         "title": "Captain Paul W. 'Bud' Bucha VA Medical Center Act of 2025",
@@ -616,21 +609,21 @@ var SCHEDULE = {
         "status": "Coming up",
         "roll": null,
         "url": "https://www.congress.gov/bill/119th-congress/house-bill/8597"
+      },
+      {
+        "bill": "S. 3257",
+        "title": "John A. Hauser Mental Health in Aviation Act",
+        "status": "Coming up",
+        "roll": null,
+        "url": "https://www.congress.gov/bill/119th-congress/senate-bill/3257"
       }
     ],
-    "listed": 57,
+    "listed": 59,
     "source": "docs.house.gov floor schedule",
-    "upcoming": 57,
+    "upcoming": 59,
     "over": false
   },
   "senate": [
-    {
-      "bill": "S.Res. 979",
-      "title": "An executive resolution authorizing the en bloc consideration in Executive Session of certain nominations on the Executive Calendar.",
-      "url": "https://www.congress.gov/bill/119th-congress/senate-resolution/979",
-      "note": "The Senate voted 51 to 36 on December 3 to end debate on the bill. More votes on it are expected.",
-      "status": "Expected"
-    },
     {
       "bill": "H.R. 2913",
       "title": "Ukraine Support Act",

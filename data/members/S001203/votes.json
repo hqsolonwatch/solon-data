@@ -1,27 +1,48 @@
 {
  "bioguide": "S001203",
  "latest_passage_vote": {
-  "vote_id": "senate-119-2-270",
-  "date": "2026-11-19",
+  "vote_id": "senate-119-2-294",
+  "date": "2026-12-07",
   "vote": "Nay",
   "kind": "passage",
-  "question": "On Passage of the Bill",
-  "result": "Bill Passed (62-33)",
+  "question": "On the Resolution",
+  "result": "Resolution Agreed to (51-43)",
   "bill": {
-   "type": "hr",
-   "number": 2347,
-   "label": "H.R. 2347",
-   "id": "hr2347-119"
+   "type": "sres",
+   "number": 979,
+   "label": "S.Res. 979",
+   "id": "sres979-119"
   },
   "totals": {
-   "yea": 62,
-   "nay": 33,
+   "yea": 51,
+   "nay": 43,
    "present": 0,
-   "not_voting": 5
+   "not_voting": 6
   },
-  "source_url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00270.xml"
+  "source_url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00294.xml"
  },
  "votes": [
+  {
+   "vote_id": "senate-119-2-294",
+   "date": "2026-12-07",
+   "vote": "Nay",
+   "kind": "passage",
+   "question": "On the Resolution",
+   "result": "Resolution Agreed to (51-43)",
+   "bill": {
+    "type": "sres",
+    "number": 979,
+    "label": "S.Res. 979",
+    "id": "sres979-119"
+   },
+   "totals": {
+    "yea": 51,
+    "nay": 43,
+    "present": 0,
+    "not_voting": 6
+   },
+   "source_url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00294.xml"
+  },
   {
    "vote_id": "senate-119-2-293",
    "date": "2026-12-03",
