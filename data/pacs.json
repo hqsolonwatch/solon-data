@@ -12837,7 +12837,7 @@
   {
    "id": "C00366013",
    "name": "NASDAQ, INC. PAC (NASDAQ PAC)",
-   "connected_org": "NASDAQ, INC.",
+   "connected_org": null,
    "org_type": "C",
    "type": "Q",
    "designation": "B"
@@ -16445,7 +16445,7 @@
   {
    "id": "C00418897",
    "name": "VOTEVETS",
-   "connected_org": null,
+   "connected_org": "NONE",
    "org_type": null,
    "type": "W",
    "designation": "U"
@@ -24477,7 +24477,7 @@
   {
    "id": "C00548628",
    "name": "ZOA PAC",
-   "connected_org": "NONE",
+   "connected_org": null,
    "org_type": null,
    "type": "N",
    "designation": "U"
@@ -26216,7 +26216,7 @@
    "connected_org": "DOLD",
    "org_type": null,
    "type": "Q",
-   "designation": "U"
+   "designation": "D"
   },
   {
    "id": "C00572271",
@@ -26581,7 +26581,7 @@
   {
    "id": "C00577189",
    "name": "DUCKWORTH VICTORY FUND",
-   "connected_org": null,
+   "connected_org": "NONE",
    "org_type": null,
    "type": "N",
    "designation": "J"
@@ -29061,7 +29061,7 @@
   {
    "id": "C00631317",
    "name": "BLUE RISING",
-   "connected_org": null,
+   "connected_org": "NONE",
    "org_type": null,
    "type": "W",
    "designation": "U"
@@ -36741,7 +36741,7 @@
   {
    "id": "C00744920",
    "name": "CFFE PAC",
-   "connected_org": "CAREGIVERS HOUSE VICTORY FUND",
+   "connected_org": "NONE",
    "org_type": null,
    "type": "W",
    "designation": "U"
@@ -66311,7 +66311,7 @@
    "name": "TURNOUT FOR DEMOCRACY",
    "connected_org": null,
    "org_type": null,
-   "type": "N",
+   "type": "Q",
    "designation": "D"
   },
   {
@@ -86525,7 +86525,7 @@
   {
    "id": "C00964098",
    "name": "WIN EVERY SEAT PAC",
-   "connected_org": "NONE",
+   "connected_org": null,
    "org_type": null,
    "type": "O",
    "designation": "U"

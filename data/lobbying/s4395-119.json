@@ -1,0 +1,981 @@
+{
+ "bill": "s4395-119",
+ "filing_years": [
+  2025,
+  2026
+ ],
+ "fetched_ts": 1796820902,
+ "report_count": 52,
+ "clients": [
+  {
+   "client": "CHAMBER OF COMMERCE OF THE U.S.A.",
+   "display_name": "Chamber of Commerce of the U.s.a.",
+   "reports": 1,
+   "latest_report_amount": 16480000.0,
+   "latest_report": "3754d07c-7ecc-4531-85c0-e4c3de7642a6",
+   "latest_report_period": "2026 third_quarter",
+   "pac_ids": [],
+   "pac_names": []
+  },
+  {
+   "client": "AMERICAN BANKERS ASSOCIATION",
+   "display_name": "American Bankers Association",
+   "reports": 1,
+   "latest_report_amount": 3100000.0,
+   "latest_report": "5aa96d7b-f2be-4e9c-a3ec-2f973d98e015",
+   "latest_report_period": "2026 third_quarter",
+   "pac_ids": [
+    "C00035253",
+    "C00117911"
+   ],
+   "pac_names": [
+    "OREGON BANKERS ASSOCIATION POLITICAL ACTION COMMITTEE",
+    "NORTH DAKOTA BANKERS ASSOCIATION POLITICAL ACTION COMMITTEE"
+   ]
+  },
+  {
+   "client": "NATIONAL MULTIFAMILY HOUSING COUNCIL INC",
+   "display_name": "National Multifamily Housing Council",
+   "reports": 2,
+   "latest_report_amount": 1670000.0,
+   "latest_report": "aeecf5c3-5c6b-4b12-b718-4ee4295c511f",
+   "latest_report_period": "2026 third_quarter",
+   "pac_ids": [
+    "C00130773"
+   ],
+   "pac_names": [
+    "NATIONAL MULTIFAMILY HOUSING COUNCIL AND REAL ESTATE TECHNOLOGY AND TRANSFORMATION CENTER POLITICAL ACTION COMMITTEE (NMHC PAC)"
+   ]
+  },
+  {
+   "client": "AMERICAN PROPERTY CASUALTY INSURANCE ASSOCIATION",
+   "display_name": "American Property Casualty Insurance Association",
+   "reports": 7,
+   "latest_report_amount": 1600000.0,
+   "latest_report": "1088fa3d-35e8-4a51-8f8c-9c4e25516574",
+   "latest_report_period": "2026 third_quarter",
+   "pac_ids": [
+    "C00066472",
+    "C00692806"
+   ],
+   "pac_names": [
+    "AMERICAN PROPERTY CASUALTY INSURANCE ASSOCIATION POLITICAL ACTION COMMITTEE (INSURING AMERICA PAC)",
+    "AMERICAN PROPERTY CASUALTY INSURANCE ASSOCIATION FEDERAL ONLY POLITICAL ACTION COMMITTEE (INSURING AMERICA FOPAC)"
+   ]
+  },
+  {
+   "client": "ASSOCIATION OF AMERICAN RAILROADS",
+   "display_name": "Association of American Railroads",
+   "reports": 1,
+   "latest_report_amount": 1495000.0,
+   "latest_report": "b42828d7-0fe1-4505-a0a1-d6095429ff92",
+   "latest_report_period": "2026 third_quarter",
+   "pac_ids": [],
+   "pac_names": []
+  },
+  {
+   "client": "AIR TRANSPORT ASSOCIATION OF AMERICA, INC. (D/B/A AIRLINES FOR AMERICA)",
+   "display_name": "Air Transport Association of America",
+   "reports": 2,
+   "latest_report_amount": 1131400.0,
+   "latest_report": "d864b0ff-413e-4a20-8368-907cbaeef379",
+   "latest_report_period": "2026 third_quarter",
+   "pac_ids": [],
+   "pac_names": []
+  },
+  {
+   "client": "BNSF RAILWAY COMPANY",
+   "display_name": "BNSF Railway Company",
+   "reports": 1,
+   "latest_report_amount": 930000.0,
+   "latest_report": "ef6b1a88-4008-4ac9-9829-636f7fac7477",
+   "latest_report_period": "2026 third_quarter",
+   "pac_ids": [
+    "C00235739"
+   ],
+   "pac_names": [
+    "BNSF RAILWAY COMPANY RAILPAC (BNSF RAILPAC)"
+   ]
+  },
+  {
+   "client": "NATIONWIDE MUTUAL INSURANCE COMPANY",
+   "display_name": "Nationwide Mutual Insurance Company",
+   "reports": 2,
+   "latest_report_amount": 770000.0,
+   "latest_report": "fae72c9c-42fa-4b3a-ad6a-d7f4e5ba4014",
+   "latest_report_period": "2026 third_quarter",
+   "pac_ids": [
+    "C00076174"
+   ],
+   "pac_names": [
+    "NATIONWIDE MUTUAL INSURANCE COMPANY POLITICAL ACTION COMMITTEE"
+   ]
+  },
+  {
+   "client": "ZURICH AMERICAN INSURANCE COMPANY",
+   "display_name": "Zurich American Insurance Company",
+   "reports": 2,
+   "latest_report_amount": 550000.0,
+   "latest_report": "6859d6b8-15d3-4e1d-a662-5ac3950c5196",
+   "latest_report_period": "2026 third_quarter",
+   "pac_ids": [],
+   "pac_names": []
+  },
+  {
+   "client": "MARSH & MCLENNAN COMPANIES, INC.",
+   "display_name": "Marsh & Mclennan Companies",
+   "reports": 1,
+   "latest_report_amount": 521000.0,
+   "latest_report": "b13269c2-b5b1-4a1a-b83b-f46fed98fe5f",
+   "latest_report_period": "2026 third_quarter",
+   "pac_ids": [],
+   "pac_names": []
+  },
+  {
+   "client": "PRINCIPAL FINANCIAL GROUP",
+   "display_name": "Principal Financial Group",
+   "reports": 1,
+   "latest_report_amount": 468000.0,
+   "latest_report": "9af3f2df-9f16-4ae1-9353-ddd9af8f343c",
+   "latest_report_period": "2026 third_quarter",
+   "pac_ids": [
+    "C00128918"
+   ],
+   "pac_names": [
+    "PRINCIPAL LIFE INSURANCE COMPANY POLITICAL ACTION COMMITTEE"
+   ]
+  },
+  {
+   "client": "REINSURANCE ASSN OF AMERICA",
+   "display_name": "Reinsurance Assn of America",
+   "reports": 3,
+   "latest_report_amount": 430000.0,
+   "latest_report": "61606784-07b2-4e39-bda8-58b67e9a6a49",
+   "latest_report_period": "2026 third_quarter",
+   "pac_ids": [],
+   "pac_names": []
+  },
+  {
+   "client": "CHUBB INA HOLDINGS INC.",
+   "display_name": "Chubb Ina",
+   "reports": 1,
+   "latest_report_amount": 410000.0,
+   "latest_report": "ff3670c0-6826-42f1-9e7c-414412930b10",
+   "latest_report_period": "2026 third_quarter",
+   "pac_ids": [],
+   "pac_names": []
+  },
+  {
+   "client": "COMMERCIAL REAL ESTATE FINANCE COUNCIL",
+   "display_name": "Commercial Real Estate Finance Council",
+   "reports": 3,
+   "latest_report_amount": 350000.0,
+   "latest_report": "d1ef1311-4569-4ccc-955e-91fe2b581ab5",
+   "latest_report_period": "2026 third_quarter",
+   "pac_ids": [
+    "C00411173"
+   ],
+   "pac_names": [
+    "COMMERCIAL REAL ESTATE FINANCE COUNCIL PAC"
+   ]
+  },
+  {
+   "client": "MARRIOTT INTERNATIONAL INC",
+   "display_name": "Marriott International",
+   "reports": 2,
+   "latest_report_amount": 350000.0,
+   "latest_report": "4d06aecc-0618-4bac-a8b4-452925f73284",
+   "latest_report_period": "2026 third_quarter",
+   "pac_ids": [
+    "C00284810"
+   ],
+   "pac_names": [
+    "MARRIOTT INTERNATIONAL, INC. POLITICAL ACTION COMMITTEE"
+   ]
+  },
+  {
+   "client": "COMMERCIAL REAL ESTATE DEVELOPMENT ASSOCIATION (F.K.A. NAIOP)",
+   "display_name": "Commercial Real Estate Development Association (f.k.a. Naiop)",
+   "reports": 1,
+   "latest_report_amount": 334667.0,
+   "latest_report": "ae0eb915-963a-4be2-b6ac-08d7c7b3dbc8",
+   "latest_report_period": "2026 third_quarter",
+   "pac_ids": [],
+   "pac_names": []
+  },
+  {
+   "client": "NATIONAL COLLEGIATE ATHLETIC ASSOCIATION",
+   "display_name": "National Collegiate Athletic Association",
+   "reports": 1,
+   "latest_report_amount": 290000.0,
+   "latest_report": "ceeaa175-29ab-486a-b8d8-753507f9b7d4",
+   "latest_report_period": "2026 third_quarter",
+   "pac_ids": [],
+   "pac_names": []
+  },
+  {
+   "client": "AON CORPORATION",
+   "display_name": "Aon",
+   "reports": 1,
+   "latest_report_amount": 250000.0,
+   "latest_report": "1e0db50c-c281-4dce-a6ec-1913ecd3f956",
+   "latest_report_period": "2026 third_quarter",
+   "pac_ids": [
+    "C00211250"
+   ],
+   "pac_names": [
+    "AON CORPORATION POLITICAL ACTION COMMITTEE"
+   ]
+  },
+  {
+   "client": "AMERICAN INTERNATIONAL GROUP, INC.",
+   "display_name": "American International Group",
+   "reports": 1,
+   "latest_report_amount": 240000.0,
+   "latest_report": "9af253db-317f-483d-b967-168c701459a0",
+   "latest_report_period": "2026 third_quarter",
+   "pac_ids": [
+    "C00097725",
+    "C00617944"
+   ],
+   "pac_names": [
+    "AMERICAN INTERNATIONAL GROUP INC. EMPLOYEE POLITICAL ACTION COMMITTEE",
+    "AMERICAN INTERNATIONAL GROUP INC. EMPLOYEE STATE POLITICAL ACTION COMMITTEE"
+   ]
+  },
+  {
+   "client": "INDEPENDENT INSURANCE AGENTS & BROKERS OF AMERICA",
+   "display_name": "Independent Insurance Agents & Brokers of America",
+   "reports": 2,
+   "latest_report_amount": 210000.0,
+   "latest_report": "4656e8fa-7ebe-46b5-ab19-0d695d604335",
+   "latest_report_period": "2026 third_quarter",
+   "pac_ids": [
+    "C00022343"
+   ],
+   "pac_names": [
+    "INDEPENDENT INSURANCE AGENTS & BROKERS OF AMERICA, INC. POLITICAL ACTION COMMITTEE (INSURPAC)"
+   ]
+  },
+  {
+   "client": "AMERICAN SOCIETY OF ASSOCIATION EXECUTIVES",
+   "display_name": "American Society of Association Executives",
+   "reports": 1,
+   "latest_report_amount": 115000.0,
+   "latest_report": "69deff64-fed0-4123-a5cd-78320cdd9e56",
+   "latest_report_period": "2026 third_quarter",
+   "pac_ids": [
+    "C00041566"
+   ],
+   "pac_names": [
+    "AMERICAN SOCIETY OF ASSOCIATION EXECUTIVES (ASAE) PAC"
+   ]
+  },
+  {
+   "client": "LLOYD'S OF LONDON",
+   "display_name": "Lloyd's of London",
+   "reports": 2,
+   "latest_report_amount": 90000.0,
+   "latest_report": "ed1006ee-ff58-487e-93be-b7324f28afb9",
+   "latest_report_period": "2026 third_quarter",
+   "pac_ids": [],
+   "pac_names": []
+  },
+  {
+   "client": "EXHIBITIONS & CONFERENCES ALLIANCE",
+   "display_name": "Exhibitions & Conferences Alliance",
+   "reports": 4,
+   "latest_report_amount": 70000.0,
+   "latest_report": "7635e8e5-358f-4508-b0ea-c64542823619",
+   "latest_report_period": "2026 third_quarter",
+   "pac_ids": [],
+   "pac_names": []
+  },
+  {
+   "client": "TENASKA, INC.",
+   "display_name": "Tenaska",
+   "reports": 1,
+   "latest_report_amount": 60000.0,
+   "latest_report": "6ff3d3a9-7e88-4913-badf-d63c21e8426c",
+   "latest_report_period": "2026 second_quarter",
+   "pac_ids": [],
+   "pac_names": []
+  },
+  {
+   "client": "HARTFORD FINANCIAL SERVICES GROUP",
+   "display_name": "Hartford Financial Services Group",
+   "reports": 1,
+   "latest_report_amount": 50000.0,
+   "latest_report": "36e17380-fac2-4174-8c19-66b97d83d9b6",
+   "latest_report_period": "2026 third_quarter",
+   "pac_ids": [],
+   "pac_names": []
+  },
+  {
+   "client": "CALIFORNIA ASSOCIATION OF REALTORS",
+   "display_name": "California Association of Realtors",
+   "reports": 1,
+   "latest_report_amount": 40805.0,
+   "latest_report": "a6deb92c-9392-43df-805f-6a34cb72e91f",
+   "latest_report_period": "2026 third_quarter",
+   "pac_ids": [
+    "C00083279"
+   ],
+   "pac_names": [
+    "CALIFORNIA REAL ESTATE POLITICAL ACTION COMMITTEE/FEDERAL - CALIFORNIA ASSOCIATION OF REALTORS"
+   ]
+  },
+  {
+   "client": "REINSURANCE ASSOCIATION OF AMERICA",
+   "display_name": "Reinsurance Association of America",
+   "reports": 2,
+   "latest_report_amount": 40000.0,
+   "latest_report": "57bc5303-618e-4468-83da-928124b36cda",
+   "latest_report_period": "2026 third_quarter",
+   "pac_ids": [
+    "C00256453"
+   ],
+   "pac_names": [
+    "REINSURANCE ASSOCIATION OF AMERICA POLITICAL ACTION COMMITTEE INC (REPAC)"
+   ]
+  },
+  {
+   "client": "LIBERTY MUTUAL GROUP",
+   "display_name": "Liberty Mutual Group",
+   "reports": 1,
+   "latest_report_amount": 30000.0,
+   "latest_report": "aeff6b58-e38e-4a3a-b0e0-d8c60dcfd124",
+   "latest_report_period": "2026 third_quarter",
+   "pac_ids": [],
+   "pac_names": []
+  },
+  {
+   "client": "NATIONAL ASSOCIATION OF MUTUAL INSURANCE COMPANIES",
+   "display_name": "National Association of Mutual Insurance Companies",
+   "reports": 2,
+   "latest_report_amount": 30000.0,
+   "latest_report": "095a5f17-dfa0-49d9-ba24-e9bc3aa5a36a",
+   "latest_report_period": "2026 third_quarter",
+   "pac_ids": [
+    "C00170258"
+   ],
+   "pac_names": [
+    "NATIONAL ASSOCIATION OF MUTUAL INSURANCE COMPANIES PAC"
+   ]
+  },
+  {
+   "client": "SENTRY INSURANCE COMPANY",
+   "display_name": "Sentry Insurance Company",
+   "reports": 1,
+   "latest_report_amount": 15000.0,
+   "latest_report": "2feb24da-6d7f-4a4a-8c48-34a202428e76",
+   "latest_report_period": "2026 third_quarter",
+   "pac_ids": [
+    "C00545194"
+   ],
+   "pac_names": [
+    "SENTRY INSURANCE COMPANY FEDERAL POLITICAL ACTION COMMITTEE"
+   ]
+  }
+ ],
+ "groups_shown": [
+  {
+   "client": "AMERICAN BANKERS ASSOCIATION",
+   "display_name": "American Bankers Association",
+   "reports": 1,
+   "latest_report_amount": 3100000.0,
+   "latest_report": "5aa96d7b-f2be-4e9c-a3ec-2f973d98e015",
+   "latest_report_period": "2026 third_quarter",
+   "pac_ids": [
+    "C00035253",
+    "C00117911"
+   ],
+   "pac_names": [
+    "OREGON BANKERS ASSOCIATION POLITICAL ACTION COMMITTEE",
+    "NORTH DAKOTA BANKERS ASSOCIATION POLITICAL ACTION COMMITTEE"
+   ]
+  },
+  {
+   "client": "NATIONAL MULTIFAMILY HOUSING COUNCIL INC",
+   "display_name": "National Multifamily Housing Council",
+   "reports": 2,
+   "latest_report_amount": 1670000.0,
+   "latest_report": "aeecf5c3-5c6b-4b12-b718-4ee4295c511f",
+   "latest_report_period": "2026 third_quarter",
+   "pac_ids": [
+    "C00130773"
+   ],
+   "pac_names": [
+    "NATIONAL MULTIFAMILY HOUSING COUNCIL AND REAL ESTATE TECHNOLOGY AND TRANSFORMATION CENTER POLITICAL ACTION COMMITTEE (NMHC PAC)"
+   ]
+  },
+  {
+   "client": "AMERICAN PROPERTY CASUALTY INSURANCE ASSOCIATION",
+   "display_name": "American Property Casualty Insurance Association",
+   "reports": 7,
+   "latest_report_amount": 1600000.0,
+   "latest_report": "1088fa3d-35e8-4a51-8f8c-9c4e25516574",
+   "latest_report_period": "2026 third_quarter",
+   "pac_ids": [
+    "C00066472",
+    "C00692806"
+   ],
+   "pac_names": [
+    "AMERICAN PROPERTY CASUALTY INSURANCE ASSOCIATION POLITICAL ACTION COMMITTEE (INSURING AMERICA PAC)",
+    "AMERICAN PROPERTY CASUALTY INSURANCE ASSOCIATION FEDERAL ONLY POLITICAL ACTION COMMITTEE (INSURING AMERICA FOPAC)"
+   ]
+  },
+  {
+   "client": "BNSF RAILWAY COMPANY",
+   "display_name": "BNSF Railway Company",
+   "reports": 1,
+   "latest_report_amount": 930000.0,
+   "latest_report": "ef6b1a88-4008-4ac9-9829-636f7fac7477",
+   "latest_report_period": "2026 third_quarter",
+   "pac_ids": [
+    "C00235739"
+   ],
+   "pac_names": [
+    "BNSF RAILWAY COMPANY RAILPAC (BNSF RAILPAC)"
+   ]
+  },
+  {
+   "client": "NATIONWIDE MUTUAL INSURANCE COMPANY",
+   "display_name": "Nationwide Mutual Insurance Company",
+   "reports": 2,
+   "latest_report_amount": 770000.0,
+   "latest_report": "fae72c9c-42fa-4b3a-ad6a-d7f4e5ba4014",
+   "latest_report_period": "2026 third_quarter",
+   "pac_ids": [
+    "C00076174"
+   ],
+   "pac_names": [
+    "NATIONWIDE MUTUAL INSURANCE COMPANY POLITICAL ACTION COMMITTEE"
+   ]
+  }
+ ],
+ "rule": "Groups shown: up to 5 groups that have a federal PAC, ranked by the lobbying amount on their latest report naming the bill.",
+ "filings": [
+  {
+   "filing_uuid": "d3a4b458-4a00-43f1-9bd5-1026fa6097e6",
+   "year": 2026,
+   "period": "second_quarter",
+   "posted": "2026-07-16T15:16:15-04:00",
+   "amount": 640000.0,
+   "registrant": "NATIONWIDE MUTUAL INSURANCE COMPANY",
+   "client": "NATIONWIDE MUTUAL INSURANCE COMPANY",
+   "url": "https://lda.gov/filings/public/filing/d3a4b458-4a00-43f1-9bd5-1026fa6097e6/print/"
+  },
+  {
+   "filing_uuid": "0585d802-e4a3-4f26-a0aa-6dcd2e67573b",
+   "year": 2026,
+   "period": "second_quarter",
+   "posted": "2026-07-17T17:36:03-04:00",
+   "amount": 340000.0,
+   "registrant": "REINSURANCE ASSN OF AMERICA",
+   "client": "REINSURANCE ASSN OF AMERICA",
+   "url": "https://lda.gov/filings/public/filing/0585d802-e4a3-4f26-a0aa-6dcd2e67573b/print/"
+  },
+  {
+   "filing_uuid": "9beb3d9c-b241-435d-99ce-bba32e9b7994",
+   "year": 2026,
+   "period": "second_quarter",
+   "posted": "2026-07-18T15:45:45-04:00",
+   "amount": 50000.0,
+   "registrant": "TIBER CREEK GROUP",
+   "client": "AMERICAN PROPERTY CASUALTY INSURANCE ASSOCIATION",
+   "url": "https://lda.gov/filings/public/filing/9beb3d9c-b241-435d-99ce-bba32e9b7994/print/"
+  },
+  {
+   "filing_uuid": "0ea25b2c-26bc-4e02-bf60-9408dc7f9777",
+   "year": 2026,
+   "period": "second_quarter",
+   "posted": "2026-07-18T15:55:59-04:00",
+   "amount": 50000.0,
+   "registrant": "TIBER CREEK GROUP",
+   "client": "COMMERCIAL REAL ESTATE FINANCE COUNCIL",
+   "url": "https://lda.gov/filings/public/filing/0ea25b2c-26bc-4e02-bf60-9408dc7f9777/print/"
+  },
+  {
+   "filing_uuid": "d13d8b41-b423-45d5-902b-2dc5a08ea9e4",
+   "year": 2026,
+   "period": "second_quarter",
+   "posted": "2026-07-20T09:34:50-04:00",
+   "amount": 400000.0,
+   "registrant": "MARRIOTT INTERNATIONAL, INC.",
+   "client": "MARRIOTT INTERNATIONAL INC",
+   "url": "https://lda.gov/filings/public/filing/d13d8b41-b423-45d5-902b-2dc5a08ea9e4/print/"
+  },
+  {
+   "filing_uuid": "6ff3d3a9-7e88-4913-badf-d63c21e8426c",
+   "year": 2026,
+   "period": "second_quarter",
+   "posted": "2026-07-20T14:30:43-04:00",
+   "amount": 60000.0,
+   "registrant": "KLEIN/JOHNSON GROUP",
+   "client": "TENASKA, INC.",
+   "url": "https://lda.gov/filings/public/filing/6ff3d3a9-7e88-4913-badf-d63c21e8426c/print/"
+  },
+  {
+   "filing_uuid": "2eb10814-ac75-40be-b3f8-6bf6bc226cad",
+   "year": 2026,
+   "period": "second_quarter",
+   "posted": "2026-07-20T16:03:50-04:00",
+   "amount": 90000.0,
+   "registrant": "HOWARD LAW & POLICY GROUP PLLC",
+   "client": "LLOYD'S OF LONDON",
+   "url": "https://lda.gov/filings/public/filing/2eb10814-ac75-40be-b3f8-6bf6bc226cad/print/"
+  },
+  {
+   "filing_uuid": "00f47b8f-3478-4127-bd61-1cb7c0df522d",
+   "year": 2026,
+   "period": "second_quarter",
+   "posted": "2026-07-20T17:02:32-04:00",
+   "amount": 2330000.0,
+   "registrant": "NATIONAL MULTIFAMILY HOUSING COUNCIL, INC.",
+   "client": "NATIONAL MULTIFAMILY HOUSING COUNCIL INC",
+   "url": "https://lda.gov/filings/public/filing/00f47b8f-3478-4127-bd61-1cb7c0df522d/print/"
+  },
+  {
+   "filing_uuid": "36a1e3a6-08a6-4bb2-a388-7f5f6a8bcbe7",
+   "year": 2026,
+   "period": "second_quarter",
+   "posted": "2026-07-22T00:37:40-04:00",
+   "amount": 2140000.0,
+   "registrant": "AMERICAN PROPERTY CASUALTY INSURANCE ASSOCIATION FKA PROPERTY CASUALTY INSURERS ASSOC. OF AMERICA",
+   "client": "AMERICAN PROPERTY CASUALTY INSURANCE ASSOCIATION",
+   "url": "https://lda.gov/filings/public/filing/36a1e3a6-08a6-4bb2-a388-7f5f6a8bcbe7/print/"
+  },
+  {
+   "filing_uuid": "b0bf4977-7344-4ba9-be69-f402ef2943c7",
+   "year": 2026,
+   "period": "second_quarter",
+   "posted": "2026-07-23T17:37:29-04:00",
+   "amount": 370000.0,
+   "registrant": "REINSURANCE ASSN OF AMERICA",
+   "client": "REINSURANCE ASSN OF AMERICA",
+   "url": "https://lda.gov/filings/public/filing/b0bf4977-7344-4ba9-be69-f402ef2943c7/print/"
+  },
+  {
+   "filing_uuid": "9af3f2df-9f16-4ae1-9353-ddd9af8f343c",
+   "year": 2026,
+   "period": "third_quarter",
+   "posted": "2026-10-12T10:20:32-04:00",
+   "amount": 468000.0,
+   "registrant": "PRINCIPAL FINANCIAL GROUP",
+   "client": "PRINCIPAL FINANCIAL GROUP",
+   "url": "https://lda.gov/filings/public/filing/9af3f2df-9f16-4ae1-9353-ddd9af8f343c/print/"
+  },
+  {
+   "filing_uuid": "aeff6b58-e38e-4a3a-b0e0-d8c60dcfd124",
+   "year": 2026,
+   "period": "third_quarter",
+   "posted": "2026-10-13T12:56:41-04:00",
+   "amount": 30000.0,
+   "registrant": "EXIGENT GOVERNMENT RELATIONS",
+   "client": "LIBERTY MUTUAL GROUP",
+   "url": "https://lda.gov/filings/public/filing/aeff6b58-e38e-4a3a-b0e0-d8c60dcfd124/print/"
+  },
+  {
+   "filing_uuid": "2feb24da-6d7f-4a4a-8c48-34a202428e76",
+   "year": 2026,
+   "period": "third_quarter",
+   "posted": "2026-10-13T12:58:10-04:00",
+   "amount": 15000.0,
+   "registrant": "EXIGENT GOVERNMENT RELATIONS",
+   "client": "SENTRY INSURANCE COMPANY",
+   "url": "https://lda.gov/filings/public/filing/2feb24da-6d7f-4a4a-8c48-34a202428e76/print/"
+  },
+  {
+   "filing_uuid": "095a5f17-dfa0-49d9-ba24-e9bc3aa5a36a",
+   "year": 2026,
+   "period": "third_quarter",
+   "posted": "2026-10-13T12:59:03-04:00",
+   "amount": 30000.0,
+   "registrant": "EXIGENT GOVERNMENT RELATIONS",
+   "client": "NATIONAL ASSOCIATION OF MUTUAL INSURANCE COMPANIES",
+   "url": "https://lda.gov/filings/public/filing/095a5f17-dfa0-49d9-ba24-e9bc3aa5a36a/print/"
+  },
+  {
+   "filing_uuid": "69deff64-fed0-4123-a5cd-78320cdd9e56",
+   "year": 2026,
+   "period": "third_quarter",
+   "posted": "2026-10-14T16:09:21-04:00",
+   "amount": 115000.0,
+   "registrant": "AMERICAN SOCIETY OF ASSOCIATION EXECUTIVES",
+   "client": "AMERICAN SOCIETY OF ASSOCIATION EXECUTIVES",
+   "url": "https://lda.gov/filings/public/filing/69deff64-fed0-4123-a5cd-78320cdd9e56/print/"
+  },
+  {
+   "filing_uuid": "dc649a37-b25b-4d27-8af2-f0de80b2094e",
+   "year": 2026,
+   "period": "third_quarter",
+   "posted": "2026-10-15T09:36:44-04:00",
+   "amount": 1100700.0,
+   "registrant": "AIR TRANSPORT ASSOCIATION OF AMERICA, INC. (D/B/A AIRLINES FOR AMERICA)",
+   "client": "AIR TRANSPORT ASSOCIATION OF AMERICA, INC. (D/B/A AIRLINES FOR AMERICA)",
+   "url": "https://lda.gov/filings/public/filing/dc649a37-b25b-4d27-8af2-f0de80b2094e/print/"
+  },
+  {
+   "filing_uuid": "61606784-07b2-4e39-bda8-58b67e9a6a49",
+   "year": 2026,
+   "period": "third_quarter",
+   "posted": "2026-10-16T16:35:15-04:00",
+   "amount": 430000.0,
+   "registrant": "REINSURANCE ASSN OF AMERICA",
+   "client": "REINSURANCE ASSN OF AMERICA",
+   "url": "https://lda.gov/filings/public/filing/61606784-07b2-4e39-bda8-58b67e9a6a49/print/"
+  },
+  {
+   "filing_uuid": "d864b0ff-413e-4a20-8368-907cbaeef379",
+   "year": 2026,
+   "period": "third_quarter",
+   "posted": "2026-10-17T02:13:14-04:00",
+   "amount": 1131400.0,
+   "registrant": "AIR TRANSPORT ASSOCIATION OF AMERICA, INC. (D/B/A AIRLINES FOR AMERICA)",
+   "client": "AIR TRANSPORT ASSOCIATION OF AMERICA, INC. (D/B/A AIRLINES FOR AMERICA)",
+   "url": "https://lda.gov/filings/public/filing/d864b0ff-413e-4a20-8368-907cbaeef379/print/"
+  },
+  {
+   "filing_uuid": "fae72c9c-42fa-4b3a-ad6a-d7f4e5ba4014",
+   "year": 2026,
+   "period": "third_quarter",
+   "posted": "2026-10-18T15:55:13-04:00",
+   "amount": 770000.0,
+   "registrant": "NATIONWIDE MUTUAL INSURANCE COMPANY",
+   "client": "NATIONWIDE MUTUAL INSURANCE COMPANY",
+   "url": "https://lda.gov/filings/public/filing/fae72c9c-42fa-4b3a-ad6a-d7f4e5ba4014/print/"
+  },
+  {
+   "filing_uuid": "35eb97d2-ba20-495e-b4dc-fb6fd2683423",
+   "year": 2026,
+   "period": "third_quarter",
+   "posted": "2026-10-18T23:23:30-04:00",
+   "amount": 50000.0,
+   "registrant": "TIBER CREEK GROUP",
+   "client": "AMERICAN PROPERTY CASUALTY INSURANCE ASSOCIATION",
+   "url": "https://lda.gov/filings/public/filing/35eb97d2-ba20-495e-b4dc-fb6fd2683423/print/"
+  },
+  {
+   "filing_uuid": "584e1805-4152-49ff-9e4d-17fa941223fd",
+   "year": 2026,
+   "period": "third_quarter",
+   "posted": "2026-10-18T23:34:32-04:00",
+   "amount": 50000.0,
+   "registrant": "TIBER CREEK GROUP",
+   "client": "COMMERCIAL REAL ESTATE FINANCE COUNCIL",
+   "url": "https://lda.gov/filings/public/filing/584e1805-4152-49ff-9e4d-17fa941223fd/print/"
+  },
+  {
+   "filing_uuid": "1e0db50c-c281-4dce-a6ec-1913ecd3f956",
+   "year": 2026,
+   "period": "third_quarter",
+   "posted": "2026-10-19T13:05:04-04:00",
+   "amount": 250000.0,
+   "registrant": "AON CORPORATION",
+   "client": "AON CORPORATION",
+   "url": "https://lda.gov/filings/public/filing/1e0db50c-c281-4dce-a6ec-1913ecd3f956/print/"
+  },
+  {
+   "filing_uuid": "4d06aecc-0618-4bac-a8b4-452925f73284",
+   "year": 2026,
+   "period": "third_quarter",
+   "posted": "2026-10-19T16:01:25-04:00",
+   "amount": 350000.0,
+   "registrant": "MARRIOTT INTERNATIONAL, INC.",
+   "client": "MARRIOTT INTERNATIONAL INC",
+   "url": "https://lda.gov/filings/public/filing/4d06aecc-0618-4bac-a8b4-452925f73284/print/"
+  },
+  {
+   "filing_uuid": "b13269c2-b5b1-4a1a-b83b-f46fed98fe5f",
+   "year": 2026,
+   "period": "third_quarter",
+   "posted": "2026-10-20T09:09:14-04:00",
+   "amount": 521000.0,
+   "registrant": "MARSH & MCLENNAN COMPANIES, INC.",
+   "client": "MARSH & MCLENNAN COMPANIES, INC.",
+   "url": "https://lda.gov/filings/public/filing/b13269c2-b5b1-4a1a-b83b-f46fed98fe5f/print/"
+  },
+  {
+   "filing_uuid": "ae0eb915-963a-4be2-b6ac-08d7c7b3dbc8",
+   "year": 2026,
+   "period": "third_quarter",
+   "posted": "2026-10-20T11:40:08-04:00",
+   "amount": 334667.0,
+   "registrant": "COMMERCIAL REAL ESTATE DEVELOPMENT ASSOCIATION (F.K.A. NAIOP)",
+   "client": "COMMERCIAL REAL ESTATE DEVELOPMENT ASSOCIATION (F.K.A. NAIOP)",
+   "url": "https://lda.gov/filings/public/filing/ae0eb915-963a-4be2-b6ac-08d7c7b3dbc8/print/"
+  },
+  {
+   "filing_uuid": "3754d07c-7ecc-4531-85c0-e4c3de7642a6",
+   "year": 2026,
+   "period": "third_quarter",
+   "posted": "2026-10-20T11:56:11-04:00",
+   "amount": 16480000.0,
+   "registrant": "CHAMBER OF COMMERCE OF THE U.S.A.",
+   "client": "CHAMBER OF COMMERCE OF THE U.S.A.",
+   "url": "https://lda.gov/filings/public/filing/3754d07c-7ecc-4531-85c0-e4c3de7642a6/print/"
+  },
+  {
+   "filing_uuid": "a6deb92c-9392-43df-805f-6a34cb72e91f",
+   "year": 2026,
+   "period": "third_quarter",
+   "posted": "2026-10-20T12:30:09-04:00",
+   "amount": 40805.0,
+   "registrant": "CALIFORNIA ASSOCIATION OF REALTORS",
+   "client": "CALIFORNIA ASSOCIATION OF REALTORS",
+   "url": "https://lda.gov/filings/public/filing/a6deb92c-9392-43df-805f-6a34cb72e91f/print/"
+  },
+  {
+   "filing_uuid": "ed1006ee-ff58-487e-93be-b7324f28afb9",
+   "year": 2026,
+   "period": "third_quarter",
+   "posted": "2026-10-20T12:32:43-04:00",
+   "amount": 90000.0,
+   "registrant": "HOWARD LAW & POLICY GROUP PLLC",
+   "client": "LLOYD'S OF LONDON",
+   "url": "https://lda.gov/filings/public/filing/ed1006ee-ff58-487e-93be-b7324f28afb9/print/"
+  },
+  {
+   "filing_uuid": "b88f5409-0e07-426c-a176-b625bdaa57c7",
+   "year": 2026,
+   "period": "third_quarter",
+   "posted": "2026-10-20T13:32:09-04:00",
+   "amount": 40000.0,
+   "registrant": "1607 STRATEGIES, LLC",
+   "client": "AMERICAN PROPERTY CASUALTY INSURANCE ASSOCIATION",
+   "url": "https://lda.gov/filings/public/filing/b88f5409-0e07-426c-a176-b625bdaa57c7/print/"
+  },
+  {
+   "filing_uuid": "9af253db-317f-483d-b967-168c701459a0",
+   "year": 2026,
+   "period": "third_quarter",
+   "posted": "2026-10-20T14:16:21-04:00",
+   "amount": 240000.0,
+   "registrant": "AMERICAN INTERNATIONAL GROUP, INC.",
+   "client": "AMERICAN INTERNATIONAL GROUP, INC.",
+   "url": "https://lda.gov/filings/public/filing/9af253db-317f-483d-b967-168c701459a0/print/"
+  },
+  {
+   "filing_uuid": "d1ef1311-4569-4ccc-955e-91fe2b581ab5",
+   "year": 2026,
+   "period": "third_quarter",
+   "posted": "2026-10-20T14:41:50-04:00",
+   "amount": 350000.0,
+   "registrant": "COMMERCIAL REAL ESTATE FINANCE COUNCIL",
+   "client": "COMMERCIAL REAL ESTATE FINANCE COUNCIL",
+   "url": "https://lda.gov/filings/public/filing/d1ef1311-4569-4ccc-955e-91fe2b581ab5/print/"
+  },
+  {
+   "filing_uuid": "5aa96d7b-f2be-4e9c-a3ec-2f973d98e015",
+   "year": 2026,
+   "period": "third_quarter",
+   "posted": "2026-10-20T14:55:54-04:00",
+   "amount": 3100000.0,
+   "registrant": "AMERICAN BANKERS ASSOCIATION",
+   "client": "AMERICAN BANKERS ASSOCIATION",
+   "url": "https://lda.gov/filings/public/filing/5aa96d7b-f2be-4e9c-a3ec-2f973d98e015/print/"
+  },
+  {
+   "filing_uuid": "aeecf5c3-5c6b-4b12-b718-4ee4295c511f",
+   "year": 2026,
+   "period": "third_quarter",
+   "posted": "2026-10-20T16:12:38-04:00",
+   "amount": 1670000.0,
+   "registrant": "NATIONAL MULTIFAMILY HOUSING COUNCIL, INC.",
+   "client": "NATIONAL MULTIFAMILY HOUSING COUNCIL INC",
+   "url": "https://lda.gov/filings/public/filing/aeecf5c3-5c6b-4b12-b718-4ee4295c511f/print/"
+  },
+  {
+   "filing_uuid": "ff3670c0-6826-42f1-9e7c-414412930b10",
+   "year": 2026,
+   "period": "third_quarter",
+   "posted": "2026-10-20T16:50:45-04:00",
+   "amount": 410000.0,
+   "registrant": "CHUBB INA HOLDINGS INC.",
+   "client": "CHUBB INA HOLDINGS INC.",
+   "url": "https://lda.gov/filings/public/filing/ff3670c0-6826-42f1-9e7c-414412930b10/print/"
+  },
+  {
+   "filing_uuid": "1088fa3d-35e8-4a51-8f8c-9c4e25516574",
+   "year": 2026,
+   "period": "third_quarter",
+   "posted": "2026-10-20T19:21:31-04:00",
+   "amount": 1600000.0,
+   "registrant": "AMERICAN PROPERTY CASUALTY INSURANCE ASSOCIATION FKA PROPERTY CASUALTY INSURERS ASSOC. OF AMERICA",
+   "client": "AMERICAN PROPERTY CASUALTY INSURANCE ASSOCIATION",
+   "url": "https://lda.gov/filings/public/filing/1088fa3d-35e8-4a51-8f8c-9c4e25516574/print/"
+  },
+  {
+   "filing_uuid": "8f56f408-8dd4-4a24-bc3c-6920ca98b111",
+   "year": 2026,
+   "period": "third_quarter",
+   "posted": "2026-10-21T10:11:32-04:00",
+   "amount": 50000.0,
+   "registrant": "EMERGENT STRATEGIES",
+   "client": "AMERICAN PROPERTY CASUALTY INSURANCE ASSOCIATION",
+   "url": "https://lda.gov/filings/public/filing/8f56f408-8dd4-4a24-bc3c-6920ca98b111/print/"
+  },
+  {
+   "filing_uuid": "45d224ff-4e9f-4f37-8bed-67dcd639269d",
+   "year": 2026,
+   "period": "second_quarter",
+   "posted": "2026-07-18T16:19:08-04:00",
+   "amount": 100000.0,
+   "registrant": "EXHIBITIONS & CONFERENCES ALLIANCE",
+   "client": "EXHIBITIONS & CONFERENCES ALLIANCE",
+   "url": "https://lda.gov/filings/public/filing/45d224ff-4e9f-4f37-8bed-67dcd639269d/print/"
+  },
+  {
+   "filing_uuid": "0452cacd-aa6d-4189-bb25-8b064fce81a9",
+   "year": 2026,
+   "period": "second_quarter",
+   "posted": "2026-07-20T09:31:23-04:00",
+   "amount": 50000.0,
+   "registrant": "BROWNSTEIN HYATT FARBER SCHRECK, LLP",
+   "client": "EXHIBITIONS & CONFERENCES ALLIANCE",
+   "url": "https://lda.gov/filings/public/filing/0452cacd-aa6d-4189-bb25-8b064fce81a9/print/"
+  },
+  {
+   "filing_uuid": "d5140706-6117-4a1c-8c58-bce3ae81b3e5",
+   "year": 2026,
+   "period": "second_quarter",
+   "posted": "2026-07-20T10:59:29-04:00",
+   "amount": 40000.0,
+   "registrant": "WILLIAMS AND JENSEN, PLLC",
+   "client": "REINSURANCE ASSOCIATION OF AMERICA",
+   "url": "https://lda.gov/filings/public/filing/d5140706-6117-4a1c-8c58-bce3ae81b3e5/print/"
+  },
+  {
+   "filing_uuid": "9f941036-e395-4073-baed-08243e632af0",
+   "year": 2026,
+   "period": "second_quarter",
+   "posted": "2026-07-20T15:02:59-04:00",
+   "amount": 480000.0,
+   "registrant": "ZURICH AMERICAN INSURANCE COMPANY",
+   "client": "ZURICH AMERICAN INSURANCE COMPANY",
+   "url": "https://lda.gov/filings/public/filing/9f941036-e395-4073-baed-08243e632af0/print/"
+  },
+  {
+   "filing_uuid": "0ac6836b-6e4c-46f5-b013-01dc2d2a939e",
+   "year": 2026,
+   "period": "second_quarter",
+   "posted": "2026-07-20T16:11:42-04:00",
+   "amount": 280000.0,
+   "registrant": "INDEPENDENT INSURANCE AGENTS & BROKERS OF AMERICA",
+   "client": "INDEPENDENT INSURANCE AGENTS & BROKERS OF AMERICA",
+   "url": "https://lda.gov/filings/public/filing/0ac6836b-6e4c-46f5-b013-01dc2d2a939e/print/"
+  },
+  {
+   "filing_uuid": "4656e8fa-7ebe-46b5-ab19-0d695d604335",
+   "year": 2026,
+   "period": "third_quarter",
+   "posted": "2026-10-16T06:52:25-04:00",
+   "amount": 210000.0,
+   "registrant": "INDEPENDENT INSURANCE AGENTS & BROKERS OF AMERICA",
+   "client": "INDEPENDENT INSURANCE AGENTS & BROKERS OF AMERICA",
+   "url": "https://lda.gov/filings/public/filing/4656e8fa-7ebe-46b5-ab19-0d695d604335/print/"
+  },
+  {
+   "filing_uuid": "7635e8e5-358f-4508-b0ea-c64542823619",
+   "year": 2026,
+   "period": "third_quarter",
+   "posted": "2026-10-16T07:40:37-04:00",
+   "amount": 70000.0,
+   "registrant": "EXHIBITIONS & CONFERENCES ALLIANCE",
+   "client": "EXHIBITIONS & CONFERENCES ALLIANCE",
+   "url": "https://lda.gov/filings/public/filing/7635e8e5-358f-4508-b0ea-c64542823619/print/"
+  },
+  {
+   "filing_uuid": "367c4fae-8a82-4dc0-b1d6-c8472ce9e6b2",
+   "year": 2026,
+   "period": "third_quarter",
+   "posted": "2026-10-19T10:45:36-04:00",
+   "amount": 50000.0,
+   "registrant": "BROWNSTEIN HYATT FARBER SCHRECK, LLP",
+   "client": "EXHIBITIONS & CONFERENCES ALLIANCE",
+   "url": "https://lda.gov/filings/public/filing/367c4fae-8a82-4dc0-b1d6-c8472ce9e6b2/print/"
+  },
+  {
+   "filing_uuid": "57bc5303-618e-4468-83da-928124b36cda",
+   "year": 2026,
+   "period": "third_quarter",
+   "posted": "2026-10-19T10:57:50-04:00",
+   "amount": 40000.0,
+   "registrant": "WILLIAMS AND JENSEN, PLLC",
+   "client": "REINSURANCE ASSOCIATION OF AMERICA",
+   "url": "https://lda.gov/filings/public/filing/57bc5303-618e-4468-83da-928124b36cda/print/"
+  },
+  {
+   "filing_uuid": "dedc015e-4030-4dd6-87c8-c14b02bb1068",
+   "year": 2026,
+   "period": "third_quarter",
+   "posted": "2026-10-19T11:21:07-04:00",
+   "amount": 50000.0,
+   "registrant": "WILLIAMS AND JENSEN, PLLC",
+   "client": "AMERICAN PROPERTY CASUALTY INSURANCE ASSOCIATION",
+   "url": "https://lda.gov/filings/public/filing/dedc015e-4030-4dd6-87c8-c14b02bb1068/print/"
+  },
+  {
+   "filing_uuid": "ef6b1a88-4008-4ac9-9829-636f7fac7477",
+   "year": 2026,
+   "period": "third_quarter",
+   "posted": "2026-10-19T11:41:33-04:00",
+   "amount": 930000.0,
+   "registrant": "BNSF RAILWAY COMPANY",
+   "client": "BNSF RAILWAY COMPANY",
+   "url": "https://lda.gov/filings/public/filing/ef6b1a88-4008-4ac9-9829-636f7fac7477/print/"
+  },
+  {
+   "filing_uuid": "049e5903-dfcf-4dfb-b6f9-7267ae26c6fc",
+   "year": 2026,
+   "period": "third_quarter",
+   "posted": "2026-10-19T20:43:05-04:00",
+   "amount": 20000.0,
+   "registrant": "THORN RUN PARTNERS",
+   "client": "NATIONAL ASSOCIATION OF MUTUAL INSURANCE COMPANIES",
+   "url": "https://lda.gov/filings/public/filing/049e5903-dfcf-4dfb-b6f9-7267ae26c6fc/print/"
+  },
+  {
+   "filing_uuid": "ceeaa175-29ab-486a-b8d8-753507f9b7d4",
+   "year": 2026,
+   "period": "third_quarter",
+   "posted": "2026-10-20T08:48:03-04:00",
+   "amount": 290000.0,
+   "registrant": "NATIONAL COLLEGIATE ATHLETIC ASSOCIATION",
+   "client": "NATIONAL COLLEGIATE ATHLETIC ASSOCIATION",
+   "url": "https://lda.gov/filings/public/filing/ceeaa175-29ab-486a-b8d8-753507f9b7d4/print/"
+  },
+  {
+   "filing_uuid": "36e17380-fac2-4174-8c19-66b97d83d9b6",
+   "year": 2026,
+   "period": "third_quarter",
+   "posted": "2026-10-20T10:28:36-04:00",
+   "amount": 50000.0,
+   "registrant": "FIERCE GOVERNMENT RELATIONS",
+   "client": "HARTFORD FINANCIAL SERVICES GROUP",
+   "url": "https://lda.gov/filings/public/filing/36e17380-fac2-4174-8c19-66b97d83d9b6/print/"
+  },
+  {
+   "filing_uuid": "6859d6b8-15d3-4e1d-a662-5ac3950c5196",
+   "year": 2026,
+   "period": "third_quarter",
+   "posted": "2026-10-20T10:35:00-04:00",
+   "amount": 550000.0,
+   "registrant": "ZURICH AMERICAN INSURANCE COMPANY",
+   "client": "ZURICH AMERICAN INSURANCE COMPANY",
+   "url": "https://lda.gov/filings/public/filing/6859d6b8-15d3-4e1d-a662-5ac3950c5196/print/"
+  },
+  {
+   "filing_uuid": "b42828d7-0fe1-4505-a0a1-d6095429ff92",
+   "year": 2026,
+   "period": "third_quarter",
+   "posted": "2026-10-20T15:18:10-04:00",
+   "amount": 1495000.0,
+   "registrant": "ASSOCIATION OF AMERICAN RAILROADS",
+   "client": "ASSOCIATION OF AMERICAN RAILROADS",
+   "url": "https://lda.gov/filings/public/filing/b42828d7-0fe1-4505-a0a1-d6095429ff92/print/"
+  }
+ ],
+ "source": "Lobbying Disclosure Act reports, lda.gov; PACs from the FEC committee file"
+}

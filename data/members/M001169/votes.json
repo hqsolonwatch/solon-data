@@ -23,6 +23,75 @@
  },
  "votes": [
   {
+   "vote_id": "senate-119-2-298",
+   "date": "2026-12-08",
+   "vote": "Not Voting",
+   "kind": "procedural",
+   "question": "On the Motion to Proceed",
+   "result": "Motion to Proceed Rejected (49-50)",
+   "bill": {
+    "type": "sjres",
+    "number": 221,
+    "label": "S.J.Res. 221",
+    "id": "sjres221-119"
+   },
+   "totals": {
+    "yea": 49,
+    "nay": 50,
+    "present": 0,
+    "not_voting": 1
+   },
+   "source_url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00298.xml"
+  },
+  {
+   "vote_id": "senate-119-2-297",
+   "date": "2026-12-08",
+   "vote": "Not Voting",
+   "kind": "cloture",
+   "question": "On the Cloture Motion",
+   "result": "Cloture Motion Agreed to (53-44)",
+   "bill": null,
+   "totals": {
+    "yea": 53,
+    "nay": 44,
+    "present": 0,
+    "not_voting": 3
+   },
+   "source_url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00297.xml"
+  },
+  {
+   "vote_id": "senate-119-2-296",
+   "date": "2026-12-08",
+   "vote": "Not Voting",
+   "kind": "nomination",
+   "question": "On the Nomination",
+   "result": "Nomination Confirmed (53-43)",
+   "bill": null,
+   "totals": {
+    "yea": 53,
+    "nay": 43,
+    "present": 0,
+    "not_voting": 4
+   },
+   "source_url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00296.xml"
+  },
+  {
+   "vote_id": "senate-119-2-295",
+   "date": "2026-12-08",
+   "vote": "Not Voting",
+   "kind": "cloture",
+   "question": "On the Cloture Motion",
+   "result": "Cloture Motion Agreed to (53-46)",
+   "bill": null,
+   "totals": {
+    "yea": 53,
+    "nay": 46,
+    "present": 0,
+    "not_voting": 1
+   },
+   "source_url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00295.xml"
+  },
+  {
    "vote_id": "senate-119-2-294",
    "date": "2026-12-07",
    "vote": "Not Voting",

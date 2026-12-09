@@ -537,14 +537,14 @@
   "committee_id": "C00943175",
   "committee_name": "TEDFORD FOR U.S. CONGRESS",
   "coverage_start": "2026-01-01T00:00:00",
-  "coverage_end": "2026-10-14T00:00:00",
-  "receipts": 2490273.7,
+  "coverage_end": "2026-11-23T00:00:00",
+  "receipts": 2881650.31,
   "amounts": {
-   "individuals_200_or_less": 7525.0,
-   "individuals_over_200": 587357.82,
-   "pacs_and_parties": 290500.0,
-   "candidate_own": 1550368.68,
-   "transfers_from_authorized": 54522.2,
+   "individuals_200_or_less": 8710.0,
+   "individuals_over_200": 680357.82,
+   "pacs_and_parties": 339000.0,
+   "candidate_own": 1750368.68,
+   "transfers_from_authorized": 103213.81,
    "other_receipts": 0.0
   },
   "types": [
@@ -554,7 +554,7 @@
    ],
    [
     "Individuals giving more than $200",
-    24
+    25
    ],
    [
     "PACs and party committees",
@@ -562,7 +562,7 @@
    ],
    [
     "Candidate’s own money",
-    64
+    63
    ]
   ],
   "donor_states": {
@@ -690,7 +690,7 @@
    "note": "Itemized donations from individuals (over $200), grouped by the employer donors listed, as spelled in FEC records. Retired, self-employed and not-employed entries are left out."
   }
  },
- "detail_fetched_ts": 1796131679.1255589,
+ "detail_fetched_ts": 1796820859.2982996,
  "sources": {
   "summary": "FEC candidate summary file (weball)",
   "pac_contributions": "FEC contributions from committees to candidates (pas2), direct and in-kind contributions; outside spending from independent expenditures in the same file",
