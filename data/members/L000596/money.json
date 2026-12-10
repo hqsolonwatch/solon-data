@@ -441,14 +441,14 @@
   "committee_id": "C00718239",
   "committee_name": "ANNA PAULINA LUNA FOR CONGRESS",
   "coverage_start": "2025-01-01T00:00:00",
-  "coverage_end": "2026-10-14T00:00:00",
-  "receipts": 4351791.83,
+  "coverage_end": "2026-11-23T00:00:00",
+  "receipts": 4829048.39,
   "amounts": {
-   "individuals_200_or_less": 1581398.61,
-   "individuals_over_200": 1165615.65,
-   "pacs_and_parties": 219500.0,
+   "individuals_200_or_less": 1790564.74,
+   "individuals_over_200": 1377063.03,
+   "pacs_and_parties": 245526.03,
    "candidate_own": 97.37,
-   "transfers_from_authorized": 1374261.9,
+   "transfers_from_authorized": 1397486.8,
    "other_receipts": 1618.72
   },
   "types": [
@@ -458,11 +458,11 @@
    ],
    [
     "Individuals giving more than $200",
-    39
+    40
    ],
    [
     "PACs and party committees",
-    8
+    7
    ],
    [
     "Candidate’s own money",
@@ -594,7 +594,7 @@
    "note": "Itemized donations from individuals (over $200), grouped by the employer donors listed, as spelled in FEC records. Retired, self-employed and not-employed entries are left out."
   }
  },
- "detail_fetched_ts": 1796217956.4071681,
+ "detail_fetched_ts": 1796907386.2015693,
  "sources": {
   "summary": "FEC candidate summary file (weball)",
   "pac_contributions": "FEC contributions from committees to candidates (pas2), direct and in-kind contributions; outside spending from independent expenditures in the same file",

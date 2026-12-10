@@ -833,24 +833,24 @@
   "committee_id": "C00652719",
   "committee_name": "LAUREN UNDERWOOD FOR CONGRESS",
   "coverage_start": "2025-01-01T00:00:00",
-  "coverage_end": "2026-10-14T00:00:00",
-  "receipts": 2848041.74,
+  "coverage_end": "2026-11-23T00:00:00",
+  "receipts": 2960711.98,
   "amounts": {
-   "individuals_200_or_less": 337559.39,
-   "individuals_over_200": 1765094.83,
-   "pacs_and_parties": 452250.0,
+   "individuals_200_or_less": 353906.67,
+   "individuals_over_200": 1804513.0,
+   "pacs_and_parties": 485750.0,
    "candidate_own": 0.0,
-   "transfers_from_authorized": 249933.0,
-   "other_receipts": 33941.47
+   "transfers_from_authorized": 259933.0,
+   "other_receipts": 47236.57
   },
   "types": [
    [
     "Individuals giving $200 or less",
-    13
+    14
    ],
    [
     "Individuals giving more than $200",
-    69
+    68
    ],
    [
     "PACs and party committees",
@@ -986,7 +986,7 @@
    "note": "Itemized donations from individuals (over $200), grouped by the employer donors listed, as spelled in FEC records. Retired, self-employed and not-employed entries are left out."
   }
  },
- "detail_fetched_ts": 1796217956.4071681,
+ "detail_fetched_ts": 1796907386.2015693,
  "sources": {
   "summary": "FEC candidate summary file (weball)",
   "pac_contributions": "FEC contributions from committees to candidates (pas2), direct and in-kind contributions; outside spending from independent expenditures in the same file",

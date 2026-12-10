@@ -762,7 +762,7 @@
   {
    "committee_id": "C00856237",
    "name": "COMMITTEE TO ELECT SHOMARI FIGURES FOR CONGRESS",
-   "connected_org": "CLYBURN CLEAVER FIGURES VICTORY FUND",
+   "connected_org": "FIGURES VICTORY FUND",
    "total": 1000.0
   },
   {
@@ -1147,12 +1147,12 @@
   "committee_id": "C00629659",
   "committee_name": "JIMMY GOMEZ FOR CONGRESS",
   "coverage_start": "2025-01-01T00:00:00",
-  "coverage_end": "2026-10-14T00:00:00",
-  "receipts": 1336235.14,
+  "coverage_end": "2026-11-23T00:00:00",
+  "receipts": 1421226.57,
   "amounts": {
-   "individuals_200_or_less": 12816.06,
-   "individuals_over_200": 754352.82,
-   "pacs_and_parties": 565644.28,
+   "individuals_200_or_less": 13410.14,
+   "individuals_over_200": 814248.82,
+   "pacs_and_parties": 590144.28,
    "candidate_own": 0.0,
    "transfers_from_authorized": 1093.64,
    "other_receipts": 0.0
@@ -1176,22 +1176,22 @@
    ]
   ],
   "donor_states": {
-   "itemized_total": 638266.9,
+   "itemized_total": 733527.82,
    "home_state": "CA",
-   "home_state_total": 427596.9,
+   "home_state_total": 491857.82,
    "home_state_share": 67,
    "top": [
     {
      "state": "CA",
      "state_full": "California",
-     "total": 427596.9,
-     "count": 422
+     "total": 491857.82,
+     "count": 469
     },
     {
      "state": "DC",
      "state_full": "District Of Columbia",
-     "total": 42400.0,
-     "count": 62
+     "total": 45150.0,
+     "count": 67
     },
     {
      "state": "TX",
@@ -1200,16 +1200,28 @@
      "count": 36
     },
     {
+     "state": "NY",
+     "state_full": "New York",
+     "total": 28050.0,
+     "count": 19
+    },
+    {
      "state": "VA",
      "state_full": "Virginia",
-     "total": 19250.0,
-     "count": 30
+     "total": 19750.0,
+     "count": 32
     },
     {
      "state": "OK",
      "state_full": "Oklahoma",
      "total": 14000.0,
      "count": 4
+    },
+    {
+     "state": "FL",
+     "state_full": "Florida",
+     "total": 11750.0,
+     "count": 8
     },
     {
      "state": "MI",
@@ -1220,25 +1232,13 @@
     {
      "state": "MA",
      "state_full": "Massachusetts",
-     "total": 9500.0,
-     "count": 5
-    },
-    {
-     "state": "NY",
-     "state_full": "New York",
-     "total": 9050.0,
-     "count": 7
+     "total": 9750.0,
+     "count": 6
     },
     {
      "state": "WA",
      "state_full": "Washington",
      "total": 9000.0,
-     "count": 3
-    },
-    {
-     "state": "NV",
-     "state_full": "Nevada",
-     "total": 8500.0,
      "count": 3
     }
    ],
@@ -1263,8 +1263,8 @@
     },
     {
      "employer": "UNIVERSITY OF CALIFORNIA LOS ANGELES",
-     "total": 8186.4,
-     "count": 13
+     "total": 8242.32,
+     "count": 16
     },
     {
      "employer": "MANUEL GONZALES PC",
@@ -1277,30 +1277,30 @@
      "count": 3
     },
     {
+     "employer": "MASSACHUSETTS GENERAL HOSPITAL",
+     "total": 7000.0,
+     "count": 2
+    },
+    {
+     "employer": "VITU",
+     "total": 7000.0,
+     "count": 2
+    },
+    {
+     "employer": "GDML",
+     "total": 7000.0,
+     "count": 2
+    },
+    {
      "employer": "JOHNSTON & HUTCHINSON LLP",
      "total": 7000.0,
      "count": 2
-    },
-    {
-     "employer": "MILLER BARONDESS",
-     "total": 7000.0,
-     "count": 2
-    },
-    {
-     "employer": "ROCKET COMPANIES LLC",
-     "total": 7000.0,
-     "count": 2
-    },
-    {
-     "employer": "FARAH LAW GROUP PLLC",
-     "total": 7000.0,
-     "count": 7
     }
    ],
    "note": "Itemized donations from individuals (over $200), grouped by the employer donors listed, as spelled in FEC records. Retired, self-employed and not-employed entries are left out."
   }
  },
- "detail_fetched_ts": 1796217956.4071681,
+ "detail_fetched_ts": 1796907386.2015693,
  "sources": {
   "summary": "FEC candidate summary file (weball)",
   "pac_contributions": "FEC contributions from committees to candidates (pas2), direct and in-kind contributions; outside spending from independent expenditures in the same file",

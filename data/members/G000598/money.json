@@ -1321,20 +1321,20 @@
   "committee_id": "C00797795",
   "committee_name": "ROBERT GARCIA FOR CONGRESS",
   "coverage_start": "2025-01-01T00:00:00",
-  "coverage_end": "2026-10-14T00:00:00",
-  "receipts": 3394174.67,
+  "coverage_end": "2026-11-23T00:00:00",
+  "receipts": 3830204.16,
   "amounts": {
-   "individuals_200_or_less": 1477770.2,
-   "individuals_over_200": 1133860.94,
-   "pacs_and_parties": 764683.94,
+   "individuals_200_or_less": 1746480.04,
+   "individuals_over_200": 1262877.68,
+   "pacs_and_parties": 787183.94,
    "candidate_own": 38.4,
    "transfers_from_authorized": 0.0,
-   "other_receipts": -7520.2
+   "other_receipts": 1981.36
   },
   "types": [
    [
     "Individuals giving $200 or less",
-    44
+    46
    ],
    [
     "Individuals giving more than $200",
@@ -1342,7 +1342,7 @@
    ],
    [
     "PACs and party committees",
-    23
+    21
    ],
    [
     "Candidate’s own money",
@@ -1474,7 +1474,7 @@
    "note": "Itemized donations from individuals (over $200), grouped by the employer donors listed, as spelled in FEC records. Retired, self-employed and not-employed entries are left out."
   }
  },
- "detail_fetched_ts": 1796217956.4071681,
+ "detail_fetched_ts": 1796907386.2015693,
  "sources": {
   "summary": "FEC candidate summary file (weball)",
   "pac_contributions": "FEC contributions from committees to candidates (pas2), direct and in-kind contributions; outside spending from independent expenditures in the same file",

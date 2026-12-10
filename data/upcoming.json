@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09",
+ "updated": "2026-12-10",
  "house": [
   {
    "bill": {
@@ -641,6 +641,17 @@
   },
   {
    "bill": {
+    "type": "hr",
+    "number": 11235,
+    "label": "H.R. 11235",
+    "id": "hr11235-119"
+   },
+   "description": "Stop Insider Trading Act",
+   "category": "",
+   "week_of": "2026-12-07"
+  },
+  {
+   "bill": {
     "type": "s",
     "number": 4668,
     "label": "S. 4668",
@@ -663,12 +674,78 @@
   },
   {
    "bill": {
+    "type": "hr",
+    "number": 11245,
+    "label": "H.R. 11245",
+    "id": "hr11245-119"
+   },
+   "description": "Foreign Intelligence Accountability Act",
+   "category": "",
+   "week_of": "2026-12-07"
+  },
+  {
+   "bill": {
+    "type": "hr",
+    "number": 11270,
+    "label": "H.R. 11270",
+    "id": "hr11270-119"
+   },
+   "description": "Farm, Food, and National Security Act of 2026",
+   "category": "",
+   "week_of": "2026-12-07"
+  },
+  {
+   "bill": {
     "type": "hres",
     "number": 1684,
     "label": "H.Res. 1684",
     "id": "hres1684-119"
    },
    "description": "Impeaching President Donald J. Trump for high crimes and misdemeanors.",
+   "category": "",
+   "week_of": "2026-12-07"
+  },
+  {
+   "bill": {
+    "type": "hres",
+    "number": 1691,
+    "label": "H.Res. 1691",
+    "id": "hres1691-119"
+   },
+   "description": "Providing for consideration of the bill (H.R. 11244) to authorize appropriations for fiscal year 2027 for military activities of the Department of Defense, for military construction, and for defense activities of the Department of Energy, to prescribe military personnel strengths for such fiscal year, and for other purposes; providing for consideration of the bill (H.R. 11245) to reauthorize title",
+   "category": "",
+   "week_of": "2026-12-07"
+  },
+  {
+   "bill": {
+    "type": "hres",
+    "number": 1692,
+    "label": "H.Res. 1692",
+    "id": "hres1692-119"
+   },
+   "description": "Providing for consideration of the bill (S. 4668) to protect the name, image, and likeness rights of, and provide protections for, student athletes and to promote fair competition among intercollegiate athletics, and for other purposes.",
+   "category": "",
+   "week_of": "2026-12-07"
+  },
+  {
+   "bill": {
+    "type": "hres",
+    "number": 1693,
+    "label": "H.Res. 1693",
+    "id": "hres1693-119"
+   },
+   "description": "Providing for consideration of the bill (H.R. 11270) to provide for the reform and continuation of agricultural and other programs of the Department of Agriculture through fiscal year 2031, and for other purposes.",
+   "category": "",
+   "week_of": "2026-12-07"
+  },
+  {
+   "bill": {
+    "type": "hconres",
+    "number": 126,
+    "label": "H.Con.Res. 126",
+    "id": "hconres126-119"
+   },
+   "description": "Directing the President, pursuant to section 5(c) of the War Powers Resolution, to remove United States Armed Forces from hostilities with Iran.",
    "category": "",
    "week_of": "2026-12-07"
   },
@@ -737,21 +814,119 @@
    "description": "To name the Department of Veterans Affairs community-based outpatient clinic in Lubbock, Texas, as the \"General Bernie Mittemeyer VA Clinic\".",
    "category": "",
    "week_of": "2026-12-14"
-  }
- ],
- "senate": [
+  },
+  {
+   "bill": {
+    "type": "hjres",
+    "number": 152,
+    "label": "H.J.Res. 152",
+    "id": "hjres152-119"
+   },
+   "description": "Proposing an amendment to the Constitution of the United States to ensure that only citizens are eligible to vote in Federal elections.",
+   "category": "",
+   "week_of": "2026-12-14"
+  },
   {
    "bill": {
     "type": "hr",
-    "number": 2913,
-    "label": "H.R. 2913",
-    "id": "hr2913-119"
+    "number": 4931,
+    "label": "H.R. 4931",
+    "id": "hr4931-119"
    },
-   "description": "Ukraine Support Act. Latest action, December 3: Cloture motion on the motion to proceed to the measure presented in Senate. (CR S5932)",
-   "category": "expected",
-   "basis": "congress.gov action"
+   "description": "National Park System Long-Term Lease Investment Act",
+   "category": "",
+   "week_of": "2026-12-14"
+  },
+  {
+   "bill": {
+    "type": "hr",
+    "number": 2317,
+    "label": "H.R. 2317",
+    "id": "hr2317-119"
+   },
+   "description": "Northern Nevada Economic Development and Conservation Act of 2026",
+   "category": "",
+   "week_of": "2026-12-14"
+  },
+  {
+   "bill": {
+    "type": "s",
+    "number": 3219,
+    "label": "S. 3219",
+    "id": "s3219-119"
+   },
+   "description": "Albuquerque Indian School Act of 2026",
+   "category": "",
+   "week_of": "2026-12-14"
+  },
+  {
+   "bill": {
+    "type": "s",
+    "number": 2273,
+    "label": "S. 2273",
+    "id": "s2273-119"
+   },
+   "description": "Wyoming Education Trust Modernization Act",
+   "category": "",
+   "week_of": "2026-12-14"
+  },
+  {
+   "bill": {
+    "type": "hr",
+    "number": 2805,
+    "label": "H.R. 2805",
+    "id": "hr2805-119"
+   },
+   "description": "PLAN for Broadband Act",
+   "category": "",
+   "week_of": "2026-12-14"
+  },
+  {
+   "bill": {
+    "type": "s",
+    "number": 2666,
+    "label": "S. 2666",
+    "id": "s2666-119"
+   },
+   "description": "Foreign Robocall Elimination Act",
+   "category": "",
+   "week_of": "2026-12-14"
+  },
+  {
+   "bill": {
+    "type": "s",
+    "number": 1092,
+    "label": "S. 1092",
+    "id": "s1092-119"
+   },
+   "description": "WIPPES Act",
+   "category": "",
+   "week_of": "2026-12-14"
+  },
+  {
+   "bill": {
+    "type": "hr",
+    "number": 6207,
+    "label": "H.R. 6207",
+    "id": "hr6207-119"
+   },
+   "description": "Chip EQUIP Act",
+   "category": "",
+   "week_of": "2026-12-14"
+  },
+  {
+   "bill": {
+    "type": "hr",
+    "number": 5584,
+    "label": "H.R. 5584",
+    "id": "hr5584-119"
+   },
+   "description": "LIFT AI Act",
+   "category": "",
+   "week_of": "2026-12-14"
   }
  ],
+ "senate": [],
  "sources": {
   "house": "House Majority Leader floor schedule, docs.house.gov",
   "senate": "Expected, not scheduled: Senate roll calls (senate.gov), bill actions (Congress.gov) and the senate.gov floor schedule"

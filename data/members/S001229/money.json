@@ -876,14 +876,14 @@
   "committee_id": "C00870949",
   "committee_name": "SHREVE FOR CONGRESS",
   "coverage_start": "2025-01-01T00:00:00",
-  "coverage_end": "2026-10-14T00:00:00",
-  "receipts": 2534240.42,
+  "coverage_end": "2026-11-23T00:00:00",
+  "receipts": 2563914.5,
   "amounts": {
-   "individuals_200_or_less": 2905.48,
-   "individuals_over_200": 142928.71,
-   "pacs_and_parties": 377750.0,
+   "individuals_200_or_less": 3069.02,
+   "individuals_over_200": 145428.71,
+   "pacs_and_parties": 398673.55,
    "candidate_own": 2001000.0,
-   "transfers_from_authorized": 8680.96,
+   "transfers_from_authorized": 14624.07,
    "other_receipts": 0.0
   },
   "types": [
@@ -897,11 +897,11 @@
    ],
    [
     "PACs and party committees",
-    15
+    16
    ],
    [
     "Candidate’s own money",
-    79
+    78
    ]
   ],
   "donor_states": {
@@ -1029,7 +1029,7 @@
    "note": "Itemized donations from individuals (over $200), grouped by the employer donors listed, as spelled in FEC records. Retired, self-employed and not-employed entries are left out."
   }
  },
- "detail_fetched_ts": 1796217956.4071681,
+ "detail_fetched_ts": 1796907386.2015693,
  "sources": {
   "summary": "FEC candidate summary file (weball)",
   "pac_contributions": "FEC contributions from committees to candidates (pas2), direct and in-kind contributions; outside spending from independent expenditures in the same file",

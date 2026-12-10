@@ -286,22 +286,22 @@
    ]
   ],
   "donor_states": {
-   "itemized_total": 392643.01,
+   "itemized_total": 395697.84,
    "home_state": "FL",
-   "home_state_total": 173980.58,
+   "home_state_total": 174325.89,
    "home_state_share": 44,
    "top": [
     {
      "state": "FL",
      "state_full": "Florida",
-     "total": 173980.58,
-     "count": 460
+     "total": 174325.89,
+     "count": 487
     },
     {
      "state": "TX",
      "state_full": "Texas",
-     "total": 30464.81,
-     "count": 293
+     "total": 30576.2,
+     "count": 316
     },
     {
      "state": "VA",
@@ -312,14 +312,14 @@
     {
      "state": "CA",
      "state_full": "California",
-     "total": 24034.53,
-     "count": 272
+     "total": 24457.17,
+     "count": 290
     },
     {
      "state": "MI",
      "state_full": "Michigan",
-     "total": 20322.47,
-     "count": 89
+     "total": 20494.72,
+     "count": 98
     },
     {
      "state": "DC",
@@ -331,25 +331,25 @@
      "state": "IN",
      "state_full": "Indiana",
      "total": 12750.27,
-     "count": 57
+     "count": 59
     },
     {
      "state": "NY",
      "state_full": "New York",
-     "total": 11696.01,
-     "count": 101
+     "total": 11805.74,
+     "count": 115
     },
     {
      "state": "OH",
      "state_full": "Ohio",
-     "total": 7848.7,
-     "count": 78
+     "total": 7945.13,
+     "count": 82
     },
     {
      "state": "PA",
      "state_full": "Pennsylvania",
-     "total": 6420.86,
-     "count": 62
+     "total": 6444.61,
+     "count": 72
     }
    ],
    "note": "Itemized donations from individuals (over $200), by the donor's state."
@@ -410,7 +410,7 @@
    "note": "Itemized donations from individuals (over $200), grouped by the employer donors listed, as spelled in FEC records. Retired, self-employed and not-employed entries are left out."
   }
  },
- "detail_fetched_ts": 1796217956.4071681,
+ "detail_fetched_ts": 1796907386.2015693,
  "sources": {
   "summary": "FEC candidate summary file (weball)",
   "pac_contributions": "FEC contributions from committees to candidates (pas2), direct and in-kind contributions; outside spending from independent expenditures in the same file",

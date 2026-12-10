@@ -1,6 +1,314 @@
 {
- "count": 1660,
+ "count": 1667,
  "votes": [
+  {
+   "id": "senate-119-2-300",
+   "chamber": "senate",
+   "congress": 119,
+   "session": 2,
+   "number": 300,
+   "date": "2026-12-09",
+   "question": "On Cloture on the Motion to Proceed",
+   "kind": "cloture",
+   "result": "Cloture on the Motion to Proceed Rejected (45-50, 3/5 majority required)",
+   "bill": {
+    "type": "hr",
+    "number": 2913,
+    "label": "H.R. 2913",
+    "id": "hr2913-119"
+   },
+   "totals": {
+    "yea": 45,
+    "nay": 50,
+    "present": 0,
+    "not_voting": 5
+   },
+   "by_party": {
+    "D": {
+     "yea": 0,
+     "nay": 42,
+     "present": 0,
+     "not-voting": 3
+    },
+    "R": {
+     "yea": 45,
+     "nay": 6,
+     "present": 0,
+     "not-voting": 2
+    },
+    "I": {
+     "yea": 0,
+     "nay": 2,
+     "present": 0,
+     "not-voting": 0
+    }
+   },
+   "source_url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00300.xml"
+  },
+  {
+   "id": "senate-119-2-299",
+   "chamber": "senate",
+   "congress": 119,
+   "session": 2,
+   "number": 299,
+   "date": "2026-12-09",
+   "question": "On the Motion to Proceed",
+   "kind": "procedural",
+   "result": "Motion to Proceed Rejected (40-58)",
+   "bill": {
+    "type": "sconres",
+    "number": 40,
+    "label": "S.Con.Res. 40",
+    "id": "sconres40-119"
+   },
+   "totals": {
+    "yea": 40,
+    "nay": 58,
+    "present": 0,
+    "not_voting": 2
+   },
+   "by_party": {
+    "D": {
+     "yea": 0,
+     "nay": 43,
+     "present": 0,
+     "not-voting": 2
+    },
+    "R": {
+     "yea": 40,
+     "nay": 13,
+     "present": 0,
+     "not-voting": 0
+    },
+    "I": {
+     "yea": 0,
+     "nay": 2,
+     "present": 0,
+     "not-voting": 0
+    }
+   },
+   "source_url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00299.xml"
+  },
+  {
+   "id": "house-119-2-346",
+   "chamber": "house",
+   "congress": 119,
+   "session": 2,
+   "number": 346,
+   "date": "2026-12-09",
+   "question": "On Motion to Suspend the Rules and Pass",
+   "kind": "passage",
+   "result": "Passed",
+   "bill": {
+    "type": "hr",
+    "number": 11235,
+    "label": "H.R. 11235",
+    "id": "hr11235-119"
+   },
+   "totals": {
+    "yea": 296,
+    "nay": 126,
+    "present": 0,
+    "not_voting": 10
+   },
+   "by_party": {
+    "R": {
+     "yea": 212,
+     "nay": 1,
+     "present": 0,
+     "not-voting": 5
+    },
+    "D": {
+     "yea": 83,
+     "nay": 125,
+     "present": 0,
+     "not-voting": 5
+    },
+    "I": {
+     "yea": 1,
+     "nay": 0,
+     "present": 0,
+     "not-voting": 0
+    }
+   },
+   "source_url": "https://clerk.house.gov/evs/2026/roll346.xml"
+  },
+  {
+   "id": "house-119-2-345",
+   "chamber": "house",
+   "congress": 119,
+   "session": 2,
+   "number": 345,
+   "date": "2026-12-09",
+   "question": "On Motion to Suspend the Rules and Pass",
+   "kind": "passage",
+   "result": "Failed",
+   "bill": {
+    "type": "hr",
+    "number": 11236,
+    "label": "H.R. 11236",
+    "id": "hr11236-119"
+   },
+   "totals": {
+    "yea": 242,
+    "nay": 177,
+    "present": 1,
+    "not_voting": 11
+   },
+   "by_party": {
+    "R": {
+     "yea": 155,
+     "nay": 54,
+     "present": 1,
+     "not-voting": 7
+    },
+    "D": {
+     "yea": 86,
+     "nay": 123,
+     "present": 0,
+     "not-voting": 4
+    },
+    "I": {
+     "yea": 1,
+     "nay": 0,
+     "present": 0,
+     "not-voting": 0
+    }
+   },
+   "source_url": "https://clerk.house.gov/evs/2026/roll345.xml"
+  },
+  {
+   "id": "house-119-2-344",
+   "chamber": "house",
+   "congress": 119,
+   "session": 2,
+   "number": 344,
+   "date": "2026-12-09",
+   "question": "On Motion to Table",
+   "kind": "procedural",
+   "result": "Passed",
+   "bill": {
+    "type": "hres",
+    "number": 1690,
+    "label": "H.Res. 1690",
+    "id": "hres1690-119"
+   },
+   "totals": {
+    "yea": 232,
+    "nay": 149,
+    "present": 44,
+    "not_voting": 7
+   },
+   "by_party": {
+    "R": {
+     "yea": 213,
+     "nay": 0,
+     "present": 1,
+     "not-voting": 4
+    },
+    "D": {
+     "yea": 18,
+     "nay": 149,
+     "present": 43,
+     "not-voting": 3
+    },
+    "I": {
+     "yea": 1,
+     "nay": 0,
+     "present": 0,
+     "not-voting": 0
+    }
+   },
+   "source_url": "https://clerk.house.gov/evs/2026/roll344.xml"
+  },
+  {
+   "id": "house-119-2-343",
+   "chamber": "house",
+   "congress": 119,
+   "session": 2,
+   "number": 343,
+   "date": "2026-12-09",
+   "question": "On Motion to Suspend the Rules and Agree",
+   "kind": "passage",
+   "result": "Passed",
+   "bill": {
+    "type": "hres",
+    "number": 1689,
+    "label": "H.Res. 1689",
+    "id": "hres1689-119"
+   },
+   "totals": {
+    "yea": 344,
+    "nay": 74,
+    "present": 0,
+    "not_voting": 14
+   },
+   "by_party": {
+    "R": {
+     "yea": 183,
+     "nay": 24,
+     "present": 0,
+     "not-voting": 11
+    },
+    "D": {
+     "yea": 160,
+     "nay": 50,
+     "present": 0,
+     "not-voting": 3
+    },
+    "I": {
+     "yea": 1,
+     "nay": 0,
+     "present": 0,
+     "not-voting": 0
+    }
+   },
+   "source_url": "https://clerk.house.gov/evs/2026/roll343.xml"
+  },
+  {
+   "id": "house-119-2-342",
+   "chamber": "house",
+   "congress": 119,
+   "session": 2,
+   "number": 342,
+   "date": "2026-12-09",
+   "question": "On Motion to Suspend the Rules and Pass",
+   "kind": "passage",
+   "result": "Passed",
+   "bill": {
+    "type": "s",
+    "number": 675,
+    "label": "S. 675",
+    "id": "s675-119"
+   },
+   "totals": {
+    "yea": 390,
+    "nay": 31,
+    "present": 0,
+    "not_voting": 11
+   },
+   "by_party": {
+    "R": {
+     "yea": 181,
+     "nay": 31,
+     "present": 0,
+     "not-voting": 6
+    },
+    "D": {
+     "yea": 208,
+     "nay": 0,
+     "present": 0,
+     "not-voting": 5
+    },
+    "I": {
+     "yea": 1,
+     "nay": 0,
+     "present": 0,
+     "not-voting": 0
+    }
+   },
+   "source_url": "https://clerk.house.gov/evs/2026/roll342.xml"
+  },
   {
    "id": "senate-119-2-298",
    "chamber": "senate",

@@ -441,13 +441,13 @@
   "committee_id": "C00850420",
   "committee_name": "CISNEROS FOR CONGRESS",
   "coverage_start": "2025-01-01T00:00:00",
-  "coverage_end": "2026-10-14T00:00:00",
-  "receipts": 853124.16,
+  "coverage_end": "2026-11-23T00:00:00",
+  "receipts": 913806.29,
   "amounts": {
-   "individuals_200_or_less": 36593.75,
-   "individuals_over_200": 246986.0,
-   "pacs_and_parties": 552088.93,
-   "candidate_own": 9194.23,
+   "individuals_200_or_less": 36960.68,
+   "individuals_over_200": 255269.0,
+   "pacs_and_parties": 602688.93,
+   "candidate_own": 10626.43,
    "transfers_from_authorized": 0.0,
    "other_receipts": 2317.0
   },
@@ -458,11 +458,11 @@
    ],
    [
     "Individuals giving more than $200",
-    29
+    28
    ],
    [
     "PACs and party committees",
-    66
+    67
    ],
    [
     "Candidate’s own money",
@@ -470,22 +470,28 @@
    ]
   ],
   "donor_states": {
-   "itemized_total": 216066.0,
+   "itemized_total": 241771.0,
    "home_state": "CA",
-   "home_state_total": 132866.0,
-   "home_state_share": 61,
+   "home_state_total": 151466.0,
+   "home_state_share": 63,
    "top": [
     {
      "state": "CA",
      "state_full": "California",
-     "total": 132866.0,
-     "count": 134
+     "total": 151466.0,
+     "count": 153
     },
     {
      "state": "DC",
      "state_full": "District Of Columbia",
-     "total": 20750.0,
-     "count": 22
+     "total": 23250.0,
+     "count": 26
+    },
+    {
+     "state": "VA",
+     "state_full": "Virginia",
+     "total": 11250.0,
+     "count": 11
     },
     {
      "state": "NY",
@@ -494,16 +500,10 @@
      "count": 5
     },
     {
-     "state": "VA",
-     "state_full": "Virginia",
-     "total": 9250.0,
-     "count": 9
-    },
-    {
      "state": "FL",
      "state_full": "Florida",
-     "total": 7250.0,
-     "count": 4
+     "total": 7305.0,
+     "count": 7
     },
     {
      "state": "AZ",
@@ -520,20 +520,20 @@
     {
      "state": "MD",
      "state_full": "Maryland",
-     "total": 4000.0,
-     "count": 7
-    },
-    {
-     "state": "MA",
-     "state_full": "Massachusetts",
-     "total": 3500.0,
-     "count": 1
+     "total": 4500.0,
+     "count": 8
     },
     {
      "state": "NC",
      "state_full": "North Carolina",
      "total": 3500.0,
      "count": 1
+    },
+    {
+     "state": "CO",
+     "state_full": "Colorado",
+     "total": 3500.0,
+     "count": 2
     }
    ],
    "note": "Itemized donations from individuals (over $200), by the donor's state."
@@ -541,12 +541,12 @@
   "donor_employers": {
    "top": [
     {
-     "employer": "GROUND CONTROL BUSINESS MANAGEMENT",
+     "employer": "RING GROUP",
      "total": 7000.0,
      "count": 2
     },
     {
-     "employer": "RING GROUP",
+     "employer": "GROUND CONTROL BUSINESS MANAGEMENT",
      "total": 7000.0,
      "count": 2
     },
@@ -566,7 +566,12 @@
      "count": 9
     },
     {
-     "employer": "ARMY",
+     "employer": "WINDOW WORLD",
+     "total": 3500.0,
+     "count": 1
+    },
+    {
+     "employer": "PHILATRON INTERNATIONAL",
      "total": 3500.0,
      "count": 1
     },
@@ -576,17 +581,12 @@
      "count": 1
     },
     {
-     "employer": "PDT PARTNERS",
-     "total": 3500.0,
-     "count": 1
-    },
-    {
-     "employer": "ALSOP LOUIE PARTNERS",
-     "total": 3500.0,
-     "count": 1
-    },
-    {
      "employer": "RAAM CONSTRUCTION INC",
+     "total": 3500.0,
+     "count": 1
+    },
+    {
+     "employer": "ARMY",
      "total": 3500.0,
      "count": 1
     }
@@ -594,7 +594,7 @@
    "note": "Itemized donations from individuals (over $200), grouped by the employer donors listed, as spelled in FEC records. Retired, self-employed and not-employed entries are left out."
   }
  },
- "detail_fetched_ts": 1796217956.4071681,
+ "detail_fetched_ts": 1796907386.2015693,
  "sources": {
   "summary": "FEC candidate summary file (weball)",
   "pac_contributions": "FEC contributions from committees to candidates (pas2), direct and in-kind contributions; outside spending from independent expenditures in the same file",

@@ -1818,15 +1818,15 @@
   "committee_id": "C00548180",
   "committee_name": "WESTERMAN FOR CONGRESS",
   "coverage_start": "2025-01-01T00:00:00",
-  "coverage_end": "2026-10-14T00:00:00",
-  "receipts": 2975232.54,
+  "coverage_end": "2026-11-23T00:00:00",
+  "receipts": 3078110.32,
   "amounts": {
-   "individuals_200_or_less": 39279.92,
-   "individuals_over_200": 936293.33,
-   "pacs_and_parties": 1259300.0,
+   "individuals_200_or_less": 39615.86,
+   "individuals_over_200": 969343.33,
+   "pacs_and_parties": 1310000.0,
    "candidate_own": 0.0,
-   "transfers_from_authorized": 590084.51,
-   "other_receipts": 148170.57
+   "transfers_from_authorized": 597856.27,
+   "other_receipts": 159190.65
   },
   "types": [
    [
@@ -1971,7 +1971,7 @@
    "note": "Itemized donations from individuals (over $200), grouped by the employer donors listed, as spelled in FEC records. Retired, self-employed and not-employed entries are left out."
   }
  },
- "detail_fetched_ts": 1796217956.4071681,
+ "detail_fetched_ts": 1796907386.2015693,
  "sources": {
   "summary": "FEC candidate summary file (weball)",
   "pac_contributions": "FEC contributions from committees to candidates (pas2), direct and in-kind contributions; outside spending from independent expenditures in the same file",

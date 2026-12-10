@@ -739,12 +739,12 @@
   "committee_id": "C00498667",
   "committee_name": "MARK TAKANO FOR CONGRESS",
   "coverage_start": "2025-01-01T00:00:00",
-  "coverage_end": "2026-10-14T00:00:00",
-  "receipts": 1133983.78,
+  "coverage_end": "2026-11-23T00:00:00",
+  "receipts": 1255769.91,
   "amounts": {
-   "individuals_200_or_less": 123527.87,
-   "individuals_over_200": 499166.55,
-   "pacs_and_parties": 487300.0,
+   "individuals_200_or_less": 131622.33,
+   "individuals_over_200": 555859.22,
+   "pacs_and_parties": 544299.0,
    "candidate_own": 0.0,
    "transfers_from_authorized": 21401.77,
    "other_receipts": 0.0
@@ -859,16 +859,6 @@
      "count": 2
     },
     {
-     "employer": "WARNER BROTHERS",
-     "total": 7000.0,
-     "count": 2
-    },
-    {
-     "employer": "COLANTUONO, HIGHSMITH & WHATLEY, PC",
-     "total": 7000.0,
-     "count": 3
-    },
-    {
      "employer": "WELLS FARGO",
      "total": 7000.0,
      "count": 2
@@ -879,9 +869,19 @@
      "count": 2
     },
     {
-     "employer": "AR ASSET MANAGEMENT, INC.",
-     "total": 6000.0,
+     "employer": "COLANTUONO, HIGHSMITH & WHATLEY, PC",
+     "total": 7000.0,
      "count": 3
+    },
+    {
+     "employer": "WARNER BROTHERS",
+     "total": 7000.0,
+     "count": 2
+    },
+    {
+     "employer": "GRUEN ASSOCIATES",
+     "total": 6000.0,
+     "count": 2
     },
     {
      "employer": "APPLE",
@@ -892,7 +892,7 @@
    "note": "Itemized donations from individuals (over $200), grouped by the employer donors listed, as spelled in FEC records. Retired, self-employed and not-employed entries are left out."
   }
  },
- "detail_fetched_ts": 1796217956.4071681,
+ "detail_fetched_ts": 1796907386.2015693,
  "sources": {
   "summary": "FEC candidate summary file (weball)",
   "pac_contributions": "FEC contributions from committees to candidates (pas2), direct and in-kind contributions; outside spending from independent expenditures in the same file",

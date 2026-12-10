@@ -727,15 +727,15 @@
   "committee_id": "C00536680",
   "committee_name": "HUFFMAN FOR CONGRESS",
   "coverage_start": "2025-01-01T00:00:00",
-  "coverage_end": "2026-10-14T00:00:00",
-  "receipts": 1205633.57,
+  "coverage_end": "2026-11-23T00:00:00",
+  "receipts": 1267830.9,
   "amounts": {
-   "individuals_200_or_less": 67332.4,
-   "individuals_over_200": 633618.01,
-   "pacs_and_parties": 440744.87,
+   "individuals_200_or_less": 72878.29,
+   "individuals_over_200": 664984.01,
+   "pacs_and_parties": 463244.87,
    "candidate_own": 0.0,
    "transfers_from_authorized": 0.0,
-   "other_receipts": 61698.25
+   "other_receipts": 64483.69
   },
   "types": [
    [
@@ -837,14 +837,14 @@
      "count": 2
     },
     {
-     "employer": "ENS RESOURCES INC.",
-     "total": 7000.0,
-     "count": 7
-    },
-    {
      "employer": "PENULT PROJECTS INC.",
      "total": 7000.0,
      "count": 2
+    },
+    {
+     "employer": "ENS RESOURCES INC.",
+     "total": 7000.0,
+     "count": 7
     },
     {
      "employer": "ALTSHULER BERZON LLP",
@@ -852,24 +852,24 @@
      "count": 5
     },
     {
-     "employer": "WRIGHT INSTITUTE",
-     "total": 5500.0,
-     "count": 2
-    },
-    {
      "employer": "TAMALPAIS UNION SCHOOL DISTRICT",
      "total": 5500.0,
      "count": 3
     },
     {
-     "employer": "CBRE (COLDWELL BANKER RICHARD ELLIS GR",
-     "total": 4500.0,
+     "employer": "WRIGHT INSTITUTE",
+     "total": 5500.0,
      "count": 2
     },
     {
      "employer": "MARIN SANITARY SERVICE",
      "total": 4500.0,
      "count": 3
+    },
+    {
+     "employer": "CBRE (COLDWELL BANKER RICHARD ELLIS GR",
+     "total": 4500.0,
+     "count": 2
     },
     {
      "employer": "SEADRIFT REALTY, INC",
@@ -880,7 +880,7 @@
    "note": "Itemized donations from individuals (over $200), grouped by the employer donors listed, as spelled in FEC records. Retired, self-employed and not-employed entries are left out."
   }
  },
- "detail_fetched_ts": 1796217956.4071681,
+ "detail_fetched_ts": 1796907386.2015693,
  "sources": {
   "summary": "FEC candidate summary file (weball)",
   "pac_contributions": "FEC contributions from committees to candidates (pas2), direct and in-kind contributions; outside spending from independent expenditures in the same file",

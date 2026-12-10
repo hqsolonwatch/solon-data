@@ -893,28 +893,28 @@
   "committee_id": "C00289603",
   "committee_name": "LOFGREN FOR CONGRESS",
   "coverage_start": "2025-01-01T00:00:00",
-  "coverage_end": "2026-10-14T00:00:00",
-  "receipts": 1983394.32,
+  "coverage_end": "2026-11-23T00:00:00",
+  "receipts": 2109695.12,
   "amounts": {
-   "individuals_200_or_less": 486759.05,
-   "individuals_over_200": 751582.91,
-   "pacs_and_parties": 526812.99,
+   "individuals_200_or_less": 518633.78,
+   "individuals_over_200": 770199.67,
+   "pacs_and_parties": 582812.99,
    "candidate_own": 0.0,
-   "transfers_from_authorized": 212682.34,
+   "transfers_from_authorized": 232491.65,
    "other_receipts": 0.0
   },
   "types": [
    [
     "Individuals giving $200 or less",
-    27
+    28
    ],
    [
     "Individuals giving more than $200",
-    43
+    41
    ],
    [
     "PACs and party committees",
-    30
+    31
    ],
    [
     "Candidate’s own money",
@@ -922,58 +922,58 @@
    ]
   ],
   "donor_states": {
-   "itemized_total": 937700.48,
+   "itemized_total": 957007.9,
    "home_state": "CA",
-   "home_state_total": 686471.09,
+   "home_state_total": 697626.75,
    "home_state_share": 73,
    "top": [
     {
      "state": "CA",
      "state_full": "California",
-     "total": 686471.09,
-     "count": 3117
+     "total": 697626.75,
+     "count": 3200
     },
     {
      "state": "DC",
      "state_full": "District Of Columbia",
-     "total": 41240.0,
-     "count": 46
+     "total": 44515.0,
+     "count": 50
     },
     {
      "state": "NY",
      "state_full": "New York",
-     "total": 25116.0,
-     "count": 398
+     "total": 26428.5,
+     "count": 405
     },
     {
      "state": "TX",
      "state_full": "Texas",
-     "total": 22032.5,
-     "count": 217
+     "total": 22257.5,
+     "count": 226
     },
     {
      "state": "MD",
      "state_full": "Maryland",
-     "total": 19842.5,
-     "count": 95
+     "total": 21527.5,
+     "count": 102
     },
     {
      "state": "FL",
      "state_full": "Florida",
-     "total": 16185.5,
-     "count": 150
+     "total": 16270.5,
+     "count": 153
     },
     {
      "state": "MA",
      "state_full": "Massachusetts",
-     "total": 14132.5,
-     "count": 228
+     "total": 14425.0,
+     "count": 232
     },
     {
      "state": "AZ",
      "state_full": "Arizona",
-     "total": 12507.5,
-     "count": 151
+     "total": 12595.0,
+     "count": 157
     },
     {
      "state": "IL",
@@ -1018,27 +1018,27 @@
      "count": 7
     },
     {
-     "employer": "MARCUS & MILLICHAP",
-     "total": 7000.0,
-     "count": 2
-    },
-    {
-     "employer": "MONUMENT ADVOCACY",
-     "total": 7000.0,
-     "count": 2
-    },
-    {
-     "employer": "PARTNER AT KLEINER PERKINS CAUFIELD &",
-     "total": 7000.0,
-     "count": 2
-    },
-    {
      "employer": "NANOSOLAR, INC.",
      "total": 7000.0,
      "count": 2
     },
     {
-     "employer": "ICSI",
+     "employer": "NOTE EMPLOYED",
+     "total": 7000.0,
+     "count": 2
+    },
+    {
+     "employer": "A16Z",
+     "total": 7000.0,
+     "count": 2
+    },
+    {
+     "employer": "BALLISTIC VENTURES",
+     "total": 7000.0,
+     "count": 2
+    },
+    {
+     "employer": "MARCUS & MILLICHAP",
      "total": 7000.0,
      "count": 2
     }
@@ -1046,7 +1046,7 @@
    "note": "Itemized donations from individuals (over $200), grouped by the employer donors listed, as spelled in FEC records. Retired, self-employed and not-employed entries are left out."
   }
  },
- "detail_fetched_ts": 1796217956.4071681,
+ "detail_fetched_ts": 1796907386.2015693,
  "sources": {
   "summary": "FEC candidate summary file (weball)",
   "pac_contributions": "FEC contributions from committees to candidates (pas2), direct and in-kind contributions; outside spending from independent expenditures in the same file",

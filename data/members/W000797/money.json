@@ -1459,15 +1459,15 @@
   "committee_id": "C00385773",
   "committee_name": "DEBBIE WASSERMAN SCHULTZ FOR CONGRESS",
   "coverage_start": "2025-01-01T00:00:00",
-  "coverage_end": "2026-10-14T00:00:00",
-  "receipts": 3707925.05,
+  "coverage_end": "2026-11-23T00:00:00",
+  "receipts": 3790525.16,
   "amounts": {
-   "individuals_200_or_less": 114007.4,
-   "individuals_over_200": 2631724.92,
-   "pacs_and_parties": 903532.0,
+   "individuals_200_or_less": 122181.58,
+   "individuals_over_200": 2658391.92,
+   "pacs_and_parties": 948532.0,
    "candidate_own": 0.0,
    "transfers_from_authorized": 0.0,
-   "other_receipts": 57139.46
+   "other_receipts": 58948.39
   },
   "types": [
    [
@@ -1476,11 +1476,11 @@
    ],
    [
     "Individuals giving more than $200",
-    72
+    71
    ],
    [
     "PACs and party committees",
-    25
+    26
    ],
    [
     "Candidate’s own money",
@@ -1612,7 +1612,7 @@
    "note": "Itemized donations from individuals (over $200), grouped by the employer donors listed, as spelled in FEC records. Retired, self-employed and not-employed entries are left out."
   }
  },
- "detail_fetched_ts": 1796217956.4071681,
+ "detail_fetched_ts": 1796907386.2015693,
  "sources": {
   "summary": "FEC candidate summary file (weball)",
   "pac_contributions": "FEC contributions from committees to candidates (pas2), direct and in-kind contributions; outside spending from independent expenditures in the same file",

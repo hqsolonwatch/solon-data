@@ -1289,15 +1289,15 @@
   "committee_id": "C00578302",
   "committee_name": "LOU CORREA FOR CONGRESS",
   "coverage_start": "2025-01-01T00:00:00",
-  "coverage_end": "2026-10-14T00:00:00",
-  "receipts": 1493328.69,
+  "coverage_end": "2026-11-23T00:00:00",
+  "receipts": 1568545.02,
   "amounts": {
-   "individuals_200_or_less": 5127.39,
-   "individuals_over_200": 489179.75,
-   "pacs_and_parties": 838721.67,
+   "individuals_200_or_less": 7544.32,
+   "individuals_over_200": 526755.75,
+   "pacs_and_parties": 867721.67,
    "candidate_own": 0.0,
    "transfers_from_authorized": 18815.92,
-   "other_receipts": 125632.52
+   "other_receipts": 131855.92
   },
   "types": [
    [
@@ -1306,11 +1306,11 @@
    ],
    [
     "Individuals giving more than $200",
-    37
+    38
    ],
    [
     "PACs and party committees",
-    63
+    62
    ],
    [
     "Candidate’s own money",
@@ -1318,16 +1318,16 @@
    ]
   ],
   "donor_states": {
-   "itemized_total": 444478.67,
+   "itemized_total": 514348.67,
    "home_state": "CA",
-   "home_state_total": 300711.67,
-   "home_state_share": 68,
+   "home_state_total": 355831.67,
+   "home_state_share": 69,
    "top": [
     {
      "state": "CA",
      "state_full": "California",
-     "total": 300711.67,
-     "count": 266
+     "total": 355831.67,
+     "count": 308
     },
     {
      "state": "DC",
@@ -1338,8 +1338,8 @@
     {
      "state": "VA",
      "state_full": "Virginia",
-     "total": 15500.0,
-     "count": 17
+     "total": 19500.0,
+     "count": 19
     },
     {
      "state": "NY",
@@ -1350,31 +1350,31 @@
     {
      "state": "TX",
      "state_full": "Texas",
-     "total": 10500.0,
-     "count": 13
+     "total": 10750.0,
+     "count": 14
     },
     {
      "state": "FL",
      "state_full": "Florida",
-     "total": 9000.0,
-     "count": 11
+     "total": 10000.0,
+     "count": 12
+    },
+    {
+     "state": "MI",
+     "state_full": "Michigan",
+     "total": 9500.0,
+     "count": 7
+    },
+    {
+     "state": "AZ",
+     "state_full": "Arizona",
+     "total": 7500.0,
+     "count": 8
     },
     {
      "state": "NJ",
      "state_full": "New Jersey",
      "total": 7467.0,
-     "count": 7
-    },
-    {
-     "state": "MI",
-     "state_full": "Michigan",
-     "total": 6000.0,
-     "count": 6
-    },
-    {
-     "state": "AZ",
-     "state_full": "Arizona",
-     "total": 5500.0,
      "count": 7
     },
     {
@@ -1394,7 +1394,17 @@
      "count": 10
     },
     {
+     "employer": "LAW OFFICE OF JASPREET SINGH",
+     "total": 8500.0,
+     "count": 3
+    },
+    {
      "employer": "IRVING CHASE",
+     "total": 7000.0,
+     "count": 2
+    },
+    {
+     "employer": "ACT",
      "total": 7000.0,
      "count": 2
     },
@@ -1404,7 +1414,7 @@
      "count": 2
     },
     {
-     "employer": "ACT",
+     "employer": "PHILLIP RAMOS",
      "total": 7000.0,
      "count": 2
     },
@@ -1419,22 +1429,12 @@
      "count": 2
     },
     {
-     "employer": "CARGO SOLUTIONS",
-     "total": 5000.0,
-     "count": 2
-    },
-    {
      "employer": "KKR",
      "total": 5000.0,
      "count": 2
     },
     {
-     "employer": "GUARANTY CHEVROLET",
-     "total": 5000.0,
-     "count": 2
-    },
-    {
-     "employer": "SANDERSON J RAY DEVELOPMENT",
+     "employer": "TEHMINA AFZAL",
      "total": 5000.0,
      "count": 2
     }
@@ -1442,7 +1442,7 @@
    "note": "Itemized donations from individuals (over $200), grouped by the employer donors listed, as spelled in FEC records. Retired, self-employed and not-employed entries are left out."
   }
  },
- "detail_fetched_ts": 1796217956.4071681,
+ "detail_fetched_ts": 1796907386.2015693,
  "sources": {
   "summary": "FEC candidate summary file (weball)",
   "pac_contributions": "FEC contributions from committees to candidates (pas2), direct and in-kind contributions; outside spending from independent expenditures in the same file",

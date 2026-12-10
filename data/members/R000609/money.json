@@ -931,12 +931,12 @@
   "committee_id": "C00615294",
   "committee_name": "CITIZENS FOR JOHN RUTHERFORD",
   "coverage_start": "2025-01-01T00:00:00",
-  "coverage_end": "2026-10-14T00:00:00",
-  "receipts": 913650.12,
+  "coverage_end": "2026-11-23T00:00:00",
+  "receipts": 962424.06,
   "amounts": {
-   "individuals_200_or_less": 1184.44,
-   "individuals_over_200": 329807.34,
-   "pacs_and_parties": 569500.0,
+   "individuals_200_or_less": 1454.44,
+   "individuals_over_200": 355311.28,
+   "pacs_and_parties": 592500.0,
    "candidate_own": 0.0,
    "transfers_from_authorized": 11900.0,
    "other_receipts": 1000.0
@@ -948,11 +948,11 @@
    ],
    [
     "Individuals giving more than $200",
-    37
+    38
    ],
    [
     "PACs and party committees",
-    63
+    62
    ],
    [
     "Candidate’s own money",
@@ -960,16 +960,16 @@
    ]
   ],
   "donor_states": {
-   "itemized_total": 328262.08,
+   "itemized_total": 331664.34,
    "home_state": "FL",
-   "home_state_total": 172150.0,
-   "home_state_share": 52,
+   "home_state_total": 175020.0,
+   "home_state_share": 53,
    "top": [
     {
      "state": "FL",
      "state_full": "Florida",
-     "total": 172150.0,
-     "count": 132
+     "total": 175020.0,
+     "count": 137
     },
     {
      "state": "VA",
@@ -980,8 +980,8 @@
     {
      "state": "DC",
      "state_full": "District Of Columbia",
-     "total": 25004.08,
-     "count": 37
+     "total": 25536.34,
+     "count": 40
     },
     {
      "state": "CA",
@@ -1051,12 +1051,7 @@
      "count": 2
     },
     {
-     "employer": "ANDURIL INDUSTRIES INC",
-     "total": 7000.0,
-     "count": 2
-    },
-    {
-     "employer": "CLEARPATH ACTION",
+     "employer": "THE STELLAR GROUP",
      "total": 7000.0,
      "count": 2
     },
@@ -1066,7 +1061,17 @@
      "count": 2
     },
     {
+     "employer": "CROSS POTOMAC CONSULTING LLC",
+     "total": 7000.0,
+     "count": 7
+    },
+    {
      "employer": "ICEBREAKER STRATEGIES LLC",
+     "total": 7000.0,
+     "count": 2
+    },
+    {
+     "employer": "WARE CAPITAL",
      "total": 7000.0,
      "count": 2
     },
@@ -1074,17 +1079,12 @@
      "employer": "GC LAND DEVELOPEMENT INC",
      "total": 7000.0,
      "count": 2
-    },
-    {
-     "employer": "CROSS POTOMAC CONSULTING LLC",
-     "total": 7000.0,
-     "count": 7
     }
    ],
    "note": "Itemized donations from individuals (over $200), grouped by the employer donors listed, as spelled in FEC records. Retired, self-employed and not-employed entries are left out."
   }
  },
- "detail_fetched_ts": 1796217956.4071681,
+ "detail_fetched_ts": 1796907386.2015693,
  "sources": {
   "summary": "FEC candidate summary file (weball)",
   "pac_contributions": "FEC contributions from committees to candidates (pas2), direct and in-kind contributions; outside spending from independent expenditures in the same file",

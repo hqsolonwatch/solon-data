@@ -2993,15 +2993,15 @@
   "committee_id": "C00849844",
   "committee_name": "ELECTGABEEVANS.COM",
   "coverage_start": "2025-01-01T00:00:00",
-  "coverage_end": "2026-10-14T00:00:00",
-  "receipts": 7248105.93,
+  "coverage_end": "2026-11-23T00:00:00",
+  "receipts": 7802333.38,
   "amounts": {
-   "individuals_200_or_less": 1261677.42,
-   "individuals_over_200": 2009631.8,
-   "pacs_and_parties": 1793127.0,
+   "individuals_200_or_less": 1380670.72,
+   "individuals_over_200": 2290512.95,
+   "pacs_and_parties": 1866702.0,
    "candidate_own": 0.0,
-   "transfers_from_authorized": 2089386.96,
-   "other_receipts": 59271.42
+   "transfers_from_authorized": 2169900.5,
+   "other_receipts": 59535.88
   },
   "types": [
    [
@@ -3010,11 +3010,11 @@
    ],
    [
     "Individuals giving more than $200",
-    40
+    41
    ],
    [
     "PACs and party committees",
-    35
+    34
    ],
    [
     "Candidate’s own money",
@@ -3146,7 +3146,7 @@
    "note": "Itemized donations from individuals (over $200), grouped by the employer donors listed, as spelled in FEC records. Retired, self-employed and not-employed entries are left out."
   }
  },
- "detail_fetched_ts": 1796217956.4071681,
+ "detail_fetched_ts": 1796907386.2015693,
  "sources": {
   "summary": "FEC candidate summary file (weball)",
   "pac_contributions": "FEC contributions from committees to candidates (pas2), direct and in-kind contributions; outside spending from independent expenditures in the same file",

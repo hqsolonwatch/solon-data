@@ -2466,15 +2466,15 @@
   "committee_id": "C00822767",
   "committee_name": "RUDY FOR INDIANA",
   "coverage_start": "2025-01-01T00:00:00",
-  "coverage_end": "2026-10-14T00:00:00",
-  "receipts": 6577079.31,
+  "coverage_end": "2026-11-23T00:00:00",
+  "receipts": 7071188.45,
   "amounts": {
-   "individuals_200_or_less": 1555217.92,
-   "individuals_over_200": 2202021.9,
-   "pacs_and_parties": 1560763.72,
+   "individuals_200_or_less": 1656500.97,
+   "individuals_over_200": 2408920.99,
+   "pacs_and_parties": 1639187.27,
    "candidate_own": 0.0,
-   "transfers_from_authorized": 1217804.15,
-   "other_receipts": 39267.51
+   "transfers_from_authorized": 1325121.61,
+   "other_receipts": 39428.5
   },
   "types": [
    [
@@ -2619,7 +2619,7 @@
    "note": "Itemized donations from individuals (over $200), grouped by the employer donors listed, as spelled in FEC records. Retired, self-employed and not-employed entries are left out."
   }
  },
- "detail_fetched_ts": 1796217956.4071681,
+ "detail_fetched_ts": 1796907386.2015693,
  "sources": {
   "summary": "FEC candidate summary file (weball)",
   "pac_contributions": "FEC contributions from committees to candidates (pas2), direct and in-kind contributions; outside spending from independent expenditures in the same file",

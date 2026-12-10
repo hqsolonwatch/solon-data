@@ -1205,15 +1205,15 @@
   "committee_id": "C00639146",
   "committee_name": "JOSH HARDER FOR CONGRESS",
   "coverage_start": "2025-01-01T00:00:00",
-  "coverage_end": "2026-10-14T00:00:00",
-  "receipts": 4490401.33,
+  "coverage_end": "2026-11-23T00:00:00",
+  "receipts": 4578219.03,
   "amounts": {
-   "individuals_200_or_less": 423535.23,
-   "individuals_over_200": 2820201.63,
-   "pacs_and_parties": 577314.74,
+   "individuals_200_or_less": 435879.39,
+   "individuals_over_200": 2892589.14,
+   "pacs_and_parties": 610314.74,
    "candidate_own": 0.0,
-   "transfers_from_authorized": 145542.79,
-   "other_receipts": 496168.73
+   "transfers_from_authorized": 149091.14,
+   "other_receipts": 462706.4
   },
   "types": [
    [
@@ -1222,11 +1222,11 @@
    ],
    [
     "Individuals giving more than $200",
-    74
+    73
    ],
    [
     "PACs and party committees",
-    15
+    16
    ],
    [
     "Candidate’s own money",
@@ -1358,7 +1358,7 @@
    "note": "Itemized donations from individuals (over $200), grouped by the employer donors listed, as spelled in FEC records. Retired, self-employed and not-employed entries are left out."
   }
  },
- "detail_fetched_ts": 1796217956.4071681,
+ "detail_fetched_ts": 1796907386.2015693,
  "sources": {
   "summary": "FEC candidate summary file (weball)",
   "pac_contributions": "FEC contributions from committees to candidates (pas2), direct and in-kind contributions; outside spending from independent expenditures in the same file",

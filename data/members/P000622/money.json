@@ -1127,14 +1127,14 @@
   "committee_id": "C00893594",
   "committee_name": "FRIENDS OF JIMMY PATRONIS, INC.",
   "coverage_start": "2024-12-03T00:00:00",
-  "coverage_end": "2026-10-14T00:00:00",
-  "receipts": 4467312.53,
+  "coverage_end": "2026-11-23T00:00:00",
+  "receipts": 4581620.72,
   "amounts": {
-   "individuals_200_or_less": 981965.85,
-   "individuals_over_200": 2634005.31,
-   "pacs_and_parties": 676300.0,
+   "individuals_200_or_less": 1015370.79,
+   "individuals_over_200": 2677611.69,
+   "pacs_and_parties": 711300.01,
    "candidate_own": 12000.0,
-   "transfers_from_authorized": 155263.88,
+   "transfers_from_authorized": 157092.53,
    "other_receipts": 0.0
   },
   "types": [
@@ -1280,7 +1280,7 @@
    "note": "Itemized donations from individuals (over $200), grouped by the employer donors listed, as spelled in FEC records. Retired, self-employed and not-employed entries are left out."
   }
  },
- "detail_fetched_ts": 1796217956.4071681,
+ "detail_fetched_ts": 1796907386.2015693,
  "sources": {
   "summary": "FEC candidate summary file (weball)",
   "pac_contributions": "FEC contributions from committees to candidates (pas2), direct and in-kind contributions; outside spending from independent expenditures in the same file",

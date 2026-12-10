@@ -571,28 +571,28 @@
   "committee_id": "C00836767",
   "committee_name": "YASSAMIN ANSARI FOR CONGRESS",
   "coverage_start": "2025-01-01T00:00:00",
-  "coverage_end": "2026-10-14T00:00:00",
-  "receipts": 1697729.13,
+  "coverage_end": "2026-11-23T00:00:00",
+  "receipts": 1844544.89,
   "amounts": {
-   "individuals_200_or_less": 226626.18,
-   "individuals_over_200": 1090302.75,
-   "pacs_and_parties": 253033.0,
-   "candidate_own": 65704.6,
-   "transfers_from_authorized": 53293.85,
-   "other_receipts": 2755.83
+   "individuals_200_or_less": 269499.31,
+   "individuals_over_200": 1119179.0,
+   "pacs_and_parties": 286533.0,
+   "candidate_own": 68626.67,
+   "transfers_from_authorized": 91355.25,
+   "other_receipts": 3338.74
   },
   "types": [
    [
     "Individuals giving $200 or less",
-    14
+    16
    ],
    [
     "Individuals giving more than $200",
-    67
+    64
    ],
    [
     "PACs and party committees",
-    15
+    16
    ],
    [
     "Candidate’s own money",
@@ -686,14 +686,14 @@
      "count": 5
     },
     {
-     "employer": "HOME CREATIONS",
-     "total": 9000.0,
-     "count": 5
-    },
-    {
      "employer": "JAREN CORPORATION",
      "total": 9000.0,
      "count": 4
+    },
+    {
+     "employer": "HOME CREATIONS",
+     "total": 9000.0,
+     "count": 5
     },
     {
      "employer": "GROSSMAN COMPANY PROPERTIES",
@@ -706,25 +706,25 @@
      "count": 3
     },
     {
-     "employer": "STARTITUP",
+     "employer": "SALKHI PETROLEUM",
      "total": 7000.0,
      "count": 2
     },
     {
-     "employer": "POLARIS PARTNERS",
+     "employer": "EVERGREEN WEALTH",
      "total": 7000.0,
      "count": 2
     },
     {
-     "employer": "BN DEALERSHIPS",
+     "employer": "PERKINS COIE LLP",
      "total": 7000.0,
-     "count": 2
+     "count": 4
     }
    ],
    "note": "Itemized donations from individuals (over $200), grouped by the employer donors listed, as spelled in FEC records. Retired, self-employed and not-employed entries are left out."
   }
  },
- "detail_fetched_ts": 1796217956.4071681,
+ "detail_fetched_ts": 1796907386.2015693,
  "sources": {
   "summary": "FEC candidate summary file (weball)",
   "pac_contributions": "FEC contributions from committees to candidates (pas2), direct and in-kind contributions; outside spending from independent expenditures in the same file",

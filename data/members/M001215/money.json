@@ -3917,28 +3917,28 @@
   "committee_id": "C00558825",
   "committee_name": "MILLER-MEEKS FOR CONGRESS",
   "coverage_start": "2025-01-01T00:00:00",
-  "coverage_end": "2026-10-14T00:00:00",
-  "receipts": 9101897.68,
+  "coverage_end": "2026-11-23T00:00:00",
+  "receipts": 9723190.65,
   "amounts": {
-   "individuals_200_or_less": 1333694.13,
-   "individuals_over_200": 2837211.12,
-   "pacs_and_parties": 2870804.99,
+   "individuals_200_or_less": 1530549.78,
+   "individuals_over_200": 3108065.01,
+   "pacs_and_parties": 2969679.99,
    "candidate_own": 19207.43,
-   "transfers_from_authorized": 1854755.56,
-   "other_receipts": 106433.41
+   "transfers_from_authorized": 1905803.85,
+   "other_receipts": 110093.55
   },
   "types": [
    [
     "Individuals giving $200 or less",
-    19
+    20
    ],
    [
     "Individuals giving more than $200",
-    40
+    41
    ],
    [
     "PACs and party committees",
-    41
+    39
    ],
    [
     "Candidate’s own money",
@@ -4070,7 +4070,7 @@
    "note": "Itemized donations from individuals (over $200), grouped by the employer donors listed, as spelled in FEC records. Retired, self-employed and not-employed entries are left out."
   }
  },
- "detail_fetched_ts": 1796217956.4071681,
+ "detail_fetched_ts": 1796907386.2015693,
  "sources": {
   "summary": "FEC candidate summary file (weball)",
   "pac_contributions": "FEC contributions from committees to candidates (pas2), direct and in-kind contributions; outside spending from independent expenditures in the same file",

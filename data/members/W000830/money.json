@@ -1565,20 +1565,20 @@
   "committee_id": "C00834028",
   "committee_name": "GEORGE WHITESIDES FOR CONGRESS",
   "coverage_start": "2025-01-01T00:00:00",
-  "coverage_end": "2026-10-14T00:00:00",
-  "receipts": 4512697.32,
+  "coverage_end": "2026-11-23T00:00:00",
+  "receipts": 4709910.47,
   "amounts": {
-   "individuals_200_or_less": 415253.12,
-   "individuals_over_200": 2753960.74,
-   "pacs_and_parties": 757498.76,
+   "individuals_200_or_less": 432386.01,
+   "individuals_over_200": 2853732.25,
+   "pacs_and_parties": 801498.76,
    "candidate_own": 0.0,
-   "transfers_from_authorized": 489652.9,
-   "other_receipts": 8931.49
+   "transfers_from_authorized": 521108.86,
+   "other_receipts": 13784.28
   },
   "types": [
    [
     "Individuals giving $200 or less",
-    11
+    10
    ],
    [
     "Individuals giving more than $200",
@@ -1586,7 +1586,7 @@
    ],
    [
     "PACs and party committees",
-    19
+    20
    ],
    [
     "Candidate’s own money",
@@ -1718,7 +1718,7 @@
    "note": "Itemized donations from individuals (over $200), grouped by the employer donors listed, as spelled in FEC records. Retired, self-employed and not-employed entries are left out."
   }
  },
- "detail_fetched_ts": 1796217956.4071681,
+ "detail_fetched_ts": 1796907386.2015693,
  "sources": {
   "summary": "FEC candidate summary file (weball)",
   "pac_contributions": "FEC contributions from committees to candidates (pas2), direct and in-kind contributions; outside spending from independent expenditures in the same file",

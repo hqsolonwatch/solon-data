@@ -1397,15 +1397,15 @@
   "committee_id": "C00716720",
   "committee_name": "HICKENLOOPER FOR COLORADO",
   "coverage_start": "2025-01-01T00:00:00",
-  "coverage_end": "2026-10-14T00:00:00",
-  "receipts": 9529276.87,
+  "coverage_end": "2026-11-23T00:00:00",
+  "receipts": 9912669.87,
   "amounts": {
-   "individuals_200_or_less": 1636436.28,
-   "individuals_over_200": 5029321.82,
-   "pacs_and_parties": 1130195.77,
+   "individuals_200_or_less": 1704296.76,
+   "individuals_over_200": 5172900.72,
+   "pacs_and_parties": 1186795.77,
    "candidate_own": 0.0,
-   "transfers_from_authorized": 1504746.07,
-   "other_receipts": 193987.44
+   "transfers_from_authorized": 1612087.39,
+   "other_receipts": 200944.66
   },
   "types": [
    [
@@ -1414,11 +1414,11 @@
    ],
    [
     "Individuals giving more than $200",
-    65
+    64
    ],
    [
     "PACs and party committees",
-    14
+    15
    ],
    [
     "Candidate’s own money",
@@ -1550,7 +1550,7 @@
    "note": "Itemized donations from individuals (over $200), grouped by the employer donors listed, as spelled in FEC records. Retired, self-employed and not-employed entries are left out."
   }
  },
- "detail_fetched_ts": 1796217956.4071681,
+ "detail_fetched_ts": 1796907386.2015693,
  "sources": {
   "summary": "FEC candidate summary file (weball)",
   "pac_contributions": "FEC contributions from committees to candidates (pas2), direct and in-kind contributions; outside spending from independent expenditures in the same file",

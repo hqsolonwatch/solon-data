@@ -1517,14 +1517,14 @@
   "committee_id": "C00807628",
   "committee_name": "JARED MOSKOWITZ FOR CONGRESS",
   "coverage_start": "2025-01-01T00:00:00",
-  "coverage_end": "2026-10-14T00:00:00",
-  "receipts": 5710776.47,
+  "coverage_end": "2026-11-23T00:00:00",
+  "receipts": 6566546.62,
   "amounts": {
-   "individuals_200_or_less": 726143.11,
-   "individuals_over_200": 3442997.46,
-   "pacs_and_parties": 945209.9,
+   "individuals_200_or_less": 799385.94,
+   "individuals_over_200": 3907337.0,
+   "pacs_and_parties": 1041890.94,
    "candidate_own": 0.0,
-   "transfers_from_authorized": 594500.0,
+   "transfers_from_authorized": 787494.24,
    "other_receipts": 0.0
   },
   "types": [
@@ -1534,11 +1534,11 @@
    ],
    [
     "Individuals giving more than $200",
-    67
+    68
    ],
    [
     "PACs and party committees",
-    19
+    18
    ],
    [
     "Candidate’s own money",
@@ -1670,7 +1670,7 @@
    "note": "Itemized donations from individuals (over $200), grouped by the employer donors listed, as spelled in FEC records. Retired, self-employed and not-employed entries are left out."
   }
  },
- "detail_fetched_ts": 1796217956.4071681,
+ "detail_fetched_ts": 1796907386.2015693,
  "sources": {
   "summary": "FEC candidate summary file (weball)",
   "pac_contributions": "FEC contributions from committees to candidates (pas2), direct and in-kind contributions; outside spending from independent expenditures in the same file",

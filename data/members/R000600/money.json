@@ -112,12 +112,12 @@
   "committee_id": "C00393041",
   "committee_name": "FRIENDS OF AMATA",
   "coverage_start": "2025-01-01T00:00:00",
-  "coverage_end": "2026-10-14T00:00:00",
-  "receipts": 60716.44,
+  "coverage_end": "2026-11-23T00:00:00",
+  "receipts": 73316.44,
   "amounts": {
    "individuals_200_or_less": 100.0,
-   "individuals_over_200": 27300.0,
-   "pacs_and_parties": 32000.0,
+   "individuals_over_200": 32300.0,
+   "pacs_and_parties": 39600.0,
    "candidate_own": 0.0,
    "transfers_from_authorized": 1316.44,
    "other_receipts": 0.0
@@ -129,11 +129,11 @@
    ],
    [
     "Individuals giving more than $200",
-    46
+    45
    ],
    [
     "PACs and party committees",
-    54
+    55
    ],
    [
     "Candidate’s own money",
@@ -141,7 +141,7 @@
    ]
   ],
   "donor_states": {
-   "itemized_total": 24300.0,
+   "itemized_total": 25300.0,
    "home_state": "AS",
    "home_state_total": 0.0,
    "home_state_share": 0,
@@ -153,15 +153,15 @@
      "count": 4
     },
     {
+     "state": "CA",
+     "state_full": "California",
+     "total": 4000.0,
+     "count": 2
+    },
+    {
      "state": "VA",
      "state_full": "Virginia",
      "total": 3300.0,
-     "count": 1
-    },
-    {
-     "state": "CA",
-     "state_full": "California",
-     "total": 3000.0,
      "count": 1
     },
     {
@@ -188,14 +188,14 @@
   "donor_employers": {
    "top": [
     {
-     "employer": "AMERICAN TUNA ASSOCIATION",
-     "total": 5000.0,
-     "count": 2
-    },
-    {
      "employer": "STEAMSHIP TRADE ASSOCIATION",
      "total": 5000.0,
      "count": 1
+    },
+    {
+     "employer": "AMERICAN TUNA ASSOCIATION",
+     "total": 5000.0,
+     "count": 2
     },
     {
      "employer": "WILLIAM LFPLC",
@@ -203,12 +203,12 @@
      "count": 1
     },
     {
-     "employer": "7 BROTHERS",
+     "employer": "GA PORTS AUTHORITY",
      "total": 2000.0,
      "count": 1
     },
     {
-     "employer": "GA PORTS AUTHORITY",
+     "employer": "7 BROTHERS",
      "total": 2000.0,
      "count": 1
     }
@@ -216,7 +216,7 @@
    "note": "Itemized donations from individuals (over $200), grouped by the employer donors listed, as spelled in FEC records. Retired, self-employed and not-employed entries are left out."
   }
  },
- "detail_fetched_ts": 1796217956.4071681,
+ "detail_fetched_ts": 1796907386.2015693,
  "sources": {
   "summary": "FEC candidate summary file (weball)",
   "pac_contributions": "FEC contributions from committees to candidates (pas2), direct and in-kind contributions; outside spending from independent expenditures in the same file",

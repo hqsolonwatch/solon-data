@@ -287,15 +287,15 @@
   "committee_id": "C00933036",
   "committee_name": "DR. AISHA WAHAB FOR CONGRESS",
   "coverage_start": "2026-01-01T00:00:00",
-  "coverage_end": "2026-10-14T00:00:00",
-  "receipts": 1214546.85,
+  "coverage_end": "2026-11-23T00:00:00",
+  "receipts": 1297345.43,
   "amounts": {
-   "individuals_200_or_less": 124652.01,
-   "individuals_over_200": 805766.98,
-   "pacs_and_parties": 244483.03,
+   "individuals_200_or_less": 133066.2,
+   "individuals_over_200": 844853.23,
+   "pacs_and_parties": 279483.03,
    "candidate_own": 38500.0,
    "transfers_from_authorized": 0.0,
-   "other_receipts": 209.83
+   "other_receipts": 497.77
   },
   "types": [
    [
@@ -304,11 +304,11 @@
    ],
    [
     "Individuals giving more than $200",
-    67
+    65
    ],
    [
     "PACs and party committees",
-    20
+    22
    ],
    [
     "Candidate’s own money",
@@ -316,70 +316,70 @@
    ]
   ],
   "donor_states": {
-   "itemized_total": 553050.55,
+   "itemized_total": 717766.19,
    "home_state": "CA",
-   "home_state_total": 485013.52,
-   "home_state_share": 88,
+   "home_state_total": 599973.49,
+   "home_state_share": 84,
    "top": [
     {
      "state": "CA",
      "state_full": "California",
-     "total": 485013.52,
-     "count": 557
-    },
-    {
-     "state": "TX",
-     "state_full": "Texas",
-     "total": 14000.0,
-     "count": 9
-    },
-    {
-     "state": "WA",
-     "state_full": "Washington",
-     "total": 10950.0,
-     "count": 10
-    },
-    {
-     "state": "IL",
-     "state_full": "Illinois",
-     "total": 7949.5,
-     "count": 9
-    },
-    {
-     "state": "NY",
-     "state_full": "New York",
-     "total": 7659.37,
-     "count": 8
-    },
-    {
-     "state": "MD",
-     "state_full": "Maryland",
-     "total": 5582.5,
-     "count": 8
-    },
-    {
-     "state": "NJ",
-     "state_full": "New Jersey",
-     "total": 3988.7,
-     "count": 2
+     "total": 599973.49,
+     "count": 669
     },
     {
      "state": "VA",
      "state_full": "Virginia",
-     "total": 3230.0,
-     "count": 8
+     "total": 18880.0,
+     "count": 23
+    },
+    {
+     "state": "NY",
+     "state_full": "New York",
+     "total": 16198.33,
+     "count": 16
+    },
+    {
+     "state": "TX",
+     "state_full": "Texas",
+     "total": 15050.0,
+     "count": 11
+    },
+    {
+     "state": "WA",
+     "state_full": "Washington",
+     "total": 12700.0,
+     "count": 13
+    },
+    {
+     "state": "IL",
+     "state_full": "Illinois",
+     "total": 11943.98,
+     "count": 12
+    },
+    {
+     "state": "NJ",
+     "state_full": "New Jersey",
+     "total": 9488.7,
+     "count": 5
+    },
+    {
+     "state": "MD",
+     "state_full": "Maryland",
+     "total": 7582.5,
+     "count": 10
     },
     {
      "state": "DC",
      "state_full": "District Of Columbia",
-     "total": 2466.4,
-     "count": 4
+     "total": 5966.4,
+     "count": 5
     },
     {
      "state": "MA",
      "state_full": "Massachusetts",
-     "total": 1811.03,
-     "count": 3
+     "total": 3811.03,
+     "count": 5
     }
    ],
    "note": "Itemized donations from individuals (over $200), by the donor's state."
@@ -397,7 +397,7 @@
      "count": 3
     },
     {
-     "employer": "OPERATIVO",
+     "employer": "ADVANCED MICRO DEVICES (AMD)",
      "total": 7000.0,
      "count": 2
     },
@@ -407,17 +407,17 @@
      "count": 2
     },
     {
-     "employer": "EPLANET CAPITAL",
-     "total": 7000.0,
-     "count": 2
-    },
-    {
-     "employer": "ADVANCED MICRO DEVICES (AMD)",
-     "total": 7000.0,
-     "count": 2
-    },
-    {
      "employer": "CAVIUM",
+     "total": 7000.0,
+     "count": 2
+    },
+    {
+     "employer": "TRANS ALLIANCE",
+     "total": 7000.0,
+     "count": 2
+    },
+    {
+     "employer": "OPERATIVO",
      "total": 7000.0,
      "count": 2
     },
@@ -427,7 +427,7 @@
      "count": 2
     },
     {
-     "employer": "TRANS ALLIANCE",
+     "employer": "EPLANET CAPITAL",
      "total": 7000.0,
      "count": 2
     },
@@ -440,7 +440,7 @@
    "note": "Itemized donations from individuals (over $200), grouped by the employer donors listed, as spelled in FEC records. Retired, self-employed and not-employed entries are left out."
   }
  },
- "detail_fetched_ts": 1796217956.4071681,
+ "detail_fetched_ts": 1796907386.2015693,
  "sources": {
   "summary": "FEC candidate summary file (weball)",
   "pac_contributions": "FEC contributions from committees to candidates (pas2), direct and in-kind contributions; outside spending from independent expenditures in the same file",

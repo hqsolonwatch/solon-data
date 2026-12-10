@@ -435,24 +435,24 @@
   "committee_id": "C00723916",
   "committee_name": "MARY MILLER FOR CONGRESS",
   "coverage_start": "2025-01-01T00:00:00",
-  "coverage_end": "2026-10-14T00:00:00",
-  "receipts": 1862237.52,
+  "coverage_end": "2026-11-23T00:00:00",
+  "receipts": 2166007.06,
   "amounts": {
-   "individuals_200_or_less": 1040813.89,
-   "individuals_over_200": 597850.92,
-   "pacs_and_parties": 187098.44,
+   "individuals_200_or_less": 1227911.0,
+   "individuals_over_200": 676212.01,
+   "pacs_and_parties": 202098.44,
    "candidate_own": 100.0,
-   "transfers_from_authorized": 31130.37,
+   "transfers_from_authorized": 54441.71,
    "other_receipts": 1000.0
   },
   "types": [
    [
     "Individuals giving $200 or less",
-    57
+    58
    ],
    [
     "Individuals giving more than $200",
-    33
+    32
    ],
    [
     "PACs and party committees",
@@ -588,7 +588,7 @@
    "note": "Itemized donations from individuals (over $200), grouped by the employer donors listed, as spelled in FEC records. Retired, self-employed and not-employed entries are left out."
   }
  },
- "detail_fetched_ts": 1796217956.4071681,
+ "detail_fetched_ts": 1796907386.2015693,
  "sources": {
   "summary": "FEC candidate summary file (weball)",
   "pac_contributions": "FEC contributions from committees to candidates (pas2), direct and in-kind contributions; outside spending from independent expenditures in the same file",

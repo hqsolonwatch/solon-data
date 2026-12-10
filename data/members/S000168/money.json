@@ -1149,15 +1149,15 @@
   "committee_id": "C00714261",
   "committee_name": "SALAZAR FOR CONGRESS",
   "coverage_start": "2025-01-01T00:00:00",
-  "coverage_end": "2026-10-14T00:00:00",
-  "receipts": 2519401.34,
+  "coverage_end": "2026-11-23T00:00:00",
+  "receipts": 2775300.0,
   "amounts": {
-   "individuals_200_or_less": 20748.75,
-   "individuals_over_200": 618700.62,
-   "pacs_and_parties": 742578.55,
+   "individuals_200_or_less": 22429.61,
+   "individuals_over_200": 667308.32,
+   "pacs_and_parties": 912378.55,
    "candidate_own": 2492.77,
-   "transfers_from_authorized": 1068659.86,
-   "other_receipts": 66130.18
+   "transfers_from_authorized": 1073337.45,
+   "other_receipts": 97262.69
   },
   "types": [
    [
@@ -1166,11 +1166,11 @@
    ],
    [
     "Individuals giving more than $200",
-    45
+    42
    ],
    [
     "PACs and party committees",
-    54
+    57
    ],
    [
     "Candidate’s own money",
@@ -1178,46 +1178,52 @@
    ]
   ],
   "donor_states": {
-   "itemized_total": 1596506.57,
+   "itemized_total": 1893025.58,
    "home_state": "FL",
-   "home_state_total": 1324812.24,
+   "home_state_total": 1570245.89,
    "home_state_share": 83,
    "top": [
     {
      "state": "FL",
      "state_full": "Florida",
-     "total": 1324812.24,
-     "count": 758
+     "total": 1570245.89,
+     "count": 903
     },
     {
      "state": "TX",
      "state_full": "Texas",
-     "total": 61665.73,
-     "count": 38
+     "total": 68327.23,
+     "count": 45
     },
     {
      "state": "NY",
      "state_full": "New York",
-     "total": 49626.35,
-     "count": 25
+     "total": 63951.35,
+     "count": 30
     },
     {
      "state": "VA",
      "state_full": "Virginia",
-     "total": 32670.78,
-     "count": 37
+     "total": 33703.84,
+     "count": 38
     },
     {
      "state": "IL",
      "state_full": "Illinois",
-     "total": 22000.0,
-     "count": 9
+     "total": 23000.0,
+     "count": 11
     },
     {
      "state": "CA",
      "state_full": "California",
-     "total": 20812.25,
-     "count": 36
+     "total": 22422.25,
+     "count": 42
+    },
+    {
+     "state": "MD",
+     "state_full": "Maryland",
+     "total": 11071.91,
+     "count": 12
     },
     {
      "state": "NC",
@@ -1226,22 +1232,16 @@
      "count": 5
     },
     {
-     "state": "MD",
-     "state_full": "Maryland",
-     "total": 9571.91,
-     "count": 9
+     "state": "TN",
+     "state_full": "Tennessee",
+     "total": 10099.17,
+     "count": 3
     },
     {
      "state": "DC",
      "state_full": "District Of Columbia",
-     "total": 9000.0,
-     "count": 13
-    },
-    {
-     "state": "LA",
-     "state_full": "Louisiana",
-     "total": 8500.0,
-     "count": 4
+     "total": 9500.0,
+     "count": 14
     }
    ],
    "note": "Itemized donations from individuals (over $200), by the donor's state."
@@ -1249,9 +1249,9 @@
   "donor_employers": {
    "top": [
     {
-     "employer": "EVENTSTAR",
+     "employer": "ES WINDOWS",
      "total": 21000.0,
-     "count": 6
+     "count": 5
     },
     {
      "employer": "LEON MEDICAL CENTERS",
@@ -1259,22 +1259,12 @@
      "count": 6
     },
     {
-     "employer": "ES WINDOWS",
+     "employer": "EVENTSTAR",
      "total": 21000.0,
-     "count": 5
+     "count": 6
     },
     {
      "employer": "SOUTH MIAMI OBGYN ASSOCIATES",
-     "total": 14000.0,
-     "count": 6
-    },
-    {
-     "employer": "BIRACH BROADCASTING CORP",
-     "total": 14000.0,
-     "count": 6
-    },
-    {
-     "employer": "ICI HOMES",
      "total": 14000.0,
      "count": 6
     },
@@ -1284,9 +1274,19 @@
      "count": 5
     },
     {
+     "employer": "BIRACH BROADCASTING CORP",
+     "total": 14000.0,
+     "count": 6
+    },
+    {
      "employer": "TECNOGLASS",
      "total": 14000.0,
      "count": 7
+    },
+    {
+     "employer": "ICI HOMES",
+     "total": 14000.0,
+     "count": 6
     },
     {
      "employer": "CRESCENT HEIGHTS",
@@ -1302,7 +1302,7 @@
    "note": "Itemized donations from individuals (over $200), grouped by the employer donors listed, as spelled in FEC records. Retired, self-employed and not-employed entries are left out."
   }
  },
- "detail_fetched_ts": 1796217956.4071681,
+ "detail_fetched_ts": 1796907386.2015693,
  "sources": {
   "summary": "FEC candidate summary file (weball)",
   "pac_contributions": "FEC contributions from committees to candidates (pas2), direct and in-kind contributions; outside spending from independent expenditures in the same file",

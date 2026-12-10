@@ -1549,14 +1549,14 @@
   "committee_id": "C00706267",
   "committee_name": "ASHLEY FOR IOWA",
   "coverage_start": "2025-01-01T00:00:00",
-  "coverage_end": "2026-10-14T00:00:00",
-  "receipts": 14147972.57,
+  "coverage_end": "2026-11-23T00:00:00",
+  "receipts": 15598096.6,
   "amounts": {
-   "individuals_200_or_less": 1552759.11,
-   "individuals_over_200": 5962004.47,
-   "pacs_and_parties": 2721800.07,
+   "individuals_200_or_less": 1663682.21,
+   "individuals_over_200": 6398072.66,
+   "pacs_and_parties": 2891650.07,
    "candidate_own": 0.0,
-   "transfers_from_authorized": 3907935.02,
+   "transfers_from_authorized": 4641217.76,
    "other_receipts": 0.0
   },
   "types": [
@@ -1566,11 +1566,11 @@
    ],
    [
     "Individuals giving more than $200",
-    58
+    59
    ],
    [
     "PACs and party committees",
-    27
+    26
    ],
    [
     "Candidate’s own money",
@@ -1702,7 +1702,7 @@
    "note": "Itemized donations from individuals (over $200), grouped by the employer donors listed, as spelled in FEC records. Retired, self-employed and not-employed entries are left out."
   }
  },
- "detail_fetched_ts": 1796217956.4071681,
+ "detail_fetched_ts": 1796907386.2015693,
  "sources": {
   "summary": "FEC candidate summary file (weball)",
   "pac_contributions": "FEC contributions from committees to candidates (pas2), direct and in-kind contributions; outside spending from independent expenditures in the same file",

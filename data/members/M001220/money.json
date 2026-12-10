@@ -1261,20 +1261,20 @@
   "committee_id": "C00791392",
   "committee_name": "MORGAN MCGARVEY FOR CONGRESS",
   "coverage_start": "2025-01-01T00:00:00",
-  "coverage_end": "2026-10-14T00:00:00",
-  "receipts": 1998328.22,
+  "coverage_end": "2026-11-23T00:00:00",
+  "receipts": 2147798.09,
   "amounts": {
-   "individuals_200_or_less": 172445.55,
-   "individuals_over_200": 869585.0,
-   "pacs_and_parties": 716889.78,
+   "individuals_200_or_less": 177168.58,
+   "individuals_over_200": 923085.0,
+   "pacs_and_parties": 786889.78,
    "candidate_own": 0.0,
-   "transfers_from_authorized": 182994.7,
-   "other_receipts": 56321.77
+   "transfers_from_authorized": 200397.2,
+   "other_receipts": 60166.11
   },
   "types": [
    [
     "Individuals giving $200 or less",
-    10
+    9
    ],
    [
     "Individuals giving more than $200",
@@ -1282,7 +1282,7 @@
    ],
    [
     "PACs and party committees",
-    41
+    42
    ],
    [
     "Candidate’s own money",
@@ -1414,7 +1414,7 @@
    "note": "Itemized donations from individuals (over $200), grouped by the employer donors listed, as spelled in FEC records. Retired, self-employed and not-employed entries are left out."
   }
  },
- "detail_fetched_ts": 1796217956.4071681,
+ "detail_fetched_ts": 1796907386.2015693,
  "sources": {
   "summary": "FEC candidate summary file (weball)",
   "pac_contributions": "FEC contributions from committees to candidates (pas2), direct and in-kind contributions; outside spending from independent expenditures in the same file",

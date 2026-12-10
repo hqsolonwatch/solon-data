@@ -968,15 +968,15 @@
   "committee_id": "C00313247",
   "committee_name": "ROBERT ADERHOLT FOR CONGRESS",
   "coverage_start": "2025-01-01T00:00:00",
-  "coverage_end": "2026-10-14T00:00:00",
-  "receipts": 1238586.19,
+  "coverage_end": "2026-11-23T00:00:00",
+  "receipts": 1311687.18,
   "amounts": {
-   "individuals_200_or_less": 16678.87,
-   "individuals_over_200": 608724.0,
-   "pacs_and_parties": 466108.2,
+   "individuals_200_or_less": 17043.8,
+   "individuals_over_200": 625474.0,
+   "pacs_and_parties": 516608.2,
    "candidate_own": 0.0,
    "transfers_from_authorized": 87749.27,
-   "other_receipts": 59325.85
+   "other_receipts": 64811.91
   },
   "types": [
    [
@@ -985,11 +985,11 @@
    ],
    [
     "Individuals giving more than $200",
-    56
+    54
    ],
    [
     "PACs and party committees",
-    43
+    45
    ],
    [
     "Candidate’s own money",
@@ -997,70 +997,70 @@
    ]
   ],
   "donor_states": {
-   "itemized_total": 531851.0,
+   "itemized_total": 706874.0,
    "home_state": "AL",
-   "home_state_total": 378905.0,
-   "home_state_share": 71,
+   "home_state_total": 472165.0,
+   "home_state_share": 67,
    "top": [
     {
      "state": "AL",
      "state_full": "Alabama",
-     "total": 378905.0,
-     "count": 331
+     "total": 472165.0,
+     "count": 460
     },
     {
      "state": "VA",
      "state_full": "Virginia",
-     "total": 59500.0,
-     "count": 49
-    },
-    {
-     "state": "DC",
-     "state_full": "District Of Columbia",
-     "total": 13306.0,
-     "count": 19
+     "total": 75261.0,
+     "count": 62
     },
     {
      "state": "FL",
      "state_full": "Florida",
-     "total": 12320.0,
-     "count": 11
+     "total": 31080.0,
+     "count": 20
     },
     {
-     "state": "NV",
-     "state_full": "Nevada",
-     "total": 12000.0,
-     "count": 7
-    },
-    {
-     "state": "MD",
-     "state_full": "Maryland",
-     "total": 9500.0,
-     "count": 13
+     "state": "DC",
+     "state_full": "District Of Columbia",
+     "total": 17806.0,
+     "count": 22
     },
     {
      "state": "TX",
      "state_full": "Texas",
-     "total": 8810.0,
+     "total": 14821.0,
+     "count": 19
+    },
+    {
+     "state": "NV",
+     "state_full": "Nevada",
+     "total": 14500.0,
+     "count": 8
+    },
+    {
+     "state": "MD",
+     "state_full": "Maryland",
+     "total": 13500.0,
      "count": 16
     },
     {
      "state": "NY",
      "state_full": "New York",
-     "total": 5750.0,
-     "count": 4
+     "total": 11750.0,
+     "count": 7
     },
     {
-     "state": "SC",
-     "state_full": "South Carolina",
-     "total": 3750.0,
-     "count": 4
+     "state": "CO",
+     "state_full": "Colorado",
+     "total": 6500.0,
+     "count": 5
     },
     {
-     "state": "UT",
-     "state_full": "Utah",
-     "total": 3500.0,
-     "count": 1
+     "state": "NC",
+     "state_full": "North Carolina",
+     "total": 5500.0,
+     "count": 3
     }
    ],
    "note": "Itemized donations from individuals (over $200), by the donor's state."
@@ -1068,19 +1068,19 @@
   "donor_employers": {
    "top": [
     {
-     "employer": "PILOT CATASTROPHE",
-     "total": 10500.0,
-     "count": 3
+     "employer": "ALLEN CONTROL SYSTEMS",
+     "total": 16500.0,
+     "count": 8
     },
     {
      "employer": "GRAY ANALYTICS",
-     "total": 10060.0,
-     "count": 10
+     "total": 11261.0,
+     "count": 13
     },
     {
-     "employer": "TRIDEUM",
-     "total": 10000.0,
-     "count": 4
+     "employer": "PILOT CATASTROPHE",
+     "total": 10500.0,
+     "count": 3
     },
     {
      "employer": "MONTE SANO RESEARCH",
@@ -1093,6 +1093,11 @@
      "count": 6
     },
     {
+     "employer": "TRIDEUM",
+     "total": 10000.0,
+     "count": 4
+    },
+    {
      "employer": "VERITY INTEGRATED SYSTEMS INC.",
      "total": 9000.0,
      "count": 8
@@ -1101,11 +1106,6 @@
      "employer": "DESE RESEARCH, INC.",
      "total": 7500.0,
      "count": 6
-    },
-    {
-     "employer": "PILOT CATASTROPHE SERVICES",
-     "total": 7000.0,
-     "count": 2
     },
     {
      "employer": "HUNT CONSOLIDATED INC.",
@@ -1121,7 +1121,7 @@
    "note": "Itemized donations from individuals (over $200), grouped by the employer donors listed, as spelled in FEC records. Retired, self-employed and not-employed entries are left out."
   }
  },
- "detail_fetched_ts": 1796217956.4071681,
+ "detail_fetched_ts": 1796907386.2015693,
  "sources": {
   "summary": "FEC candidate summary file (weball)",
   "pac_contributions": "FEC contributions from committees to candidates (pas2), direct and in-kind contributions; outside spending from independent expenditures in the same file",

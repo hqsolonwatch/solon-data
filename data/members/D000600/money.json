@@ -1602,12 +1602,12 @@
   "committee_id": "C00376087",
   "committee_name": "MARIO DIAZ-BALART FOR CONGRESS",
   "coverage_start": "2025-01-01T00:00:00",
-  "coverage_end": "2026-10-14T00:00:00",
-  "receipts": 2763195.61,
+  "coverage_end": "2026-11-23T00:00:00",
+  "receipts": 2953110.11,
   "amounts": {
-   "individuals_200_or_less": 3711.17,
-   "individuals_over_200": 1582785.53,
-   "pacs_and_parties": 1167400.0,
+   "individuals_200_or_less": 3725.11,
+   "individuals_over_200": 1670186.09,
+   "pacs_and_parties": 1269900.0,
    "candidate_own": 0.0,
    "transfers_from_authorized": 5943.06,
    "other_receipts": 0.0
@@ -1619,11 +1619,11 @@
    ],
    [
     "Individuals giving more than $200",
-    58
+    57
    ],
    [
     "PACs and party committees",
-    42
+    43
    ],
    [
     "Candidate’s own money",
@@ -1755,7 +1755,7 @@
    "note": "Itemized donations from individuals (over $200), grouped by the employer donors listed, as spelled in FEC records. Retired, self-employed and not-employed entries are left out."
   }
  },
- "detail_fetched_ts": 1796217956.4071681,
+ "detail_fetched_ts": 1796907386.2015693,
  "sources": {
   "summary": "FEC candidate summary file (weball)",
   "pac_contributions": "FEC contributions from committees to candidates (pas2), direct and in-kind contributions; outside spending from independent expenditures in the same file",

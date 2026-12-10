@@ -2163,15 +2163,15 @@
   "committee_id": "C00475392",
   "committee_name": "CHRIS COONS FOR DELAWARE",
   "coverage_start": "2025-01-01T00:00:00",
-  "coverage_end": "2026-10-14T00:00:00",
-  "receipts": 4956015.33,
+  "coverage_end": "2026-11-23T00:00:00",
+  "receipts": 5248368.27,
   "amounts": {
-   "individuals_200_or_less": 69616.25,
-   "individuals_over_200": 2137244.9,
-   "pacs_and_parties": 1636186.74,
+   "individuals_200_or_less": 74122.52,
+   "individuals_over_200": 2232174.4,
+   "pacs_and_parties": 1724186.74,
    "candidate_own": 0.0,
-   "transfers_from_authorized": 994247.25,
-   "other_receipts": 118196.35
+   "transfers_from_authorized": 1091979.65,
+   "other_receipts": 125294.12
   },
   "types": [
    [
@@ -2180,11 +2180,11 @@
    ],
    [
     "Individuals giving more than $200",
-    56
+    55
    ],
    [
     "PACs and party committees",
-    42
+    43
    ],
    [
     "Candidate’s own money",
@@ -2316,7 +2316,7 @@
    "note": "Itemized donations from individuals (over $200), grouped by the employer donors listed, as spelled in FEC records. Retired, self-employed and not-employed entries are left out."
   }
  },
- "detail_fetched_ts": 1796217956.4071681,
+ "detail_fetched_ts": 1796907386.2015693,
  "sources": {
   "summary": "FEC candidate summary file (weball)",
   "pac_contributions": "FEC contributions from committees to candidates (pas2), direct and in-kind contributions; outside spending from independent expenditures in the same file",

@@ -1939,14 +1939,14 @@
   "committee_id": "C00409219",
   "committee_name": "MATSUI FOR CONGRESS",
   "coverage_start": "2025-01-01T00:00:00",
-  "coverage_end": "2026-10-14T00:00:00",
-  "receipts": 7837818.8,
+  "coverage_end": "2026-11-23T00:00:00",
+  "receipts": 9457867.22,
   "amounts": {
-   "individuals_200_or_less": 39113.64,
-   "individuals_over_200": 1102702.41,
-   "pacs_and_parties": 1210402.75,
-   "candidate_own": 5415100.0,
-   "transfers_from_authorized": 70500.0,
+   "individuals_200_or_less": 40974.19,
+   "individuals_over_200": 1149192.41,
+   "pacs_and_parties": 1265909.75,
+   "candidate_own": 6915100.0,
+   "transfers_from_authorized": 86690.87,
    "other_receipts": 0.0
   },
   "types": [
@@ -1956,15 +1956,15 @@
    ],
    [
     "Individuals giving more than $200",
-    14
+    12
    ],
    [
     "PACs and party committees",
-    16
+    14
    ],
    [
     "Candidate’s own money",
-    70
+    74
    ]
   ],
   "donor_states": {
@@ -2092,7 +2092,7 @@
    "note": "Itemized donations from individuals (over $200), grouped by the employer donors listed, as spelled in FEC records. Retired, self-employed and not-employed entries are left out."
   }
  },
- "detail_fetched_ts": 1796217956.4071681,
+ "detail_fetched_ts": 1796907386.2015693,
  "sources": {
   "summary": "FEC candidate summary file (weball)",
   "pac_contributions": "FEC contributions from committees to candidates (pas2), direct and in-kind contributions; outside spending from independent expenditures in the same file",

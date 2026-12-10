@@ -1777,15 +1777,15 @@
   "committee_id": "C00502575",
   "committee_name": "DR. RAUL RUIZ FOR CONGRESS",
   "coverage_start": "2025-01-01T00:00:00",
-  "coverage_end": "2026-10-14T00:00:00",
-  "receipts": 2455630.94,
+  "coverage_end": "2026-11-23T00:00:00",
+  "receipts": 2613950.63,
   "amounts": {
-   "individuals_200_or_less": 97953.39,
-   "individuals_over_200": 1119792.13,
-   "pacs_and_parties": 1220448.02,
+   "individuals_200_or_less": 100995.07,
+   "individuals_over_200": 1196070.13,
+   "pacs_and_parties": 1299448.02,
    "candidate_own": 0.0,
    "transfers_from_authorized": 14000.0,
-   "other_receipts": 682.62
+   "other_receipts": 682.63
   },
   "types": [
    [
@@ -1806,16 +1806,22 @@
    ]
   ],
   "donor_states": {
-   "itemized_total": 1033304.3,
+   "itemized_total": 1090937.3,
    "home_state": "CA",
-   "home_state_total": 640384.13,
-   "home_state_share": 62,
+   "home_state_total": 669031.13,
+   "home_state_share": 61,
    "top": [
     {
      "state": "CA",
      "state_full": "California",
-     "total": 640384.13,
-     "count": 1455
+     "total": 669031.13,
+     "count": 1747
+    },
+    {
+     "state": "DC",
+     "state_full": "District Of Columbia",
+     "total": 44485.0,
+     "count": 43
     },
     {
      "state": "TX",
@@ -1824,34 +1830,28 @@
      "count": 38
     },
     {
-     "state": "DC",
-     "state_full": "District Of Columbia",
-     "total": 40985.0,
-     "count": 39
-    },
-    {
      "state": "FL",
      "state_full": "Florida",
-     "total": 40590.0,
+     "total": 40786.0,
+     "count": 36
+    },
+    {
+     "state": "NY",
+     "state_full": "New York",
+     "total": 37250.0,
      "count": 21
+    },
+    {
+     "state": "WA",
+     "state_full": "Washington",
+     "total": 31810.0,
+     "count": 20
     },
     {
      "state": "MA",
      "state_full": "Massachusetts",
      "total": 28856.0,
      "count": 11
-    },
-    {
-     "state": "NY",
-     "state_full": "New York",
-     "total": 28250.0,
-     "count": 18
-    },
-    {
-     "state": "WA",
-     "state_full": "Washington",
-     "total": 20292.0,
-     "count": 14
     },
     {
      "state": "AZ",
@@ -1882,12 +1882,12 @@
      "count": 4
     },
     {
-     "employer": "CHANDI GROUP USA, INC.",
+     "employer": "APPLIED BUSINESS CONCEPTS",
      "total": 14000.0,
      "count": 4
     },
     {
-     "employer": "APPLIED BUSINESS CONCEPTS",
+     "employer": "CHANDI GROUP USA, INC.",
      "total": 14000.0,
      "count": 4
     },
@@ -1922,15 +1922,15 @@
      "count": 7
     },
     {
-     "employer": "ST. JUDE CHILDREN'S RESEARCH HOSPITAL",
-     "total": 7000.0,
-     "count": 2
+     "employer": "UNIVERSITY OF CALIFORNIA RIVERSIDE",
+     "total": 7050.0,
+     "count": 3
     }
    ],
    "note": "Itemized donations from individuals (over $200), grouped by the employer donors listed, as spelled in FEC records. Retired, self-employed and not-employed entries are left out."
   }
  },
- "detail_fetched_ts": 1796217956.4071681,
+ "detail_fetched_ts": 1796907386.2015693,
  "sources": {
   "summary": "FEC candidate summary file (weball)",
   "pac_contributions": "FEC contributions from committees to candidates (pas2), direct and in-kind contributions; outside spending from independent expenditures in the same file",

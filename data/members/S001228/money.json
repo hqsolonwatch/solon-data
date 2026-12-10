@@ -1176,15 +1176,15 @@
   "committee_id": "C00877373",
   "committee_name": "DEREK SCHMIDT FOR CONGRESS",
   "coverage_start": "2025-01-01T00:00:00",
-  "coverage_end": "2026-10-14T00:00:00",
-  "receipts": 1772988.97,
+  "coverage_end": "2026-11-23T00:00:00",
+  "receipts": 1845648.41,
   "amounts": {
-   "individuals_200_or_less": 72315.33,
-   "individuals_over_200": 990912.46,
-   "pacs_and_parties": 642750.0,
+   "individuals_200_or_less": 74323.05,
+   "individuals_over_200": 1014984.83,
+   "pacs_and_parties": 687750.0,
    "candidate_own": 0.0,
-   "transfers_from_authorized": 52161.44,
-   "other_receipts": 13174.74
+   "transfers_from_authorized": 53244.58,
+   "other_receipts": 13562.17
   },
   "types": [
    [
@@ -1193,11 +1193,11 @@
    ],
    [
     "Individuals giving more than $200",
-    58
+    57
    ],
    [
     "PACs and party committees",
-    38
+    39
    ],
    [
     "Candidate’s own money",
@@ -1329,7 +1329,7 @@
    "note": "Itemized donations from individuals (over $200), grouped by the employer donors listed, as spelled in FEC records. Retired, self-employed and not-employed entries are left out."
   }
  },
- "detail_fetched_ts": 1796217956.4071681,
+ "detail_fetched_ts": 1796907386.2015693,
  "sources": {
   "summary": "FEC candidate summary file (weball)",
   "pac_contributions": "FEC contributions from committees to candidates (pas2), direct and in-kind contributions; outside spending from independent expenditures in the same file",

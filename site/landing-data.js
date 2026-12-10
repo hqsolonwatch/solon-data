@@ -35,15 +35,15 @@ var MEMBERS = [
     },
     "money": {
       "cycle": "2026 cycle",
-      "total": "$115.9 million",
+      "total": "$123.8 million",
       "types": [
         [
           "Individuals giving $200 or less",
-          54
+          53
         ],
         [
           "Individuals giving more than $200",
-          45
+          46
         ],
         [
           "PACs and party committees",
@@ -54,7 +54,7 @@ var MEMBERS = [
           0
         ]
       ],
-      "typesSource": "FEC, Jon Ossoff for Senate (committee C00718866), Jan. 1, 2025 to October 14, 2026. Shares are of money given directly by individuals, PACs, party committees and the candidate. Transfers from joint fundraising committees ($11.6 million) and other receipts are counted in the total but not in the shares",
+      "typesSource": "FEC, Jon Ossoff for Senate (committee C00718866), Jan. 1, 2025 to November 23, 2026. Shares are of money given directly by individuals, PACs, party committees and the candidate. Transfers from joint fundraising committees ($12.1 million) and other receipts are counted in the total but not in the shares",
       "sectors": [
         [
           "Leadership PACs (run by other politicians)",
@@ -117,15 +117,15 @@ var MEMBERS = [
     },
     "money": {
       "cycle": "2026 cycle",
-      "total": "$22.5 million",
+      "total": "$24.3 million",
       "types": [
         [
           "Individuals giving $200 or less",
-          15
+          16
         ],
         [
           "Individuals giving more than $200",
-          75
+          74
         ],
         [
           "PACs and party committees",
@@ -136,7 +136,7 @@ var MEMBERS = [
           0
         ]
       ],
-      "typesSource": "FEC, Collins for Senator (committee C00314575), Jan. 1, 2025 to October 14, 2026. Shares are of money given directly by individuals, PACs, party committees and the candidate. Transfers from joint fundraising committees ($5.4 million) and other receipts are counted in the total but not in the shares",
+      "typesSource": "FEC, Collins for Senator (committee C00314575), Jan. 1, 2025 to November 23, 2026. Shares are of money given directly by individuals, PACs, party committees and the candidate. Transfers from joint fundraising committees ($5.6 million) and other receipts are counted in the total but not in the shares",
       "sectors": [
         [
           "Corporate PACs",
@@ -164,103 +164,77 @@ var MEMBERS = [
     }
   },
   {
-    "sample": false,
+    "sample": true,
     "party": "Democrat",
     "chamber": "house",
     "name": "Rep. Katherine Clark",
     "role": "U.S. House, Massachusetts District 5",
     "vote": {
-      "bill": "S. 4395",
-      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/4395",
-      "title": "Terrorism Risk Insurance Program Reauthorization Act of 2026",
-      "summary": "Reauthorizes the Terrorism Risk Insurance Program through 2034.",
+      "bill": "H.R. 11235",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/11235",
+      "title": "Stop Insider Trading Act",
+      "summary": "[One plain-English sentence on what the bill does.]",
       "points": [],
       "replaced": null,
-      "cast": "Yea",
-      "result": "Passed 379 to 23",
-      "date": "December 8, 2026",
-      "source": "clerk.house.gov, roll call 341, 2026"
+      "cast": "Nay",
+      "result": "Passed 296 to 126",
+      "date": "December 9, 2026",
+      "source": "clerk.house.gov, roll call 346, 2026"
     },
     "lobbying": {
       "cycle": "2026 cycle",
       "groups": [
         [
-          "American Bankers Association",
-          0,
-          3100000
+          "[Organization A]",
+          0
         ],
         [
-          "National Multifamily Housing Council",
-          10000,
-          1670000
+          "[Organization B]",
+          0
         ],
         [
-          "American Property Casualty Insurance Association",
-          8500,
-          1600000
-        ],
-        [
-          "BNSF Railway Company",
-          5000,
-          930000
-        ],
-        [
-          "Nationwide Mutual Insurance Company",
-          0,
-          770000
+          "[Organization C]",
+          0
         ]
       ],
-      "source": "Lobbying reports naming this bill, filed under the Lobbying Disclosure Act (lda.gov). Shown: up to 5 groups with a federal PAC, ranked by the amount on their latest report naming the bill. Lobbying amounts are that report's total, across all issues. Donations: FEC contributions from committees to candidates, 2025 to 2026, from each group's PAC: American Bankers Association (C00035253, C00117911); National Multifamily Housing Council (C00130773); American Property Casualty Insurance Association (C00066472, C00692806); BNSF Railway Company (C00235739); Nationwide Mutual Insurance Company (C00076174)"
+      "source": "[Lobbying source]"
     }
   },
   {
-    "sample": false,
+    "sample": true,
     "party": "Republican",
     "chamber": "house",
     "name": "Rep. Tom Emmer",
     "role": "U.S. House, Minnesota District 6",
     "vote": {
-      "bill": "S. 4395",
-      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/4395",
-      "title": "Terrorism Risk Insurance Program Reauthorization Act of 2026",
-      "summary": "Reauthorizes the Terrorism Risk Insurance Program through 2034.",
+      "bill": "H.R. 11235",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/11235",
+      "title": "Stop Insider Trading Act",
+      "summary": "[One plain-English sentence on what the bill does.]",
       "points": [],
       "replaced": null,
       "cast": "Yea",
-      "result": "Passed 379 to 23",
-      "date": "December 8, 2026",
-      "source": "clerk.house.gov, roll call 341, 2026"
+      "result": "Passed 296 to 126",
+      "date": "December 9, 2026",
+      "source": "clerk.house.gov, roll call 346, 2026"
     },
     "lobbying": {
       "cycle": "2026 cycle",
       "groups": [
         [
-          "American Bankers Association",
-          0,
-          3100000
+          "[Organization A]",
+          0
         ],
         [
-          "National Multifamily Housing Council",
-          10000,
-          1670000
+          "[Organization B]",
+          0
         ],
         [
-          "American Property Casualty Insurance Association",
-          10000,
-          1600000
-        ],
-        [
-          "BNSF Railway Company",
-          6000,
-          930000
-        ],
-        [
-          "Nationwide Mutual Insurance Company",
-          0,
-          770000
+          "[Organization C]",
+          0
         ]
       ],
-      "source": "Lobbying reports naming this bill, filed under the Lobbying Disclosure Act (lda.gov). Shown: up to 5 groups with a federal PAC, ranked by the amount on their latest report naming the bill. Lobbying amounts are that report's total, across all issues. Donations: FEC contributions from committees to candidates, 2025 to 2026, from each group's PAC: American Bankers Association (C00035253, C00117911); National Multifamily Housing Council (C00130773); American Property Casualty Insurance Association (C00066472, C00692806); BNSF Railway Company (C00235739); Nationwide Mutual Insurance Company (C00076174)"
+      "source": "[Lobbying source]"
     }
   }
 ];
@@ -567,14 +541,14 @@ var ROLLCALLS = {
     ],
     [
       "Dec 2026",
-      12,
-      18
+      17,
+      20
     ]
   ],
   "meta": {
     "start": "January 3, 2025",
-    "through": "December 8, 2026",
-    "total": 1660,
+    "through": "December 9, 2026",
+    "total": 1667,
     "election": {
       "date": "November 3, 2026",
       "month": "Nov 2026",
@@ -585,7 +559,7 @@ var ROLLCALLS = {
 };
 
 var SCHEDULE = {
-  "updated": "2026-12-09",
+  "updated": "2026-12-10",
   "house": {
     "week": "December 14",
     "rows": [
@@ -618,20 +592,12 @@ var SCHEDULE = {
         "url": "https://www.congress.gov/bill/119th-congress/house-bill/1144"
       }
     ],
-    "listed": 6,
+    "listed": 16,
     "source": "docs.house.gov floor schedule",
-    "upcoming": 6,
+    "upcoming": 16,
     "over": false
   },
-  "senate": [
-    {
-      "bill": "H.R. 2913",
-      "title": "Ukraine Support Act",
-      "url": "https://www.congress.gov/bill/119th-congress/house-bill/2913",
-      "note": "Ukraine Support Act. Latest action, December 3: Cloture motion on the motion to proceed to the measure presented in Senate. (CR S5932)",
-      "status": "Expected"
-    }
-  ],
+  "senate": [],
   "senate_recent": [
     {
       "bill": "H.J.Res. 213",

@@ -777,12 +777,12 @@
   "committee_id": "C00901116",
   "committee_name": "LA GENTE FOR GRIJALVA",
   "coverage_start": "2025-04-01T00:00:00",
-  "coverage_end": "2026-10-14T00:00:00",
-  "receipts": 2559577.1,
+  "coverage_end": "2026-11-23T00:00:00",
+  "receipts": 2664050.63,
   "amounts": {
-   "individuals_200_or_less": 1085937.09,
-   "individuals_over_200": 943862.5,
-   "pacs_and_parties": 521438.72,
+   "individuals_200_or_less": 1109241.14,
+   "individuals_over_200": 995531.59,
+   "pacs_and_parties": 550938.72,
    "candidate_own": 0.0,
    "transfers_from_authorized": 0.0,
    "other_receipts": 19.51
@@ -790,7 +790,7 @@
   "types": [
    [
     "Individuals giving $200 or less",
-    43
+    42
    ],
    [
     "Individuals giving more than $200",
@@ -798,7 +798,7 @@
    ],
    [
     "PACs and party committees",
-    20
+    21
    ],
    [
     "Candidate’s own money",
@@ -806,70 +806,70 @@
    ]
   ],
   "donor_states": {
-   "itemized_total": 819750.14,
+   "itemized_total": 915557.62,
    "home_state": "AZ",
-   "home_state_total": 500634.16,
-   "home_state_share": 61,
+   "home_state_total": 575552.14,
+   "home_state_share": 63,
    "top": [
     {
      "state": "AZ",
      "state_full": "Arizona",
-     "total": 500634.16,
-     "count": 1856
+     "total": 575552.14,
+     "count": 2326
     },
     {
      "state": "CA",
      "state_full": "California",
-     "total": 54433.5,
-     "count": 197
+     "total": 57584.5,
+     "count": 229
     },
     {
      "state": "DC",
      "state_full": "District Of Columbia",
-     "total": 50400.0,
-     "count": 60
+     "total": 50425.0,
+     "count": 61
     },
     {
      "state": "MD",
      "state_full": "Maryland",
-     "total": 30307.25,
-     "count": 41
+     "total": 34282.25,
+     "count": 48
     },
     {
      "state": "TX",
      "state_full": "Texas",
-     "total": 25468.0,
-     "count": 52
-    },
-    {
-     "state": "NY",
-     "state_full": "New York",
-     "total": 15672.0,
-     "count": 61
-    },
-    {
-     "state": "MA",
-     "state_full": "Massachusetts",
-     "total": 14504.98,
-     "count": 52
+     "total": 27533.5,
+     "count": 60
     },
     {
      "state": "WA",
      "state_full": "Washington",
-     "total": 14009.0,
-     "count": 52
+     "total": 16955.0,
+     "count": 82
+    },
+    {
+     "state": "NY",
+     "state_full": "New York",
+     "total": 16018.01,
+     "count": 77
+    },
+    {
+     "state": "MA",
+     "state_full": "Massachusetts",
+     "total": 14674.96,
+     "count": 60
     },
     {
      "state": "VA",
      "state_full": "Virginia",
-     "total": 12804.0,
-     "count": 50
+     "total": 12963.0,
+     "count": 56
     },
     {
      "state": "CO",
      "state_full": "Colorado",
-     "total": 9632.5,
-     "count": 66
+     "total": 9818.5,
+     "count": 72
     }
    ],
    "note": "Itemized donations from individuals (over $200), by the donor's state."
@@ -878,13 +878,18 @@
    "top": [
     {
      "employer": "PIMA COUNTY",
-     "total": 18305.25,
-     "count": 91
+     "total": 20650.25,
+     "count": 115
     },
     {
      "employer": "UNIVERSITY OF ARIZONA",
-     "total": 14590.0,
-     "count": 35
+     "total": 15140.0,
+     "count": 39
+    },
+    {
+     "employer": "CITY OF TUCSON",
+     "total": 7525.0,
+     "count": 21
     },
     {
      "employer": "NEXXUS CONSULTING",
@@ -892,14 +897,14 @@
      "count": 6
     },
     {
-     "employer": "CITY OF TUCSON",
-     "total": 7425.0,
-     "count": 20
-    },
-    {
      "employer": "DWE MANAGEMENT INC",
      "total": 6500.0,
      "count": 11
+    },
+    {
+     "employer": "SUVIDA HEALTHCARE",
+     "total": 6400.0,
+     "count": 22
     },
     {
      "employer": "TEP",
@@ -917,20 +922,15 @@
      "count": 2
     },
     {
-     "employer": "SUVIDA HEALTHCARE",
-     "total": 4900.0,
-     "count": 19
-    },
-    {
-     "employer": "AT&T",
+     "employer": "WITHME",
      "total": 4500.0,
-     "count": 3
+     "count": 2
     }
    ],
    "note": "Itemized donations from individuals (over $200), grouped by the employer donors listed, as spelled in FEC records. Retired, self-employed and not-employed entries are left out."
   }
  },
- "detail_fetched_ts": 1796217956.4071681,
+ "detail_fetched_ts": 1796907386.2015693,
  "sources": {
   "summary": "FEC candidate summary file (weball)",
   "pac_contributions": "FEC contributions from committees to candidates (pas2), direct and in-kind contributions; outside spending from independent expenditures in the same file",

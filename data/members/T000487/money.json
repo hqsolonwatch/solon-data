@@ -453,12 +453,12 @@
   "committee_id": "C00813758",
   "committee_name": "TOKUDA FOR HAWAII",
   "coverage_start": "2025-01-01T00:00:00",
-  "coverage_end": "2026-10-14T00:00:00",
-  "receipts": 985930.33,
+  "coverage_end": "2026-11-23T00:00:00",
+  "receipts": 1095206.65,
   "amounts": {
-   "individuals_200_or_less": 92083.1,
-   "individuals_over_200": 641879.55,
-   "pacs_and_parties": 244349.0,
+   "individuals_200_or_less": 100431.2,
+   "individuals_over_200": 710473.55,
+   "pacs_and_parties": 276349.0,
    "candidate_own": 0.0,
    "transfers_from_authorized": 684.23,
    "other_receipts": 0.0
@@ -470,11 +470,11 @@
    ],
    [
     "Individuals giving more than $200",
-    66
+    65
    ],
    [
     "PACs and party committees",
-    25
+    26
    ],
    [
     "Candidate’s own money",
@@ -606,7 +606,7 @@
    "note": "Itemized donations from individuals (over $200), grouped by the employer donors listed, as spelled in FEC records. Retired, self-employed and not-employed entries are left out."
   }
  },
- "detail_fetched_ts": 1796217956.4071681,
+ "detail_fetched_ts": 1796907386.2015693,
  "sources": {
   "summary": "FEC candidate summary file (weball)",
   "pac_contributions": "FEC contributions from committees to candidates (pas2), direct and in-kind contributions; outside spending from independent expenditures in the same file",

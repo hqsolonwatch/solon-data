@@ -1590,14 +1590,14 @@
   "committee_id": "C00546499",
   "committee_name": "MIKE BOST FOR CONGRESS COMMITTEE",
   "coverage_start": "2025-01-01T00:00:00",
-  "coverage_end": "2026-10-14T00:00:00",
-  "receipts": 1617352.95,
+  "coverage_end": "2026-11-23T00:00:00",
+  "receipts": 1722365.66,
   "amounts": {
-   "individuals_200_or_less": 46089.01,
-   "individuals_over_200": 531815.82,
-   "pacs_and_parties": 1036059.45,
+   "individuals_200_or_less": 47854.45,
+   "individuals_over_200": 551334.17,
+   "pacs_and_parties": 1111559.45,
    "candidate_own": 0.0,
-   "transfers_from_authorized": 0.0,
+   "transfers_from_authorized": 8228.92,
    "other_receipts": 3388.67
   },
   "types": [
@@ -1607,11 +1607,11 @@
    ],
    [
     "Individuals giving more than $200",
-    33
+    32
    ],
    [
     "PACs and party committees",
-    64
+    65
    ],
    [
     "Candidate’s own money",
@@ -1619,28 +1619,40 @@
    ]
   ],
   "donor_states": {
-   "itemized_total": 468141.77,
+   "itemized_total": 521240.82,
    "home_state": "IL",
-   "home_state_total": 301777.57,
-   "home_state_share": 64,
+   "home_state_total": 338454.57,
+   "home_state_share": 65,
    "top": [
     {
      "state": "IL",
      "state_full": "Illinois",
-     "total": 301777.57,
-     "count": 407
+     "total": 338454.57,
+     "count": 505
     },
     {
      "state": "FL",
      "state_full": "Florida",
-     "total": 34252.0,
-     "count": 24
+     "total": 35252.0,
+     "count": 25
     },
     {
      "state": "DC",
      "state_full": "District Of Columbia",
-     "total": 22250.0,
-     "count": 24
+     "total": 29250.0,
+     "count": 27
+    },
+    {
+     "state": "MO",
+     "state_full": "Missouri",
+     "total": 18003.75,
+     "count": 37
+    },
+    {
+     "state": "VA",
+     "state_full": "Virginia",
+     "total": 17380.0,
+     "count": 21
     },
     {
      "state": "CT",
@@ -1655,18 +1667,6 @@
      "count": 7
     },
     {
-     "state": "MO",
-     "state_full": "Missouri",
-     "total": 15424.75,
-     "count": 31
-    },
-    {
-     "state": "VA",
-     "state_full": "Virginia",
-     "total": 14380.0,
-     "count": 19
-    },
-    {
      "state": "AL",
      "state_full": "Alabama",
      "total": 13500.0,
@@ -1679,10 +1679,10 @@
      "count": 2
     },
     {
-     "state": "CA",
-     "state_full": "California",
-     "total": 3740.0,
-     "count": 27
+     "state": "MD",
+     "state_full": "Maryland",
+     "total": 4500.0,
+     "count": 5
     }
    ],
    "note": "Itemized donations from individuals (over $200), by the donor's state."
@@ -1715,12 +1715,17 @@
      "count": 3
     },
     {
-     "employer": "ALLIANCE HEARING INC",
+     "employer": "THE MASCHHOFFS, LLC.",
      "total": 7000.0,
      "count": 2
     },
     {
-     "employer": "ASBERY & ASSOCIATES",
+     "employer": "AASI",
+     "total": 7000.0,
+     "count": 2
+    },
+    {
+     "employer": "ADMIRAL PARKWAY INC",
      "total": 7000.0,
      "count": 2
     },
@@ -1730,12 +1735,7 @@
      "count": 2
     },
     {
-     "employer": "THE MASCHHOFFS, LLC.",
-     "total": 7000.0,
-     "count": 2
-    },
-    {
-     "employer": "AASI",
+     "employer": "CROWDER & SCOGGINS, LTD",
      "total": 7000.0,
      "count": 2
     }
@@ -1743,7 +1743,7 @@
    "note": "Itemized donations from individuals (over $200), grouped by the employer donors listed, as spelled in FEC records. Retired, self-employed and not-employed entries are left out."
   }
  },
- "detail_fetched_ts": 1796217956.4071681,
+ "detail_fetched_ts": 1796907386.2015693,
  "sources": {
   "summary": "FEC candidate summary file (weball)",
   "pac_contributions": "FEC contributions from committees to candidates (pas2), direct and in-kind contributions; outside spending from independent expenditures in the same file",

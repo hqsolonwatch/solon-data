@@ -148,15 +148,15 @@
   "committee_id": "C00809343",
   "committee_name": "JAMES MOYLAN FOR CONGRESS",
   "coverage_start": "2025-01-01T00:00:00",
-  "coverage_end": "2026-10-14T00:00:00",
-  "receipts": 249126.79,
+  "coverage_end": "2026-11-23T00:00:00",
+  "receipts": 269950.92,
   "amounts": {
-   "individuals_200_or_less": 5060.0,
-   "individuals_over_200": 164636.0,
-   "pacs_and_parties": 78430.79,
+   "individuals_200_or_less": 5160.0,
+   "individuals_over_200": 167386.0,
+   "pacs_and_parties": 96224.92,
    "candidate_own": 1000.0,
    "transfers_from_authorized": 0.0,
-   "other_receipts": 0.0
+   "other_receipts": 180.0
   },
   "types": [
    [
@@ -165,11 +165,11 @@
    ],
    [
     "Individuals giving more than $200",
-    66
+    62
    ],
    [
     "PACs and party committees",
-    32
+    36
    ],
    [
     "Candidate’s own money",
@@ -259,7 +259,7 @@
    "note": "Itemized donations from individuals (over $200), grouped by the employer donors listed, as spelled in FEC records. Retired, self-employed and not-employed entries are left out."
   }
  },
- "detail_fetched_ts": 1796217956.4071681,
+ "detail_fetched_ts": 1796907386.2015693,
  "sources": {
   "summary": "FEC candidate summary file (weball)",
   "pac_contributions": "FEC contributions from committees to candidates (pas2), direct and in-kind contributions; outside spending from independent expenditures in the same file",

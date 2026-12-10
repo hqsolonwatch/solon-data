@@ -1307,15 +1307,15 @@
   "committee_id": "C00831537",
   "committee_name": "DAVE MIN FOR CONGRESS",
   "coverage_start": "2025-01-01T00:00:00",
-  "coverage_end": "2026-10-14T00:00:00",
-  "receipts": 3872174.88,
+  "coverage_end": "2026-11-23T00:00:00",
+  "receipts": 3984964.13,
   "amounts": {
-   "individuals_200_or_less": 394625.17,
-   "individuals_over_200": 2581231.39,
-   "pacs_and_parties": 686146.07,
+   "individuals_200_or_less": 406618.37,
+   "individuals_over_200": 2652991.8,
+   "pacs_and_parties": 699646.07,
    "candidate_own": 0.0,
-   "transfers_from_authorized": 194496.14,
-   "other_receipts": 5251.63
+   "transfers_from_authorized": 209289.42,
+   "other_receipts": 5993.99
   },
   "types": [
    [
@@ -1460,7 +1460,7 @@
    "note": "Itemized donations from individuals (over $200), grouped by the employer donors listed, as spelled in FEC records. Retired, self-employed and not-employed entries are left out."
   }
  },
- "detail_fetched_ts": 1796217956.4071681,
+ "detail_fetched_ts": 1796907386.2015693,
  "sources": {
   "summary": "FEC candidate summary file (weball)",
   "pac_contributions": "FEC contributions from committees to candidates (pas2), direct and in-kind contributions; outside spending from independent expenditures in the same file",

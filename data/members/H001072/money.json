@@ -1995,14 +1995,14 @@
   "committee_id": "C00551275",
   "committee_name": "FRENCH HILL FOR ARKANSAS",
   "coverage_start": "2025-01-01T00:00:00",
-  "coverage_end": "2026-10-14T00:00:00",
-  "receipts": 5264024.47,
+  "coverage_end": "2026-11-23T00:00:00",
+  "receipts": 5609100.83,
   "amounts": {
-   "individuals_200_or_less": 36760.01,
-   "individuals_over_200": 2169659.31,
-   "pacs_and_parties": 1799367.48,
+   "individuals_200_or_less": 43130.96,
+   "individuals_over_200": 2321384.31,
+   "pacs_and_parties": 1964867.48,
    "candidate_own": 0.0,
-   "transfers_from_authorized": 1249580.07,
+   "transfers_from_authorized": 1271060.48,
    "other_receipts": 4004.88
   },
   "types": [
@@ -2038,14 +2038,14 @@
     {
      "state": "TX",
      "state_full": "Texas",
-     "total": 520167.28,
-     "count": 309
+     "total": 523667.28,
+     "count": 310
     },
     {
      "state": "CA",
      "state_full": "California",
      "total": 351150.0,
-     "count": 144
+     "count": 146
     },
     {
      "state": "NY",
@@ -2056,8 +2056,8 @@
     {
      "state": "FL",
      "state_full": "Florida",
-     "total": 297050.0,
-     "count": 155
+     "total": 290050.0,
+     "count": 153
     },
     {
      "state": "VA",
@@ -2074,14 +2074,14 @@
     {
      "state": "DC",
      "state_full": "District Of Columbia",
-     "total": 99994.0,
-     "count": 89
+     "total": 96494.0,
+     "count": 88
     },
     {
      "state": "MD",
      "state_full": "Maryland",
-     "total": 75250.0,
-     "count": 46
+     "total": 82250.0,
+     "count": 48
     },
     {
      "state": "GA",
@@ -2125,6 +2125,11 @@
      "count": 11
     },
     {
+     "employer": "ROBINHOOD",
+     "total": 28000.0,
+     "count": 13
+    },
+    {
      "employer": "FICO",
      "total": 28000.0,
      "count": 11
@@ -2135,20 +2140,15 @@
      "count": 9
     },
     {
-     "employer": "ROBINHOOD",
-     "total": 25000.0,
-     "count": 11
-    },
-    {
-     "employer": "CLIFFWATER LLC",
-     "total": 21000.0,
-     "count": 9
+     "employer": "ROBINHOOD MARKETS",
+     "total": 21500.0,
+     "count": 8
     }
    ],
    "note": "Itemized donations from individuals (over $200), grouped by the employer donors listed, as spelled in FEC records. Retired, self-employed and not-employed entries are left out."
   }
  },
- "detail_fetched_ts": 1796217956.4071681,
+ "detail_fetched_ts": 1796907386.2015693,
  "sources": {
   "summary": "FEC candidate summary file (weball)",
   "pac_contributions": "FEC contributions from committees to candidates (pas2), direct and in-kind contributions; outside spending from independent expenditures in the same file",

@@ -781,12 +781,12 @@
   "committee_id": "C00557652",
   "committee_name": "NORMA TORRES FOR CONGRESS",
   "coverage_start": "2025-01-01T00:00:00",
-  "coverage_end": "2026-10-14T00:00:00",
-  "receipts": 925957.14,
+  "coverage_end": "2026-11-23T00:00:00",
+  "receipts": 973958.0,
   "amounts": {
-   "individuals_200_or_less": 59628.47,
-   "individuals_over_200": 281561.0,
-   "pacs_and_parties": 581320.0,
+   "individuals_200_or_less": 61174.33,
+   "individuals_over_200": 304016.0,
+   "pacs_and_parties": 605320.0,
    "candidate_own": 0.0,
    "transfers_from_authorized": 0.0,
    "other_receipts": 25.01
@@ -934,7 +934,7 @@
    "note": "Itemized donations from individuals (over $200), grouped by the employer donors listed, as spelled in FEC records. Retired, self-employed and not-employed entries are left out."
   }
  },
- "detail_fetched_ts": 1796217956.4071681,
+ "detail_fetched_ts": 1796907386.2015693,
  "sources": {
   "summary": "FEC candidate summary file (weball)",
   "pac_contributions": "FEC contributions from committees to candidates (pas2), direct and in-kind contributions; outside spending from independent expenditures in the same file",

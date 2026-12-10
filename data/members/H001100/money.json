@@ -1393,15 +1393,15 @@
   "committee_id": "C00848333",
   "committee_name": "JEFF HURD FOR CONGRESS",
   "coverage_start": "2025-01-01T00:00:00",
-  "coverage_end": "2026-10-14T00:00:00",
-  "receipts": 4184773.41,
+  "coverage_end": "2026-11-23T00:00:00",
+  "receipts": 4542120.0,
   "amounts": {
-   "individuals_200_or_less": 91161.08,
-   "individuals_over_200": 2186334.4,
-   "pacs_and_parties": 721450.55,
+   "individuals_200_or_less": 97545.08,
+   "individuals_over_200": 2334331.65,
+   "pacs_and_parties": 854949.55,
    "candidate_own": 0.0,
-   "transfers_from_authorized": 1146399.07,
-   "other_receipts": 26652.2
+   "transfers_from_authorized": 1157760.32,
+   "other_receipts": 84757.29
   },
   "types": [
    [
@@ -1410,11 +1410,11 @@
    ],
    [
     "Individuals giving more than $200",
-    73
+    71
    ],
    [
     "PACs and party committees",
-    24
+    26
    ],
    [
     "Candidate’s own money",
@@ -1546,7 +1546,7 @@
    "note": "Itemized donations from individuals (over $200), grouped by the employer donors listed, as spelled in FEC records. Retired, self-employed and not-employed entries are left out."
   }
  },
- "detail_fetched_ts": 1796217956.4071681,
+ "detail_fetched_ts": 1796907386.2015693,
  "sources": {
   "summary": "FEC candidate summary file (weball)",
   "pac_contributions": "FEC contributions from committees to candidates (pas2), direct and in-kind contributions; outside spending from independent expenditures in the same file",

@@ -1001,12 +1001,12 @@
   "committee_id": "C00795823",
   "committee_name": "SYDNEY KAMLAGER-DOVE FOR CONGRESS",
   "coverage_start": "2025-01-01T00:00:00",
-  "coverage_end": "2026-10-14T00:00:00",
-  "receipts": 1644249.01,
+  "coverage_end": "2026-11-23T00:00:00",
+  "receipts": 1800866.43,
   "amounts": {
-   "individuals_200_or_less": 687395.36,
-   "individuals_over_200": 465193.36,
-   "pacs_and_parties": 489926.31,
+   "individuals_200_or_less": 781968.36,
+   "individuals_over_200": 499237.78,
+   "pacs_and_parties": 517926.31,
    "candidate_own": 0.0,
    "transfers_from_authorized": 0.0,
    "other_receipts": 0.0
@@ -1014,7 +1014,7 @@
   "types": [
    [
     "Individuals giving $200 or less",
-    42
+    43
    ],
    [
     "Individuals giving more than $200",
@@ -1022,7 +1022,7 @@
    ],
    [
     "PACs and party committees",
-    30
+    29
    ],
    [
     "Candidate’s own money",
@@ -1154,7 +1154,7 @@
    "note": "Itemized donations from individuals (over $200), grouped by the employer donors listed, as spelled in FEC records. Retired, self-employed and not-employed entries are left out."
   }
  },
- "detail_fetched_ts": 1796217956.4071681,
+ "detail_fetched_ts": 1796907386.2015693,
  "sources": {
   "summary": "FEC candidate summary file (weball)",
   "pac_contributions": "FEC contributions from committees to candidates (pas2), direct and in-kind contributions; outside spending from independent expenditures in the same file",

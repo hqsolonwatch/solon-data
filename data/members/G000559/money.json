@@ -695,12 +695,12 @@
   "committee_id": "C00462697",
   "committee_name": "GARAMENDI FOR CONGRESS",
   "coverage_start": "2025-01-01T00:00:00",
-  "coverage_end": "2026-10-14T00:00:00",
-  "receipts": 582745.6,
+  "coverage_end": "2026-11-23T00:00:00",
+  "receipts": 649816.08,
   "amounts": {
-   "individuals_200_or_less": 9315.54,
-   "individuals_over_200": 159188.06,
-   "pacs_and_parties": 414000.0,
+   "individuals_200_or_less": 10011.02,
+   "individuals_over_200": 204763.06,
+   "pacs_and_parties": 434800.0,
    "candidate_own": 0.0,
    "transfers_from_authorized": 0.0,
    "other_receipts": 0.0
@@ -712,11 +712,11 @@
    ],
    [
     "Individuals giving more than $200",
-    27
+    31
    ],
    [
     "PACs and party committees",
-    71
+    67
    ],
    [
     "Candidate’s own money",
@@ -724,22 +724,28 @@
    ]
   ],
   "donor_states": {
-   "itemized_total": 147033.51,
+   "itemized_total": 156183.51,
    "home_state": "CA",
-   "home_state_total": 115100.0,
-   "home_state_share": 78,
+   "home_state_total": 120850.0,
+   "home_state_share": 77,
    "top": [
     {
      "state": "CA",
      "state_full": "California",
-     "total": 115100.0,
-     "count": 105
+     "total": 120850.0,
+     "count": 116
     },
     {
      "state": "DC",
      "state_full": "District Of Columbia",
      "total": 8425.0,
      "count": 14
+    },
+    {
+     "state": "TN",
+     "state_full": "Tennessee",
+     "total": 6800.0,
+     "count": 2
     },
     {
      "state": "TX",
@@ -750,14 +756,8 @@
     {
      "state": "VA",
      "state_full": "Virginia",
-     "total": 4975.0,
-     "count": 9
-    },
-    {
-     "state": "TN",
-     "state_full": "Tennessee",
-     "total": 3500.0,
-     "count": 1
+     "total": 5075.0,
+     "count": 10
     },
     {
      "state": "MD",
@@ -795,6 +795,11 @@
   "donor_employers": {
    "top": [
     {
+     "employer": "LAWRENCE FAMILY",
+     "total": 6800.0,
+     "count": 2
+    },
+    {
      "employer": "HALL FINANCIAL GROUP",
      "total": 6783.51,
      "count": 3
@@ -805,7 +810,7 @@
      "count": 2
     },
     {
-     "employer": "STEPHEN DILEO",
+     "employer": "TOWNSEND PUBLIC AFFAIRS",
      "total": 3500.0,
      "count": 1
     },
@@ -815,17 +820,17 @@
      "count": 1
     },
     {
-     "employer": "TOWNSEND PUBLIC AFFAIRS",
+     "employer": "STEPHEN DILEO",
      "total": 3500.0,
      "count": 1
     },
     {
-     "employer": "LAWRENCE FAMILY",
-     "total": 3500.0,
-     "count": 1
+     "employer": "THOMAS S. PATTISON MD",
+     "total": 2500.0,
+     "count": 2
     },
     {
-     "employer": "FRANK M. BOOTH, INC.",
+     "employer": "THE GREENSPAN COMPANY",
      "total": 2500.0,
      "count": 1
     },
@@ -835,12 +840,7 @@
      "count": 1
     },
     {
-     "employer": "DOWNEY BRAND LLP",
-     "total": 2500.0,
-     "count": 1
-    },
-    {
-     "employer": "DOWNEY BRAND",
+     "employer": "FRANK M. BOOTH, INC.",
      "total": 2500.0,
      "count": 1
     }
@@ -848,7 +848,7 @@
    "note": "Itemized donations from individuals (over $200), grouped by the employer donors listed, as spelled in FEC records. Retired, self-employed and not-employed entries are left out."
   }
  },
- "detail_fetched_ts": 1796217956.4071681,
+ "detail_fetched_ts": 1796907386.2015693,
  "sources": {
   "summary": "FEC candidate summary file (weball)",
   "pac_contributions": "FEC contributions from committees to candidates (pas2), direct and in-kind contributions; outside spending from independent expenditures in the same file",

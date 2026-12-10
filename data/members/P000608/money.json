@@ -2149,15 +2149,15 @@
   "committee_id": "C00503110",
   "committee_name": "SCOTT PETERS FOR CONGRESS",
   "coverage_start": "2025-01-01T00:00:00",
-  "coverage_end": "2026-10-14T00:00:00",
-  "receipts": 2191968.34,
+  "coverage_end": "2026-11-23T00:00:00",
+  "receipts": 2311967.53,
   "amounts": {
-   "individuals_200_or_less": 20349.42,
-   "individuals_over_200": 407354.13,
-   "pacs_and_parties": 1333250.0,
+   "individuals_200_or_less": 21479.36,
+   "individuals_over_200": 438114.63,
+   "pacs_and_parties": 1392750.0,
    "candidate_own": 1921.54,
-   "transfers_from_authorized": 331527.57,
-   "other_receipts": 86519.79
+   "transfers_from_authorized": 359918.12,
+   "other_receipts": 86725.63
   },
   "types": [
    [
@@ -2166,11 +2166,11 @@
    ],
    [
     "Individuals giving more than $200",
-    23
+    24
    ],
    [
     "PACs and party committees",
-    76
+    75
    ],
    [
     "Candidate’s own money",
@@ -2302,7 +2302,7 @@
    "note": "Itemized donations from individuals (over $200), grouped by the employer donors listed, as spelled in FEC records. Retired, self-employed and not-employed entries are left out."
   }
  },
- "detail_fetched_ts": 1796217956.4071681,
+ "detail_fetched_ts": 1796907386.2015693,
  "sources": {
   "summary": "FEC candidate summary file (weball)",
   "pac_contributions": "FEC contributions from committees to candidates (pas2), direct and in-kind contributions; outside spending from independent expenditures in the same file",

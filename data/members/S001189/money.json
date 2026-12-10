@@ -1249,15 +1249,15 @@
   "committee_id": "C00482737",
   "committee_name": "AUSTIN SCOTT FOR CONGRESS INC",
   "coverage_start": "2025-01-01T00:00:00",
-  "coverage_end": "2026-10-14T00:00:00",
-  "receipts": 1416650.98,
+  "coverage_end": "2026-11-23T00:00:00",
+  "receipts": 1491809.72,
   "amounts": {
-   "individuals_200_or_less": 2358.53,
-   "individuals_over_200": 490828.14,
-   "pacs_and_parties": 883250.0,
+   "individuals_200_or_less": 2487.47,
+   "individuals_over_200": 525428.14,
+   "pacs_and_parties": 921750.0,
    "candidate_own": 0.0,
    "transfers_from_authorized": 0.0,
-   "other_receipts": 40214.31
+   "other_receipts": 42144.11
   },
   "types": [
    [
@@ -1278,28 +1278,28 @@
    ]
   ],
   "donor_states": {
-   "itemized_total": 391562.79,
+   "itemized_total": 494328.14,
    "home_state": "GA",
-   "home_state_total": 274662.79,
-   "home_state_share": 70,
+   "home_state_total": 348928.14,
+   "home_state_share": 71,
    "top": [
     {
      "state": "GA",
      "state_full": "Georgia",
-     "total": 274662.79,
-     "count": 267
+     "total": 348928.14,
+     "count": 328
     },
     {
      "state": "VA",
      "state_full": "Virginia",
-     "total": 25300.0,
-     "count": 22
+     "total": 26800.0,
+     "count": 24
     },
     {
      "state": "DC",
      "state_full": "District Of Columbia",
-     "total": 17500.0,
-     "count": 18
+     "total": 22000.0,
+     "count": 24
     },
     {
      "state": "FL",
@@ -1308,14 +1308,32 @@
      "count": 8
     },
     {
+     "state": "SC",
+     "state_full": "South Carolina",
+     "total": 12750.0,
+     "count": 10
+    },
+    {
+     "state": "NC",
+     "state_full": "North Carolina",
+     "total": 8500.0,
+     "count": 7
+    },
+    {
+     "state": "MD",
+     "state_full": "Maryland",
+     "total": 8300.0,
+     "count": 7
+    },
+    {
      "state": "CA",
      "state_full": "California",
      "total": 7750.0,
      "count": 5
     },
     {
-     "state": "NC",
-     "state_full": "North Carolina",
+     "state": "TX",
+     "state_full": "Texas",
      "total": 7000.0,
      "count": 5
     },
@@ -1324,24 +1342,6 @@
      "state_full": "Oklahoma",
      "total": 7000.0,
      "count": 2
-    },
-    {
-     "state": "MD",
-     "state_full": "Maryland",
-     "total": 6800.0,
-     "count": 5
-    },
-    {
-     "state": "TX",
-     "state_full": "Texas",
-     "total": 6500.0,
-     "count": 4
-    },
-    {
-     "state": "AL",
-     "state_full": "Alabama",
-     "total": 4050.0,
-     "count": 7
     }
    ],
    "note": "Itemized donations from individuals (over $200), by the donor's state."
@@ -1350,8 +1350,8 @@
    "top": [
     {
      "employer": "COX ENTERPRISES",
-     "total": 19000.0,
-     "count": 13
+     "total": 24000.0,
+     "count": 15
     },
     {
      "employer": "DANIEL DEFENSE",
@@ -1369,6 +1369,11 @@
      "count": 7
     },
     {
+     "employer": "MOUNTAIN VIEW PARTNERS DC, LLC",
+     "total": 7500.0,
+     "count": 7
+    },
+    {
      "employer": "HENNESSY AUTOMOBILE",
      "total": 7000.0,
      "count": 2
@@ -1379,30 +1384,25 @@
      "count": 3
     },
     {
-     "employer": "HERB REALTY",
-     "total": 7000.0,
-     "count": 2
-    },
-    {
      "employer": "CROSS POTOMAC CONSULTING",
      "total": 7000.0,
      "count": 3
     },
     {
-     "employer": "COX AUTOMOTIVE",
-     "total": 6000.0,
-     "count": 5
+     "employer": "HERB REALTY",
+     "total": 7000.0,
+     "count": 2
     },
     {
-     "employer": "MOUNTAIN VIEW PARTNERS DC, LLC",
-     "total": 5500.0,
-     "count": 5
+     "employer": "MCLENDON ACRES, INC",
+     "total": 7000.0,
+     "count": 4
     }
    ],
    "note": "Itemized donations from individuals (over $200), grouped by the employer donors listed, as spelled in FEC records. Retired, self-employed and not-employed entries are left out."
   }
  },
- "detail_fetched_ts": 1796217956.4071681,
+ "detail_fetched_ts": 1796907386.2015693,
  "sources": {
   "summary": "FEC candidate summary file (weball)",
   "pac_contributions": "FEC contributions from committees to candidates (pas2), direct and in-kind contributions; outside spending from independent expenditures in the same file",

@@ -1130,12 +1130,12 @@
   "committee_id": "C00774281",
   "committee_name": "DALE STRONG FOR CONGRESS",
   "coverage_start": "2025-01-01T00:00:00",
-  "coverage_end": "2026-10-14T00:00:00",
-  "receipts": 1775618.3,
+  "coverage_end": "2026-11-23T00:00:00",
+  "receipts": 1866375.27,
   "amounts": {
-   "individuals_200_or_less": 11004.62,
-   "individuals_over_200": 857569.23,
-   "pacs_and_parties": 745170.0,
+   "individuals_200_or_less": 13585.59,
+   "individuals_over_200": 900745.23,
+   "pacs_and_parties": 790170.0,
    "candidate_own": 0.0,
    "transfers_from_authorized": 133936.19,
    "other_receipts": 21690.4
@@ -1283,7 +1283,7 @@
    "note": "Itemized donations from individuals (over $200), grouped by the employer donors listed, as spelled in FEC records. Retired, self-employed and not-employed entries are left out."
   }
  },
- "detail_fetched_ts": 1796217956.4071681,
+ "detail_fetched_ts": 1796907386.2015693,
  "sources": {
   "summary": "FEC candidate summary file (weball)",
   "pac_contributions": "FEC contributions from committees to candidates (pas2), direct and in-kind contributions; outside spending from independent expenditures in the same file",

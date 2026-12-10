@@ -2165,14 +2165,14 @@
   "committee_id": "C00856237",
   "committee_name": "COMMITTEE TO ELECT SHOMARI FIGURES FOR CONGRESS",
   "coverage_start": "2025-01-01T00:00:00",
-  "coverage_end": "2026-10-14T00:00:00",
-  "receipts": 2706098.03,
+  "coverage_end": "2026-11-23T00:00:00",
+  "receipts": 3221540.96,
   "amounts": {
-   "individuals_200_or_less": 266409.03,
-   "individuals_over_200": 847600.03,
-   "pacs_and_parties": 1138335.65,
+   "individuals_200_or_less": 325092.19,
+   "individuals_over_200": 1071708.52,
+   "pacs_and_parties": 1319345.23,
    "candidate_own": 0.0,
-   "transfers_from_authorized": 440215.4,
+   "transfers_from_authorized": 491853.1,
    "other_receipts": 0.0
   },
   "types": [
@@ -2182,11 +2182,11 @@
    ],
    [
     "Individuals giving more than $200",
-    38
+    39
    ],
    [
     "PACs and party committees",
-    50
+    49
    ],
    [
     "Candidate’s own money",
@@ -2194,70 +2194,70 @@
    ]
   ],
   "donor_states": {
-   "itemized_total": 349543.33,
+   "itemized_total": 1047870.35,
    "home_state": "AL",
-   "home_state_total": 99433.5,
-   "home_state_share": 28,
+   "home_state_total": 243622.5,
+   "home_state_share": 23,
    "top": [
     {
      "state": "AL",
      "state_full": "Alabama",
-     "total": 99433.5,
-     "count": 437
-    },
-    {
-     "state": "DC",
-     "state_full": "District Of Columbia",
-     "total": 45226.25,
-     "count": 75
-    },
-    {
-     "state": "CA",
-     "state_full": "California",
-     "total": 37196.67,
-     "count": 65
+     "total": 243622.5,
+     "count": 775
     },
     {
      "state": "NY",
      "state_full": "New York",
-     "total": 29223.83,
-     "count": 49
+     "total": 200788.87,
+     "count": 145
+    },
+    {
+     "state": "CA",
+     "state_full": "California",
+     "total": 166399.54,
+     "count": 168
+    },
+    {
+     "state": "DC",
+     "state_full": "District Of Columbia",
+     "total": 66691.65,
+     "count": 111
     },
     {
      "state": "WA",
      "state_full": "Washington",
-     "total": 26238.0,
-     "count": 60
-    },
-    {
-     "state": "MD",
-     "state_full": "Maryland",
-     "total": 20585.0,
-     "count": 34
-    },
-    {
-     "state": "VA",
-     "state_full": "Virginia",
-     "total": 18950.0,
-     "count": 26
-    },
-    {
-     "state": "GA",
-     "state_full": "Georgia",
-     "total": 14900.0,
-     "count": 21
-    },
-    {
-     "state": "TX",
-     "state_full": "Texas",
-     "total": 8850.0,
-     "count": 30
+     "total": 47273.08,
+     "count": 121
     },
     {
      "state": "CT",
      "state_full": "Connecticut",
-     "total": 7000.0,
-     "count": 2
+     "total": 42250.0,
+     "count": 13
+    },
+    {
+     "state": "MD",
+     "state_full": "Maryland",
+     "total": 39931.16,
+     "count": 58
+    },
+    {
+     "state": "FL",
+     "state_full": "Florida",
+     "total": 36722.34,
+     "count": 130
+    },
+    {
+     "state": "GA",
+     "state_full": "Georgia",
+     "total": 32310.0,
+     "count": 36
+    },
+    {
+     "state": "VA",
+     "state_full": "Virginia",
+     "total": 30200.0,
+     "count": 40
     }
    ],
    "note": "Itemized donations from individuals (over $200), by the donor's state."
@@ -2265,9 +2265,29 @@
   "donor_employers": {
    "top": [
     {
+     "employer": "CUNNINGHAM BOUNDS LLC",
+     "total": 38500.0,
+     "count": 11
+    },
+    {
+     "employer": "VAN SCOYOC ASSOCIATES",
+     "total": 14000.0,
+     "count": 16
+    },
+    {
      "employer": "MEDICAL PLACE",
      "total": 14000.0,
      "count": 4
+    },
+    {
+     "employer": "BGR GROUP",
+     "total": 9000.0,
+     "count": 11
+    },
+    {
+     "employer": "JREI",
+     "total": 8750.0,
+     "count": 3
     },
     {
      "employer": "TAYLOR MARTINO PC",
@@ -2275,9 +2295,14 @@
      "count": 5
     },
     {
-     "employer": "VAN SCOYOC ASSOCIATES",
-     "total": 8000.0,
-     "count": 10
+     "employer": "DE SHAW & CO",
+     "total": 7000.0,
+     "count": 2
+    },
+    {
+     "employer": "LAUDER PARTNERS LLC",
+     "total": 7000.0,
+     "count": 2
     },
     {
      "employer": "KALSHI",
@@ -2285,40 +2310,15 @@
      "count": 2
     },
     {
-     "employer": "HPI",
+     "employer": "CENTERVIEW PARTNERS",
      "total": 7000.0,
-     "count": 2
-    },
-    {
-     "employer": "ANDREESSEN HOROWITZ",
-     "total": 5000.0,
-     "count": 3
-    },
-    {
-     "employer": "MINDSET",
-     "total": 4500.0,
-     "count": 6
-    },
-    {
-     "employer": "OAK GROVE STRATEGIES",
-     "total": 4300.0,
-     "count": 2
-    },
-    {
-     "employer": "BURKE MUSEUM",
-     "total": 4000.0,
      "count": 4
-    },
-    {
-     "employer": "DAVENPORT MASONRY",
-     "total": 3500.0,
-     "count": 1
     }
    ],
    "note": "Itemized donations from individuals (over $200), grouped by the employer donors listed, as spelled in FEC records. Retired, self-employed and not-employed entries are left out."
   }
  },
- "detail_fetched_ts": 1796217956.4071681,
+ "detail_fetched_ts": 1796907386.2015693,
  "sources": {
   "summary": "FEC candidate summary file (weball)",
   "pac_contributions": "FEC contributions from committees to candidates (pas2), direct and in-kind contributions; outside spending from independent expenditures in the same file",

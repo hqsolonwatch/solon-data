@@ -1606,20 +1606,20 @@
   "committee_id": "C00440362",
   "committee_name": "JIM RISCH FOR U.S. SENATE COMMITTEE",
   "coverage_start": "2025-01-01T00:00:00",
-  "coverage_end": "2026-10-14T00:00:00",
-  "receipts": 3935512.15,
+  "coverage_end": "2026-11-23T00:00:00",
+  "receipts": 4080028.04,
   "amounts": {
-   "individuals_200_or_less": 186381.94,
-   "individuals_over_200": 2218295.27,
-   "pacs_and_parties": 1220030.6,
+   "individuals_200_or_less": 207439.96,
+   "individuals_over_200": 2313287.04,
+   "pacs_and_parties": 1245030.6,
    "candidate_own": 0.0,
-   "transfers_from_authorized": 228606.87,
+   "transfers_from_authorized": 232072.97,
    "other_receipts": 82197.47
   },
   "types": [
    [
     "Individuals giving $200 or less",
-    5
+    6
    ],
    [
     "Individuals giving more than $200",
@@ -1627,7 +1627,7 @@
    ],
    [
     "PACs and party committees",
-    34
+    33
    ],
    [
     "Candidate’s own money",
@@ -1759,7 +1759,7 @@
    "note": "Itemized donations from individuals (over $200), grouped by the employer donors listed, as spelled in FEC records. Retired, self-employed and not-employed entries are left out."
   }
  },
- "detail_fetched_ts": 1796217956.4071681,
+ "detail_fetched_ts": 1796907386.2015693,
  "sources": {
   "summary": "FEC candidate summary file (weball)",
   "pac_contributions": "FEC contributions from committees to candidates (pas2), direct and in-kind contributions; outside spending from independent expenditures in the same file",

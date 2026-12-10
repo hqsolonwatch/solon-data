@@ -1104,14 +1104,14 @@
   "committee_id": "C00867218",
   "committee_name": "MESSMER FOR CONGRESS",
   "coverage_start": "2025-01-01T00:00:00",
-  "coverage_end": "2026-10-14T00:00:00",
-  "receipts": 1424576.78,
+  "coverage_end": "2026-11-23T00:00:00",
+  "receipts": 1537071.76,
   "amounts": {
-   "individuals_200_or_less": 6527.08,
-   "individuals_over_200": 301982.41,
-   "pacs_and_parties": 547875.34,
+   "individuals_200_or_less": 7040.62,
+   "individuals_over_200": 333343.94,
+   "pacs_and_parties": 598798.89,
    "candidate_own": 3500.0,
-   "transfers_from_authorized": 564161.65,
+   "transfers_from_authorized": 593858.01,
    "other_receipts": 0.0
   },
   "types": [
@@ -1133,34 +1133,34 @@
    ]
   ],
   "donor_states": {
-   "itemized_total": 790248.81,
+   "itemized_total": 916847.96,
    "home_state": "IN",
-   "home_state_total": 665788.77,
+   "home_state_total": 769132.83,
    "home_state_share": 84,
    "top": [
     {
      "state": "IN",
      "state_full": "Indiana",
-     "total": 665788.77,
-     "count": 478
+     "total": 769132.83,
+     "count": 556
     },
     {
      "state": "FL",
      "state_full": "Florida",
-     "total": 31703.0,
-     "count": 16
+     "total": 35003.0,
+     "count": 17
     },
     {
      "state": "IL",
      "state_full": "Illinois",
-     "total": 21300.0,
-     "count": 16
+     "total": 26361.53,
+     "count": 19
     },
     {
      "state": "VA",
      "state_full": "Virginia",
-     "total": 17270.51,
-     "count": 24
+     "total": 17770.51,
+     "count": 25
     },
     {
      "state": "MD",
@@ -1175,6 +1175,12 @@
      "count": 5
     },
     {
+     "state": "DC",
+     "state_full": "District Of Columbia",
+     "total": 8666.02,
+     "count": 12
+    },
+    {
      "state": "NC",
      "state_full": "North Carolina",
      "total": 7500.0,
@@ -1187,16 +1193,10 @@
      "count": 2
     },
     {
-     "state": "DC",
-     "state_full": "District Of Columbia",
-     "total": 3666.02,
-     "count": 7
-    },
-    {
-     "state": "AZ",
-     "state_full": "Arizona",
-     "total": 3500.0,
-     "count": 1
+     "state": "WV",
+     "state_full": "West Virginia",
+     "total": 4643.56,
+     "count": 2
     }
    ],
    "note": "Itemized donations from individuals (over $200), by the donor's state."
@@ -1205,8 +1205,8 @@
    "top": [
     {
      "employer": "KOCH ENTERPRISES, INC",
-     "total": 12500.0,
-     "count": 5
+     "total": 14000.0,
+     "count": 6
     },
     {
      "employer": "WSI",
@@ -1219,13 +1219,13 @@
      "count": 4
     },
     {
-     "employer": "N. LUNCH CONSULTING",
-     "total": 10500.0,
-     "count": 3
+     "employer": "WABASH VALLEY PRODUCE",
+     "total": 12000.0,
+     "count": 4
     },
     {
-     "employer": "WABASH VALLEY PRODUCE",
-     "total": 8500.0,
+     "employer": "N. LUNCH CONSULTING",
+     "total": 10500.0,
      "count": 3
     },
     {
@@ -1239,25 +1239,25 @@
      "count": 4
     },
     {
-     "employer": "AES RESTAURANT GROUP",
+     "employer": "BARNES  THORNBURG LLP",
      "total": 7000.0,
-     "count": 3
+     "count": 2
+    },
+    {
+     "employer": "STOOPS FREIGHTLINER",
+     "total": 7000.0,
+     "count": 4
     },
     {
      "employer": "SCOTT CLEANERS INC",
      "total": 7000.0,
      "count": 2
-    },
-    {
-     "employer": "JMR FARMS",
-     "total": 7000.0,
-     "count": 3
     }
    ],
    "note": "Itemized donations from individuals (over $200), grouped by the employer donors listed, as spelled in FEC records. Retired, self-employed and not-employed entries are left out."
   }
  },
- "detail_fetched_ts": 1796217956.4071681,
+ "detail_fetched_ts": 1796907386.2015693,
  "sources": {
   "summary": "FEC candidate summary file (weball)",
   "pac_contributions": "FEC contributions from committees to candidates (pas2), direct and in-kind contributions; outside spending from independent expenditures in the same file",

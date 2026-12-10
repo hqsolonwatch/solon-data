@@ -2759,15 +2759,15 @@
   "committee_id": "C00801431",
   "committee_name": "ADAM GRAY FOR CONGRESS",
   "coverage_start": "2025-01-01T00:00:00",
-  "coverage_end": "2026-10-14T00:00:00",
-  "receipts": 5241028.11,
+  "coverage_end": "2026-11-23T00:00:00",
+  "receipts": 5517127.77,
   "amounts": {
-   "individuals_200_or_less": 555797.86,
-   "individuals_over_200": 2446624.44,
-   "pacs_and_parties": 1578724.37,
+   "individuals_200_or_less": 575971.96,
+   "individuals_over_200": 2565185.63,
+   "pacs_and_parties": 1696555.6300000001,
    "candidate_own": 0.0,
-   "transfers_from_authorized": 634024.45,
-   "other_receipts": 18508.03
+   "transfers_from_authorized": 652818.85,
+   "other_receipts": 19246.74
   },
   "types": [
    [
@@ -2859,9 +2859,9 @@
   "donor_employers": {
    "top": [
     {
-     "employer": "BERKSHIRE PARTNERS",
+     "employer": "ROCKPORT HEALTHCARE SERVICES",
      "total": 14000.0,
-     "count": 3
+     "count": 4
     },
     {
      "employer": "JANE STREET",
@@ -2874,12 +2874,12 @@
      "count": 4
     },
     {
-     "employer": "ROCKPORT HEALTHCARE SERVICES",
+     "employer": "BERKSHIRE PARTNERS",
      "total": 14000.0,
-     "count": 4
+     "count": 3
     },
     {
-     "employer": "GALLO",
+     "employer": "ANDURIL INDUSTRIES",
      "total": 10500.0,
      "count": 3
     },
@@ -2889,17 +2889,17 @@
      "count": 3
     },
     {
+     "employer": "THE WONDERFUL COMPANY",
+     "total": 10500.0,
+     "count": 3
+    },
+    {
      "employer": "E & J GALLO WINERY",
      "total": 10500.0,
      "count": 3
     },
     {
-     "employer": "ANDURIL INDUSTRIES",
-     "total": 10500.0,
-     "count": 3
-    },
-    {
-     "employer": "THE WONDERFUL COMPANY",
+     "employer": "GALLO",
      "total": 10500.0,
      "count": 3
     },
@@ -2912,7 +2912,7 @@
    "note": "Itemized donations from individuals (over $200), grouped by the employer donors listed, as spelled in FEC records. Retired, self-employed and not-employed entries are left out."
   }
  },
- "detail_fetched_ts": 1796217956.4071681,
+ "detail_fetched_ts": 1796907386.2015693,
  "sources": {
   "summary": "FEC candidate summary file (weball)",
   "pac_contributions": "FEC contributions from committees to candidates (pas2), direct and in-kind contributions; outside spending from independent expenditures in the same file",

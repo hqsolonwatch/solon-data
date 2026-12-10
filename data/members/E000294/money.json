@@ -2991,24 +2991,24 @@
   "committee_id": "C00545749",
   "committee_name": "EMMER FOR CONGRESS",
   "coverage_start": "2025-01-01T00:00:00",
-  "coverage_end": "2026-10-14T00:00:00",
-  "receipts": 10861547.06,
+  "coverage_end": "2026-11-23T00:00:00",
+  "receipts": 11073075.49,
   "amounts": {
-   "individuals_200_or_less": 791683.27,
-   "individuals_over_200": 2269296.85,
-   "pacs_and_parties": 2524251.0,
+   "individuals_200_or_less": 836679.11,
+   "individuals_over_200": 2336753.88,
+   "pacs_and_parties": 2623251.0,
    "candidate_own": 0.0,
    "transfers_from_authorized": 5266127.77,
-   "other_receipts": 2065.94
+   "other_receipts": 2141.5
   },
   "types": [
    [
     "Individuals giving $200 or less",
-    14
+    15
    ],
    [
     "Individuals giving more than $200",
-    41
+    40
    ],
    [
     "PACs and party committees",
@@ -3144,7 +3144,7 @@
    "note": "Itemized donations from individuals (over $200), grouped by the employer donors listed, as spelled in FEC records. Retired, self-employed and not-employed entries are left out."
   }
  },
- "detail_fetched_ts": 1796217956.4071681,
+ "detail_fetched_ts": 1796907386.2015693,
  "sources": {
   "summary": "FEC candidate summary file (weball)",
   "pac_contributions": "FEC contributions from committees to candidates (pas2), direct and in-kind contributions; outside spending from independent expenditures in the same file",

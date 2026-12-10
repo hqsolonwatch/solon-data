@@ -1589,12 +1589,12 @@
   "committee_id": "C00730895",
   "committee_name": "KAT FOR CONGRESS",
   "coverage_start": "2025-01-01T00:00:00",
-  "coverage_end": "2026-10-14T00:00:00",
-  "receipts": 2437580.31,
+  "coverage_end": "2026-11-23T00:00:00",
+  "receipts": 2604501.38,
   "amounts": {
-   "individuals_200_or_less": 478246.32,
-   "individuals_over_200": 577616.56,
-   "pacs_and_parties": 934528.24,
+   "individuals_200_or_less": 521560.26,
+   "individuals_over_200": 627322.67,
+   "pacs_and_parties": 1008429.26,
    "candidate_own": 0.0,
    "transfers_from_authorized": 443935.39,
    "other_receipts": 876.89
@@ -1618,70 +1618,70 @@
    ]
   ],
   "donor_states": {
-   "itemized_total": 944657.42,
+   "itemized_total": 1025753.29,
    "home_state": "FL",
-   "home_state_total": 528043.27,
+   "home_state_total": 577072.79,
    "home_state_share": 56,
    "top": [
     {
      "state": "FL",
      "state_full": "Florida",
-     "total": 528043.27,
-     "count": 1075
+     "total": 577072.79,
+     "count": 1264
     },
     {
      "state": "TX",
      "state_full": "Texas",
-     "total": 63694.22,
-     "count": 128
+     "total": 66932.47,
+     "count": 149
     },
     {
      "state": "CA",
      "state_full": "California",
-     "total": 51117.55,
-     "count": 102
+     "total": 52139.3,
+     "count": 123
     },
     {
      "state": "IL",
      "state_full": "Illinois",
-     "total": 45456.0,
-     "count": 43
+     "total": 46734.8,
+     "count": 60
     },
     {
      "state": "MD",
      "state_full": "Maryland",
-     "total": 36978.0,
-     "count": 75
+     "total": 37868.0,
+     "count": 82
     },
     {
      "state": "VA",
      "state_full": "Virginia",
-     "total": 34759.5,
-     "count": 59
+     "total": 35384.5,
+     "count": 64
     },
     {
      "state": "KS",
      "state_full": "Kansas",
-     "total": 34530.0,
-     "count": 20
+     "total": 34650.0,
+     "count": 22
     },
     {
      "state": "DC",
      "state_full": "District Of Columbia",
-     "total": 18600.0,
-     "count": 23
-    },
-    {
-     "state": "WY",
-     "state_full": "Wyoming",
-     "total": 14970.0,
-     "count": 11
+     "total": 20100.0,
+     "count": 25
     },
     {
      "state": "NY",
      "state_full": "New York",
-     "total": 14921.27,
-     "count": 51
+     "total": 18663.77,
+     "count": 56
+    },
+    {
+     "state": "WY",
+     "state_full": "Wyoming",
+     "total": 15020.0,
+     "count": 13
     }
    ],
    "note": "Itemized donations from individuals (over $200), by the donor's state."
@@ -1699,8 +1699,18 @@
      "count": 7
     },
     {
-     "employer": "EPIC",
-     "total": 7500.0,
+     "employer": "NFC",
+     "total": 7000.0,
+     "count": 2
+    },
+    {
+     "employer": "US DEPT OF EDUCATION",
+     "total": 7000.0,
+     "count": 2
+    },
+    {
+     "employer": "PRITCHETT TRUCKING",
+     "total": 7000.0,
      "count": 3
     },
     {
@@ -1709,40 +1719,30 @@
      "count": 2
     },
     {
-     "employer": "PIVOTAL VENTURES",
+     "employer": "WHITE OAK LLC",
      "total": 7000.0,
      "count": 2
     },
     {
-     "employer": "AQR CAPITAL",
+     "employer": "DIMARE HOMESTEAD INC.",
      "total": 7000.0,
      "count": 2
     },
     {
-     "employer": "NFC",
+     "employer": "DX WEB MANAGEMENT",
      "total": 7000.0,
      "count": 2
     },
     {
-     "employer": "STRAUB CONSTRUCTION COMPANY",
+     "employer": "EPIC",
      "total": 7000.0,
-     "count": 2
-    },
-    {
-     "employer": "NEXTGEN MANAGEMENT LLC",
-     "total": 7000.0,
-     "count": 2
-    },
-    {
-     "employer": "LANDSCAPING SOD AND BEYOND",
-     "total": 7000.0,
-     "count": 2
+     "count": 4
     }
    ],
    "note": "Itemized donations from individuals (over $200), grouped by the employer donors listed, as spelled in FEC records. Retired, self-employed and not-employed entries are left out."
   }
  },
- "detail_fetched_ts": 1796217956.4071681,
+ "detail_fetched_ts": 1796907386.2015693,
  "sources": {
   "summary": "FEC candidate summary file (weball)",
   "pac_contributions": "FEC contributions from committees to candidates (pas2), direct and in-kind contributions; outside spending from independent expenditures in the same file",

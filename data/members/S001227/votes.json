@@ -23,6 +23,48 @@
  },
  "votes": [
   {
+   "vote_id": "senate-119-2-300",
+   "date": "2026-12-09",
+   "vote": "Nay",
+   "kind": "cloture",
+   "question": "On Cloture on the Motion to Proceed",
+   "result": "Cloture on the Motion to Proceed Rejected (45-50, 3/5 majority required)",
+   "bill": {
+    "type": "hr",
+    "number": 2913,
+    "label": "H.R. 2913",
+    "id": "hr2913-119"
+   },
+   "totals": {
+    "yea": 45,
+    "nay": 50,
+    "present": 0,
+    "not_voting": 5
+   },
+   "source_url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00300.xml"
+  },
+  {
+   "vote_id": "senate-119-2-299",
+   "date": "2026-12-09",
+   "vote": "Yea",
+   "kind": "procedural",
+   "question": "On the Motion to Proceed",
+   "result": "Motion to Proceed Rejected (40-58)",
+   "bill": {
+    "type": "sconres",
+    "number": 40,
+    "label": "S.Con.Res. 40",
+    "id": "sconres40-119"
+   },
+   "totals": {
+    "yea": 40,
+    "nay": 58,
+    "present": 0,
+    "not_voting": 2
+   },
+   "source_url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00299.xml"
+  },
+  {
    "vote_id": "senate-119-2-298",
    "date": "2026-12-08",
    "vote": "Nay",

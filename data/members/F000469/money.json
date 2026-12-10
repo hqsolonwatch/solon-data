@@ -793,12 +793,12 @@
   "committee_id": "C00648295",
   "committee_name": "RUSS FULCHER FOR IDAHO",
   "coverage_start": "2025-01-01T00:00:00",
-  "coverage_end": "2026-10-14T00:00:00",
-  "receipts": 848383.86,
+  "coverage_end": "2026-11-23T00:00:00",
+  "receipts": 962868.04,
   "amounts": {
-   "individuals_200_or_less": 27659.19,
-   "individuals_over_200": 407732.98,
-   "pacs_and_parties": 398425.0,
+   "individuals_200_or_less": 30243.34,
+   "individuals_over_200": 445553.04,
+   "pacs_and_parties": 454975.0,
    "candidate_own": 0.0,
    "transfers_from_authorized": 0.0,
    "other_receipts": 0.0
@@ -810,11 +810,11 @@
    ],
    [
     "Individuals giving more than $200",
-    49
+    48
    ],
    [
     "PACs and party committees",
-    48
+    49
    ],
    [
     "Candidate’s own money",
@@ -822,34 +822,40 @@
    ]
   ],
   "donor_states": {
-   "itemized_total": 337700.48,
+   "itemized_total": 402428.88,
    "home_state": "ID",
-   "home_state_total": 285915.48,
-   "home_state_share": 85,
+   "home_state_total": 338701.37,
+   "home_state_share": 84,
    "top": [
     {
      "state": "ID",
      "state_full": "Idaho",
-     "total": 285915.48,
-     "count": 329
+     "total": 338701.37,
+     "count": 428
     },
     {
      "state": "TX",
      "state_full": "Texas",
-     "total": 18300.0,
-     "count": 7
+     "total": 19478.44,
+     "count": 10
     },
     {
      "state": "FL",
      "state_full": "Florida",
-     "total": 11560.0,
-     "count": 11
+     "total": 12060.0,
+     "count": 12
     },
     {
      "state": "WA",
      "state_full": "Washington",
-     "total": 7800.0,
-     "count": 10
+     "total": 9400.0,
+     "count": 13
+    },
+    {
+     "state": "VA",
+     "state_full": "Virginia",
+     "total": 5020.51,
+     "count": 6
     },
     {
      "state": "DC",
@@ -858,34 +864,28 @@
      "count": 10
     },
     {
+     "state": "NY",
+     "state_full": "New York",
+     "total": 4143.56,
+     "count": 2
+    },
+    {
      "state": "NC",
      "state_full": "North Carolina",
      "total": 3500.0,
      "count": 1
     },
     {
-     "state": "VA",
-     "state_full": "Virginia",
-     "total": 2000.0,
-     "count": 4
+     "state": "MD",
+     "state_full": "Maryland",
+     "total": 1500.0,
+     "count": 2
     },
     {
      "state": "CA",
      "state_full": "California",
      "total": 1050.0,
      "count": 3
-    },
-    {
-     "state": "OR",
-     "state_full": "Oregon",
-     "total": 1000.0,
-     "count": 1
-    },
-    {
-     "state": "NY",
-     "state_full": "New York",
-     "total": 500.0,
-     "count": 1
     }
    ],
    "note": "Itemized donations from individuals (over $200), by the donor's state."
@@ -908,7 +908,12 @@
      "count": 3
     },
     {
-     "employer": "BRONCO MOTORS",
+     "employer": "ZASIO",
+     "total": 7000.0,
+     "count": 2
+    },
+    {
+     "employer": "ZASIO ENTERPRISES",
      "total": 7000.0,
      "count": 2
     },
@@ -918,22 +923,17 @@
      "count": 2
     },
     {
+     "employer": "BRONCO MOTORS",
+     "total": 7000.0,
+     "count": 2
+    },
+    {
      "employer": "BENNETT LUMBER",
      "total": 7000.0,
      "count": 2
     },
     {
-     "employer": "TAMARACK RESORT",
-     "total": 7000.0,
-     "count": 2
-    },
-    {
      "employer": "MELALEUCA",
-     "total": 7000.0,
-     "count": 2
-    },
-    {
-     "employer": "ZASIO ENTERPRISES",
      "total": 7000.0,
      "count": 2
     },
@@ -946,7 +946,7 @@
    "note": "Itemized donations from individuals (over $200), grouped by the employer donors listed, as spelled in FEC records. Retired, self-employed and not-employed entries are left out."
   }
  },
- "detail_fetched_ts": 1796217956.4071681,
+ "detail_fetched_ts": 1796907386.2015693,
  "sources": {
   "summary": "FEC candidate summary file (weball)",
   "pac_contributions": "FEC contributions from committees to candidates (pas2), direct and in-kind contributions; outside spending from independent expenditures in the same file",

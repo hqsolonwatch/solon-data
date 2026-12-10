@@ -299,32 +299,32 @@
   "committee_id": "C00737767",
   "committee_name": "VICTORIA SPARTZ FOR CONGRESS",
   "coverage_start": "2025-01-01T00:00:00",
-  "coverage_end": "2026-10-14T00:00:00",
-  "receipts": 2192717.16,
+  "coverage_end": "2026-11-23T00:00:00",
+  "receipts": 2615563.65,
   "amounts": {
-   "individuals_200_or_less": 476100.19,
-   "individuals_over_200": 908398.53,
-   "pacs_and_parties": 209250.0,
-   "candidate_own": 475000.0,
-   "transfers_from_authorized": 104929.39,
+   "individuals_200_or_less": 509974.76,
+   "individuals_over_200": 1013739.53,
+   "pacs_and_parties": 391602.09,
+   "candidate_own": 525000.0,
+   "transfers_from_authorized": 156208.22,
    "other_receipts": 2714.66
   },
   "types": [
    [
     "Individuals giving $200 or less",
-    23
+    21
    ],
    [
     "Individuals giving more than $200",
-    44
+    42
    ],
    [
     "PACs and party committees",
-    10
+    16
    ],
    [
     "Candidate’s own money",
-    23
+    21
    ]
   ],
   "donor_states": {
@@ -452,7 +452,7 @@
    "note": "Itemized donations from individuals (over $200), grouped by the employer donors listed, as spelled in FEC records. Retired, self-employed and not-employed entries are left out."
   }
  },
- "detail_fetched_ts": 1796217956.4071681,
+ "detail_fetched_ts": 1796907386.2015693,
  "sources": {
   "summary": "FEC candidate summary file (weball)",
   "pac_contributions": "FEC contributions from committees to candidates (pas2), direct and in-kind contributions; outside spending from independent expenditures in the same file",

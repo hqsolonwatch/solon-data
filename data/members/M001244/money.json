@@ -3077,20 +3077,20 @@
   "committee_id": "C00895763",
   "committee_name": "MOODY FOR FLORIDA",
   "coverage_start": "2025-01-16T00:00:00",
-  "coverage_end": "2026-10-14T00:00:00",
-  "receipts": 14511859.9,
+  "coverage_end": "2026-11-23T00:00:00",
+  "receipts": 15518825.84,
   "amounts": {
-   "individuals_200_or_less": 2065677.22,
-   "individuals_over_200": 4754832.99,
-   "pacs_and_parties": 2466500.0,
+   "individuals_200_or_less": 2345952.56,
+   "individuals_over_200": 5260638.76,
+   "pacs_and_parties": 2637500.0,
    "candidate_own": 0.0,
-   "transfers_from_authorized": 5157308.13,
-   "other_receipts": 64214.32
+   "transfers_from_authorized": 5206060.15,
+   "other_receipts": 65347.13
   },
   "types": [
    [
     "Individuals giving $200 or less",
-    22
+    23
    ],
    [
     "Individuals giving more than $200",
@@ -3098,7 +3098,7 @@
    ],
    [
     "PACs and party committees",
-    27
+    26
    ],
    [
     "Candidate’s own money",
@@ -3230,7 +3230,7 @@
    "note": "Itemized donations from individuals (over $200), grouped by the employer donors listed, as spelled in FEC records. Retired, self-employed and not-employed entries are left out."
   }
  },
- "detail_fetched_ts": 1796217956.4071681,
+ "detail_fetched_ts": 1796907386.2015693,
  "sources": {
   "summary": "FEC candidate summary file (weball)",
   "pac_contributions": "FEC contributions from committees to candidates (pas2), direct and in-kind contributions; outside spending from independent expenditures in the same file",

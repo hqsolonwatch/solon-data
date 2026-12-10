@@ -953,20 +953,20 @@
   "committee_id": "C00801985",
   "committee_name": "KEVIN KILEY FOR CONGRESS",
   "coverage_start": "2025-01-01T00:00:00",
-  "coverage_end": "2026-10-14T00:00:00",
-  "receipts": 3723214.51,
+  "coverage_end": "2026-11-23T00:00:00",
+  "receipts": 4095605.1,
   "amounts": {
-   "individuals_200_or_less": 514638.63,
-   "individuals_over_200": 1801941.13,
-   "pacs_and_parties": 432341.08,
+   "individuals_200_or_less": 546538.9,
+   "individuals_over_200": 1937048.25,
+   "pacs_and_parties": 506241.08,
    "candidate_own": 25.0,
-   "transfers_from_authorized": 968723.74,
+   "transfers_from_authorized": 1100206.94,
    "other_receipts": 0.01
   },
   "types": [
    [
     "Individuals giving $200 or less",
-    19
+    18
    ],
    [
     "Individuals giving more than $200",
@@ -974,7 +974,7 @@
    ],
    [
     "PACs and party committees",
-    16
+    17
    ],
    [
     "Candidate’s own money",
@@ -1106,7 +1106,7 @@
    "note": "Itemized donations from individuals (over $200), grouped by the employer donors listed, as spelled in FEC records. Retired, self-employed and not-employed entries are left out."
   }
  },
- "detail_fetched_ts": 1796217956.4071681,
+ "detail_fetched_ts": 1796907386.2015693,
  "sources": {
   "summary": "FEC candidate summary file (weball)",
   "pac_contributions": "FEC contributions from committees to candidates (pas2), direct and in-kind contributions; outside spending from independent expenditures in the same file",

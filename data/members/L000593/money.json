@@ -887,15 +887,15 @@
   "committee_id": "C00634253",
   "committee_name": "MIKE LEVIN FOR CONGRESS",
   "coverage_start": "2025-01-01T00:00:00",
-  "coverage_end": "2026-10-14T00:00:00",
-  "receipts": 3568006.76,
+  "coverage_end": "2026-11-23T00:00:00",
+  "receipts": 3635845.52,
   "amounts": {
-   "individuals_200_or_less": 248435.98,
-   "individuals_over_200": 2569124.28,
-   "pacs_and_parties": 500601.20999999996,
+   "individuals_200_or_less": 259325.73,
+   "individuals_over_200": 2602228.78,
+   "pacs_and_parties": 518101.20999999996,
    "candidate_own": 0.0,
-   "transfers_from_authorized": 221619.55,
-   "other_receipts": 12252.76
+   "transfers_from_authorized": 221799.55,
+   "other_receipts": 14705.39
   },
   "types": [
    [
@@ -1040,7 +1040,7 @@
    "note": "Itemized donations from individuals (over $200), grouped by the employer donors listed, as spelled in FEC records. Retired, self-employed and not-employed entries are left out."
   }
  },
- "detail_fetched_ts": 1796217956.4071681,
+ "detail_fetched_ts": 1796907386.2015693,
  "sources": {
   "summary": "FEC candidate summary file (weball)",
   "pac_contributions": "FEC contributions from committees to candidates (pas2), direct and in-kind contributions; outside spending from independent expenditures in the same file",

@@ -1716,12 +1716,12 @@
   "committee_id": "C00670034",
   "committee_name": "SHARICE FOR CONGRESS",
   "coverage_start": "2025-01-01T00:00:00",
-  "coverage_end": "2026-10-14T00:00:00",
-  "receipts": 4656759.22,
+  "coverage_end": "2026-11-23T00:00:00",
+  "receipts": 4868700.34,
   "amounts": {
-   "individuals_200_or_less": 1309414.59,
-   "individuals_over_200": 2223776.19,
-   "pacs_and_parties": 1088031.0,
+   "individuals_200_or_less": 1350500.69,
+   "individuals_over_200": 2311023.96,
+   "pacs_and_parties": 1171531.0,
    "candidate_own": 0.0,
    "transfers_from_authorized": 5930.63,
    "other_receipts": 650.0
@@ -1745,70 +1745,70 @@
    ]
   ],
   "donor_states": {
-   "itemized_total": 1739778.99,
+   "itemized_total": 2146118.91,
    "home_state": "KS",
-   "home_state_total": 918195.33,
-   "home_state_share": 53,
+   "home_state_total": 1176158.25,
+   "home_state_share": 55,
    "top": [
     {
      "state": "KS",
      "state_full": "Kansas",
-     "total": 918195.33,
-     "count": 9330
+     "total": 1176158.25,
+     "count": 12044
     },
     {
      "state": "CA",
      "state_full": "California",
-     "total": 168838.33,
-     "count": 627
+     "total": 188197.33,
+     "count": 778
     },
     {
      "state": "MO",
      "state_full": "Missouri",
-     "total": 74590.5,
-     "count": 624
+     "total": 96808.5,
+     "count": 830
     },
     {
      "state": "DC",
      "state_full": "District Of Columbia",
-     "total": 72797.0,
-     "count": 182
+     "total": 82933.0,
+     "count": 213
     },
     {
      "state": "NY",
      "state_full": "New York",
-     "total": 71848.5,
-     "count": 162
+     "total": 73623.5,
+     "count": 191
     },
     {
      "state": "WA",
      "state_full": "Washington",
-     "total": 48470.0,
-     "count": 124
+     "total": 57765.0,
+     "count": 154
     },
     {
      "state": "MA",
      "state_full": "Massachusetts",
-     "total": 47064.0,
-     "count": 127
-    },
-    {
-     "state": "MD",
-     "state_full": "Maryland",
-     "total": 29875.0,
-     "count": 124
-    },
-    {
-     "state": "TX",
-     "state_full": "Texas",
-     "total": 29828.0,
-     "count": 118
+     "total": 50673.0,
+     "count": 161
     },
     {
      "state": "IL",
      "state_full": "Illinois",
-     "total": 23598.5,
-     "count": 99
+     "total": 35721.5,
+     "count": 138
+    },
+    {
+     "state": "MD",
+     "state_full": "Maryland",
+     "total": 32590.0,
+     "count": 145
+    },
+    {
+     "state": "FL",
+     "state_full": "Florida",
+     "total": 31572.0,
+     "count": 227
     }
    ],
    "note": "Itemized donations from individuals (over $200), by the donor's state."
@@ -1816,22 +1816,22 @@
   "donor_employers": {
    "top": [
     {
+     "employer": "THE UNIVERSITY OF KANSAS HEALTH SYSTEM",
+     "total": 10421.0,
+     "count": 75
+    },
+    {
      "employer": "MASS GENERAL HOSPITAL",
      "total": 7000.0,
      "count": 2
     },
     {
-     "employer": "DE SHAW & CO LP",
+     "employer": "PIVOTAL VENTURES LLC",
      "total": 7000.0,
      "count": 2
     },
     {
-     "employer": "Q PRIME INC",
-     "total": 7000.0,
-     "count": 2
-    },
-    {
-     "employer": "THE RING GROUP",
+     "employer": "ARNOLD VENTURES LLC",
      "total": 7000.0,
      "count": 2
     },
@@ -1846,12 +1846,12 @@
      "count": 2
     },
     {
-     "employer": "ARNOLD VENTURES LLC",
+     "employer": "DE SHAW & CO LP",
      "total": 7000.0,
      "count": 2
     },
     {
-     "employer": "PIVOTAL VENTURES LLC",
+     "employer": "THE RING GROUP",
      "total": 7000.0,
      "count": 2
     },
@@ -1869,7 +1869,7 @@
    "note": "Itemized donations from individuals (over $200), grouped by the employer donors listed, as spelled in FEC records. Retired, self-employed and not-employed entries are left out."
   }
  },
- "detail_fetched_ts": 1796217956.4071681,
+ "detail_fetched_ts": 1796907386.2015693,
  "sources": {
   "summary": "FEC candidate summary file (weball)",
   "pac_contributions": "FEC contributions from committees to candidates (pas2), direct and in-kind contributions; outside spending from independent expenditures in the same file",

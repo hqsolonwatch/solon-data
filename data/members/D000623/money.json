@@ -613,12 +613,12 @@
   "committee_id": "C00554709",
   "committee_name": "MARK DESAULNIER FOR CONGRESS",
   "coverage_start": "2025-01-01T00:00:00",
-  "coverage_end": "2026-10-14T00:00:00",
-  "receipts": 721776.27,
+  "coverage_end": "2026-11-23T00:00:00",
+  "receipts": 754524.05,
   "amounts": {
-   "individuals_200_or_less": 45121.17,
-   "individuals_over_200": 275254.05,
-   "pacs_and_parties": 398790.88,
+   "individuals_200_or_less": 45760.17,
+   "individuals_over_200": 279112.05,
+   "pacs_and_parties": 427041.66,
    "candidate_own": 0.0,
    "transfers_from_authorized": 0.0,
    "other_receipts": 0.0
@@ -630,11 +630,11 @@
    ],
    [
     "Individuals giving more than $200",
-    38
+    37
    ],
    [
     "PACs and party committees",
-    56
+    57
    ],
    [
     "Candidate’s own money",
@@ -754,7 +754,7 @@
    "note": "Itemized donations from individuals (over $200), grouped by the employer donors listed, as spelled in FEC records. Retired, self-employed and not-employed entries are left out."
   }
  },
- "detail_fetched_ts": 1796217956.4071681,
+ "detail_fetched_ts": 1796907386.2015693,
  "sources": {
   "summary": "FEC candidate summary file (weball)",
   "pac_contributions": "FEC contributions from committees to candidates (pas2), direct and in-kind contributions; outside spending from independent expenditures in the same file",

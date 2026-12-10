@@ -2903,14 +2903,14 @@
   "committee_id": "C00581074",
   "committee_name": "DARREN SOTO FOR CONGRESS",
   "coverage_start": "2025-01-01T00:00:00",
-  "coverage_end": "2026-10-14T00:00:00",
-  "receipts": 3652279.81,
+  "coverage_end": "2026-11-23T00:00:00",
+  "receipts": 4193807.7,
   "amounts": {
-   "individuals_200_or_less": 87766.31,
-   "individuals_over_200": 1480151.06,
-   "pacs_and_parties": 2056769.75,
+   "individuals_200_or_less": 109702.99,
+   "individuals_over_200": 1688174.06,
+   "pacs_and_parties": 2350029.32,
    "candidate_own": 0.0,
-   "transfers_from_authorized": 21865.56,
+   "transfers_from_authorized": 38065.56,
    "other_receipts": 0.0
   },
   "types": [
@@ -2932,70 +2932,70 @@
    ]
   ],
   "donor_states": {
-   "itemized_total": 751452.9,
+   "itemized_total": 1368468.68,
    "home_state": "FL",
-   "home_state_total": 240539.0,
-   "home_state_share": 32,
+   "home_state_total": 462409.25,
+   "home_state_share": 34,
    "top": [
     {
      "state": "FL",
      "state_full": "Florida",
-     "total": 240539.0,
-     "count": 254
-    },
-    {
-     "state": "NY",
-     "state_full": "New York",
-     "total": 87230.0,
-     "count": 50
+     "total": 462409.25,
+     "count": 500
     },
     {
      "state": "CA",
      "state_full": "California",
-     "total": 85300.0,
-     "count": 58
+     "total": 223500.01,
+     "count": 151
+    },
+    {
+     "state": "NY",
+     "state_full": "New York",
+     "total": 175990.0,
+     "count": 94
     },
     {
      "state": "MA",
      "state_full": "Massachusetts",
-     "total": 72500.0,
-     "count": 25
+     "total": 113134.87,
+     "count": 45
     },
     {
      "state": "TX",
      "state_full": "Texas",
-     "total": 59715.0,
-     "count": 34
+     "total": 74965.0,
+     "count": 42
     },
     {
      "state": "DC",
      "state_full": "District Of Columbia",
-     "total": 46525.56,
-     "count": 65
-    },
-    {
-     "state": "OK",
-     "state_full": "Oklahoma",
-     "total": 21000.0,
-     "count": 7
+     "total": 59875.56,
+     "count": 88
     },
     {
      "state": "MD",
      "state_full": "Maryland",
-     "total": 19333.34,
-     "count": 17
+     "total": 39083.34,
+     "count": 30
     },
     {
      "state": "PR",
      "state_full": "Puerto Rico",
-     "total": 18500.0,
-     "count": 11
+     "total": 25527.08,
+     "count": 35
     },
     {
-     "state": "ME",
-     "state_full": "Maine",
-     "total": 14250.0,
-     "count": 5
+     "state": "OK",
+     "state_full": "Oklahoma",
+     "total": 22000.0,
+     "count": 8
+    },
+    {
+     "state": "VA",
+     "state_full": "Virginia",
+     "total": 18250.0,
+     "count": 27
     }
    ],
    "note": "Itemized donations from individuals (over $200), by the donor's state."
@@ -3003,37 +3003,27 @@
   "donor_employers": {
    "top": [
     {
+     "employer": "ANTHROPIC",
+     "total": 20000.0,
+     "count": 6
+    },
+    {
+     "employer": "AMERILIFE",
+     "total": 9297.25,
+     "count": 7
+    },
+    {
+     "employer": "AMSCOT",
+     "total": 8300.0,
+     "count": 3
+    },
+    {
+     "employer": "AMSCOT FINANCIAL",
+     "total": 8300.0,
+     "count": 3
+    },
+    {
      "employer": "COOL EFFECT",
-     "total": 7000.0,
-     "count": 2
-    },
-    {
-     "employer": "KALSHI",
-     "total": 7000.0,
-     "count": 2
-    },
-    {
-     "employer": "GRANITE TELECOM",
-     "total": 7000.0,
-     "count": 2
-    },
-    {
-     "employer": "THE BAUPOST GROUP",
-     "total": 7000.0,
-     "count": 2
-    },
-    {
-     "employer": "JANE STREET",
-     "total": 7000.0,
-     "count": 2
-    },
-    {
-     "employer": "BROWN AND BROWN INSURANCE",
-     "total": 7000.0,
-     "count": 2
-    },
-    {
-     "employer": "HARVARD UNIVERSITY",
      "total": 7000.0,
      "count": 2
     },
@@ -3043,12 +3033,22 @@
      "count": 2
     },
     {
-     "employer": "SCHUSTERMAN INTERESTS LLC",
+     "employer": "JANE STREET",
      "total": 7000.0,
      "count": 2
     },
     {
-     "employer": "CORDISH COMPANIES",
+     "employer": "CAPITAL GROUP COMPANIES, INC",
+     "total": 7000.0,
+     "count": 2
+    },
+    {
+     "employer": "BROWN AND BROWN INSURANCE",
+     "total": 7000.0,
+     "count": 2
+    },
+    {
+     "employer": "LTD X LIZZIE TISCH",
      "total": 7000.0,
      "count": 2
     }
@@ -3056,7 +3056,7 @@
    "note": "Itemized donations from individuals (over $200), grouped by the employer donors listed, as spelled in FEC records. Retired, self-employed and not-employed entries are left out."
   }
  },
- "detail_fetched_ts": 1796217956.4071681,
+ "detail_fetched_ts": 1796907386.2015693,
  "sources": {
   "summary": "FEC candidate summary file (weball)",
   "pac_contributions": "FEC contributions from committees to candidates (pas2), direct and in-kind contributions; outside spending from independent expenditures in the same file",

@@ -1974,15 +1974,15 @@
   "committee_id": "C00632067",
   "committee_name": "RON ESTES FOR CONGRESS",
   "coverage_start": "2025-01-01T00:00:00",
-  "coverage_end": "2026-10-14T00:00:00",
-  "receipts": 2203776.0,
+  "coverage_end": "2026-11-23T00:00:00",
+  "receipts": 2324736.21,
   "amounts": {
-   "individuals_200_or_less": 13147.72,
-   "individuals_over_200": 374219.41,
-   "pacs_and_parties": 1330100.0,
+   "individuals_200_or_less": 14002.53,
+   "individuals_over_200": 404550.67,
+   "pacs_and_parties": 1418100.0,
    "candidate_own": 0.0,
    "transfers_from_authorized": 397617.14,
-   "other_receipts": 85394.12
+   "other_receipts": 87168.26
   },
   "types": [
    [
@@ -2003,40 +2003,46 @@
    ]
   ],
   "donor_states": {
-   "itemized_total": 694879.01,
+   "itemized_total": 767189.53,
    "home_state": "KS",
-   "home_state_total": 503468.01,
-   "home_state_share": 72,
+   "home_state_total": 546278.53,
+   "home_state_share": 71,
    "top": [
     {
      "state": "KS",
      "state_full": "Kansas",
-     "total": 503468.01,
-     "count": 282
+     "total": 546278.53,
+     "count": 328
     },
     {
      "state": "VA",
      "state_full": "Virginia",
-     "total": 43750.0,
-     "count": 32
+     "total": 45000.0,
+     "count": 34
     },
     {
      "state": "DC",
      "state_full": "District Of Columbia",
-     "total": 32501.0,
-     "count": 29
+     "total": 34001.0,
+     "count": 31
     },
     {
      "state": "NY",
      "state_full": "New York",
-     "total": 18000.0,
-     "count": 12
+     "total": 25000.0,
+     "count": 14
     },
     {
      "state": "NJ",
      "state_full": "New Jersey",
      "total": 15600.0,
      "count": 6
+    },
+    {
+     "state": "FL",
+     "state_full": "Florida",
+     "total": 15500.0,
+     "count": 8
     },
     {
      "state": "CA",
@@ -2051,22 +2057,16 @@
      "count": 9
     },
     {
-     "state": "FL",
-     "state_full": "Florida",
-     "total": 12000.0,
-     "count": 7
+     "state": "TN",
+     "state_full": "Tennessee",
+     "total": 9150.0,
+     "count": 4
     },
     {
      "state": "CO",
      "state_full": "Colorado",
      "total": 8600.0,
      "count": 4
-    },
-    {
-     "state": "AZ",
-     "state_full": "Arizona",
-     "total": 7000.0,
-     "count": 2
     }
    ],
    "note": "Itemized donations from individuals (over $200), by the donor's state."
@@ -2099,12 +2099,17 @@
      "count": 6
     },
     {
-     "employer": "FOOTE CATTLE COMPANY",
+     "employer": "CROSSLAND CONSTRUCTION",
      "total": 7000.0,
      "count": 2
     },
     {
-     "employer": "MA TRADERS",
+     "employer": "CLARK INVESTMENT GROUP",
+     "total": 7000.0,
+     "count": 4
+    },
+    {
+     "employer": "OFG FINANCIAL SERVICES, INC",
      "total": 7000.0,
      "count": 3
     },
@@ -2114,12 +2119,7 @@
      "count": 3
     },
     {
-     "employer": "LEGEND SENIOR LIVING",
-     "total": 7000.0,
-     "count": 2
-    },
-    {
-     "employer": "JUMP START STORES",
+     "employer": "DJ ENGINEERING",
      "total": 7000.0,
      "count": 3
     }
@@ -2127,7 +2127,7 @@
    "note": "Itemized donations from individuals (over $200), grouped by the employer donors listed, as spelled in FEC records. Retired, self-employed and not-employed entries are left out."
   }
  },
- "detail_fetched_ts": 1796217956.4071681,
+ "detail_fetched_ts": 1796907386.2015693,
  "sources": {
   "summary": "FEC candidate summary file (weball)",
   "pac_contributions": "FEC contributions from committees to candidates (pas2), direct and in-kind contributions; outside spending from independent expenditures in the same file",

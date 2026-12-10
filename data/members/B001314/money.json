@@ -2431,15 +2431,15 @@
   "committee_id": "C00816983",
   "committee_name": "AARON BEAN FOR CONGRESS",
   "coverage_start": "2025-01-01T00:00:00",
-  "coverage_end": "2026-10-14T00:00:00",
-  "receipts": 2682266.58,
+  "coverage_end": "2026-11-23T00:00:00",
+  "receipts": 2833670.61,
   "amounts": {
-   "individuals_200_or_less": 8372.51,
-   "individuals_over_200": 1064859.09,
-   "pacs_and_parties": 1427100.01,
+   "individuals_200_or_less": 10084.73,
+   "individuals_over_200": 1118800.61,
+   "pacs_and_parties": 1507600.01,
    "candidate_own": 0.0,
-   "transfers_from_authorized": 142792.12,
-   "other_receipts": 33513.25
+   "transfers_from_authorized": 156894.7,
+   "other_receipts": 34660.96
   },
   "types": [
    [
@@ -2460,70 +2460,70 @@
    ]
   ],
   "donor_states": {
-   "itemized_total": 991393.83,
+   "itemized_total": 1145239.09,
    "home_state": "FL",
-   "home_state_total": 679905.83,
-   "home_state_share": 69,
+   "home_state_total": 777751.09,
+   "home_state_share": 68,
    "top": [
     {
      "state": "FL",
      "state_full": "Florida",
-     "total": 679905.83,
-     "count": 502
+     "total": 777751.09,
+     "count": 606
     },
     {
      "state": "VA",
      "state_full": "Virginia",
-     "total": 65500.0,
-     "count": 71
+     "total": 76000.0,
+     "count": 84
     },
     {
      "state": "DC",
      "state_full": "District Of Columbia",
-     "total": 45250.0,
-     "count": 56
-    },
-    {
-     "state": "GA",
-     "state_full": "Georgia",
-     "total": 27500.0,
-     "count": 22
+     "total": 47750.0,
+     "count": 61
     },
     {
      "state": "TX",
      "state_full": "Texas",
-     "total": 26000.0,
-     "count": 22
+     "total": 33500.0,
+     "count": 37
+    },
+    {
+     "state": "GA",
+     "state_full": "Georgia",
+     "total": 31500.0,
+     "count": 30
     },
     {
      "state": "NY",
      "state_full": "New York",
-     "total": 26000.0,
-     "count": 14
-    },
-    {
-     "state": "NV",
-     "state_full": "Nevada",
-     "total": 17501.0,
-     "count": 7
-    },
-    {
-     "state": "UT",
-     "state_full": "Utah",
-     "total": 15400.0,
-     "count": 16
+     "total": 31000.0,
+     "count": 19
     },
     {
      "state": "CA",
      "state_full": "California",
-     "total": 13500.0,
-     "count": 11
+     "total": 20000.0,
+     "count": 18
     },
     {
-     "state": "MD",
-     "state_full": "Maryland",
-     "total": 12975.0,
-     "count": 16
+     "state": "NV",
+     "state_full": "Nevada",
+     "total": 18001.0,
+     "count": 8
+    },
+    {
+     "state": "UT",
+     "state_full": "Utah",
+     "total": 16400.0,
+     "count": 18
+    },
+    {
+     "state": "NC",
+     "state_full": "North Carolina",
+     "total": 14000.0,
+     "count": 11
     }
    ],
    "note": "Itemized donations from individuals (over $200), by the donor's state."
@@ -2532,8 +2532,13 @@
    "top": [
     {
      "employer": "APOLLO GLOBAL MANAGEMENT",
-     "total": 14500.0,
-     "count": 7
+     "total": 16500.0,
+     "count": 9
+    },
+    {
+     "employer": "BAPTIST HEALTH",
+     "total": 10750.0,
+     "count": 9
     },
     {
      "employer": "ARNOLD VENTURES",
@@ -2546,8 +2551,8 @@
      "count": 5
     },
     {
-     "employer": "BAPTIST HEALTH",
-     "total": 7750.0,
+     "employer": "THORN RUN PARTNERS",
+     "total": 8000.0,
      "count": 7
     },
     {
@@ -2556,9 +2561,14 @@
      "count": 4
     },
     {
-     "employer": "HERE TOMORROW",
+     "employer": "WEISS LANDHOLDINGS LLC",
      "total": 7000.0,
      "count": 2
+    },
+    {
+     "employer": "A1A SOFTWARE LLC",
+     "total": 7000.0,
+     "count": 3
     },
     {
      "employer": "MGT",
@@ -2566,17 +2576,7 @@
      "count": 2
     },
     {
-     "employer": "NEW WORLD SYMPHONY INC.",
-     "total": 7000.0,
-     "count": 2
-    },
-    {
-     "employer": "MATRIX RESOURCES, INC.",
-     "total": 7000.0,
-     "count": 3
-    },
-    {
-     "employer": "NIAGARA DRINKING WATER INC.",
+     "employer": "TOP LEVEL DESIGN LLC",
      "total": 7000.0,
      "count": 2
     }
@@ -2584,7 +2584,7 @@
    "note": "Itemized donations from individuals (over $200), grouped by the employer donors listed, as spelled in FEC records. Retired, self-employed and not-employed entries are left out."
   }
  },
- "detail_fetched_ts": 1796217956.4071681,
+ "detail_fetched_ts": 1796907386.2015693,
  "sources": {
   "summary": "FEC candidate summary file (weball)",
   "pac_contributions": "FEC contributions from committees to candidates (pas2), direct and in-kind contributions; outside spending from independent expenditures in the same file",

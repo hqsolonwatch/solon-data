@@ -197,20 +197,20 @@
   "committee_id": "C00461806",
   "committee_name": "GOSAR FOR CONGRESS",
   "coverage_start": "2025-01-01T00:00:00",
-  "coverage_end": "2026-10-14T00:00:00",
-  "receipts": 813541.57,
+  "coverage_end": "2026-11-23T00:00:00",
+  "receipts": 879254.05,
   "amounts": {
-   "individuals_200_or_less": 188865.03,
-   "individuals_over_200": 501451.98,
-   "pacs_and_parties": 117250.0,
+   "individuals_200_or_less": 206493.43,
+   "individuals_over_200": 545919.92,
+   "pacs_and_parties": 119750.0,
    "candidate_own": 0.0,
    "transfers_from_authorized": 0.0,
-   "other_receipts": 2682.14
+   "other_receipts": 2682.34
   },
   "types": [
    [
     "Individuals giving $200 or less",
-    23
+    24
    ],
    [
     "Individuals giving more than $200",
@@ -218,7 +218,7 @@
    ],
    [
     "PACs and party committees",
-    15
+    14
    ],
    [
     "Candidate’s own money",
@@ -226,34 +226,34 @@
    ]
   ],
   "donor_states": {
-   "itemized_total": 365478.04,
+   "itemized_total": 395807.94,
    "home_state": "AZ",
-   "home_state_total": 257320.54,
-   "home_state_share": 70,
+   "home_state_total": 280585.91,
+   "home_state_share": 71,
    "top": [
     {
      "state": "AZ",
      "state_full": "Arizona",
-     "total": 257320.54,
-     "count": 325
+     "total": 280585.91,
+     "count": 380
     },
     {
      "state": "TX",
      "state_full": "Texas",
-     "total": 37633.08,
-     "count": 40
+     "total": 37883.08,
+     "count": 41
     },
     {
      "state": "CA",
      "state_full": "California",
-     "total": 24716.86,
-     "count": 24
+     "total": 31194.52,
+     "count": 38
     },
     {
      "state": "VA",
      "state_full": "Virginia",
-     "total": 17050.0,
-     "count": 14
+     "total": 17098.93,
+     "count": 15
     },
     {
      "state": "DC",
@@ -298,8 +298,8 @@
    "top": [
     {
      "employer": "SELF - EMPLOYED",
-     "total": 14119.1,
-     "count": 17
+     "total": 14629.1,
+     "count": 18
     },
     {
      "employer": "DELTA FRESH",
@@ -307,22 +307,7 @@
      "count": 3
     },
     {
-     "employer": "EL DORADO HOLDINGS",
-     "total": 7000.0,
-     "count": 2
-    },
-    {
-     "employer": "HCSS",
-     "total": 7000.0,
-     "count": 2
-    },
-    {
-     "employer": "SAFTI",
-     "total": 7000.0,
-     "count": 5
-    },
-    {
-     "employer": "NOGALES PROPERTY MANAGEMENT",
+     "employer": "MARWEST SERVICES",
      "total": 7000.0,
      "count": 2
     },
@@ -332,12 +317,12 @@
      "count": 3
     },
     {
-     "employer": "BILL LUKE DODGE CHRYSLER JEEP",
+     "employer": "HCSS",
      "total": 7000.0,
      "count": 2
     },
     {
-     "employer": "MARWEST SERVICES",
+     "employer": "RIPPLE LABS INC",
      "total": 7000.0,
      "count": 2
     },
@@ -345,12 +330,27 @@
      "employer": "CAS",
      "total": 7000.0,
      "count": 2
+    },
+    {
+     "employer": "BAKER HOSTETLER",
+     "total": 7000.0,
+     "count": 2
+    },
+    {
+     "employer": "BILL LUKE DODGE CHRYSLER JEEP",
+     "total": 7000.0,
+     "count": 2
+    },
+    {
+     "employer": "EL DORADO HOLDINGS",
+     "total": 7000.0,
+     "count": 2
     }
    ],
    "note": "Itemized donations from individuals (over $200), grouped by the employer donors listed, as spelled in FEC records. Retired, self-employed and not-employed entries are left out."
   }
  },
- "detail_fetched_ts": 1796217956.4071681,
+ "detail_fetched_ts": 1796907386.2015693,
  "sources": {
   "summary": "FEC candidate summary file (weball)",
   "pac_contributions": "FEC contributions from committees to candidates (pas2), direct and in-kind contributions; outside spending from independent expenditures in the same file",

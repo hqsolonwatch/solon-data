@@ -1009,14 +1009,14 @@
   "committee_id": "C00893271",
   "committee_name": "RANDY FINE FOR CONGRESS",
   "coverage_start": "2024-11-26T00:00:00",
-  "coverage_end": "2026-10-14T00:00:00",
-  "receipts": 4645044.9,
+  "coverage_end": "2026-11-23T00:00:00",
+  "receipts": 4862931.0,
   "amounts": {
-   "individuals_200_or_less": 592926.96,
-   "individuals_over_200": 2129083.66,
-   "pacs_and_parties": 523360.19,
+   "individuals_200_or_less": 609902.6,
+   "individuals_over_200": 2201734.15,
+   "pacs_and_parties": 549110.19,
    "candidate_own": 950000.0,
-   "transfers_from_authorized": 441431.54,
+   "transfers_from_authorized": 543894.01,
    "other_receipts": 0.0
   },
   "types": [
@@ -1030,11 +1030,11 @@
    ],
    [
     "PACs and party committees",
-    12
+    13
    ],
    [
     "Candidate’s own money",
-    23
+    22
    ]
   ],
   "donor_states": {
@@ -1162,7 +1162,7 @@
    "note": "Itemized donations from individuals (over $200), grouped by the employer donors listed, as spelled in FEC records. Retired, self-employed and not-employed entries are left out."
   }
  },
- "detail_fetched_ts": 1796217956.4071681,
+ "detail_fetched_ts": 1796907386.2015693,
  "sources": {
   "summary": "FEC candidate summary file (weball)",
   "pac_contributions": "FEC contributions from committees to candidates (pas2), direct and in-kind contributions; outside spending from independent expenditures in the same file",

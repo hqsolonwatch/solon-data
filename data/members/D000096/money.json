@@ -183,16 +183,16 @@
    ]
   ],
   "donor_states": {
-   "itemized_total": 39540.0,
+   "itemized_total": 41540.0,
    "home_state": "IL",
-   "home_state_total": 38400.0,
+   "home_state_total": 40400.0,
    "home_state_share": 97,
    "top": [
     {
      "state": "IL",
      "state_full": "Illinois",
-     "total": 38400.0,
-     "count": 56
+     "total": 40400.0,
+     "count": 57
     },
     {
      "state": "IN",
@@ -218,6 +218,11 @@
   "donor_employers": {
    "top": [
     {
+     "employer": "OWNER",
+     "total": 4000.0,
+     "count": 3
+    },
+    {
      "employer": "GLOBAL STRATEGIC ALLIANCE",
      "total": 3500.0,
      "count": 2
@@ -236,11 +241,6 @@
      "employer": "STATE OF IL",
      "total": 2500.0,
      "count": 1
-    },
-    {
-     "employer": "OWNER",
-     "total": 2000.0,
-     "count": 2
     },
     {
      "employer": "CONLON PUBLIC STRATEGIES",
@@ -271,7 +271,7 @@
    "note": "Itemized donations from individuals (over $200), grouped by the employer donors listed, as spelled in FEC records. Retired, self-employed and not-employed entries are left out."
   }
  },
- "detail_fetched_ts": 1796217956.4071681,
+ "detail_fetched_ts": 1796907386.2015693,
  "sources": {
   "summary": "FEC candidate summary file (weball)",
   "pac_contributions": "FEC contributions from committees to candidates (pas2), direct and in-kind contributions; outside spending from independent expenditures in the same file",

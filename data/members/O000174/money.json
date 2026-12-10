@@ -1331,24 +1331,24 @@
   "committee_id": "C00718866",
   "committee_name": "JON OSSOFF FOR SENATE",
   "coverage_start": "2025-01-01T00:00:00",
-  "coverage_end": "2026-10-14T00:00:00",
-  "receipts": 115904485.77,
+  "coverage_end": "2026-11-23T00:00:00",
+  "receipts": 123841218.87,
   "amounts": {
-   "individuals_200_or_less": 55343417.2,
-   "individuals_over_200": 46885098.11,
-   "pacs_and_parties": 1099328.6,
+   "individuals_200_or_less": 59252513.29,
+   "individuals_over_200": 50417383.27,
+   "pacs_and_parties": 1142217.12,
    "candidate_own": 0.0,
-   "transfers_from_authorized": 11622454.75,
-   "other_receipts": 946886.33
+   "transfers_from_authorized": 12065927.92,
+   "other_receipts": 955547.5
   },
   "types": [
    [
     "Individuals giving $200 or less",
-    54
+    53
    ],
    [
     "Individuals giving more than $200",
-    45
+    46
    ],
    [
     "PACs and party committees",
@@ -1484,7 +1484,7 @@
    "note": "Itemized donations from individuals (over $200), grouped by the employer donors listed, as spelled in FEC records. Retired, self-employed and not-employed entries are left out."
   }
  },
- "detail_fetched_ts": 1796217956.4071681,
+ "detail_fetched_ts": 1796907386.2015693,
  "sources": {
   "summary": "FEC candidate summary file (weball)",
   "pac_contributions": "FEC contributions from committees to candidates (pas2), direct and in-kind contributions; outside spending from independent expenditures in the same file",

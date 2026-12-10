@@ -3329,24 +3329,24 @@
   "committee_id": "C00314575",
   "committee_name": "COLLINS FOR SENATOR",
   "coverage_start": "2025-01-01T00:00:00",
-  "coverage_end": "2026-10-14T00:00:00",
-  "receipts": 22465217.83,
+  "coverage_end": "2026-11-23T00:00:00",
+  "receipts": 24288260.55,
   "amounts": {
-   "individuals_200_or_less": 2639249.61,
-   "individuals_over_200": 12660729.0,
-   "pacs_and_parties": 1655453.75,
+   "individuals_200_or_less": 3031470.54,
+   "individuals_over_200": 13719989.74,
+   "pacs_and_parties": 1790203.75,
    "candidate_own": 0.0,
-   "transfers_from_authorized": 5371811.34,
-   "other_receipts": 137974.13
+   "transfers_from_authorized": 5608140.79,
+   "other_receipts": 138455.73
   },
   "types": [
    [
     "Individuals giving $200 or less",
-    15
+    16
    ],
    [
     "Individuals giving more than $200",
-    75
+    74
    ],
    [
     "PACs and party committees",
@@ -3482,7 +3482,7 @@
    "note": "Itemized donations from individuals (over $200), grouped by the employer donors listed, as spelled in FEC records. Retired, self-employed and not-employed entries are left out."
   }
  },
- "detail_fetched_ts": 1796217956.4071681,
+ "detail_fetched_ts": 1796907386.2015693,
  "sources": {
   "summary": "FEC candidate summary file (weball)",
   "pac_contributions": "FEC contributions from committees to candidates (pas2), direct and in-kind contributions; outside spending from independent expenditures in the same file",

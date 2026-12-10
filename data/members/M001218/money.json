@@ -914,15 +914,15 @@
   "committee_id": "C00706747",
   "committee_name": "FRIENDS OF MCCORMICK",
   "coverage_start": "2025-01-01T00:00:00",
-  "coverage_end": "2026-10-14T00:00:00",
-  "receipts": 2250502.72,
+  "coverage_end": "2026-11-23T00:00:00",
+  "receipts": 2512716.19,
   "amounts": {
-   "individuals_200_or_less": 15961.51,
-   "individuals_over_200": 478865.36,
-   "pacs_and_parties": 569750.0,
+   "individuals_200_or_less": 17315.69,
+   "individuals_over_200": 499888.35,
+   "pacs_and_parties": 684822.12,
    "candidate_own": 0.0,
-   "transfers_from_authorized": 1099653.49,
-   "other_receipts": 35886.83
+   "transfers_from_authorized": 1221507.11,
+   "other_receipts": 38254.59
   },
   "types": [
    [
@@ -931,11 +931,11 @@
    ],
    [
     "Individuals giving more than $200",
-    45
+    42
    ],
    [
     "PACs and party committees",
-    54
+    57
    ],
    [
     "Candidate’s own money",
@@ -1067,7 +1067,7 @@
    "note": "Itemized donations from individuals (over $200), grouped by the employer donors listed, as spelled in FEC records. Retired, self-employed and not-employed entries are left out."
   }
  },
- "detail_fetched_ts": 1796217956.4071681,
+ "detail_fetched_ts": 1796907386.2015693,
  "sources": {
   "summary": "FEC candidate summary file (weball)",
   "pac_contributions": "FEC contributions from committees to candidates (pas2), direct and in-kind contributions; outside spending from independent expenditures in the same file",

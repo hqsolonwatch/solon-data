@@ -1114,12 +1114,12 @@
   "committee_id": "C00442921",
   "committee_name": "ANDRE CARSON FOR CONGRESS",
   "coverage_start": "2025-01-01T00:00:00",
-  "coverage_end": "2026-10-14T00:00:00",
-  "receipts": 1131715.0,
+  "coverage_end": "2026-11-23T00:00:00",
+  "receipts": 1214538.65,
   "amounts": {
-   "individuals_200_or_less": 35941.76,
-   "individuals_over_200": 385975.38,
-   "pacs_and_parties": 608242.0,
+   "individuals_200_or_less": 37682.54,
+   "individuals_over_200": 414528.49,
+   "pacs_and_parties": 659142.0,
    "candidate_own": 730.0,
    "transfers_from_authorized": 90400.07,
    "other_receipts": 144.04
@@ -1143,16 +1143,22 @@
    ]
   ],
   "donor_states": {
-   "itemized_total": 440412.38,
+   "itemized_total": 459331.91,
    "home_state": "IN",
-   "home_state_total": 214515.01,
+   "home_state_total": 226664.54,
    "home_state_share": 49,
    "top": [
     {
      "state": "IN",
      "state_full": "Indiana",
-     "total": 214515.01,
-     "count": 391
+     "total": 226664.54,
+     "count": 446
+    },
+    {
+     "state": "CA",
+     "state_full": "California",
+     "total": 52520.84,
+     "count": 80
     },
     {
      "state": "FL",
@@ -1161,28 +1167,22 @@
      "count": 50
     },
     {
-     "state": "CA",
-     "state_full": "California",
-     "total": 47020.84,
-     "count": 77
-    },
-    {
      "state": "NY",
      "state_full": "New York",
      "total": 26250.0,
      "count": 10
     },
     {
+     "state": "IL",
+     "state_full": "Illinois",
+     "total": 22118.58,
+     "count": 20
+    },
+    {
      "state": "VA",
      "state_full": "Virginia",
      "total": 21713.13,
      "count": 20
-    },
-    {
-     "state": "IL",
-     "state_full": "Illinois",
-     "total": 20868.58,
-     "count": 18
     },
     {
      "state": "MD",
@@ -1205,8 +1205,8 @@
     {
      "state": "PA",
      "state_full": "Pennsylvania",
-     "total": 5124.99,
-     "count": 5
+     "total": 5144.99,
+     "count": 7
     }
    ],
    "note": "Itemized donations from individuals (over $200), by the donor's state."
@@ -1219,12 +1219,12 @@
      "count": 6
     },
     {
-     "employer": "ORACLE CORPORATION",
+     "employer": "V&E",
      "total": 7000.0,
-     "count": 3
+     "count": 2
     },
     {
-     "employer": "FLORIDA CANCER SPECIALISTS & RESEARCH",
+     "employer": "SHOWCASE",
      "total": 7000.0,
      "count": 2
     },
@@ -1234,9 +1234,14 @@
      "count": 2
     },
     {
-     "employer": "V&E",
+     "employer": "FLORIDA CANCER SPECIALISTS & RESEARCH",
      "total": 7000.0,
      "count": 2
+    },
+    {
+     "employer": "ORACLE CORPORATION",
+     "total": 7000.0,
+     "count": 3
     },
     {
      "employer": "DUKE STREET LIBERTY",
@@ -1244,8 +1249,8 @@
      "count": 2
     },
     {
-     "employer": "SHOWCASE",
-     "total": 7000.0,
+     "employer": "KESSLER SCHNEIDER",
+     "total": 6800.0,
      "count": 2
     },
     {
@@ -1257,17 +1262,12 @@
      "employer": "GOLDMAN EDWARDS",
      "total": 6000.0,
      "count": 7
-    },
-    {
-     "employer": "CALDERON TEXTILES",
-     "total": 5517.75,
-     "count": 3
     }
    ],
    "note": "Itemized donations from individuals (over $200), grouped by the employer donors listed, as spelled in FEC records. Retired, self-employed and not-employed entries are left out."
   }
  },
- "detail_fetched_ts": 1796217956.4071681,
+ "detail_fetched_ts": 1796907386.2015693,
  "sources": {
   "summary": "FEC candidate summary file (weball)",
   "pac_contributions": "FEC contributions from committees to candidates (pas2), direct and in-kind contributions; outside spending from independent expenditures in the same file",

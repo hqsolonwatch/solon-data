@@ -1129,12 +1129,12 @@
   "committee_id": "C00795005",
   "committee_name": "KEVIN MULLIN FOR CONGRESS",
   "coverage_start": "2025-01-01T00:00:00",
-  "coverage_end": "2026-10-14T00:00:00",
-  "receipts": 986645.13,
+  "coverage_end": "2026-11-23T00:00:00",
+  "receipts": 1068948.13,
   "amounts": {
-   "individuals_200_or_less": 16611.0,
-   "individuals_over_200": 400209.85,
-   "pacs_and_parties": 567211.77,
+   "individuals_200_or_less": 16819.0,
+   "individuals_over_200": 426804.85,
+   "pacs_and_parties": 622711.77,
    "candidate_own": 0.0,
    "transfers_from_authorized": 0.0,
    "other_receipts": 987.28
@@ -1146,11 +1146,11 @@
    ],
    [
     "Individuals giving more than $200",
-    41
+    40
    ],
    [
     "PACs and party committees",
-    57
+    58
    ],
    [
     "Candidate’s own money",
@@ -1282,7 +1282,7 @@
    "note": "Itemized donations from individuals (over $200), grouped by the employer donors listed, as spelled in FEC records. Retired, self-employed and not-employed entries are left out."
   }
  },
- "detail_fetched_ts": 1796217956.4071681,
+ "detail_fetched_ts": 1796907386.2015693,
  "sources": {
   "summary": "FEC candidate summary file (weball)",
   "pac_contributions": "FEC contributions from committees to candidates (pas2), direct and in-kind contributions; outside spending from independent expenditures in the same file",

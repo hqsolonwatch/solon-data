@@ -645,15 +645,15 @@
   "committee_id": "C00831321",
   "committee_name": "LAURA FRIEDMAN FOR CONGRESS",
   "coverage_start": "2025-01-01T00:00:00",
-  "coverage_end": "2026-10-14T00:00:00",
-  "receipts": 994570.57,
+  "coverage_end": "2026-11-23T00:00:00",
+  "receipts": 1055332.83,
   "amounts": {
-   "individuals_200_or_less": 62268.22,
-   "individuals_over_200": 572388.84,
-   "pacs_and_parties": 354050.0,
+   "individuals_200_or_less": 64851.72,
+   "individuals_over_200": 599613.17,
+   "pacs_and_parties": 384550.0,
    "candidate_own": 0.0,
    "transfers_from_authorized": 0.0,
-   "other_receipts": 5743.87
+   "other_receipts": 6198.3
   },
   "types": [
    [
@@ -662,11 +662,11 @@
    ],
    [
     "Individuals giving more than $200",
-    58
+    57
    ],
    [
     "PACs and party committees",
-    36
+    37
    ],
    [
     "Candidate’s own money",
@@ -798,7 +798,7 @@
    "note": "Itemized donations from individuals (over $200), grouped by the employer donors listed, as spelled in FEC records. Retired, self-employed and not-employed entries are left out."
   }
  },
- "detail_fetched_ts": 1796217956.4071681,
+ "detail_fetched_ts": 1796907386.2015693,
  "sources": {
   "summary": "FEC candidate summary file (weball)",
   "pac_contributions": "FEC contributions from committees to candidates (pas2), direct and in-kind contributions; outside spending from independent expenditures in the same file",

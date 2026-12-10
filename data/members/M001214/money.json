@@ -2129,15 +2129,15 @@
   "committee_id": "C00727529",
   "committee_name": "MRVAN FOR CONGRESS",
   "coverage_start": "2025-01-01T00:00:00",
-  "coverage_end": "2026-10-14T00:00:00",
-  "receipts": 3035422.42,
+  "coverage_end": "2026-11-23T00:00:00",
+  "receipts": 3203525.32,
   "amounts": {
-   "individuals_200_or_less": 224754.77,
-   "individuals_over_200": 1409563.05,
-   "pacs_and_parties": 1271803.88,
+   "individuals_200_or_less": 238474.01,
+   "individuals_over_200": 1471625.05,
+   "pacs_and_parties": 1363803.88,
    "candidate_own": 0.0,
    "transfers_from_authorized": 123558.42,
-   "other_receipts": 3802.97
+   "other_receipts": 4004.0
   },
   "types": [
    [
@@ -2282,7 +2282,7 @@
    "note": "Itemized donations from individuals (over $200), grouped by the employer donors listed, as spelled in FEC records. Retired, self-employed and not-employed entries are left out."
   }
  },
- "detail_fetched_ts": 1796217956.4071681,
+ "detail_fetched_ts": 1796907386.2015693,
  "sources": {
   "summary": "FEC candidate summary file (weball)",
   "pac_contributions": "FEC contributions from committees to candidates (pas2), direct and in-kind contributions; outside spending from independent expenditures in the same file",

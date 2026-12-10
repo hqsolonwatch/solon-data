@@ -1355,40 +1355,40 @@
    ]
   ],
   "donor_states": {
-   "itemized_total": 586214.0,
+   "itemized_total": 619464.0,
    "home_state": "ID",
-   "home_state_total": 159900.0,
-   "home_state_share": 27,
+   "home_state_total": 185150.0,
+   "home_state_share": 30,
    "top": [
     {
      "state": "ID",
      "state_full": "Idaho",
-     "total": 159900.0,
-     "count": 125
+     "total": 185150.0,
+     "count": 154
     },
     {
      "state": "CA",
      "state_full": "California",
-     "total": 92250.0,
-     "count": 36
+     "total": 94750.0,
+     "count": 37
     },
     {
      "state": "DC",
      "state_full": "District Of Columbia",
-     "total": 87300.0,
-     "count": 94
+     "total": 88300.0,
+     "count": 96
     },
     {
      "state": "VA",
      "state_full": "Virginia",
-     "total": 65514.0,
-     "count": 92
+     "total": 66014.0,
+     "count": 93
     },
     {
      "state": "MD",
      "state_full": "Maryland",
-     "total": 32100.0,
-     "count": 33
+     "total": 32600.0,
+     "count": 34
     },
     {
      "state": "OK",
@@ -1451,17 +1451,12 @@
      "count": 4
     },
     {
-     "employer": "ANDURIL INDUSTRIES",
+     "employer": "ERGON INC.",
      "total": 7000.0,
      "count": 2
     },
     {
-     "employer": "CLEAR PATH ENERGY",
-     "total": 7000.0,
-     "count": 2
-    },
-    {
-     "employer": "IDAHO FOREST GROUP",
+     "employer": "ERGON, INC.",
      "total": 7000.0,
      "count": 2
     },
@@ -1471,7 +1466,12 @@
      "count": 2
     },
     {
-     "employer": "NATIONAL ALLIANCE OF FOREST OWNERS",
+     "employer": "ATS COMMUNICATIONS",
+     "total": 7000.0,
+     "count": 4
+    },
+    {
+     "employer": "CLEAR PATH ENERGY",
      "total": 7000.0,
      "count": 2
     }
@@ -1479,7 +1479,7 @@
    "note": "Itemized donations from individuals (over $200), grouped by the employer donors listed, as spelled in FEC records. Retired, self-employed and not-employed entries are left out."
   }
  },
- "detail_fetched_ts": 1796217956.4071681,
+ "detail_fetched_ts": 1796907386.2015693,
  "sources": {
   "summary": "FEC candidate summary file (weball)",
   "pac_contributions": "FEC contributions from committees to candidates (pas2), direct and in-kind contributions; outside spending from independent expenditures in the same file",

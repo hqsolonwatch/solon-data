@@ -822,15 +822,15 @@
   "committee_id": "C00742247",
   "committee_name": "SCOTT FRANKLIN FOR CONGRESS",
   "coverage_start": "2025-01-01T00:00:00",
-  "coverage_end": "2026-10-14T00:00:00",
-  "receipts": 1026403.99,
+  "coverage_end": "2026-11-23T00:00:00",
+  "receipts": 1067756.25,
   "amounts": {
-   "individuals_200_or_less": 3304.58,
-   "individuals_over_200": 433286.0,
-   "pacs_and_parties": 480500.0,
+   "individuals_200_or_less": 3566.71,
+   "individuals_over_200": 454283.37,
+   "pacs_and_parties": 499000.0,
    "candidate_own": 0.0,
    "transfers_from_authorized": 82332.41,
-   "other_receipts": 22406.91
+   "other_receipts": 23605.67
   },
   "types": [
    [
@@ -839,11 +839,11 @@
    ],
    [
     "Individuals giving more than $200",
-    47
+    48
    ],
    [
     "PACs and party committees",
-    53
+    52
    ],
    [
     "Candidate’s own money",
@@ -942,12 +942,7 @@
      "count": 7
     },
     {
-     "employer": "PEOPLE TECHNOLOGY AND PROCESSES LLC",
-     "total": 7000.0,
-     "count": 2
-    },
-    {
-     "employer": "ALAKAI DEFENSE",
+     "employer": "THE CANADIAN MEDSTORE",
      "total": 7000.0,
      "count": 3
     },
@@ -957,25 +952,30 @@
      "count": 14
     },
     {
+     "employer": "ALAKAI DEFENSE",
+     "total": 7000.0,
+     "count": 3
+    },
+    {
      "employer": "H.T.MAI, INC",
      "total": 7000.0,
      "count": 3
     },
     {
+     "employer": "PEOPLE TECHNOLOGY AND PROCESSES LLC",
+     "total": 7000.0,
+     "count": 2
+    },
+    {
      "employer": "STADLEN FAMILY HOLDINGS",
      "total": 5000.0,
      "count": 3
-    },
-    {
-     "employer": "MZ ADVISING LLC",
-     "total": 4500.0,
-     "count": 2
     }
    ],
    "note": "Itemized donations from individuals (over $200), grouped by the employer donors listed, as spelled in FEC records. Retired, self-employed and not-employed entries are left out."
   }
  },
- "detail_fetched_ts": 1796217956.4071681,
+ "detail_fetched_ts": 1796907386.2015693,
  "sources": {
   "summary": "FEC candidate summary file (weball)",
   "pac_contributions": "FEC contributions from committees to candidates (pas2), direct and in-kind contributions; outside spending from independent expenditures in the same file",

@@ -3401,15 +3401,15 @@
   "committee_id": "C00499392",
   "committee_name": "VALADAO FOR CONGRESS",
   "coverage_start": "2025-01-01T00:00:00",
-  "coverage_end": "2026-10-14T00:00:00",
-  "receipts": 6325324.07,
+  "coverage_end": "2026-11-23T00:00:00",
+  "receipts": 6827666.36,
   "amounts": {
-   "individuals_200_or_less": 130322.71,
-   "individuals_over_200": 2073882.84,
-   "pacs_and_parties": 2305033.22,
+   "individuals_200_or_less": 138762.95,
+   "individuals_over_200": 2398446.15,
+   "pacs_and_parties": 2443033.22,
    "candidate_own": 0.0,
-   "transfers_from_authorized": 1802478.3,
-   "other_receipts": 13607.0
+   "transfers_from_authorized": 1833804.54,
+   "other_receipts": 13619.5
   },
   "types": [
    [
@@ -3418,11 +3418,11 @@
    ],
    [
     "Individuals giving more than $200",
-    46
+    48
    ],
    [
     "PACs and party committees",
-    51
+    49
    ],
    [
     "Candidate’s own money",
@@ -3554,7 +3554,7 @@
    "note": "Itemized donations from individuals (over $200), grouped by the employer donors listed, as spelled in FEC records. Retired, self-employed and not-employed entries are left out."
   }
  },
- "detail_fetched_ts": 1796217956.4071681,
+ "detail_fetched_ts": 1796907386.2015693,
  "sources": {
   "summary": "FEC candidate summary file (weball)",
   "pac_contributions": "FEC contributions from committees to candidates (pas2), direct and in-kind contributions; outside spending from independent expenditures in the same file",

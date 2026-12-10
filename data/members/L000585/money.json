@@ -2947,15 +2947,15 @@
   "committee_id": "C00575050",
   "committee_name": "LAHOOD FOR CONGRESS",
   "coverage_start": "2025-01-01T00:00:00",
-  "coverage_end": "2026-10-14T00:00:00",
-  "receipts": 4205602.32,
+  "coverage_end": "2026-11-23T00:00:00",
+  "receipts": 4392910.45,
   "amounts": {
-   "individuals_200_or_less": 100238.09,
-   "individuals_over_200": 831954.07,
-   "pacs_and_parties": 2030472.37,
+   "individuals_200_or_less": 107729.01,
+   "individuals_over_200": 867510.17,
+   "pacs_and_parties": 2154472.37,
    "candidate_own": 0.0,
    "transfers_from_authorized": 1036023.23,
-   "other_receipts": 206895.76
+   "other_receipts": 220656.87
   },
   "types": [
    [
@@ -2976,46 +2976,46 @@
    ]
   ],
   "donor_states": {
-   "itemized_total": 1717520.36,
+   "itemized_total": 1902154.7,
    "home_state": "IL",
-   "home_state_total": 770551.03,
-   "home_state_share": 45,
+   "home_state_total": 872450.03,
+   "home_state_share": 46,
    "top": [
     {
      "state": "IL",
      "state_full": "Illinois",
-     "total": 770551.03,
-     "count": 812
+     "total": 872450.03,
+     "count": 979
     },
     {
      "state": "VA",
      "state_full": "Virginia",
-     "total": 168048.77,
-     "count": 120
+     "total": 177443.3,
+     "count": 137
     },
     {
      "state": "FL",
      "state_full": "Florida",
-     "total": 125523.6,
-     "count": 117
+     "total": 138523.6,
+     "count": 129
     },
     {
      "state": "CA",
      "state_full": "California",
-     "total": 93910.01,
-     "count": 56
+     "total": 121480.31,
+     "count": 75
     },
     {
      "state": "DC",
      "state_full": "District Of Columbia",
-     "total": 91489.59,
-     "count": 65
+     "total": 109989.59,
+     "count": 82
     },
     {
      "state": "NY",
      "state_full": "New York",
-     "total": 86401.37,
-     "count": 42
+     "total": 87901.37,
+     "count": 44
     },
     {
      "state": "TX",
@@ -3032,8 +3032,8 @@
     {
      "state": "MD",
      "state_full": "Maryland",
-     "total": 31824.07,
-     "count": 33
+     "total": 33844.58,
+     "count": 36
     },
     {
      "state": "OH",
@@ -3062,6 +3062,11 @@
      "count": 34
     },
     {
+     "employer": "BGR GROUP",
+     "total": 24158.06,
+     "count": 24
+    },
+    {
      "employer": "SPRINGFIELD ARMORY",
      "total": 21000.0,
      "count": 6
@@ -3082,25 +3087,20 @@
      "count": 4
     },
     {
-     "employer": "ARNOLD VENTURES",
-     "total": 14000.0,
-     "count": 4
-    },
-    {
      "employer": "BLACKSTONE",
      "total": 14000.0,
      "count": 4
     },
     {
      "employer": "SUPPLYCORE",
-     "total": 11230.91,
-     "count": 6
+     "total": 14000.0,
+     "count": 7
     }
    ],
    "note": "Itemized donations from individuals (over $200), grouped by the employer donors listed, as spelled in FEC records. Retired, self-employed and not-employed entries are left out."
   }
  },
- "detail_fetched_ts": 1796217956.4071681,
+ "detail_fetched_ts": 1796907386.2015693,
  "sources": {
   "summary": "FEC candidate summary file (weball)",
   "pac_contributions": "FEC contributions from committees to candidates (pas2), direct and in-kind contributions; outside spending from independent expenditures in the same file",

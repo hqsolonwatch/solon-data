@@ -415,12 +415,12 @@
   "committee_id": "C00446815",
   "committee_name": "MCCLINTOCK FOR CONGRESS",
   "coverage_start": "2025-01-01T00:00:00",
-  "coverage_end": "2026-10-14T00:00:00",
-  "receipts": 1254441.78,
+  "coverage_end": "2026-11-23T00:00:00",
+  "receipts": 1314669.71,
   "amounts": {
-   "individuals_200_or_less": 132966.56,
-   "individuals_over_200": 923063.78,
-   "pacs_and_parties": 195851.0,
+   "individuals_200_or_less": 136284.49,
+   "individuals_over_200": 958473.78,
+   "pacs_and_parties": 217351.0,
    "candidate_own": 0.0,
    "transfers_from_authorized": 0.0,
    "other_receipts": 0.0
@@ -432,11 +432,11 @@
    ],
    [
     "Individuals giving more than $200",
-    74
+    73
    ],
    [
     "PACs and party committees",
-    16
+    17
    ],
    [
     "Candidate’s own money",
@@ -444,22 +444,40 @@
    ]
   ],
   "donor_states": {
-   "itemized_total": 659441.78,
+   "itemized_total": 895041.78,
    "home_state": "CA",
-   "home_state_total": 590776.78,
-   "home_state_share": 90,
+   "home_state_total": 780116.78,
+   "home_state_share": 87,
    "top": [
     {
      "state": "CA",
      "state_full": "California",
-     "total": 590776.78,
-     "count": 791
+     "total": 780116.78,
+     "count": 1066
     },
     {
      "state": "VA",
      "state_full": "Virginia",
-     "total": 9500.0,
-     "count": 11
+     "total": 14000.0,
+     "count": 14
+    },
+    {
+     "state": "FL",
+     "state_full": "Florida",
+     "total": 12750.0,
+     "count": 7
+    },
+    {
+     "state": "NV",
+     "state_full": "Nevada",
+     "total": 8960.0,
+     "count": 31
+    },
+    {
+     "state": "NJ",
+     "state_full": "New Jersey",
+     "total": 8500.0,
+     "count": 3
     },
     {
      "state": "TN",
@@ -468,46 +486,28 @@
      "count": 3
     },
     {
-     "state": "NV",
-     "state_full": "Nevada",
-     "total": 7650.0,
-     "count": 24
+     "state": "NY",
+     "state_full": "New York",
+     "total": 8000.0,
+     "count": 4
     },
     {
-     "state": "FL",
-     "state_full": "Florida",
-     "total": 7250.0,
-     "count": 5
+     "state": "MN",
+     "state_full": "Minnesota",
+     "total": 8000.0,
+     "count": 3
+    },
+    {
+     "state": "CT",
+     "state_full": "Connecticut",
+     "total": 6765.0,
+     "count": 8
     },
     {
      "state": "DC",
      "state_full": "District Of Columbia",
      "total": 5750.0,
      "count": 7
-    },
-    {
-     "state": "TX",
-     "state_full": "Texas",
-     "total": 3700.0,
-     "count": 5
-    },
-    {
-     "state": "MD",
-     "state_full": "Maryland",
-     "total": 3250.0,
-     "count": 6
-    },
-    {
-     "state": "OH",
-     "state_full": "Ohio",
-     "total": 3000.0,
-     "count": 1
-    },
-    {
-     "state": "WY",
-     "state_full": "Wyoming",
-     "total": 3000.0,
-     "count": 2
     }
    ],
    "note": "Itemized donations from individuals (over $200), by the donor's state."
@@ -515,17 +515,22 @@
   "donor_employers": {
    "top": [
     {
-     "employer": "NOT PROVIDED",
-     "total": 11750.0,
-     "count": 13
-    },
-    {
      "employer": "SOVEREIGN NATION",
-     "total": 11500.0,
-     "count": 6
+     "total": 25000.0,
+     "count": 11
     },
     {
-     "employer": "SENSORIO",
+     "employer": "NOT PROVIDED",
+     "total": 12500.0,
+     "count": 15
+    },
+    {
+     "employer": "CEN-CAL FIRE SYSTEMS, INC.",
+     "total": 7000.0,
+     "count": 3
+    },
+    {
+     "employer": "CAMBRIA CO.",
      "total": 7000.0,
      "count": 2
     },
@@ -535,14 +540,19 @@
      "count": 2
     },
     {
-     "employer": "AKT INVESTMENTS INC.",
+     "employer": "AKT DEVELOPMENT",
      "total": 7000.0,
      "count": 2
     },
     {
-     "employer": "SH SMITH FARMS",
+     "employer": "SENSORIO",
      "total": 7000.0,
-     "count": 4
+     "count": 2
+    },
+    {
+     "employer": "AKT INVESTMENTS INC.",
+     "total": 7000.0,
+     "count": 2
     },
     {
      "employer": "CROWN ASSOCIATES REALTY, INC.",
@@ -550,25 +560,15 @@
      "count": 2
     },
     {
-     "employer": "TECHNICAL MAINTENANCE SUPPORT, INC.",
+     "employer": "HALLMARK GROUP, CPM",
      "total": 7000.0,
-     "count": 3
-    },
-    {
-     "employer": "CEN-CAL FIRE SYSTEMS, INC.",
-     "total": 7000.0,
-     "count": 3
-    },
-    {
-     "employer": "AKT DEVELOPMENT",
-     "total": 7000.0,
-     "count": 2
+     "count": 4
     }
    ],
    "note": "Itemized donations from individuals (over $200), grouped by the employer donors listed, as spelled in FEC records. Retired, self-employed and not-employed entries are left out."
   }
  },
- "detail_fetched_ts": 1796217956.4071681,
+ "detail_fetched_ts": 1796907386.2015693,
  "sources": {
   "summary": "FEC candidate summary file (weball)",
   "pac_contributions": "FEC contributions from committees to candidates (pas2), direct and in-kind contributions; outside spending from independent expenditures in the same file",
