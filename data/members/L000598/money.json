@@ -1452,15 +1452,15 @@
   "committee_id": "C00806018",
   "committee_name": "LALOTA FOR CONGRESS",
   "coverage_start": "2025-01-01T00:00:00",
-  "coverage_end": "2026-10-14T00:00:00",
-  "receipts": 4486088.77,
+  "coverage_end": "2026-11-23T00:00:00",
+  "receipts": 4663983.12,
   "amounts": {
-   "individuals_200_or_less": 133517.36,
-   "individuals_over_200": 1290747.81,
-   "pacs_and_parties": 1181780.09,
+   "individuals_200_or_less": 140494.44,
+   "individuals_over_200": 1352552.34,
+   "pacs_and_parties": 1240280.09,
    "candidate_own": 0.0,
-   "transfers_from_authorized": 1642987.29,
-   "other_receipts": 141940.15
+   "transfers_from_authorized": 1685799.74,
+   "other_receipts": 148413.53
   },
   "types": [
    [
@@ -1567,17 +1567,17 @@
      "count": 7
     },
     {
+     "employer": "NEW MOUNTAIN CAPITAL",
+     "total": 14000.0,
+     "count": 4
+    },
+    {
      "employer": "JANE STREET",
      "total": 14000.0,
      "count": 6
     },
     {
      "employer": "STARKEY HEARING TECHNOLOGIES",
-     "total": 14000.0,
-     "count": 4
-    },
-    {
-     "employer": "NEW MOUNTAIN CAPITAL",
      "total": 14000.0,
      "count": 4
     },
@@ -1597,7 +1597,7 @@
      "count": 5
     },
     {
-     "employer": "BRODIE GENERATIONAL CAPITAL PARTNERS",
+     "employer": "STIDD SYSTEMS, INC.",
      "total": 10500.0,
      "count": 3
     }
@@ -1605,7 +1605,7 @@
    "note": "Itemized donations from individuals (over $200), grouped by the employer donors listed, as spelled in FEC records. Retired, self-employed and not-employed entries are left out."
   }
  },
- "detail_fetched_ts": 1796304748.9878907,
+ "detail_fetched_ts": 1796993323.0116527,
  "sources": {
   "summary": "FEC candidate summary file (weball)",
   "pac_contributions": "FEC contributions from committees to candidates (pas2), direct and in-kind contributions; outside spending from independent expenditures in the same file",

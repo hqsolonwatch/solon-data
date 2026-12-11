@@ -1614,7 +1614,7 @@
   {
    "committee_id": "C00362640",
    "name": "CALPINE LLC PAC",
-   "connected_org": "CALPINE LLC",
+   "connected_org": null,
    "total": 1000.0
   },
   {
@@ -2058,15 +2058,15 @@
   "committee_id": "C00662650",
   "committee_name": "BALDERSON FOR CONGRESS",
   "coverage_start": "2025-01-01T00:00:00",
-  "coverage_end": "2026-10-14T00:00:00",
-  "receipts": 2187393.46,
+  "coverage_end": "2026-11-23T00:00:00",
+  "receipts": 2354143.01,
   "amounts": {
-   "individuals_200_or_less": 23277.03,
-   "individuals_over_200": 818595.0,
-   "pacs_and_parties": 1268775.0,
+   "individuals_200_or_less": 24390.96,
+   "individuals_over_200": 885063.0,
+   "pacs_and_parties": 1349275.0,
    "candidate_own": 0.0,
-   "transfers_from_authorized": 63221.62,
-   "other_receipts": 13524.81
+   "transfers_from_authorized": 81262.2,
+   "other_receipts": 14151.85
   },
   "types": [
    [
@@ -2211,7 +2211,7 @@
    "note": "Itemized donations from individuals (over $200), grouped by the employer donors listed, as spelled in FEC records. Retired, self-employed and not-employed entries are left out."
   }
  },
- "detail_fetched_ts": 1796304748.9878907,
+ "detail_fetched_ts": 1796993323.0116527,
  "sources": {
   "summary": "FEC candidate summary file (weball)",
   "pac_contributions": "FEC contributions from committees to candidates (pas2), direct and in-kind contributions; outside spending from independent expenditures in the same file",

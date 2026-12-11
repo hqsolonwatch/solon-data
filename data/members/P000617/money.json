@@ -205,12 +205,12 @@
   "committee_id": "C00667741",
   "committee_name": "THE COMMITTEE TO ELECT AYANNA PRESSLEY",
   "coverage_start": "2025-01-01T00:00:00",
-  "coverage_end": "2026-10-14T00:00:00",
-  "receipts": 1319248.35,
+  "coverage_end": "2026-11-23T00:00:00",
+  "receipts": 1588946.84,
   "amounts": {
-   "individuals_200_or_less": 355172.0,
-   "individuals_over_200": 733854.28,
-   "pacs_and_parties": 93254.96,
+   "individuals_200_or_less": 576722.44,
+   "individuals_over_200": 766002.33,
+   "pacs_and_parties": 109254.96,
    "candidate_own": 0.0,
    "transfers_from_authorized": 132725.0,
    "other_receipts": 0.01
@@ -218,15 +218,15 @@
   "types": [
    [
     "Individuals giving $200 or less",
-    30
+    40
    ],
    [
     "Individuals giving more than $200",
-    62
+    53
    ],
    [
     "PACs and party committees",
-    8
+    7
    ],
    [
     "Candidate’s own money",
@@ -358,7 +358,7 @@
    "note": "Itemized donations from individuals (over $200), grouped by the employer donors listed, as spelled in FEC records. Retired, self-employed and not-employed entries are left out."
   }
  },
- "detail_fetched_ts": 1796304748.9878907,
+ "detail_fetched_ts": 1796993323.0116527,
  "sources": {
   "summary": "FEC candidate summary file (weball)",
   "pac_contributions": "FEC contributions from committees to candidates (pas2), direct and in-kind contributions; outside spending from independent expenditures in the same file",

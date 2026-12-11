@@ -2196,7 +2196,7 @@
   {
    "committee_id": "C00362640",
    "name": "CALPINE LLC PAC",
-   "connected_org": "CALPINE LLC",
+   "connected_org": null,
    "total": 1500.0
   },
   {
@@ -3239,14 +3239,14 @@
   "committee_id": "C00668228",
   "committee_name": "NEVADANS FOR STEVEN HORSFORD",
   "coverage_start": "2025-01-01T00:00:00",
-  "coverage_end": "2026-10-14T00:00:00",
-  "receipts": 4077555.45,
+  "coverage_end": "2026-11-23T00:00:00",
+  "receipts": 4304638.49,
   "amounts": {
-   "individuals_200_or_less": 233476.41,
-   "individuals_over_200": 1360671.83,
-   "pacs_and_parties": 2211794.73,
+   "individuals_200_or_less": 241388.11,
+   "individuals_over_200": 1435699.33,
+   "pacs_and_parties": 2353044.73,
    "candidate_own": 0.0,
-   "transfers_from_authorized": 259776.46,
+   "transfers_from_authorized": 261576.46,
    "other_receipts": 6929.22
   },
   "types": [
@@ -3392,7 +3392,7 @@
    "note": "Itemized donations from individuals (over $200), grouped by the employer donors listed, as spelled in FEC records. Retired, self-employed and not-employed entries are left out."
   }
  },
- "detail_fetched_ts": 1796304748.9878907,
+ "detail_fetched_ts": 1796993323.0116527,
  "sources": {
   "summary": "FEC candidate summary file (weball)",
   "pac_contributions": "FEC contributions from committees to candidates (pas2), direct and in-kind contributions; outside spending from independent expenditures in the same file",

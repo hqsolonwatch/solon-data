@@ -1896,28 +1896,28 @@
   "committee_id": "C00703843",
   "committee_name": "BICE FOR CONGRESS",
   "coverage_start": "2025-01-01T00:00:00",
-  "coverage_end": "2026-10-14T00:00:00",
-  "receipts": 2476528.64,
+  "coverage_end": "2026-11-23T00:00:00",
+  "receipts": 2703133.87,
   "amounts": {
-   "individuals_200_or_less": 65099.63,
-   "individuals_over_200": 598455.53,
-   "pacs_and_parties": 1260500.0,
+   "individuals_200_or_less": 85090.29,
+   "individuals_over_200": 714234.33,
+   "pacs_and_parties": 1338500.0,
    "candidate_own": 0.0,
-   "transfers_from_authorized": 527561.9,
-   "other_receipts": 21293.1
+   "transfers_from_authorized": 539361.9,
+   "other_receipts": 22328.87
   },
   "types": [
    [
     "Individuals giving $200 or less",
-    3
+    4
    ],
    [
     "Individuals giving more than $200",
-    31
+    33
    ],
    [
     "PACs and party committees",
-    66
+    63
    ],
    [
     "Candidate’s own money",
@@ -2049,7 +2049,7 @@
    "note": "Itemized donations from individuals (over $200), grouped by the employer donors listed, as spelled in FEC records. Retired, self-employed and not-employed entries are left out."
   }
  },
- "detail_fetched_ts": 1796304748.9878907,
+ "detail_fetched_ts": 1796993323.0116527,
  "sources": {
   "summary": "FEC candidate summary file (weball)",
   "pac_contributions": "FEC contributions from committees to candidates (pas2), direct and in-kind contributions; outside spending from independent expenditures in the same file",

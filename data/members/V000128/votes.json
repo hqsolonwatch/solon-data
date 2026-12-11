@@ -23,6 +23,43 @@
  },
  "votes": [
   {
+   "vote_id": "senate-119-2-302",
+   "date": "2026-12-10",
+   "vote": "Yea",
+   "kind": "procedural",
+   "question": "On the Motion to Discharge",
+   "result": "Motion to Discharge Rejected (46-50)",
+   "bill": {
+    "type": "sres",
+    "number": 932,
+    "label": "S.Res. 932",
+    "id": "sres932-119"
+   },
+   "totals": {
+    "yea": 46,
+    "nay": 50,
+    "present": 0,
+    "not_voting": 4
+   },
+   "source_url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00302.xml"
+  },
+  {
+   "vote_id": "senate-119-2-301",
+   "date": "2026-12-10",
+   "vote": "Nay",
+   "kind": "nomination",
+   "question": "On the Nomination",
+   "result": "Nomination Confirmed (51-46)",
+   "bill": null,
+   "totals": {
+    "yea": 51,
+    "nay": 46,
+    "present": 0,
+    "not_voting": 3
+   },
+   "source_url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00301.xml"
+  },
+  {
    "vote_id": "senate-119-2-300",
    "date": "2026-12-09",
    "vote": "Not Voting",

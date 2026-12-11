@@ -2981,15 +2981,15 @@
   "committee_id": "C00864207",
   "committee_name": "KRISTEN FOR MICHIGAN",
   "coverage_start": "2025-01-01T00:00:00",
-  "coverage_end": "2026-10-14T00:00:00",
-  "receipts": 6922878.91,
+  "coverage_end": "2026-11-23T00:00:00",
+  "receipts": 7099724.21,
   "amounts": {
-   "individuals_200_or_less": 482891.85,
-   "individuals_over_200": 3921218.0,
-   "pacs_and_parties": 1892265.74,
+   "individuals_200_or_less": 502073.71,
+   "individuals_over_200": 3988513.87,
+   "pacs_and_parties": 1965380.74,
    "candidate_own": 0.0,
-   "transfers_from_authorized": 539228.66,
-   "other_receipts": 49001.69
+   "transfers_from_authorized": 553083.66,
+   "other_receipts": 52399.26
   },
   "types": [
    [
@@ -3134,7 +3134,7 @@
    "note": "Itemized donations from individuals (over $200), grouped by the employer donors listed, as spelled in FEC records. Retired, self-employed and not-employed entries are left out."
   }
  },
- "detail_fetched_ts": 1796304748.9878907,
+ "detail_fetched_ts": 1796993323.0116527,
  "sources": {
   "summary": "FEC candidate summary file (weball)",
   "pac_contributions": "FEC contributions from committees to candidates (pas2), direct and in-kind contributions; outside spending from independent expenditures in the same file",

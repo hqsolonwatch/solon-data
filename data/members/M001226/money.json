@@ -1551,15 +1551,15 @@
   "committee_id": "C00799767",
   "committee_name": "MENENDEZ FOR CONGRESS",
   "coverage_start": "2025-01-01T00:00:00",
-  "coverage_end": "2026-10-14T00:00:00",
-  "receipts": 2236501.68,
+  "coverage_end": "2026-11-23T00:00:00",
+  "receipts": 2399411.01,
   "amounts": {
-   "individuals_200_or_less": 28566.11,
-   "individuals_over_200": 1222866.74,
-   "pacs_and_parties": 886109.23,
+   "individuals_200_or_less": 29501.05,
+   "individuals_over_200": 1314166.74,
+   "pacs_and_parties": 956162.44,
    "candidate_own": 368.48,
    "transfers_from_authorized": 83900.0,
-   "other_receipts": 11367.57
+   "other_receipts": 11860.07
   },
   "types": [
    [
@@ -1704,7 +1704,7 @@
    "note": "Itemized donations from individuals (over $200), grouped by the employer donors listed, as spelled in FEC records. Retired, self-employed and not-employed entries are left out."
   }
  },
- "detail_fetched_ts": 1796304748.9878907,
+ "detail_fetched_ts": 1796993323.0116527,
  "sources": {
   "summary": "FEC candidate summary file (weball)",
   "pac_contributions": "FEC contributions from committees to candidates (pas2), direct and in-kind contributions; outside spending from independent expenditures in the same file",

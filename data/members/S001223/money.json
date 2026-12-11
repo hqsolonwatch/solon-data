@@ -2189,15 +2189,15 @@
   "committee_id": "C00801274",
   "committee_name": "EMILIA SYKES FOR CONGRESS",
   "coverage_start": "2025-01-01T00:00:00",
-  "coverage_end": "2026-10-14T00:00:00",
-  "receipts": 3990518.8,
+  "coverage_end": "2026-11-23T00:00:00",
+  "receipts": 4197091.06,
   "amounts": {
-   "individuals_200_or_less": 546468.66,
-   "individuals_over_200": 1958986.73,
-   "pacs_and_parties": 1268198.67,
+   "individuals_200_or_less": 576269.89,
+   "individuals_over_200": 2046139.36,
+   "pacs_and_parties": 1344548.67,
    "candidate_own": 0.0,
-   "transfers_from_authorized": 185591.73,
-   "other_receipts": 11483.43
+   "transfers_from_authorized": 195406.56,
+   "other_receipts": 11862.0
   },
   "types": [
    [
@@ -2342,7 +2342,7 @@
    "note": "Itemized donations from individuals (over $200), grouped by the employer donors listed, as spelled in FEC records. Retired, self-employed and not-employed entries are left out."
   }
  },
- "detail_fetched_ts": 1796304748.9878907,
+ "detail_fetched_ts": 1796993323.0116527,
  "sources": {
   "summary": "FEC candidate summary file (weball)",
   "pac_contributions": "FEC contributions from committees to candidates (pas2), direct and in-kind contributions; outside spending from independent expenditures in the same file",

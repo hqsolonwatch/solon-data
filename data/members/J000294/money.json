@@ -2767,20 +2767,20 @@
   "committee_id": "C00503052",
   "committee_name": "JEFFRIES FOR CONGRESS",
   "coverage_start": "2025-01-01T00:00:00",
-  "coverage_end": "2026-10-14T00:00:00",
-  "receipts": 17893352.11,
+  "coverage_end": "2026-11-23T00:00:00",
+  "receipts": 19405994.45,
   "amounts": {
-   "individuals_200_or_less": 8147893.38,
-   "individuals_over_200": 4542828.45,
-   "pacs_and_parties": 2765400.0,
+   "individuals_200_or_less": 8930737.97,
+   "individuals_over_200": 4807581.19,
+   "pacs_and_parties": 2870400.0,
    "candidate_own": 0.0,
-   "transfers_from_authorized": 2342804.5,
-   "other_receipts": 8000.0
+   "transfers_from_authorized": 2687206.5,
+   "other_receipts": 10000.0
   },
   "types": [
    [
     "Individuals giving $200 or less",
-    53
+    54
    ],
    [
     "Individuals giving more than $200",
@@ -2788,7 +2788,7 @@
    ],
    [
     "PACs and party committees",
-    18
+    17
    ],
    [
     "Candidate’s own money",
@@ -2907,20 +2907,20 @@
      "count": 4
     },
     {
-     "employer": "DELAWARE NORTH COMPANIES",
+     "employer": "INTERSYSTEMS CORPORATION",
      "total": 14000.0,
      "count": 4
     },
     {
-     "employer": "BAIN CAPITAL",
+     "employer": "DAVIDSON KEMPNER",
      "total": 14000.0,
-     "count": 4
+     "count": 8
     }
    ],
    "note": "Itemized donations from individuals (over $200), grouped by the employer donors listed, as spelled in FEC records. Retired, self-employed and not-employed entries are left out."
   }
  },
- "detail_fetched_ts": 1796304748.9878907,
+ "detail_fetched_ts": 1796993323.0116527,
  "sources": {
   "summary": "FEC candidate summary file (weball)",
   "pac_contributions": "FEC contributions from committees to candidates (pas2), direct and in-kind contributions; outside spending from independent expenditures in the same file",

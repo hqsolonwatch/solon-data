@@ -1507,14 +1507,14 @@
   "committee_id": "C00717959",
   "committee_name": "FISCHBACH FOR CONGRESS",
   "coverage_start": "2025-01-01T00:00:00",
-  "coverage_end": "2026-10-14T00:00:00",
-  "receipts": 1673105.11,
+  "coverage_end": "2026-11-23T00:00:00",
+  "receipts": 1702201.93,
   "amounts": {
-   "individuals_200_or_less": 187236.57,
-   "individuals_over_200": 410465.03,
-   "pacs_and_parties": 974049.0,
+   "individuals_200_or_less": 191183.5,
+   "individuals_over_200": 419439.91,
+   "pacs_and_parties": 987049.0,
    "candidate_own": 0.0,
-   "transfers_from_authorized": 90097.69,
+   "transfers_from_authorized": 93272.7,
    "other_receipts": 7863.32
   },
   "types": [
@@ -1660,7 +1660,7 @@
    "note": "Itemized donations from individuals (over $200), grouped by the employer donors listed, as spelled in FEC records. Retired, self-employed and not-employed entries are left out."
   }
  },
- "detail_fetched_ts": 1796304748.9878907,
+ "detail_fetched_ts": 1796993323.0116527,
  "sources": {
   "summary": "FEC candidate summary file (weball)",
   "pac_contributions": "FEC contributions from committees to candidates (pas2), direct and in-kind contributions; outside spending from independent expenditures in the same file",

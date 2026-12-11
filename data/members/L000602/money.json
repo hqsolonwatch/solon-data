@@ -469,15 +469,15 @@
   "committee_id": "C00791780",
   "committee_name": "SUMMER LEE FOR CONGRESS",
   "coverage_start": "2025-01-01T00:00:00",
-  "coverage_end": "2026-10-14T00:00:00",
-  "receipts": 1630367.66,
+  "coverage_end": "2026-11-23T00:00:00",
+  "receipts": 1684642.46,
   "amounts": {
-   "individuals_200_or_less": 428446.45,
-   "individuals_over_200": 840716.31,
-   "pacs_and_parties": 239604.96,
+   "individuals_200_or_less": 440189.58,
+   "individuals_over_200": 855683.4,
+   "pacs_and_parties": 263604.96,
    "candidate_own": 0.0,
    "transfers_from_authorized": 63500.0,
-   "other_receipts": 56855.53
+   "other_receipts": 60401.11
   },
   "types": [
    [
@@ -486,11 +486,11 @@
    ],
    [
     "Individuals giving more than $200",
-    56
+    55
    ],
    [
     "PACs and party committees",
-    16
+    17
    ],
    [
     "Candidate’s own money",
@@ -622,7 +622,7 @@
    "note": "Itemized donations from individuals (over $200), grouped by the employer donors listed, as spelled in FEC records. Retired, self-employed and not-employed entries are left out."
   }
  },
- "detail_fetched_ts": 1796304748.9878907,
+ "detail_fetched_ts": 1796993323.0116527,
  "sources": {
   "summary": "FEC candidate summary file (weball)",
   "pac_contributions": "FEC contributions from committees to candidates (pas2), direct and in-kind contributions; outside spending from independent expenditures in the same file",

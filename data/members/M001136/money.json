@@ -2305,24 +2305,24 @@
   "committee_id": "C00726042",
   "committee_name": "LISA MCCLAIN FOR CONGRESS",
   "coverage_start": "2025-01-01T00:00:00",
-  "coverage_end": "2026-10-14T00:00:00",
-  "receipts": 6046475.44,
+  "coverage_end": "2026-11-23T00:00:00",
+  "receipts": 6208900.91,
   "amounts": {
-   "individuals_200_or_less": 1104750.57,
-   "individuals_over_200": 2043370.28,
-   "pacs_and_parties": 1644798.0,
+   "individuals_200_or_less": 1160976.63,
+   "individuals_over_200": 2094559.69,
+   "pacs_and_parties": 1697808.0,
    "candidate_own": 0.0,
    "transfers_from_authorized": 1251708.03,
-   "other_receipts": 0.02
+   "other_receipts": 2000.02
   },
   "types": [
    [
     "Individuals giving $200 or less",
-    23
+    24
    ],
    [
     "Individuals giving more than $200",
-    43
+    42
    ],
    [
     "PACs and party committees",
@@ -2430,11 +2430,6 @@
      "count": 4
     },
     {
-     "employer": "WINKLEVOSS CAPITAL MANAGEMENT",
-     "total": 14000.0,
-     "count": 4
-    },
-    {
      "employer": "OLD MISSION WOUND CARE",
      "total": 14000.0,
      "count": 4
@@ -2445,12 +2440,17 @@
      "count": 4
     },
     {
-     "employer": "TODD WENZEL AUTOMOTIVE",
+     "employer": "WINKLEVOSS CAPITAL MANAGEMENT",
+     "total": 14000.0,
+     "count": 4
+    },
+    {
+     "employer": "OPTALIS HEALTHCARE",
      "total": 10500.0,
      "count": 3
     },
     {
-     "employer": "OPTALIS HEALTHCARE",
+     "employer": "TODD WENZEL AUTOMOTIVE",
      "total": 10500.0,
      "count": 3
     }
@@ -2458,7 +2458,7 @@
    "note": "Itemized donations from individuals (over $200), grouped by the employer donors listed, as spelled in FEC records. Retired, self-employed and not-employed entries are left out."
   }
  },
- "detail_fetched_ts": 1796304748.9878907,
+ "detail_fetched_ts": 1796993323.0116527,
  "sources": {
   "summary": "FEC candidate summary file (weball)",
   "pac_contributions": "FEC contributions from committees to candidates (pas2), direct and in-kind contributions; outside spending from independent expenditures in the same file",

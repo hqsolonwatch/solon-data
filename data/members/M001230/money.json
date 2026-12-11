@@ -2219,28 +2219,28 @@
   "committee_id": "C00846501",
   "committee_name": "MACKENZIE FOR CONGRESS COMMITTEE",
   "coverage_start": "2025-01-01T00:00:00",
-  "coverage_end": "2026-10-14T00:00:00",
-  "receipts": 5296663.91,
+  "coverage_end": "2026-11-23T00:00:00",
+  "receipts": 5617975.41,
   "amounts": {
-   "individuals_200_or_less": 666386.88,
-   "individuals_over_200": 1235807.18,
-   "pacs_and_parties": 1324712.78,
+   "individuals_200_or_less": 699128.02,
+   "individuals_over_200": 1370716.38,
+   "pacs_and_parties": 1393286.22,
    "candidate_own": 0.0,
-   "transfers_from_authorized": 2020364.92,
-   "other_receipts": 47211.25
+   "transfers_from_authorized": 2104856.76,
+   "other_receipts": 47807.13
   },
   "types": [
    [
     "Individuals giving $200 or less",
-    21
+    20
    ],
    [
     "Individuals giving more than $200",
-    38
+    40
    ],
    [
     "PACs and party committees",
-    41
+    40
    ],
    [
     "Candidate’s own money",
@@ -2248,70 +2248,70 @@
    ]
   ],
   "donor_states": {
-   "itemized_total": 3421671.03,
+   "itemized_total": 3524193.69,
    "home_state": "PA",
-   "home_state_total": 896949.97,
+   "home_state_total": 914561.9,
    "home_state_share": 26,
    "top": [
     {
      "state": "PA",
      "state_full": "Pennsylvania",
-     "total": 896949.97,
-     "count": 1661
+     "total": 914561.9,
+     "count": 1742
     },
     {
      "state": "FL",
      "state_full": "Florida",
-     "total": 538397.18,
-     "count": 2459
+     "total": 550095.5,
+     "count": 2500
     },
     {
      "state": "TX",
      "state_full": "Texas",
-     "total": 410620.57,
-     "count": 2474
+     "total": 439166.32,
+     "count": 2527
     },
     {
      "state": "NY",
      "state_full": "New York",
-     "total": 284655.59,
-     "count": 474
+     "total": 290457.09,
+     "count": 481
     },
     {
      "state": "CA",
      "state_full": "California",
-     "total": 222362.66,
-     "count": 1611
+     "total": 227709.85,
+     "count": 1635
     },
     {
      "state": "LA",
      "state_full": "Louisiana",
-     "total": 98679.5,
-     "count": 258
+     "total": 101071.67,
+     "count": 260
     },
     {
      "state": "IL",
      "state_full": "Illinois",
-     "total": 97058.22,
-     "count": 491
+     "total": 98458.31,
+     "count": 501
     },
     {
      "state": "VA",
      "state_full": "Virginia",
-     "total": 89890.12,
-     "count": 513
+     "total": 90186.95,
+     "count": 518
     },
     {
      "state": "MA",
      "state_full": "Massachusetts",
-     "total": 64312.26,
-     "count": 87
+     "total": 65070.64,
+     "count": 97
     },
     {
-     "state": "MN",
-     "state_full": "Minnesota",
-     "total": 55419.65,
-     "count": 184
+     "state": "TN",
+     "state_full": "Tennessee",
+     "total": 56358.69,
+     "count": 301
     }
    ],
    "note": "Itemized donations from individuals (over $200), by the donor's state."
@@ -2354,9 +2354,9 @@
      "count": 8
     },
     {
-     "employer": "DUCHOSSOIS CAPITAL MANAGEMENT",
+     "employer": "BRODIE GENERATIONAL CAPITAL PARTNERS",
      "total": 10500.0,
-     "count": 8
+     "count": 3
     },
     {
      "employer": "MILLER STRATEGIES, LLC",
@@ -2364,15 +2364,15 @@
      "count": 3
     },
     {
-     "employer": "JANE STREET",
+     "employer": "DUCHOSSOIS CAPITAL MANAGEMENT",
      "total": 10500.0,
-     "count": 3
+     "count": 8
     }
    ],
    "note": "Itemized donations from individuals (over $200), grouped by the employer donors listed, as spelled in FEC records. Retired, self-employed and not-employed entries are left out."
   }
  },
- "detail_fetched_ts": 1796304748.9878907,
+ "detail_fetched_ts": 1796993323.0116527,
  "sources": {
   "summary": "FEC candidate summary file (weball)",
   "pac_contributions": "FEC contributions from committees to candidates (pas2), direct and in-kind contributions; outside spending from independent expenditures in the same file",

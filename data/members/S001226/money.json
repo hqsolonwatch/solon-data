@@ -1543,12 +1543,12 @@
   "committee_id": "C00793703",
   "committee_name": "ANDREA SALINAS FOR OREGON",
   "coverage_start": "2025-01-01T00:00:00",
-  "coverage_end": "2026-10-14T00:00:00",
-  "receipts": 1984298.52,
+  "coverage_end": "2026-11-23T00:00:00",
+  "receipts": 2070265.42,
   "amounts": {
-   "individuals_200_or_less": 236781.32,
-   "individuals_over_200": 909891.1,
-   "pacs_and_parties": 809119.55,
+   "individuals_200_or_less": 252410.72,
+   "individuals_over_200": 929228.6,
+   "pacs_and_parties": 860119.55,
    "candidate_own": 7.0,
    "transfers_from_authorized": 5930.63,
    "other_receipts": 2.08
@@ -1560,11 +1560,11 @@
    ],
    [
     "Individuals giving more than $200",
-    47
+    46
    ],
    [
     "PACs and party committees",
-    41
+    42
    ],
    [
     "Candidate’s own money",
@@ -1696,7 +1696,7 @@
    "note": "Itemized donations from individuals (over $200), grouped by the employer donors listed, as spelled in FEC records. Retired, self-employed and not-employed entries are left out."
   }
  },
- "detail_fetched_ts": 1796304748.9878907,
+ "detail_fetched_ts": 1796993323.0116527,
  "sources": {
   "summary": "FEC candidate summary file (weball)",
   "pac_contributions": "FEC contributions from committees to candidates (pas2), direct and in-kind contributions; outside spending from independent expenditures in the same file",

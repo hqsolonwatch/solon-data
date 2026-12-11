@@ -676,15 +676,15 @@
   "committee_id": "C00600718",
   "committee_name": "DAVIDSON FOR CONGRESS",
   "coverage_start": "2025-01-01T00:00:00",
-  "coverage_end": "2026-10-14T00:00:00",
-  "receipts": 757166.3,
+  "coverage_end": "2026-11-23T00:00:00",
+  "receipts": 899732.57,
   "amounts": {
-   "individuals_200_or_less": 8071.18,
-   "individuals_over_200": 173278.95,
-   "pacs_and_parties": 342450.0,
+   "individuals_200_or_less": 9314.56,
+   "individuals_over_200": 189428.95,
+   "pacs_and_parties": 424450.0,
    "candidate_own": 0.0,
-   "transfers_from_authorized": 216936.77,
-   "other_receipts": 0.0
+   "transfers_from_authorized": 260109.65,
+   "other_receipts": 0.01
   },
   "types": [
    [
@@ -693,11 +693,11 @@
    ],
    [
     "Individuals giving more than $200",
-    33
+    30
    ],
    [
     "PACs and party committees",
-    65
+    68
    ],
    [
     "Candidate’s own money",
@@ -811,12 +811,7 @@
      "count": 3
     },
     {
-     "employer": "PERFORMANCE AUTOMOTIVE",
-     "total": 5000.0,
-     "count": 3
-    },
-    {
-     "employer": "SWIRLDS INC",
+     "employer": "R W BECKETT CORP",
      "total": 5000.0,
      "count": 3
     },
@@ -824,12 +819,17 @@
      "employer": "TACO BELL FRANCHISEES",
      "total": 5000.0,
      "count": 6
+    },
+    {
+     "employer": "SWIRLDS INC",
+     "total": 5000.0,
+     "count": 3
     }
    ],
    "note": "Itemized donations from individuals (over $200), grouped by the employer donors listed, as spelled in FEC records. Retired, self-employed and not-employed entries are left out."
   }
  },
- "detail_fetched_ts": 1796304748.9878907,
+ "detail_fetched_ts": 1796993323.0116527,
  "sources": {
   "summary": "FEC candidate summary file (weball)",
   "pac_contributions": "FEC contributions from committees to candidates (pas2), direct and in-kind contributions; outside spending from independent expenditures in the same file",

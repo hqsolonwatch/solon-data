@@ -831,15 +831,15 @@
   "committee_id": "C00373001",
   "committee_name": "CITIZENS FOR TURNER",
   "coverage_start": "2025-01-01T00:00:00",
-  "coverage_end": "2026-10-14T00:00:00",
-  "receipts": 1315093.78,
+  "coverage_end": "2026-11-23T00:00:00",
+  "receipts": 1412727.95,
   "amounts": {
-   "individuals_200_or_less": 58378.58,
-   "individuals_over_200": 530102.19,
-   "pacs_and_parties": 604100.0,
+   "individuals_200_or_less": 59588.17,
+   "individuals_over_200": 569147.19,
+   "pacs_and_parties": 660600.0,
    "candidate_own": 0.0,
-   "transfers_from_authorized": 121761.36,
-   "other_receipts": 515.86
+   "transfers_from_authorized": 122582.45,
+   "other_receipts": 574.35
   },
   "types": [
    [
@@ -984,7 +984,7 @@
    "note": "Itemized donations from individuals (over $200), grouped by the employer donors listed, as spelled in FEC records. Retired, self-employed and not-employed entries are left out."
   }
  },
- "detail_fetched_ts": 1796304748.9878907,
+ "detail_fetched_ts": 1796993323.0116527,
  "sources": {
   "summary": "FEC candidate summary file (weball)",
   "pac_contributions": "FEC contributions from committees to candidates (pas2), direct and in-kind contributions; outside spending from independent expenditures in the same file",

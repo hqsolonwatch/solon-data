@@ -1074,24 +1074,24 @@
   "committee_id": "C00860213",
   "committee_name": "DAVE TAYLOR FOR CONGRESS",
   "coverage_start": "2025-01-01T00:00:00",
-  "coverage_end": "2026-10-14T00:00:00",
-  "receipts": 1768914.66,
+  "coverage_end": "2026-11-23T00:00:00",
+  "receipts": 2010190.32,
   "amounts": {
-   "individuals_200_or_less": 397516.58,
-   "individuals_over_200": 823367.67,
-   "pacs_and_parties": 505750.0,
+   "individuals_200_or_less": 487923.03,
+   "individuals_over_200": 906591.36,
+   "pacs_and_parties": 561250.0,
    "candidate_own": 0.0,
-   "transfers_from_authorized": 39345.19,
+   "transfers_from_authorized": 51231.41,
    "other_receipts": 0.0
   },
   "types": [
    [
     "Individuals giving $200 or less",
-    23
+    25
    ],
    [
     "Individuals giving more than $200",
-    48
+    46
    ],
    [
     "PACs and party committees",
@@ -1227,7 +1227,7 @@
    "note": "Itemized donations from individuals (over $200), grouped by the employer donors listed, as spelled in FEC records. Retired, self-employed and not-employed entries are left out."
   }
  },
- "detail_fetched_ts": 1796304748.9878907,
+ "detail_fetched_ts": 1796993323.0116527,
  "sources": {
   "summary": "FEC candidate summary file (weball)",
   "pac_contributions": "FEC contributions from committees to candidates (pas2), direct and in-kind contributions; outside spending from independent expenditures in the same file",

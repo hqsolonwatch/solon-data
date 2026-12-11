@@ -165,24 +165,24 @@
   "committee_id": "C00668608",
   "committee_name": "RASHIDA TLAIB FOR CONGRESS",
   "coverage_start": "2025-01-01T00:00:00",
-  "coverage_end": "2026-10-14T00:00:00",
-  "receipts": 3255577.41,
+  "coverage_end": "2026-11-23T00:00:00",
+  "receipts": 3499878.92,
   "amounts": {
-   "individuals_200_or_less": 1020940.42,
-   "individuals_over_200": 1726198.84,
-   "pacs_and_parties": 53150.01,
+   "individuals_200_or_less": 1155173.76,
+   "individuals_over_200": 1811661.87,
+   "pacs_and_parties": 75150.01,
    "candidate_own": 0.0,
-   "transfers_from_authorized": 367714.99,
-   "other_receipts": 69010.78
+   "transfers_from_authorized": 370318.83,
+   "other_receipts": 69012.08
   },
   "types": [
    [
     "Individuals giving $200 or less",
-    36
+    38
    ],
    [
     "Individuals giving more than $200",
-    62
+    60
    ],
    [
     "PACs and party committees",
@@ -318,7 +318,7 @@
    "note": "Itemized donations from individuals (over $200), grouped by the employer donors listed, as spelled in FEC records. Retired, self-employed and not-employed entries are left out."
   }
  },
- "detail_fetched_ts": 1796304748.9878907,
+ "detail_fetched_ts": 1796993323.0116527,
  "sources": {
   "summary": "FEC candidate summary file (weball)",
   "pac_contributions": "FEC contributions from committees to candidates (pas2), direct and in-kind contributions; outside spending from independent expenditures in the same file",

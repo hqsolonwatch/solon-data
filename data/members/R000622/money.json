@@ -1559,15 +1559,15 @@
   "committee_id": "C00793760",
   "committee_name": "JOSH RILEY FOR CONGRESS",
   "coverage_start": "2025-01-01T00:00:00",
-  "coverage_end": "2026-10-14T00:00:00",
-  "receipts": 5986868.69,
+  "coverage_end": "2026-11-23T00:00:00",
+  "receipts": 6173697.28,
   "amounts": {
-   "individuals_200_or_less": 571596.55,
-   "individuals_over_200": 3800113.78,
-   "pacs_and_parties": 927546.19,
+   "individuals_200_or_less": 597319.24,
+   "individuals_over_200": 3901145.26,
+   "pacs_and_parties": 983796.19,
    "candidate_own": 0.0,
-   "transfers_from_authorized": 650671.37,
-   "other_receipts": 29079.08
+   "transfers_from_authorized": 653006.37,
+   "other_receipts": 30568.5
   },
   "types": [
    [
@@ -1576,11 +1576,11 @@
    ],
    [
     "Individuals giving more than $200",
-    72
+    71
    ],
    [
     "PACs and party committees",
-    17
+    18
    ],
    [
     "Candidate’s own money",
@@ -1699,20 +1699,20 @@
      "count": 4
     },
     {
-     "employer": "BAIN CAPITAL",
-     "total": 14000.0,
-     "count": 5
-    },
-    {
      "employer": "PAUL, WEISS, RIFKIND, ET AL., LLP",
      "total": 14000.0,
      "count": 6
+    },
+    {
+     "employer": "BAIN CAPITAL",
+     "total": 14000.0,
+     "count": 5
     }
    ],
    "note": "Itemized donations from individuals (over $200), grouped by the employer donors listed, as spelled in FEC records. Retired, self-employed and not-employed entries are left out."
   }
  },
- "detail_fetched_ts": 1796304748.9878907,
+ "detail_fetched_ts": 1796993323.0116527,
  "sources": {
   "summary": "FEC candidate summary file (weball)",
   "pac_contributions": "FEC contributions from committees to candidates (pas2), direct and in-kind contributions; outside spending from independent expenditures in the same file",

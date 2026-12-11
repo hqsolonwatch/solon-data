@@ -1927,20 +1927,20 @@
   "committee_id": "C00675348",
   "committee_name": "CINDY HYDE-SMITH FOR US SENATE",
   "coverage_start": "2025-01-01T00:00:00",
-  "coverage_end": "2026-10-14T00:00:00",
-  "receipts": 4646802.99,
+  "coverage_end": "2026-11-23T00:00:00",
+  "receipts": 5025406.52,
   "amounts": {
-   "individuals_200_or_less": 119668.42,
-   "individuals_over_200": 2293697.08,
-   "pacs_and_parties": 1343550.0,
+   "individuals_200_or_less": 163839.08,
+   "individuals_over_200": 2499349.94,
+   "pacs_and_parties": 1448155.0,
    "candidate_own": 0.0,
-   "transfers_from_authorized": 889684.69,
-   "other_receipts": 202.8
+   "transfers_from_authorized": 902859.7,
+   "other_receipts": 11202.8
   },
   "types": [
    [
     "Individuals giving $200 or less",
-    3
+    4
    ],
    [
     "Individuals giving more than $200",
@@ -1948,7 +1948,7 @@
    ],
    [
     "PACs and party committees",
-    36
+    35
    ],
    [
     "Candidate’s own money",
@@ -2052,24 +2052,24 @@
      "count": 6
     },
     {
-     "employer": "TELEPAX INC",
-     "total": 15000.0,
-     "count": 11
-    },
-    {
      "employer": "US MARINE INC",
      "total": 15000.0,
      "count": 5
     },
     {
-     "employer": "BGR GROUP",
-     "total": 14000.0,
-     "count": 8
+     "employer": "TELEPAX INC",
+     "total": 15000.0,
+     "count": 11
     },
     {
      "employer": "NTC GROUP",
      "total": 14000.0,
      "count": 4
+    },
+    {
+     "employer": "BGR GROUP",
+     "total": 14000.0,
+     "count": 8
     },
     {
      "employer": "TNT FIREWORKS",
@@ -2080,7 +2080,7 @@
    "note": "Itemized donations from individuals (over $200), grouped by the employer donors listed, as spelled in FEC records. Retired, self-employed and not-employed entries are left out."
   }
  },
- "detail_fetched_ts": 1796304748.9878907,
+ "detail_fetched_ts": 1796993323.0116527,
  "sources": {
   "summary": "FEC candidate summary file (weball)",
   "pac_contributions": "FEC contributions from committees to candidates (pas2), direct and in-kind contributions; outside spending from independent expenditures in the same file",

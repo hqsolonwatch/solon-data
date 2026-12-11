@@ -1515,32 +1515,32 @@
   "committee_id": "C00770818",
   "committee_name": "MAX MILLER FOR CONGRESS",
   "coverage_start": "2025-01-01T00:00:00",
-  "coverage_end": "2026-10-14T00:00:00",
-  "receipts": 3324941.88,
+  "coverage_end": "2026-11-23T00:00:00",
+  "receipts": 3670849.82,
   "amounts": {
-   "individuals_200_or_less": 190741.07,
-   "individuals_over_200": 828925.11,
-   "pacs_and_parties": 742498.3,
-   "candidate_own": 1000000.0,
-   "transfers_from_authorized": 559497.69,
+   "individuals_200_or_less": 193379.38,
+   "individuals_over_200": 872700.48,
+   "pacs_and_parties": 764998.3,
+   "candidate_own": 1250000.0,
+   "transfers_from_authorized": 586455.35,
    "other_receipts": 0.0
   },
   "types": [
    [
     "Individuals giving $200 or less",
-    7
+    6
    ],
    [
     "Individuals giving more than $200",
-    30
+    28
    ],
    [
     "PACs and party committees",
-    27
+    25
    ],
    [
     "Candidate’s own money",
-    36
+    41
    ]
   ],
   "donor_states": {
@@ -1668,7 +1668,7 @@
    "note": "Itemized donations from individuals (over $200), grouped by the employer donors listed, as spelled in FEC records. Retired, self-employed and not-employed entries are left out."
   }
  },
- "detail_fetched_ts": 1796304748.9878907,
+ "detail_fetched_ts": 1796993323.0116527,
  "sources": {
   "summary": "FEC candidate summary file (weball)",
   "pac_contributions": "FEC contributions from committees to candidates (pas2), direct and in-kind contributions; outside spending from independent expenditures in the same file",

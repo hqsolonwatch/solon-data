@@ -1,27 +1,190 @@
 {
  "bioguide": "I000056",
  "latest_passage_vote": {
-  "vote_id": "house-119-2-345",
-  "date": "2026-12-09",
+  "vote_id": "house-119-2-354",
+  "date": "2026-12-10",
   "vote": "Nay",
   "kind": "passage",
-  "question": "On Motion to Suspend the Rules and Pass",
-  "result": "Failed",
+  "question": "On Agreeing to the Resolution",
+  "result": "Passed",
   "bill": {
-   "type": "hr",
-   "number": 11236,
-   "label": "H.R. 11236",
-   "id": "hr11236-119"
+   "type": "hconres",
+   "number": 126,
+   "label": "H.Con.Res. 126",
+   "id": "hconres126-119"
   },
   "totals": {
-   "yea": 242,
-   "nay": 177,
-   "present": 1,
+   "yea": 213,
+   "nay": 208,
+   "present": 0,
    "not_voting": 11
   },
-  "source_url": "https://clerk.house.gov/evs/2026/roll345.xml"
+  "source_url": "https://clerk.house.gov/evs/2026/roll354.xml"
  },
  "votes": [
+  {
+   "vote_id": "house-119-2-354",
+   "date": "2026-12-10",
+   "vote": "Nay",
+   "kind": "passage",
+   "question": "On Agreeing to the Resolution",
+   "result": "Passed",
+   "bill": {
+    "type": "hconres",
+    "number": 126,
+    "label": "H.Con.Res. 126",
+    "id": "hconres126-119"
+   },
+   "totals": {
+    "yea": 213,
+    "nay": 208,
+    "present": 0,
+    "not_voting": 11
+   },
+   "source_url": "https://clerk.house.gov/evs/2026/roll354.xml"
+  },
+  {
+   "vote_id": "house-119-2-353",
+   "date": "2026-12-10",
+   "vote": "Yea",
+   "kind": "resolution",
+   "question": "On Agreeing to the Resolution",
+   "result": "Passed",
+   "bill": {
+    "type": "hres",
+    "number": 1693,
+    "label": "H.Res. 1693",
+    "id": "hres1693-119"
+   },
+   "totals": {
+    "yea": 404,
+    "nay": 17,
+    "present": 0,
+    "not_voting": 11
+   },
+   "source_url": "https://clerk.house.gov/evs/2026/roll353.xml"
+  },
+  {
+   "vote_id": "house-119-2-352",
+   "date": "2026-12-10",
+   "vote": "Yea",
+   "kind": "procedural",
+   "question": "On Ordering the Previous Question",
+   "result": "Passed",
+   "bill": {
+    "type": "hres",
+    "number": 1693,
+    "label": "H.Res. 1693",
+    "id": "hres1693-119"
+   },
+   "totals": {
+    "yea": 409,
+    "nay": 8,
+    "present": 0,
+    "not_voting": 15
+   },
+   "source_url": "https://clerk.house.gov/evs/2026/roll352.xml"
+  },
+  {
+   "vote_id": "house-119-2-351",
+   "date": "2026-12-10",
+   "vote": "Yea",
+   "kind": "resolution",
+   "question": "On Agreeing to the Resolution",
+   "result": "Failed",
+   "bill": {
+    "type": "hres",
+    "number": 1691,
+    "label": "H.Res. 1691",
+    "id": "hres1691-119"
+   },
+   "totals": {
+    "yea": 197,
+    "nay": 224,
+    "present": 0,
+    "not_voting": 11
+   },
+   "source_url": "https://clerk.house.gov/evs/2026/roll351.xml"
+  },
+  {
+   "vote_id": "house-119-2-350",
+   "date": "2026-12-10",
+   "vote": "Yea",
+   "kind": "procedural",
+   "question": "On Ordering the Previous Question",
+   "result": "Passed",
+   "bill": {
+    "type": "hres",
+    "number": 1691,
+    "label": "H.Res. 1691",
+    "id": "hres1691-119"
+   },
+   "totals": {
+    "yea": 212,
+    "nay": 210,
+    "present": 0,
+    "not_voting": 10
+   },
+   "source_url": "https://clerk.house.gov/evs/2026/roll350.xml"
+  },
+  {
+   "vote_id": "house-119-2-349",
+   "date": "2026-12-10",
+   "vote": "Yea",
+   "kind": "resolution",
+   "question": "On Agreeing to the Resolution",
+   "result": "Failed",
+   "bill": {
+    "type": "hres",
+    "number": 1692,
+    "label": "H.Res. 1692",
+    "id": "hres1692-119"
+   },
+   "totals": {
+    "yea": 205,
+    "nay": 220,
+    "present": 0,
+    "not_voting": 7
+   },
+   "source_url": "https://clerk.house.gov/evs/2026/roll349.xml"
+  },
+  {
+   "vote_id": "house-119-2-348",
+   "date": "2026-12-10",
+   "vote": "Yea",
+   "kind": "procedural",
+   "question": "On Ordering the Previous Question",
+   "result": "Passed",
+   "bill": {
+    "type": "hres",
+    "number": 1692,
+    "label": "H.Res. 1692",
+    "id": "hres1692-119"
+   },
+   "totals": {
+    "yea": 212,
+    "nay": 211,
+    "present": 0,
+    "not_voting": 9
+   },
+   "source_url": "https://clerk.house.gov/evs/2026/roll348.xml"
+  },
+  {
+   "vote_id": "house-119-2-347",
+   "date": "2026-12-10",
+   "vote": "Nay",
+   "kind": "procedural",
+   "question": "On Motion to Adjourn",
+   "result": "Failed",
+   "bill": null,
+   "totals": {
+    "yea": 12,
+    "nay": 343,
+    "present": 0,
+    "not_voting": 77
+   },
+   "source_url": "https://clerk.house.gov/evs/2026/roll347.xml"
+  },
   {
    "vote_id": "house-119-2-346",
    "date": "2026-12-09",

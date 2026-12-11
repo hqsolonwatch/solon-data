@@ -943,28 +943,28 @@
   "committee_id": "C00435974",
   "committee_name": "ANDY HARRIS FOR CONGRESS",
   "coverage_start": "2025-01-01T00:00:00",
-  "coverage_end": "2026-10-14T00:00:00",
-  "receipts": 2703695.73,
+  "coverage_end": "2026-11-23T00:00:00",
+  "receipts": 2841999.09,
   "amounts": {
-   "individuals_200_or_less": 621085.35,
-   "individuals_over_200": 1496049.71,
-   "pacs_and_parties": 533458.89,
+   "individuals_200_or_less": 662840.71,
+   "individuals_over_200": 1546106.79,
+   "pacs_and_parties": 578458.89,
    "candidate_own": 0.0,
    "transfers_from_authorized": 10254.94,
-   "other_receipts": 41989.28
+   "other_receipts": 43334.79
   },
   "types": [
    [
     "Individuals giving $200 or less",
-    23
+    24
    ],
    [
     "Individuals giving more than $200",
-    57
+    55
    ],
    [
     "PACs and party committees",
-    20
+    21
    ],
    [
     "Candidate’s own money",
@@ -1096,7 +1096,7 @@
    "note": "Itemized donations from individuals (over $200), grouped by the employer donors listed, as spelled in FEC records. Retired, self-employed and not-employed entries are left out."
   }
  },
- "detail_fetched_ts": 1796304748.9878907,
+ "detail_fetched_ts": 1796993323.0116527,
  "sources": {
   "summary": "FEC candidate summary file (weball)",
   "pac_contributions": "FEC contributions from committees to candidates (pas2), direct and in-kind contributions; outside spending from independent expenditures in the same file",

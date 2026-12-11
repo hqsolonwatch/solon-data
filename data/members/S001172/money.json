@@ -2562,10 +2562,10 @@
    ]
   ],
   "donor_states": {
-   "itemized_total": 551744.55,
+   "itemized_total": 560673.55,
    "home_state": "NE",
    "home_state_total": 287065.55,
-   "home_state_share": 52,
+   "home_state_share": 51,
    "top": [
     {
      "state": "NE",
@@ -2582,8 +2582,8 @@
     {
      "state": "NY",
      "state_full": "New York",
-     "total": 31250.0,
-     "count": 16
+     "total": 35893.0,
+     "count": 18
     },
     {
      "state": "CA",
@@ -2616,16 +2616,16 @@
      "count": 4
     },
     {
+     "state": "NJ",
+     "state_full": "New Jersey",
+     "total": 10072.0,
+     "count": 6
+    },
+    {
      "state": "IL",
      "state_full": "Illinois",
      "total": 9500.0,
      "count": 4
-    },
-    {
-     "state": "MO",
-     "state_full": "Missouri",
-     "total": 9333.0,
-     "count": 9
     }
    ],
    "note": "Itemized donations from individuals (over $200), by the donor's state."
@@ -2658,6 +2658,11 @@
      "count": 5
     },
     {
+     "employer": "BLACKSTONE",
+     "total": 9500.0,
+     "count": 6
+    },
+    {
      "employer": "WEBB CREEK",
      "total": 8333.0,
      "count": 4
@@ -2668,25 +2673,20 @@
      "count": 4
     },
     {
+     "employer": "BRUNING LAW GROUP",
+     "total": 7000.0,
+     "count": 2
+    },
+    {
      "employer": "QUALITY BRANDS OF OMAHA",
      "total": 7000.0,
      "count": 3
-    },
-    {
-     "employer": "COUPANG",
-     "total": 7000.0,
-     "count": 3
-    },
-    {
-     "employer": "ADAPTIVE CONSTRUCTION SOLUTIONS",
-     "total": 7000.0,
-     "count": 5
     }
    ],
    "note": "Itemized donations from individuals (over $200), grouped by the employer donors listed, as spelled in FEC records. Retired, self-employed and not-employed entries are left out."
   }
  },
- "detail_fetched_ts": 1796304748.9878907,
+ "detail_fetched_ts": 1796993323.0116527,
  "sources": {
   "summary": "FEC candidate summary file (weball)",
   "pac_contributions": "FEC contributions from committees to candidates (pas2), direct and in-kind contributions; outside spending from independent expenditures in the same file",

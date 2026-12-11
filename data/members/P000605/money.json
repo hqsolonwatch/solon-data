@@ -1471,24 +1471,24 @@
   "committee_id": "C00510164",
   "committee_name": "PATRIOTS FOR PERRY",
   "coverage_start": "2025-01-01T00:00:00",
-  "coverage_end": "2026-10-14T00:00:00",
-  "receipts": 6791519.08,
+  "coverage_end": "2026-11-23T00:00:00",
+  "receipts": 7345331.54,
   "amounts": {
-   "individuals_200_or_less": 1815065.75,
-   "individuals_over_200": 2544350.44,
-   "pacs_and_parties": 824427.0,
+   "individuals_200_or_less": 1916874.25,
+   "individuals_over_200": 2841619.86,
+   "pacs_and_parties": 908802.0,
    "candidate_own": 0.0,
-   "transfers_from_authorized": 1591312.33,
-   "other_receipts": 15669.59
+   "transfers_from_authorized": 1661529.16,
+   "other_receipts": 15812.3
   },
   "types": [
    [
     "Individuals giving $200 or less",
-    35
+    34
    ],
    [
     "Individuals giving more than $200",
-    49
+    50
    ],
    [
     "PACs and party committees",
@@ -1500,70 +1500,70 @@
    ]
   ],
   "donor_states": {
-   "itemized_total": 4223337.98,
+   "itemized_total": 4450080.17,
    "home_state": "PA",
-   "home_state_total": 930966.66,
+   "home_state_total": 997883.66,
    "home_state_share": 22,
    "top": [
     {
      "state": "PA",
      "state_full": "Pennsylvania",
-     "total": 930966.66,
-     "count": 3537
+     "total": 997883.66,
+     "count": 3838
     },
     {
      "state": "FL",
      "state_full": "Florida",
-     "total": 540884.94,
-     "count": 1377
+     "total": 561714.23,
+     "count": 1453
     },
     {
      "state": "TX",
      "state_full": "Texas",
-     "total": 490029.47,
-     "count": 1362
+     "total": 516572.05,
+     "count": 1430
     },
     {
      "state": "CA",
      "state_full": "California",
-     "total": 349746.72,
-     "count": 1448
+     "total": 365908.06,
+     "count": 1530
     },
     {
      "state": "NY",
      "state_full": "New York",
-     "total": 171750.3,
-     "count": 505
+     "total": 173660.8,
+     "count": 527
     },
     {
      "state": "VA",
      "state_full": "Virginia",
-     "total": 145880.12,
-     "count": 391
+     "total": 149770.12,
+     "count": 418
     },
     {
      "state": "IL",
      "state_full": "Illinois",
-     "total": 132254.69,
-     "count": 726
+     "total": 137735.09,
+     "count": 742
     },
     {
      "state": "TN",
      "state_full": "Tennessee",
-     "total": 90472.18,
-     "count": 281
+     "total": 93790.18,
+     "count": 295
     },
     {
      "state": "LA",
      "state_full": "Louisiana",
-     "total": 90062.61,
-     "count": 229
+     "total": 91264.21,
+     "count": 233
     },
     {
-     "state": "MI",
-     "state_full": "Michigan",
-     "total": 80658.25,
-     "count": 383
+     "state": "NJ",
+     "state_full": "New Jersey",
+     "total": 87608.68,
+     "count": 409
     }
    ],
    "note": "Itemized donations from individuals (over $200), by the donor's state."
@@ -1576,12 +1576,12 @@
      "count": 9
     },
     {
-     "employer": "MILLER STRATEGIES LLC",
+     "employer": "STARKEY HEARING TECHNOLOGIES",
      "total": 14000.0,
      "count": 4
     },
     {
-     "employer": "STARKEY HEARING TECHNOLOGIES",
+     "employer": "MILLER STRATEGIES LLC",
      "total": 14000.0,
      "count": 4
     },
@@ -1601,6 +1601,11 @@
      "count": 4
     },
     {
+     "employer": "BRODIE GENERATIONAL CAPITAL PARTNERS",
+     "total": 10500.0,
+     "count": 3
+    },
+    {
      "employer": "STARVIEW DEVELOPMENT INC.",
      "total": 10500.0,
      "count": 5
@@ -1614,17 +1619,12 @@
      "employer": "MILLER STRATEGIES",
      "total": 10500.0,
      "count": 3
-    },
-    {
-     "employer": "BRODIE GENERATIONAL CAPITAL PARTNERS",
-     "total": 10500.0,
-     "count": 3
     }
    ],
    "note": "Itemized donations from individuals (over $200), grouped by the employer donors listed, as spelled in FEC records. Retired, self-employed and not-employed entries are left out."
   }
  },
- "detail_fetched_ts": 1796304748.9878907,
+ "detail_fetched_ts": 1796993323.0116527,
  "sources": {
   "summary": "FEC candidate summary file (weball)",
   "pac_contributions": "FEC contributions from committees to candidates (pas2), direct and in-kind contributions; outside spending from independent expenditures in the same file",

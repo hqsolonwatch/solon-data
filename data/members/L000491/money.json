@@ -1338,15 +1338,15 @@
   "committee_id": "C00287912",
   "committee_name": "LUCAS FOR CONGRESS",
   "coverage_start": "2025-01-01T00:00:00",
-  "coverage_end": "2026-10-14T00:00:00",
-  "receipts": 1055084.93,
+  "coverage_end": "2026-11-23T00:00:00",
+  "receipts": 1090134.63,
   "amounts": {
-   "individuals_200_or_less": 4358.12,
-   "individuals_over_200": 228254.64,
-   "pacs_and_parties": 809480.71,
+   "individuals_200_or_less": 4402.05,
+   "individuals_over_200": 237755.64,
+   "pacs_and_parties": 834980.71,
    "candidate_own": 0.0,
    "transfers_from_authorized": 0.0,
-   "other_receipts": 117.62
+   "other_receipts": 122.39
   },
   "types": [
    [
@@ -1367,16 +1367,16 @@
    ]
   ],
   "donor_states": {
-   "itemized_total": 227254.64,
+   "itemized_total": 232254.64,
    "home_state": "OK",
-   "home_state_total": 138254.64,
+   "home_state_total": 141754.64,
    "home_state_share": 61,
    "top": [
     {
      "state": "OK",
      "state_full": "Oklahoma",
-     "total": 138254.64,
-     "count": 94
+     "total": 141754.64,
+     "count": 95
     },
     {
      "state": "TX",
@@ -1385,16 +1385,16 @@
      "count": 17
     },
     {
+     "state": "VA",
+     "state_full": "Virginia",
+     "total": 14750.0,
+     "count": 17
+    },
+    {
      "state": "NY",
      "state_full": "New York",
      "total": 14000.0,
      "count": 4
-    },
-    {
-     "state": "VA",
-     "state_full": "Virginia",
-     "total": 13750.0,
-     "count": 16
     },
     {
      "state": "MD",
@@ -1427,10 +1427,10 @@
      "count": 2
     },
     {
-     "state": "FL",
-     "state_full": "Florida",
+     "state": "CO",
+     "state_full": "Colorado",
      "total": 2000.0,
-     "count": 1
+     "count": 2
     }
    ],
    "note": "Itemized donations from individuals (over $200), by the donor's state."
@@ -1448,12 +1448,12 @@
      "count": 10
     },
     {
-     "employer": "EVANS & ASSOCIATES",
+     "employer": "BLACKSTONE",
      "total": 7000.0,
      "count": 2
     },
     {
-     "employer": "BLACKSTONE",
+     "employer": "EVANS & ASSOCIATES",
      "total": 7000.0,
      "count": 2
     },
@@ -1468,12 +1468,17 @@
      "count": 2
     },
     {
-     "employer": "CONSTITUTION PARTNERS",
+     "employer": "SOUTH CREEK GROUP",
+     "total": 3804.64,
+     "count": 2
+    },
+    {
+     "employer": "CORN REFINERS ASSOCIATION",
      "total": 3500.0,
      "count": 1
     },
     {
-     "employer": "BERGEY WINDPOWER",
+     "employer": "EXPRESS EMPLOYMENT",
      "total": 3500.0,
      "count": 1
     },
@@ -1481,17 +1486,12 @@
      "employer": "WILMES CHEVROLET",
      "total": 3500.0,
      "count": 1
-    },
-    {
-     "employer": "HILLIARY COMMUNICATIONS",
-     "total": 3500.0,
-     "count": 1
     }
    ],
    "note": "Itemized donations from individuals (over $200), grouped by the employer donors listed, as spelled in FEC records. Retired, self-employed and not-employed entries are left out."
   }
  },
- "detail_fetched_ts": 1796304748.9878907,
+ "detail_fetched_ts": 1796993323.0116527,
  "sources": {
   "summary": "FEC candidate summary file (weball)",
   "pac_contributions": "FEC contributions from committees to candidates (pas2), direct and in-kind contributions; outside spending from independent expenditures in the same file",

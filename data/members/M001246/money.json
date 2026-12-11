@@ -689,12 +689,12 @@
   "committee_id": "C00927681",
   "committee_name": "ANALILIA MEJIA FOR NEW JERSEY",
   "coverage_start": "2025-11-20T00:00:00",
-  "coverage_end": "2026-10-14T00:00:00",
-  "receipts": 2229339.31,
+  "coverage_end": "2026-11-23T00:00:00",
+  "receipts": 2388558.41,
   "amounts": {
-   "individuals_200_or_less": 703597.34,
-   "individuals_over_200": 1057971.14,
-   "pacs_and_parties": 402009.58,
+   "individuals_200_or_less": 722033.38,
+   "individuals_over_200": 1149054.2,
+   "pacs_and_parties": 451709.58,
    "candidate_own": 10500.0,
    "transfers_from_authorized": 22500.0,
    "other_receipts": 7761.25
@@ -702,7 +702,7 @@
   "types": [
    [
     "Individuals giving $200 or less",
-    32
+    31
    ],
    [
     "Individuals giving more than $200",
@@ -714,7 +714,7 @@
    ],
    [
     "Candidate’s own money",
-    0
+    1
    ]
   ],
   "donor_states": {
@@ -842,7 +842,7 @@
    "note": "Itemized donations from individuals (over $200), grouped by the employer donors listed, as spelled in FEC records. Retired, self-employed and not-employed entries are left out."
   }
  },
- "detail_fetched_ts": 1796304748.9878907,
+ "detail_fetched_ts": 1796993323.0116527,
  "sources": {
   "summary": "FEC candidate summary file (weball)",
   "pac_contributions": "FEC contributions from committees to candidates (pas2), direct and in-kind contributions; outside spending from independent expenditures in the same file",

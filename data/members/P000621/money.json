@@ -2219,14 +2219,14 @@
   "committee_id": "C00887547",
   "committee_name": "NELLIE POU FOR CONGRESS",
   "coverage_start": "2025-01-01T00:00:00",
-  "coverage_end": "2026-10-14T00:00:00",
-  "receipts": 3131321.73,
+  "coverage_end": "2026-11-23T00:00:00",
+  "receipts": 3285975.3,
   "amounts": {
-   "individuals_200_or_less": 260776.07,
-   "individuals_over_200": 1445317.32,
-   "pacs_and_parties": 1249829.44,
+   "individuals_200_or_less": 267066.24,
+   "individuals_over_200": 1536714.34,
+   "pacs_and_parties": 1303078.98,
    "candidate_own": 0.0,
-   "transfers_from_authorized": 158691.83,
+   "transfers_from_authorized": 162200.67,
    "other_receipts": 16037.1
   },
   "types": [
@@ -2372,7 +2372,7 @@
    "note": "Itemized donations from individuals (over $200), grouped by the employer donors listed, as spelled in FEC records. Retired, self-employed and not-employed entries are left out."
   }
  },
- "detail_fetched_ts": 1796304748.9878907,
+ "detail_fetched_ts": 1796993323.0116527,
  "sources": {
   "summary": "FEC candidate summary file (weball)",
   "pac_contributions": "FEC contributions from committees to candidates (pas2), direct and in-kind contributions; outside spending from independent expenditures in the same file",

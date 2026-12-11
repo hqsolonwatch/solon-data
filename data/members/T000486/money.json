@@ -1237,15 +1237,15 @@
   "committee_id": "C00699744",
   "committee_name": "TORRES FOR CONGRESS",
   "coverage_start": "2025-01-01T00:00:00",
-  "coverage_end": "2026-10-14T00:00:00",
-  "receipts": 7172392.64,
+  "coverage_end": "2026-11-23T00:00:00",
+  "receipts": 7354000.77,
   "amounts": {
-   "individuals_200_or_less": 139131.21,
-   "individuals_over_200": 2295799.83,
-   "pacs_and_parties": 908350.0,
+   "individuals_200_or_less": 143182.03,
+   "individuals_over_200": 2327728.83,
+   "pacs_and_parties": 963100.0,
    "candidate_own": 0.0,
-   "transfers_from_authorized": 3015431.18,
-   "other_receipts": 797129.03
+   "transfers_from_authorized": 3038542.91,
+   "other_receipts": 864667.33
   },
   "types": [
    [
@@ -1254,11 +1254,11 @@
    ],
    [
     "Individuals giving more than $200",
-    69
+    68
    ],
    [
     "PACs and party committees",
-    27
+    28
    ],
    [
     "Candidate’s own money",
@@ -1390,7 +1390,7 @@
    "note": "Itemized donations from individuals (over $200), grouped by the employer donors listed, as spelled in FEC records. Retired, self-employed and not-employed entries are left out."
   }
  },
- "detail_fetched_ts": 1796304748.9878907,
+ "detail_fetched_ts": 1796993323.0116527,
  "sources": {
   "summary": "FEC candidate summary file (weball)",
   "pac_contributions": "FEC contributions from committees to candidates (pas2), direct and in-kind contributions; outside spending from independent expenditures in the same file",

@@ -506,16 +506,16 @@
    ]
   ],
   "donor_states": {
-   "itemized_total": 506481.66,
+   "itemized_total": 512089.66,
    "home_state": "MA",
-   "home_state_total": 284931.06,
-   "home_state_share": 56,
+   "home_state_total": 289990.06,
+   "home_state_share": 57,
    "top": [
     {
      "state": "MA",
      "state_full": "Massachusetts",
-     "total": 284931.06,
-     "count": 1820
+     "total": 289990.06,
+     "count": 1879
     },
     {
      "state": "DC",
@@ -532,8 +532,8 @@
     {
      "state": "VA",
      "state_full": "Virginia",
-     "total": 38828.0,
-     "count": 79
+     "total": 38928.0,
+     "count": 81
     },
     {
      "state": "CA",
@@ -556,8 +556,8 @@
     {
      "state": "NJ",
      "state_full": "New Jersey",
-     "total": 7250.0,
-     "count": 7
+     "total": 7500.0,
+     "count": 8
     },
     {
      "state": "OK",
@@ -587,12 +587,12 @@
      "count": 2
     },
     {
-     "employer": "BLOOMBERG L.P.",
+     "employer": "PERSIVIA",
      "total": 7000.0,
      "count": 2
     },
     {
-     "employer": "PERSIVIA",
+     "employer": "BLOOMBERG L.P.",
      "total": 7000.0,
      "count": 2
     },
@@ -617,12 +617,12 @@
      "count": 5
     },
     {
-     "employer": "WINN COMPANIES",
+     "employer": "MASS GENERAL HOSPITAL",
      "total": 3500.0,
      "count": 1
     },
     {
-     "employer": "ALTERNATE CONCEPTS",
+     "employer": "UMMHC",
      "total": 3500.0,
      "count": 1
     }
@@ -630,7 +630,7 @@
    "note": "Itemized donations from individuals (over $200), grouped by the employer donors listed, as spelled in FEC records. Retired, self-employed and not-employed entries are left out."
   }
  },
- "detail_fetched_ts": 1796304748.9878907,
+ "detail_fetched_ts": 1796993323.0116527,
  "sources": {
   "summary": "FEC candidate summary file (weball)",
   "pac_contributions": "FEC contributions from committees to candidates (pas2), direct and in-kind contributions; outside spending from independent expenditures in the same file",

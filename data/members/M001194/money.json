@@ -1231,15 +1231,15 @@
   "committee_id": "C00561530",
   "committee_name": "MOOLENAAR FOR CONGRESS",
   "coverage_start": "2025-01-01T00:00:00",
-  "coverage_end": "2026-10-14T00:00:00",
-  "receipts": 2068418.39,
+  "coverage_end": "2026-11-23T00:00:00",
+  "receipts": 2144703.89,
   "amounts": {
-   "individuals_200_or_less": 46993.24,
-   "individuals_over_200": 1220402.98,
-   "pacs_and_parties": 736123.08,
+   "individuals_200_or_less": 48500.18,
+   "individuals_over_200": 1253602.98,
+   "pacs_and_parties": 771623.08,
    "candidate_own": 0.0,
-   "transfers_from_authorized": 1597.84,
-   "other_receipts": 62769.25
+   "transfers_from_authorized": 5480.96,
+   "other_receipts": 64964.69
   },
   "types": [
    [
@@ -1384,7 +1384,7 @@
    "note": "Itemized donations from individuals (over $200), grouped by the employer donors listed, as spelled in FEC records. Retired, self-employed and not-employed entries are left out."
   }
  },
- "detail_fetched_ts": 1796304748.9878907,
+ "detail_fetched_ts": 1796993323.0116527,
  "sources": {
   "summary": "FEC candidate summary file (weball)",
   "pac_contributions": "FEC contributions from committees to candidates (pas2), direct and in-kind contributions; outside spending from independent expenditures in the same file",

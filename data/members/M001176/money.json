@@ -669,20 +669,20 @@
   "committee_id": "C00437277",
   "committee_name": "JEFF MERKLEY FOR OREGON",
   "coverage_start": "2025-01-01T00:00:00",
-  "coverage_end": "2026-10-14T00:00:00",
-  "receipts": 5376935.12,
+  "coverage_end": "2026-11-23T00:00:00",
+  "receipts": 5566454.67,
   "amounts": {
-   "individuals_200_or_less": 1249148.3,
-   "individuals_over_200": 2877693.19,
-   "pacs_and_parties": 577645.0,
+   "individuals_200_or_less": 1294589.02,
+   "individuals_over_200": 2967191.8,
+   "pacs_and_parties": 612645.0,
    "candidate_own": 0.0,
    "transfers_from_authorized": 238970.76,
-   "other_receipts": 414679.52
+   "other_receipts": 433684.34
   },
   "types": [
    [
     "Individuals giving $200 or less",
-    27
+    26
    ],
    [
     "Individuals giving more than $200",
@@ -690,7 +690,7 @@
    ],
    [
     "PACs and party committees",
-    12
+    13
    ],
    [
     "Candidate’s own money",
@@ -822,7 +822,7 @@
    "note": "Itemized donations from individuals (over $200), grouped by the employer donors listed, as spelled in FEC records. Retired, self-employed and not-employed entries are left out."
   }
  },
- "detail_fetched_ts": 1796304748.9878907,
+ "detail_fetched_ts": 1796993323.0116527,
  "sources": {
   "summary": "FEC candidate summary file (weball)",
   "pac_contributions": "FEC contributions from committees to candidates (pas2), direct and in-kind contributions; outside spending from independent expenditures in the same file",

@@ -1641,15 +1641,15 @@
   "committee_id": "C00495846",
   "committee_name": "ANN WAGNER FOR CONGRESS",
   "coverage_start": "2025-01-01T00:00:00",
-  "coverage_end": "2026-10-14T00:00:00",
-  "receipts": 4189876.26,
+  "coverage_end": "2026-11-23T00:00:00",
+  "receipts": 4428840.75,
   "amounts": {
-   "individuals_200_or_less": 761703.39,
-   "individuals_over_200": 1593182.24,
-   "pacs_and_parties": 1437714.36,
+   "individuals_200_or_less": 795118.85,
+   "individuals_over_200": 1654744.12,
+   "pacs_and_parties": 1570214.36,
    "candidate_own": 0.0,
-   "transfers_from_authorized": 217383.24,
-   "other_receipts": 116157.29
+   "transfers_from_authorized": 224163.36,
+   "other_receipts": 120864.32
   },
   "types": [
    [
@@ -1658,11 +1658,11 @@
    ],
    [
     "Individuals giving more than $200",
-    42
+    41
    ],
    [
     "PACs and party committees",
-    38
+    39
    ],
    [
     "Candidate’s own money",
@@ -1751,14 +1751,14 @@
      "count": 14
     },
     {
-     "employer": "FAMILY RESOURCE CENTER",
-     "total": 14000.0,
-     "count": 5
-    },
-    {
      "employer": "ANDREESSEN HOROWITZ",
      "total": 14000.0,
      "count": 8
+    },
+    {
+     "employer": "FAMILY RESOURCE CENTER",
+     "total": 14000.0,
+     "count": 5
     },
     {
      "employer": "CLIFFWATER LLC",
@@ -1771,30 +1771,30 @@
      "count": 15
     },
     {
-     "employer": "ATTORNEY",
-     "total": 9000.0,
-     "count": 5
-    },
-    {
      "employer": "DRURY DEVELOPMENT",
      "total": 9000.0,
      "count": 10
     },
     {
-     "employer": "DAVIDSON LOGISTICS",
+     "employer": "ATTORNEY",
+     "total": 9000.0,
+     "count": 5
+    },
+    {
+     "employer": "HOROWITZ FOUNDATION",
      "total": 7000.0,
      "count": 2
     },
     {
-     "employer": "US DEPT OF EDUCATION",
+     "employer": "RABUSKA REAL ESTATE",
      "total": 7000.0,
-     "count": 2
+     "count": 3
     }
    ],
    "note": "Itemized donations from individuals (over $200), grouped by the employer donors listed, as spelled in FEC records. Retired, self-employed and not-employed entries are left out."
   }
  },
- "detail_fetched_ts": 1796304748.9878907,
+ "detail_fetched_ts": 1796993323.0116527,
  "sources": {
   "summary": "FEC candidate summary file (weball)",
   "pac_contributions": "FEC contributions from committees to candidates (pas2), direct and in-kind contributions; outside spending from independent expenditures in the same file",

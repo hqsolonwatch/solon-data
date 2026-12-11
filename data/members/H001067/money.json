@@ -2617,28 +2617,28 @@
   "committee_id": "C00504522",
   "committee_name": "HUDSON FOR CONGRESS",
   "coverage_start": "2025-01-01T00:00:00",
-  "coverage_end": "2026-10-14T00:00:00",
-  "receipts": 4173708.23,
+  "coverage_end": "2026-11-23T00:00:00",
+  "receipts": 4471447.96,
   "amounts": {
-   "individuals_200_or_less": 464831.27,
-   "individuals_over_200": 944475.45,
-   "pacs_and_parties": 2001397.28,
+   "individuals_200_or_less": 499013.32,
+   "individuals_over_200": 1081626.0,
+   "pacs_and_parties": 2127597.28,
    "candidate_own": 0.0,
    "transfers_from_authorized": 739507.78,
-   "other_receipts": 22574.39
+   "other_receipts": 22668.12
   },
   "types": [
    [
     "Individuals giving $200 or less",
-    13
+    14
    ],
    [
     "Individuals giving more than $200",
-    28
+    29
    ],
    [
     "PACs and party committees",
-    59
+    57
    ],
    [
     "Candidate’s own money",
@@ -2770,7 +2770,7 @@
    "note": "Itemized donations from individuals (over $200), grouped by the employer donors listed, as spelled in FEC records. Retired, self-employed and not-employed entries are left out."
   }
  },
- "detail_fetched_ts": 1796304748.9878907,
+ "detail_fetched_ts": 1796993323.0116527,
  "sources": {
   "summary": "FEC candidate summary file (weball)",
   "pac_contributions": "FEC contributions from committees to candidates (pas2), direct and in-kind contributions; outside spending from independent expenditures in the same file",

@@ -3637,15 +3637,15 @@
   "committee_id": "C00607416",
   "committee_name": "BRIAN FITZPATRICK FOR ALL OF US",
   "coverage_start": "2025-01-01T00:00:00",
-  "coverage_end": "2026-10-14T00:00:00",
-  "receipts": 8021375.59,
+  "coverage_end": "2026-11-23T00:00:00",
+  "receipts": 8571507.24,
   "amounts": {
-   "individuals_200_or_less": 154837.33,
-   "individuals_over_200": 1756862.72,
-   "pacs_and_parties": 2687561.8,
+   "individuals_200_or_less": 172300.01,
+   "individuals_over_200": 1920474.14,
+   "pacs_and_parties": 2886811.8,
    "candidate_own": 0.0,
-   "transfers_from_authorized": 3072458.19,
-   "other_receipts": 349534.07
+   "transfers_from_authorized": 3240459.99,
+   "other_receipts": 351339.82
   },
   "types": [
    [
@@ -3654,11 +3654,11 @@
    ],
    [
     "Individuals giving more than $200",
-    38
+    39
    ],
    [
     "PACs and party committees",
-    59
+    58
    ],
    [
     "Candidate’s own money",
@@ -3790,7 +3790,7 @@
    "note": "Itemized donations from individuals (over $200), grouped by the employer donors listed, as spelled in FEC records. Retired, self-employed and not-employed entries are left out."
   }
  },
- "detail_fetched_ts": 1796304748.9878907,
+ "detail_fetched_ts": 1796993323.0116527,
  "sources": {
   "summary": "FEC candidate summary file (weball)",
   "pac_contributions": "FEC contributions from committees to candidates (pas2), direct and in-kind contributions; outside spending from independent expenditures in the same file",

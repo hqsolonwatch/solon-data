@@ -822,7 +822,7 @@
   {
    "committee_id": "C00919555",
    "name": "SARONIC TECHNOLOGIES INC. PAC",
-   "connected_org": null,
+   "connected_org": "SARONIC TECHNOLOGIES INC.",
    "total": 2500.0
   },
   {
@@ -1263,20 +1263,20 @@
   "committee_id": "C00558320",
   "committee_name": "DONALD NORCROSS FOR CONGRESS",
   "coverage_start": "2025-01-01T00:00:00",
-  "coverage_end": "2026-10-14T00:00:00",
-  "receipts": 1950972.75,
+  "coverage_end": "2026-11-23T00:00:00",
+  "receipts": 2149166.88,
   "amounts": {
-   "individuals_200_or_less": 11579.06,
-   "individuals_over_200": 773860.34,
-   "pacs_and_parties": 1005573.98,
+   "individuals_200_or_less": 11873.01,
+   "individuals_over_200": 810845.34,
+   "pacs_and_parties": 1079573.98,
    "candidate_own": 0.0,
-   "transfers_from_authorized": 55889.75,
-   "other_receipts": 103715.62
+   "transfers_from_authorized": 136218.75,
+   "other_receipts": 110301.8
   },
   "types": [
    [
     "Individuals giving $200 or less",
-    1
+    0
    ],
    [
     "Individuals giving more than $200",
@@ -1284,7 +1284,7 @@
    ],
    [
     "PACs and party committees",
-    56
+    57
    ],
    [
     "Candidate’s own money",
@@ -1416,7 +1416,7 @@
    "note": "Itemized donations from individuals (over $200), grouped by the employer donors listed, as spelled in FEC records. Retired, self-employed and not-employed entries are left out."
   }
  },
- "detail_fetched_ts": 1796304748.9878907,
+ "detail_fetched_ts": 1796993323.0116527,
  "sources": {
   "summary": "FEC candidate summary file (weball)",
   "pac_contributions": "FEC contributions from committees to candidates (pas2), direct and in-kind contributions; outside spending from independent expenditures in the same file",

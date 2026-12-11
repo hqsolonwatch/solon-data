@@ -787,14 +787,14 @@
   "committee_id": "C00661868",
   "committee_name": "VAN DREW FOR CONGRESS",
   "coverage_start": "2025-01-01T00:00:00",
-  "coverage_end": "2026-10-14T00:00:00",
-  "receipts": 2414607.2,
+  "coverage_end": "2026-11-23T00:00:00",
+  "receipts": 2630735.92,
   "amounts": {
-   "individuals_200_or_less": 272983.55,
-   "individuals_over_200": 1641846.3,
-   "pacs_and_parties": 450170.51,
+   "individuals_200_or_less": 301095.24,
+   "individuals_over_200": 1730532.75,
+   "pacs_and_parties": 536670.51,
    "candidate_own": 0.0,
-   "transfers_from_authorized": 43535.36,
+   "transfers_from_authorized": 56365.94,
    "other_receipts": 0.0
   },
   "types": [
@@ -804,11 +804,11 @@
    ],
    [
     "Individuals giving more than $200",
-    69
+    67
    ],
    [
     "PACs and party committees",
-    19
+    21
    ],
    [
     "Candidate’s own money",
@@ -940,7 +940,7 @@
    "note": "Itemized donations from individuals (over $200), grouped by the employer donors listed, as spelled in FEC records. Retired, self-employed and not-employed entries are left out."
   }
  },
- "detail_fetched_ts": 1796304748.9878907,
+ "detail_fetched_ts": 1796993323.0116527,
  "sources": {
   "summary": "FEC candidate summary file (weball)",
   "pac_contributions": "FEC contributions from committees to candidates (pas2), direct and in-kind contributions; outside spending from independent expenditures in the same file",

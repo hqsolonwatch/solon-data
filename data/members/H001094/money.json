@@ -1243,15 +1243,15 @@
   "committee_id": "C00796144",
   "committee_name": "VAL HOYLE FOR CONGRESS",
   "coverage_start": "2025-01-01T00:00:00",
-  "coverage_end": "2026-10-14T00:00:00",
-  "receipts": 1652428.49,
+  "coverage_end": "2026-11-23T00:00:00",
+  "receipts": 1733599.5,
   "amounts": {
-   "individuals_200_or_less": 102925.25,
-   "individuals_over_200": 758114.66,
-   "pacs_and_parties": 785751.85,
+   "individuals_200_or_less": 107821.16,
+   "individuals_over_200": 787889.76,
+   "pacs_and_parties": 831251.85,
    "candidate_own": 0.0,
    "transfers_from_authorized": 0.0,
-   "other_receipts": 0.0
+   "other_receipts": 1000.0
   },
   "types": [
    [
@@ -1396,7 +1396,7 @@
    "note": "Itemized donations from individuals (over $200), grouped by the employer donors listed, as spelled in FEC records. Retired, self-employed and not-employed entries are left out."
   }
  },
- "detail_fetched_ts": 1796304748.9878907,
+ "detail_fetched_ts": 1796993323.0116527,
  "sources": {
   "summary": "FEC candidate summary file (weball)",
   "pac_contributions": "FEC contributions from committees to candidates (pas2), direct and in-kind contributions; outside spending from independent expenditures in the same file",

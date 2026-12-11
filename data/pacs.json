@@ -9788,7 +9788,7 @@
   },
   {
    "id": "C00300376",
-   "name": "THE DOCTORS COMPANY FEDERAL PAC (DOCPAC)",
+   "name": "THE DOCTORS COMPANY FEDERAL PAC",
    "connected_org": "THE DOCTORS COMPANY",
    "org_type": "M",
    "type": "Q",
@@ -12597,7 +12597,7 @@
   {
    "id": "C00362640",
    "name": "CALPINE LLC PAC",
-   "connected_org": "CALPINE LLC",
+   "connected_org": null,
    "org_type": "C",
    "type": "Q",
    "designation": "B"
@@ -14044,8 +14044,8 @@
   },
   {
    "id": "C00385989",
-   "name": "ATKINSREALIS USA HOLDINGS, LLC POLITICAL ACTION COMMITTEE",
-   "connected_org": "ATKINSREALIS USA HOLDINGS, LLC",
+   "name": "ATKINSREALIS USA MANAGEMENT LLC POLITICAL ACTION COMMITTEE",
+   "connected_org": "ATKINSREALIS USA MANAGEMENT LLC",
    "org_type": "C",
    "type": "Q",
    "designation": "U"
@@ -27205,7 +27205,7 @@
   {
    "id": "C00590299",
    "name": "MONTANA VALUES PAC",
-   "connected_org": "NONE",
+   "connected_org": null,
    "org_type": null,
    "type": "O",
    "designation": "U"
@@ -36375,7 +36375,7 @@
    "name": "MAJORITY PAC",
    "connected_org": null,
    "org_type": null,
-   "type": "Q",
+   "type": "W",
    "designation": "U"
   },
   {
@@ -40061,7 +40061,7 @@
   {
    "id": "C00771477",
    "name": "MAKE AMERICA GREAT AGAIN ACTION INC",
-   "connected_org": "NONE",
+   "connected_org": null,
    "org_type": null,
    "type": "O",
    "designation": "U"
@@ -43297,6 +43297,38 @@
    "org_type": null,
    "type": "N",
    "designation": "D"
+  },
+  {
+   "id": "C00800132",
+   "name": "AMERICANS FOR JOHN WAYNE AIRPORT",
+   "connected_org": "NONE",
+   "org_type": null,
+   "type": "N",
+   "designation": "U"
+  },
+  {
+   "id": "C00800133",
+   "name": "B SIDES PAC",
+   "connected_org": "BOAFO",
+   "org_type": null,
+   "type": "N",
+   "designation": "D"
+  },
+  {
+   "id": "C00800134",
+   "name": "DOC HATCHER'S VICTORY FUND",
+   "connected_org": "NONE",
+   "org_type": null,
+   "type": "N",
+   "designation": "J"
+  },
+  {
+   "id": "C00800135",
+   "name": "ACCELERATE OUR FUTURE",
+   "connected_org": "NONE",
+   "org_type": null,
+   "type": "N",
+   "designation": "U"
   },
   {
    "id": "C00800227",
@@ -49645,7 +49677,7 @@
   {
    "id": "C00839738",
    "name": "CHIP ROY VICTORY FUND",
-   "connected_org": "NONE",
+   "connected_org": null,
    "org_type": null,
    "type": "N",
    "designation": "J"
@@ -71125,10 +71157,10 @@
   {
    "id": "C00919555",
    "name": "SARONIC TECHNOLOGIES INC. PAC",
-   "connected_org": null,
+   "connected_org": "SARONIC TECHNOLOGIES INC.",
    "org_type": "C",
    "type": "N",
-   "designation": "U"
+   "designation": "B"
   },
   {
    "id": "C00919605",
@@ -71989,7 +72021,7 @@
   {
    "id": "C00922955",
    "name": "NORTHWOODS FUTURE PAC",
-   "connected_org": "NONE",
+   "connected_org": null,
    "org_type": null,
    "type": "O",
    "designation": "U"
@@ -80557,7 +80589,7 @@
   {
    "id": "C00952341",
    "name": "DO BETTER CONGRESS",
-   "connected_org": "NONE",
+   "connected_org": null,
    "org_type": null,
    "type": "O",
    "designation": "U"
@@ -83317,7 +83349,7 @@
   {
    "id": "C00958355",
    "name": "JOHN VINCENT VICTORY FUND 2026",
-   "connected_org": "NONE",
+   "connected_org": null,
    "org_type": null,
    "type": "N",
    "designation": "J"
@@ -83341,7 +83373,7 @@
   {
    "id": "C00958389",
    "name": "MARYLAND TRANSPARENCY PAC",
-   "connected_org": "NONE",
+   "connected_org": null,
    "org_type": null,
    "type": "O",
    "designation": "U"
@@ -84221,7 +84253,7 @@
   {
    "id": "C00959965",
    "name": "BOUCHARD VICTORY COMMITTEE",
-   "connected_org": "NONE",
+   "connected_org": null,
    "org_type": null,
    "type": "N",
    "designation": "J"
@@ -84373,7 +84405,7 @@
   {
    "id": "C00960237",
    "name": "DUNLAP MAINE VICTORY FUND",
-   "connected_org": "NONE",
+   "connected_org": null,
    "org_type": null,
    "type": "N",
    "designation": "J"

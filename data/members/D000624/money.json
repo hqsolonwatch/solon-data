@@ -1458,46 +1458,46 @@
    ]
   ],
   "donor_states": {
-   "itemized_total": 503982.36,
+   "itemized_total": 519541.36,
    "home_state": "MI",
-   "home_state_total": 326720.32,
+   "home_state_total": 336904.32,
    "home_state_share": 65,
    "top": [
     {
      "state": "MI",
      "state_full": "Michigan",
-     "total": 326720.32,
-     "count": 1037
+     "total": 336904.32,
+     "count": 1092
     },
     {
      "state": "DC",
      "state_full": "District Of Columbia",
-     "total": 57102.75,
-     "count": 92
+     "total": 57602.75,
+     "count": 93
     },
     {
      "state": "VA",
      "state_full": "Virginia",
-     "total": 29710.54,
-     "count": 39
+     "total": 29810.54,
+     "count": 40
     },
     {
      "state": "FL",
      "state_full": "Florida",
-     "total": 15920.5,
-     "count": 15
+     "total": 16170.5,
+     "count": 16
     },
     {
      "state": "CA",
      "state_full": "California",
-     "total": 14375.0,
-     "count": 19
+     "total": 14475.0,
+     "count": 20
     },
     {
      "state": "MD",
      "state_full": "Maryland",
-     "total": 14103.25,
-     "count": 42
+     "total": 14353.25,
+     "count": 43
     },
     {
      "state": "TX",
@@ -1514,14 +1514,14 @@
     {
      "state": "NY",
      "state_full": "New York",
-     "total": 7000.0,
-     "count": 2
+     "total": 10500.0,
+     "count": 3
     },
     {
      "state": "IL",
      "state_full": "Illinois",
-     "total": 5000.0,
-     "count": 3
+     "total": 5575.0,
+     "count": 5
     }
    ],
    "note": "Itemized donations from individuals (over $200), by the donor's state."
@@ -1549,12 +1549,12 @@
      "count": 4
     },
     {
-     "employer": "ANN ARBOR EDUCATIONAL FOUNDATION",
+     "employer": "MEIJER, INC.",
      "total": 7000.0,
      "count": 2
     },
     {
-     "employer": "MEIJER, INC.",
+     "employer": "ANN ARBOR EDUCATIONAL FOUNDATION",
      "total": 7000.0,
      "count": 2
     },
@@ -1582,7 +1582,7 @@
    "note": "Itemized donations from individuals (over $200), grouped by the employer donors listed, as spelled in FEC records. Retired, self-employed and not-employed entries are left out."
   }
  },
- "detail_fetched_ts": 1796304748.9878907,
+ "detail_fetched_ts": 1796993323.0116527,
  "sources": {
   "summary": "FEC candidate summary file (weball)",
   "pac_contributions": "FEC contributions from committees to candidates (pas2), direct and in-kind contributions; outside spending from independent expenditures in the same file",

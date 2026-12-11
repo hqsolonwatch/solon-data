@@ -1021,12 +1021,12 @@
   "committee_id": "C00859496",
   "committee_name": "HERB CONAWAY FOR CONGRESS",
   "coverage_start": "2025-01-01T00:00:00",
-  "coverage_end": "2026-10-14T00:00:00",
-  "receipts": 1152632.36,
+  "coverage_end": "2026-11-23T00:00:00",
+  "receipts": 1228215.63,
   "amounts": {
-   "individuals_200_or_less": 72635.05,
-   "individuals_over_200": 445793.46,
-   "pacs_and_parties": 630611.5,
+   "individuals_200_or_less": 74614.32,
+   "individuals_over_200": 463397.46,
+   "pacs_and_parties": 686611.5,
    "candidate_own": 0.0,
    "transfers_from_authorized": 0.0,
    "other_receipts": 0.0
@@ -1038,11 +1038,11 @@
    ],
    [
     "Individuals giving more than $200",
-    39
+    38
    ],
    [
     "PACs and party committees",
-    55
+    56
    ],
    [
     "Candidate’s own money",
@@ -1174,7 +1174,7 @@
    "note": "Itemized donations from individuals (over $200), grouped by the employer donors listed, as spelled in FEC records. Retired, self-employed and not-employed entries are left out."
   }
  },
- "detail_fetched_ts": 1796304748.9878907,
+ "detail_fetched_ts": 1796993323.0116527,
  "sources": {
   "summary": "FEC candidate summary file (weball)",
   "pac_contributions": "FEC contributions from committees to candidates (pas2), direct and in-kind contributions; outside spending from independent expenditures in the same file",

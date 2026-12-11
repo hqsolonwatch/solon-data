@@ -1338,14 +1338,14 @@
   "committee_id": "C00860064",
   "committee_name": "MCDOWELL FOR CONGRESS",
   "coverage_start": "2025-01-01T00:00:00",
-  "coverage_end": "2026-10-14T00:00:00",
-  "receipts": 1456167.02,
+  "coverage_end": "2026-11-23T00:00:00",
+  "receipts": 1549303.64,
   "amounts": {
-   "individuals_200_or_less": 18154.39,
-   "individuals_over_200": 639689.33,
-   "pacs_and_parties": 670755.0,
+   "individuals_200_or_less": 18980.21,
+   "individuals_over_200": 650771.21,
+   "pacs_and_parties": 743755.0,
    "candidate_own": 0.0,
-   "transfers_from_authorized": 88793.67,
+   "transfers_from_authorized": 97022.59,
    "other_receipts": 20000.0
   },
   "types": [
@@ -1355,11 +1355,11 @@
    ],
    [
     "Individuals giving more than $200",
-    48
+    46
    ],
    [
     "PACs and party committees",
-    51
+    53
    ],
    [
     "Candidate’s own money",
@@ -1491,7 +1491,7 @@
    "note": "Itemized donations from individuals (over $200), grouped by the employer donors listed, as spelled in FEC records. Retired, self-employed and not-employed entries are left out."
   }
  },
- "detail_fetched_ts": 1796304748.9878907,
+ "detail_fetched_ts": 1796993323.0116527,
  "sources": {
   "summary": "FEC candidate summary file (weball)",
   "pac_contributions": "FEC contributions from committees to candidates (pas2), direct and in-kind contributions; outside spending from independent expenditures in the same file",

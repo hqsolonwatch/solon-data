@@ -915,15 +915,15 @@
   "committee_id": "C00416594",
   "committee_name": "JIM JORDAN FOR CONGRESS",
   "coverage_start": "2025-01-01T00:00:00",
-  "coverage_end": "2026-10-14T00:00:00",
-  "receipts": 5617701.79,
+  "coverage_end": "2026-11-23T00:00:00",
+  "receipts": 6159410.5,
   "amounts": {
-   "individuals_200_or_less": 2245775.28,
-   "individuals_over_200": 1662117.51,
-   "pacs_and_parties": 635815.34,
+   "individuals_200_or_less": 2347479.87,
+   "individuals_over_200": 1788059.59,
+   "pacs_and_parties": 680065.34,
    "candidate_own": 0.0,
-   "transfers_from_authorized": 205189.64,
-   "other_receipts": 680905.61
+   "transfers_from_authorized": 240222.87,
+   "other_receipts": 915684.42
   },
   "types": [
    [
@@ -944,70 +944,70 @@
    ]
   ],
   "donor_states": {
-   "itemized_total": 1817838.07,
+   "itemized_total": 2138643.26,
    "home_state": "OH",
-   "home_state_total": 328522.58,
-   "home_state_share": 18,
+   "home_state_total": 401085.11,
+   "home_state_share": 19,
    "top": [
     {
      "state": "OH",
      "state_full": "Ohio",
-     "total": 328522.58,
-     "count": 1339
+     "total": 401085.11,
+     "count": 1682
     },
     {
      "state": "TX",
      "state_full": "Texas",
-     "total": 264073.87,
-     "count": 1025
-    },
-    {
-     "state": "FL",
-     "state_full": "Florida",
-     "total": 187611.99,
-     "count": 1011
+     "total": 281183.8,
+     "count": 1256
     },
     {
      "state": "CA",
      "state_full": "California",
-     "total": 175121.95,
-     "count": 1118
+     "total": 232843.81,
+     "count": 1382
     },
     {
-     "state": "VA",
-     "state_full": "Virginia",
-     "total": 75297.54,
-     "count": 215
-    },
-    {
-     "state": "AZ",
-     "state_full": "Arizona",
-     "total": 70562.53,
-     "count": 255
+     "state": "FL",
+     "state_full": "Florida",
+     "total": 201900.89,
+     "count": 1200
     },
     {
      "state": "NY",
      "state_full": "New York",
-     "total": 69907.35,
-     "count": 410
+     "total": 94171.44,
+     "count": 503
+    },
+    {
+     "state": "VA",
+     "state_full": "Virginia",
+     "total": 82930.08,
+     "count": 262
+    },
+    {
+     "state": "AZ",
+     "state_full": "Arizona",
+     "total": 74742.19,
+     "count": 300
     },
     {
      "state": "PA",
      "state_full": "Pennsylvania",
-     "total": 50326.63,
-     "count": 299
-    },
-    {
-     "state": "MI",
-     "state_full": "Michigan",
-     "total": 43962.84,
-     "count": 338
+     "total": 59693.23,
+     "count": 369
     },
     {
      "state": "TN",
      "state_full": "Tennessee",
-     "total": 43337.72,
-     "count": 157
+     "total": 55810.56,
+     "count": 209
+    },
+    {
+     "state": "MI",
+     "state_full": "Michigan",
+     "total": 51201.97,
+     "count": 414
     }
    ],
    "note": "Itemized donations from individuals (over $200), by the donor's state."
@@ -1016,8 +1016,8 @@
    "top": [
     {
      "employer": "CEO",
-     "total": 36731.4,
-     "count": 13
+     "total": 42231.4,
+     "count": 15
     },
     {
      "employer": "EXECUTIVE",
@@ -1045,12 +1045,12 @@
      "count": 5
     },
     {
-     "employer": "LAWYER",
+     "employer": "PHYSICIAN",
      "total": 12000.0,
      "count": 4
     },
     {
-     "employer": "PHYSICIAN",
+     "employer": "LAWYER",
      "total": 12000.0,
      "count": 4
     },
@@ -1068,7 +1068,7 @@
    "note": "Itemized donations from individuals (over $200), grouped by the employer donors listed, as spelled in FEC records. Retired, self-employed and not-employed entries are left out."
   }
  },
- "detail_fetched_ts": 1796304748.9878907,
+ "detail_fetched_ts": 1796993323.0116527,
  "sources": {
   "summary": "FEC candidate summary file (weball)",
   "pac_contributions": "FEC contributions from committees to candidates (pas2), direct and in-kind contributions; outside spending from independent expenditures in the same file",

@@ -2627,14 +2627,14 @@
   "committee_id": "C00852137",
   "committee_name": "ROB FOR PA",
   "coverage_start": "2025-01-01T00:00:00",
-  "coverage_end": "2026-10-14T00:00:00",
-  "receipts": 6519139.21,
+  "coverage_end": "2026-11-23T00:00:00",
+  "receipts": 6918131.35,
   "amounts": {
-   "individuals_200_or_less": 799992.05,
-   "individuals_over_200": 1696777.27,
-   "pacs_and_parties": 1668352.0,
-   "candidate_own": 60486.35,
-   "transfers_from_authorized": 2286159.49,
+   "individuals_200_or_less": 841764.24,
+   "individuals_over_200": 1862455.95,
+   "pacs_and_parties": 1770407.29,
+   "candidate_own": 62136.35,
+   "transfers_from_authorized": 2369588.42,
    "other_receipts": 0.02
   },
   "types": [
@@ -2644,11 +2644,11 @@
    ],
    [
     "Individuals giving more than $200",
-    40
+    41
    ],
    [
     "PACs and party committees",
-    40
+    39
    ],
    [
     "Candidate’s own money",
@@ -2780,7 +2780,7 @@
    "note": "Itemized donations from individuals (over $200), grouped by the employer donors listed, as spelled in FEC records. Retired, self-employed and not-employed entries are left out."
   }
  },
- "detail_fetched_ts": 1796304748.9878907,
+ "detail_fetched_ts": 1796993323.0116527,
  "sources": {
   "summary": "FEC candidate summary file (weball)",
   "pac_contributions": "FEC contributions from committees to candidates (pas2), direct and in-kind contributions; outside spending from independent expenditures in the same file",

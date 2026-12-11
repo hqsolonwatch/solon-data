@@ -1,6 +1,436 @@
 {
- "count": 1667,
+ "count": 1677,
  "votes": [
+  {
+   "id": "senate-119-2-302",
+   "chamber": "senate",
+   "congress": 119,
+   "session": 2,
+   "number": 302,
+   "date": "2026-12-10",
+   "question": "On the Motion to Discharge",
+   "kind": "procedural",
+   "result": "Motion to Discharge Rejected (46-50)",
+   "bill": {
+    "type": "sres",
+    "number": 932,
+    "label": "S.Res. 932",
+    "id": "sres932-119"
+   },
+   "totals": {
+    "yea": 46,
+    "nay": 50,
+    "present": 0,
+    "not_voting": 4
+   },
+   "by_party": {
+    "D": {
+     "yea": 43,
+     "nay": 1,
+     "present": 0,
+     "not-voting": 1
+    },
+    "R": {
+     "yea": 1,
+     "nay": 49,
+     "present": 0,
+     "not-voting": 3
+    },
+    "I": {
+     "yea": 2,
+     "nay": 0,
+     "present": 0,
+     "not-voting": 0
+    }
+   },
+   "source_url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00302.xml"
+  },
+  {
+   "id": "senate-119-2-301",
+   "chamber": "senate",
+   "congress": 119,
+   "session": 2,
+   "number": 301,
+   "date": "2026-12-10",
+   "question": "On the Nomination",
+   "kind": "nomination",
+   "result": "Nomination Confirmed (51-46)",
+   "bill": null,
+   "totals": {
+    "yea": 51,
+    "nay": 46,
+    "present": 0,
+    "not_voting": 3
+   },
+   "by_party": {
+    "D": {
+     "yea": 0,
+     "nay": 44,
+     "present": 0,
+     "not-voting": 1
+    },
+    "R": {
+     "yea": 51,
+     "nay": 0,
+     "present": 0,
+     "not-voting": 2
+    },
+    "I": {
+     "yea": 0,
+     "nay": 2,
+     "present": 0,
+     "not-voting": 0
+    }
+   },
+   "source_url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00301.xml"
+  },
+  {
+   "id": "house-119-2-354",
+   "chamber": "house",
+   "congress": 119,
+   "session": 2,
+   "number": 354,
+   "date": "2026-12-10",
+   "question": "On Agreeing to the Resolution",
+   "kind": "passage",
+   "result": "Passed",
+   "bill": {
+    "type": "hconres",
+    "number": 126,
+    "label": "H.Con.Res. 126",
+    "id": "hconres126-119"
+   },
+   "totals": {
+    "yea": 213,
+    "nay": 208,
+    "present": 0,
+    "not_voting": 11
+   },
+   "by_party": {
+    "R": {
+     "yea": 4,
+     "nay": 207,
+     "present": 0,
+     "not-voting": 7
+    },
+    "D": {
+     "yea": 209,
+     "nay": 0,
+     "present": 0,
+     "not-voting": 4
+    },
+    "I": {
+     "yea": 0,
+     "nay": 1,
+     "present": 0,
+     "not-voting": 0
+    }
+   },
+   "source_url": "https://clerk.house.gov/evs/2026/roll354.xml"
+  },
+  {
+   "id": "house-119-2-353",
+   "chamber": "house",
+   "congress": 119,
+   "session": 2,
+   "number": 353,
+   "date": "2026-12-10",
+   "question": "On Agreeing to the Resolution",
+   "kind": "resolution",
+   "result": "Passed",
+   "bill": {
+    "type": "hres",
+    "number": 1693,
+    "label": "H.Res. 1693",
+    "id": "hres1693-119"
+   },
+   "totals": {
+    "yea": 404,
+    "nay": 17,
+    "present": 0,
+    "not_voting": 11
+   },
+   "by_party": {
+    "R": {
+     "yea": 195,
+     "nay": 17,
+     "present": 0,
+     "not-voting": 6
+    },
+    "D": {
+     "yea": 208,
+     "nay": 0,
+     "present": 0,
+     "not-voting": 5
+    },
+    "I": {
+     "yea": 1,
+     "nay": 0,
+     "present": 0,
+     "not-voting": 0
+    }
+   },
+   "source_url": "https://clerk.house.gov/evs/2026/roll353.xml"
+  },
+  {
+   "id": "house-119-2-352",
+   "chamber": "house",
+   "congress": 119,
+   "session": 2,
+   "number": 352,
+   "date": "2026-12-10",
+   "question": "On Ordering the Previous Question",
+   "kind": "procedural",
+   "result": "Passed",
+   "bill": {
+    "type": "hres",
+    "number": 1693,
+    "label": "H.Res. 1693",
+    "id": "hres1693-119"
+   },
+   "totals": {
+    "yea": 409,
+    "nay": 8,
+    "present": 0,
+    "not_voting": 15
+   },
+   "by_party": {
+    "R": {
+     "yea": 201,
+     "nay": 8,
+     "present": 0,
+     "not-voting": 9
+    },
+    "D": {
+     "yea": 207,
+     "nay": 0,
+     "present": 0,
+     "not-voting": 6
+    },
+    "I": {
+     "yea": 1,
+     "nay": 0,
+     "present": 0,
+     "not-voting": 0
+    }
+   },
+   "source_url": "https://clerk.house.gov/evs/2026/roll352.xml"
+  },
+  {
+   "id": "house-119-2-351",
+   "chamber": "house",
+   "congress": 119,
+   "session": 2,
+   "number": 351,
+   "date": "2026-12-10",
+   "question": "On Agreeing to the Resolution",
+   "kind": "resolution",
+   "result": "Failed",
+   "bill": {
+    "type": "hres",
+    "number": 1691,
+    "label": "H.Res. 1691",
+    "id": "hres1691-119"
+   },
+   "totals": {
+    "yea": 197,
+    "nay": 224,
+    "present": 0,
+    "not_voting": 11
+   },
+   "by_party": {
+    "R": {
+     "yea": 196,
+     "nay": 14,
+     "present": 0,
+     "not-voting": 8
+    },
+    "D": {
+     "yea": 0,
+     "nay": 210,
+     "present": 0,
+     "not-voting": 3
+    },
+    "I": {
+     "yea": 1,
+     "nay": 0,
+     "present": 0,
+     "not-voting": 0
+    }
+   },
+   "source_url": "https://clerk.house.gov/evs/2026/roll351.xml"
+  },
+  {
+   "id": "house-119-2-350",
+   "chamber": "house",
+   "congress": 119,
+   "session": 2,
+   "number": 350,
+   "date": "2026-12-10",
+   "question": "On Ordering the Previous Question",
+   "kind": "procedural",
+   "result": "Passed",
+   "bill": {
+    "type": "hres",
+    "number": 1691,
+    "label": "H.Res. 1691",
+    "id": "hres1691-119"
+   },
+   "totals": {
+    "yea": 212,
+    "nay": 210,
+    "present": 0,
+    "not_voting": 10
+   },
+   "by_party": {
+    "R": {
+     "yea": 211,
+     "nay": 1,
+     "present": 0,
+     "not-voting": 6
+    },
+    "D": {
+     "yea": 0,
+     "nay": 209,
+     "present": 0,
+     "not-voting": 4
+    },
+    "I": {
+     "yea": 1,
+     "nay": 0,
+     "present": 0,
+     "not-voting": 0
+    }
+   },
+   "source_url": "https://clerk.house.gov/evs/2026/roll350.xml"
+  },
+  {
+   "id": "house-119-2-349",
+   "chamber": "house",
+   "congress": 119,
+   "session": 2,
+   "number": 349,
+   "date": "2026-12-10",
+   "question": "On Agreeing to the Resolution",
+   "kind": "resolution",
+   "result": "Failed",
+   "bill": {
+    "type": "hres",
+    "number": 1692,
+    "label": "H.Res. 1692",
+    "id": "hres1692-119"
+   },
+   "totals": {
+    "yea": 205,
+    "nay": 220,
+    "present": 0,
+    "not_voting": 7
+   },
+   "by_party": {
+    "R": {
+     "yea": 202,
+     "nay": 12,
+     "present": 0,
+     "not-voting": 4
+    },
+    "D": {
+     "yea": 2,
+     "nay": 208,
+     "present": 0,
+     "not-voting": 3
+    },
+    "I": {
+     "yea": 1,
+     "nay": 0,
+     "present": 0,
+     "not-voting": 0
+    }
+   },
+   "source_url": "https://clerk.house.gov/evs/2026/roll349.xml"
+  },
+  {
+   "id": "house-119-2-348",
+   "chamber": "house",
+   "congress": 119,
+   "session": 2,
+   "number": 348,
+   "date": "2026-12-10",
+   "question": "On Ordering the Previous Question",
+   "kind": "procedural",
+   "result": "Passed",
+   "bill": {
+    "type": "hres",
+    "number": 1692,
+    "label": "H.Res. 1692",
+    "id": "hres1692-119"
+   },
+   "totals": {
+    "yea": 212,
+    "nay": 211,
+    "present": 0,
+    "not_voting": 9
+   },
+   "by_party": {
+    "R": {
+     "yea": 209,
+     "nay": 3,
+     "present": 0,
+     "not-voting": 6
+    },
+    "D": {
+     "yea": 2,
+     "nay": 208,
+     "present": 0,
+     "not-voting": 3
+    },
+    "I": {
+     "yea": 1,
+     "nay": 0,
+     "present": 0,
+     "not-voting": 0
+    }
+   },
+   "source_url": "https://clerk.house.gov/evs/2026/roll348.xml"
+  },
+  {
+   "id": "house-119-2-347",
+   "chamber": "house",
+   "congress": 119,
+   "session": 2,
+   "number": 347,
+   "date": "2026-12-10",
+   "question": "On Motion to Adjourn",
+   "kind": "procedural",
+   "result": "Failed",
+   "bill": null,
+   "totals": {
+    "yea": 12,
+    "nay": 343,
+    "present": 0,
+    "not_voting": 77
+   },
+   "by_party": {
+    "R": {
+     "yea": 12,
+     "nay": 149,
+     "present": 0,
+     "not-voting": 57
+    },
+    "D": {
+     "yea": 0,
+     "nay": 193,
+     "present": 0,
+     "not-voting": 20
+    },
+    "I": {
+     "yea": 0,
+     "nay": 1,
+     "present": 0,
+     "not-voting": 0
+    }
+   },
+   "source_url": "https://clerk.house.gov/evs/2026/roll347.xml"
+  },
   {
    "id": "senate-119-2-300",
    "chamber": "senate",

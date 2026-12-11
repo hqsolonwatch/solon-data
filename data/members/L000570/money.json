@@ -2485,14 +2485,14 @@
   "committee_id": "C00443689",
   "committee_name": "PEOPLE FOR BEN",
   "coverage_start": "2025-01-01T00:00:00",
-  "coverage_end": "2026-10-14T00:00:00",
-  "receipts": 6460521.86,
+  "coverage_end": "2026-11-23T00:00:00",
+  "receipts": 6766783.38,
   "amounts": {
-   "individuals_200_or_less": 1264650.17,
-   "individuals_over_200": 2107950.43,
-   "pacs_and_parties": 2075346.09,
+   "individuals_200_or_less": 1310204.56,
+   "individuals_over_200": 2244294.17,
+   "pacs_and_parties": 2196046.09,
    "candidate_own": 0.0,
-   "transfers_from_authorized": 990314.89,
+   "transfers_from_authorized": 993978.28,
    "other_receipts": 1477.0
   },
   "types": [
@@ -2638,7 +2638,7 @@
    "note": "Itemized donations from individuals (over $200), grouped by the employer donors listed, as spelled in FEC records. Retired, self-employed and not-employed entries are left out."
   }
  },
- "detail_fetched_ts": 1796304748.9878907,
+ "detail_fetched_ts": 1796993323.0116527,
  "sources": {
   "summary": "FEC candidate summary file (weball)",
   "pac_contributions": "FEC contributions from committees to candidates (pas2), direct and in-kind contributions; outside spending from independent expenditures in the same file",

@@ -1956,12 +1956,12 @@
   "committee_id": "C00817932",
   "committee_name": "LANGWORTHY FOR CONGRESS",
   "coverage_start": "2025-01-01T00:00:00",
-  "coverage_end": "2026-10-14T00:00:00",
-  "receipts": 2675792.78,
+  "coverage_end": "2026-11-23T00:00:00",
+  "receipts": 2821501.92,
   "amounts": {
-   "individuals_200_or_less": 68042.95,
-   "individuals_over_200": 950028.96,
-   "pacs_and_parties": 1234688.65,
+   "individuals_200_or_less": 70149.09,
+   "individuals_over_200": 1015785.96,
+   "pacs_and_parties": 1312534.65,
    "candidate_own": 0.0,
    "transfers_from_authorized": 341539.04,
    "other_receipts": 76457.77
@@ -2109,7 +2109,7 @@
    "note": "Itemized donations from individuals (over $200), grouped by the employer donors listed, as spelled in FEC records. Retired, self-employed and not-employed entries are left out."
   }
  },
- "detail_fetched_ts": 1796304748.9878907,
+ "detail_fetched_ts": 1796993323.0116527,
  "sources": {
   "summary": "FEC candidate summary file (weball)",
   "pac_contributions": "FEC contributions from committees to candidates (pas2), direct and in-kind contributions; outside spending from independent expenditures in the same file",

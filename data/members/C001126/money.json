@@ -3239,14 +3239,14 @@
   "committee_id": "C00779603",
   "committee_name": "CAREY FOR CONGRESS",
   "coverage_start": "2025-01-01T00:00:00",
-  "coverage_end": "2026-10-14T00:00:00",
-  "receipts": 4184981.49,
+  "coverage_end": "2026-11-23T00:00:00",
+  "receipts": 4611227.8,
   "amounts": {
-   "individuals_200_or_less": 110648.1,
-   "individuals_over_200": 1108893.66,
-   "pacs_and_parties": 2195850.0,
+   "individuals_200_or_less": 117525.2,
+   "individuals_over_200": 1224262.93,
+   "pacs_and_parties": 2452350.0,
    "candidate_own": 0.0,
-   "transfers_from_authorized": 767588.04,
+   "transfers_from_authorized": 814733.58,
    "other_receipts": 500.0
   },
   "types": [
@@ -3256,11 +3256,11 @@
    ],
    [
     "Individuals giving more than $200",
-    33
+    32
    ],
    [
     "PACs and party committees",
-    64
+    65
    ],
    [
     "Candidate’s own money",
@@ -3392,7 +3392,7 @@
    "note": "Itemized donations from individuals (over $200), grouped by the employer donors listed, as spelled in FEC records. Retired, self-employed and not-employed entries are left out."
   }
  },
- "detail_fetched_ts": 1796304748.9878907,
+ "detail_fetched_ts": 1796993323.0116527,
  "sources": {
   "summary": "FEC candidate summary file (weball)",
   "pac_contributions": "FEC contributions from committees to candidates (pas2), direct and in-kind contributions; outside spending from independent expenditures in the same file",

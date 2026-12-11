@@ -1057,20 +1057,20 @@
   "committee_id": "C00854471",
   "committee_name": "APRIL MCCLAIN DELANEY FOR CONGRESS",
   "coverage_start": "2025-01-01T00:00:00",
-  "coverage_end": "2026-10-14T00:00:00",
-  "receipts": 12535127.56,
+  "coverage_end": "2026-11-23T00:00:00",
+  "receipts": 12685681.1,
   "amounts": {
-   "individuals_200_or_less": 43860.82,
-   "individuals_over_200": 924754.71,
-   "pacs_and_parties": 497802.78,
+   "individuals_200_or_less": 46924.41,
+   "individuals_over_200": 1044173.71,
+   "pacs_and_parties": 524802.78,
    "candidate_own": 11000000.0,
-   "transfers_from_authorized": 54550.0,
+   "transfers_from_authorized": 54640.0,
    "other_receipts": 0.0
   },
   "types": [
    [
     "Individuals giving $200 or less",
-    0
+    1
    ],
    [
     "Individuals giving more than $200",
@@ -1082,7 +1082,7 @@
    ],
    [
     "Candidate’s own money",
-    88
+    87
    ]
   ],
   "donor_states": {
@@ -1210,7 +1210,7 @@
    "note": "Itemized donations from individuals (over $200), grouped by the employer donors listed, as spelled in FEC records. Retired, self-employed and not-employed entries are left out."
   }
  },
- "detail_fetched_ts": 1796304748.9878907,
+ "detail_fetched_ts": 1796993323.0116527,
  "sources": {
   "summary": "FEC candidate summary file (weball)",
   "pac_contributions": "FEC contributions from committees to candidates (pas2), direct and in-kind contributions; outside spending from independent expenditures in the same file",
