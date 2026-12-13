@@ -458,20 +458,20 @@
   "committee_id": "C00652149",
   "committee_name": "BURCHETT FOR CONGRESS",
   "coverage_start": "2025-01-01T00:00:00",
-  "coverage_end": "2026-10-14T00:00:00",
-  "receipts": 3131314.7,
+  "coverage_end": "2026-11-23T00:00:00",
+  "receipts": 3339954.03,
   "amounts": {
-   "individuals_200_or_less": 1665265.46,
-   "individuals_over_200": 1162044.15,
-   "pacs_and_parties": 260270.92,
+   "individuals_200_or_less": 1759090.15,
+   "individuals_over_200": 1245590.07,
+   "pacs_and_parties": 290846.47,
    "candidate_own": 0.0,
    "transfers_from_authorized": 19441.7,
-   "other_receipts": 14718.15
+   "other_receipts": 15411.32
   },
   "types": [
    [
     "Individuals giving $200 or less",
-    54
+    53
    ],
    [
     "Individuals giving more than $200",
@@ -479,7 +479,7 @@
    ],
    [
     "PACs and party committees",
-    8
+    9
    ],
    [
     "Candidate’s own money",
@@ -611,7 +611,7 @@
    "note": "Itemized donations from individuals (over $200), grouped by the employer donors listed, as spelled in FEC records. Retired, self-employed and not-employed entries are left out."
   }
  },
- "detail_fetched_ts": 1796387185.9490902,
+ "detail_fetched_ts": 1797130985.4368203,
  "sources": {
   "summary": "FEC candidate summary file (weball)",
   "pac_contributions": "FEC contributions from committees to candidates (pas2), direct and in-kind contributions; outside spending from independent expenditures in the same file",

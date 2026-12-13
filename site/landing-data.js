@@ -170,16 +170,16 @@ var MEMBERS = [
     "name": "Rep. Katherine Clark",
     "role": "U.S. House, Massachusetts District 5",
     "vote": {
-      "bill": "H.R. 11235",
-      "url": "https://www.congress.gov/bill/119th-congress/house-bill/11235",
-      "title": "Stop Insider Trading Act",
-      "summary": "[One plain-English sentence on what the bill does.]",
+      "bill": "H.R. 11270",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/11270",
+      "title": "Farm, Food, and National Security Act of 2026",
+      "summary": "(commonly known as the farm bill) reauthorizes through FY2031 and modifies Department of Agriculture programs that address commodity support, conservation, trade and international food aid, nutrition assistance, farm credit, rural development, research and extension activities, forestry, energy, horticulture, crop…",
       "points": [],
       "replaced": null,
-      "cast": "Nay",
-      "result": "Passed 296 to 126",
-      "date": "December 9, 2026",
-      "source": "clerk.house.gov, roll call 346, 2026"
+      "cast": "Yea",
+      "result": "Passed 376 to 43",
+      "date": "December 11, 2026",
+      "source": "clerk.house.gov, roll call 355, 2026"
     },
     "lobbying": {
       "cycle": "2026 cycle",
@@ -207,16 +207,16 @@ var MEMBERS = [
     "name": "Rep. Tom Emmer",
     "role": "U.S. House, Minnesota District 6",
     "vote": {
-      "bill": "H.R. 11235",
-      "url": "https://www.congress.gov/bill/119th-congress/house-bill/11235",
-      "title": "Stop Insider Trading Act",
-      "summary": "[One plain-English sentence on what the bill does.]",
+      "bill": "H.R. 11270",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/11270",
+      "title": "Farm, Food, and National Security Act of 2026",
+      "summary": "(commonly known as the farm bill) reauthorizes through FY2031 and modifies Department of Agriculture programs that address commodity support, conservation, trade and international food aid, nutrition assistance, farm credit, rural development, research and extension activities, forestry, energy, horticulture, crop…",
       "points": [],
       "replaced": null,
       "cast": "Yea",
-      "result": "Passed 296 to 126",
-      "date": "December 9, 2026",
-      "source": "clerk.house.gov, roll call 346, 2026"
+      "result": "Passed 376 to 43",
+      "date": "December 11, 2026",
+      "source": "clerk.house.gov, roll call 355, 2026"
     },
     "lobbying": {
       "cycle": "2026 cycle",
@@ -541,14 +541,14 @@ var ROLLCALLS = {
     ],
     [
       "Dec 2026",
-      25,
-      22
+      26,
+      26
     ]
   ],
   "meta": {
     "start": "January 3, 2025",
-    "through": "December 10, 2026",
-    "total": 1677,
+    "through": "December 11, 2026",
+    "total": 1682,
     "election": {
       "date": "November 3, 2026",
       "month": "Nov 2026",
@@ -559,7 +559,7 @@ var ROLLCALLS = {
 };
 
 var SCHEDULE = {
-  "updated": "2026-12-11",
+  "updated": "2026-12-13",
   "house": {
     "week": "December 14",
     "rows": [
@@ -592,12 +592,20 @@ var SCHEDULE = {
         "url": "https://www.congress.gov/bill/119th-congress/house-bill/1144"
       }
     ],
-    "listed": 23,
+    "listed": 38,
     "source": "docs.house.gov floor schedule",
-    "upcoming": 23,
+    "upcoming": 38,
     "over": false
   },
-  "senate": [],
+  "senate": [
+    {
+      "bill": "H.R. 11270",
+      "title": "Farm, Food, and National Security Act of 2026",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/11270",
+      "note": "Farm, Food, and National Security Act of 2026. Latest action, December 11: Cloture motion on the motion to proceed to the measure presented in Senate.",
+      "status": "Expected"
+    }
+  ],
   "senate_recent": [
     {
       "bill": "H.J.Res. 213",

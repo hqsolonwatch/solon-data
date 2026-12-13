@@ -1717,24 +1717,24 @@
   "committee_id": "C00765719",
   "committee_name": "MONICA FOR CONGRESS",
   "coverage_start": "2025-01-01T00:00:00",
-  "coverage_end": "2026-10-14T00:00:00",
-  "receipts": 6814266.73,
+  "coverage_end": "2026-11-23T00:00:00",
+  "receipts": 7285235.85,
   "amounts": {
-   "individuals_200_or_less": 1593288.57,
-   "individuals_over_200": 2548054.95,
-   "pacs_and_parties": 1149835.12,
+   "individuals_200_or_less": 1683712.79,
+   "individuals_over_200": 2777333.57,
+   "pacs_and_parties": 1269605.12,
    "candidate_own": 84.0,
-   "transfers_from_authorized": 1511454.62,
+   "transfers_from_authorized": 1542909.4,
    "other_receipts": 4760.55
   },
   "types": [
    [
     "Individuals giving $200 or less",
-    30
+    29
    ],
    [
     "Individuals giving more than $200",
-    48
+    49
    ],
    [
     "PACs and party committees",
@@ -1870,7 +1870,7 @@
    "note": "Itemized donations from individuals (over $200), grouped by the employer donors listed, as spelled in FEC records. Retired, self-employed and not-employed entries are left out."
   }
  },
- "detail_fetched_ts": 1796387185.9490902,
+ "detail_fetched_ts": 1797130985.4368203,
  "sources": {
   "summary": "FEC candidate summary file (weball)",
   "pac_contributions": "FEC contributions from committees to candidates (pas2), direct and in-kind contributions; outside spending from independent expenditures in the same file",

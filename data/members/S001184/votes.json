@@ -23,6 +23,85 @@
  },
  "votes": [
   {
+   "vote_id": "senate-119-2-306",
+   "date": "2026-12-11",
+   "vote": "Yea",
+   "kind": "cloture",
+   "question": "On the Cloture Motion",
+   "result": "Cloture Motion Agreed to (51-41)",
+   "bill": null,
+   "totals": {
+    "yea": 51,
+    "nay": 41,
+    "present": 0,
+    "not_voting": 8
+   },
+   "source_url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00306.xml"
+  },
+  {
+   "vote_id": "senate-119-2-305",
+   "date": "2026-12-11",
+   "vote": "Yea",
+   "kind": "other",
+   "question": "On the Motion",
+   "result": "Motion Agreed to (82-14)",
+   "bill": {
+    "type": "hr",
+    "number": 1520,
+    "label": "H.R. 1520",
+    "id": "hr1520-119"
+   },
+   "totals": {
+    "yea": 82,
+    "nay": 14,
+    "present": 0,
+    "not_voting": 4
+   },
+   "source_url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00305.xml"
+  },
+  {
+   "vote_id": "senate-119-2-304",
+   "date": "2026-12-11",
+   "vote": "Nay",
+   "kind": "other",
+   "question": "On the Motion",
+   "result": "Motion Agreed to (70-25, 3/5 majority required)",
+   "bill": {
+    "type": "hr",
+    "number": 1520,
+    "label": "H.R. 1520",
+    "id": "hr1520-119"
+   },
+   "totals": {
+    "yea": 70,
+    "nay": 25,
+    "present": 0,
+    "not_voting": 5
+   },
+   "source_url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00304.xml"
+  },
+  {
+   "vote_id": "senate-119-2-303",
+   "date": "2026-12-11",
+   "vote": "Yea",
+   "kind": "cloture",
+   "question": "On the Cloture Motion",
+   "result": "Cloture Motion Agreed to (85-14, 3/5 majority required)",
+   "bill": {
+    "type": "hr",
+    "number": 1520,
+    "label": "H.R. 1520",
+    "id": "hr1520-119"
+   },
+   "totals": {
+    "yea": 85,
+    "nay": 14,
+    "present": 0,
+    "not_voting": 1
+   },
+   "source_url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00303.xml"
+  },
+  {
    "vote_id": "senate-119-2-302",
    "date": "2026-12-10",
    "vote": "Nay",

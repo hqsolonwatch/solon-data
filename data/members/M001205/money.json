@@ -2521,14 +2521,14 @@
   "committee_id": "C00653220",
   "committee_name": "CAROL FOR CONGRESS",
   "coverage_start": "2025-01-01T00:00:00",
-  "coverage_end": "2026-10-14T00:00:00",
-  "receipts": 2036642.7,
+  "coverage_end": "2026-11-23T00:00:00",
+  "receipts": 2166771.65,
   "amounts": {
-   "individuals_200_or_less": 3265.83,
-   "individuals_over_200": 544953.29,
-   "pacs_and_parties": 1454138.58,
+   "individuals_200_or_less": 4519.77,
+   "individuals_over_200": 640153.29,
+   "pacs_and_parties": 1484638.58,
    "candidate_own": 0.0,
-   "transfers_from_authorized": 11985.47,
+   "transfers_from_authorized": 15160.48,
    "other_receipts": 19950.0
   },
   "types": [
@@ -2538,11 +2538,11 @@
    ],
    [
     "Individuals giving more than $200",
-    27
+    30
    ],
    [
     "PACs and party committees",
-    73
+    70
    ],
    [
     "Candidate’s own money",
@@ -2674,7 +2674,7 @@
    "note": "Itemized donations from individuals (over $200), grouped by the employer donors listed, as spelled in FEC records. Retired, self-employed and not-employed entries are left out."
   }
  },
- "detail_fetched_ts": 1796387185.9490902,
+ "detail_fetched_ts": 1797130985.4368203,
  "sources": {
   "summary": "FEC candidate summary file (weball)",
   "pac_contributions": "FEC contributions from committees to candidates (pas2), direct and in-kind contributions; outside spending from independent expenditures in the same file",

@@ -1,27 +1,48 @@
 {
  "bioguide": "G000583",
  "latest_passage_vote": {
-  "vote_id": "house-119-2-354",
-  "date": "2026-12-10",
+  "vote_id": "house-119-2-355",
+  "date": "2026-12-11",
   "vote": "Yea",
   "kind": "passage",
-  "question": "On Agreeing to the Resolution",
+  "question": "On Passage",
   "result": "Passed",
   "bill": {
-   "type": "hconres",
-   "number": 126,
-   "label": "H.Con.Res. 126",
-   "id": "hconres126-119"
+   "type": "hr",
+   "number": 11270,
+   "label": "H.R. 11270",
+   "id": "hr11270-119"
   },
   "totals": {
-   "yea": 213,
-   "nay": 208,
+   "yea": 376,
+   "nay": 43,
    "present": 0,
-   "not_voting": 11
+   "not_voting": 12
   },
-  "source_url": "https://clerk.house.gov/evs/2026/roll354.xml"
+  "source_url": "https://clerk.house.gov/evs/2026/roll355.xml"
  },
  "votes": [
+  {
+   "vote_id": "house-119-2-355",
+   "date": "2026-12-11",
+   "vote": "Yea",
+   "kind": "passage",
+   "question": "On Passage",
+   "result": "Passed",
+   "bill": {
+    "type": "hr",
+    "number": 11270,
+    "label": "H.R. 11270",
+    "id": "hr11270-119"
+   },
+   "totals": {
+    "yea": 376,
+    "nay": 43,
+    "present": 0,
+    "not_voting": 12
+   },
+   "source_url": "https://clerk.house.gov/evs/2026/roll355.xml"
+  },
   {
    "vote_id": "house-119-2-354",
    "date": "2026-12-10",

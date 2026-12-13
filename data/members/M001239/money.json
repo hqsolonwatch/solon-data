@@ -549,14 +549,14 @@
   "committee_id": "C00856831",
   "committee_name": "MCGUIRE FOR VIRGINIA",
   "coverage_start": "2025-01-01T00:00:00",
-  "coverage_end": "2026-10-14T00:00:00",
-  "receipts": 2378396.09,
+  "coverage_end": "2026-11-23T00:00:00",
+  "receipts": 2599343.93,
   "amounts": {
-   "individuals_200_or_less": 552188.17,
-   "individuals_over_200": 972435.1,
-   "pacs_and_parties": 573847.61,
+   "individuals_200_or_less": 593080.0,
+   "individuals_over_200": 1072754.58,
+   "pacs_and_parties": 644680.75,
    "candidate_own": 0.0,
-   "transfers_from_authorized": 277925.21,
+   "transfers_from_authorized": 286828.6,
    "other_receipts": 0.0
   },
   "types": [
@@ -702,7 +702,7 @@
    "note": "Itemized donations from individuals (over $200), grouped by the employer donors listed, as spelled in FEC records. Retired, self-employed and not-employed entries are left out."
   }
  },
- "detail_fetched_ts": 1796387185.9490902,
+ "detail_fetched_ts": 1797130985.4368203,
  "sources": {
   "summary": "FEC candidate summary file (weball)",
   "pac_contributions": "FEC contributions from committees to candidates (pas2), direct and in-kind contributions; outside spending from independent expenditures in the same file",

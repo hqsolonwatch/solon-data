@@ -1003,15 +1003,15 @@
   "committee_id": "C00662601",
   "committee_name": "LANCE GOODEN FOR CONGRESS COMMITTEE",
   "coverage_start": "2025-01-01T00:00:00",
-  "coverage_end": "2026-10-14T00:00:00",
-  "receipts": 1526518.36,
+  "coverage_end": "2026-11-23T00:00:00",
+  "receipts": 1622162.63,
   "amounts": {
-   "individuals_200_or_less": 6192.09,
-   "individuals_over_200": 431700.0,
-   "pacs_and_parties": 629776.05,
+   "individuals_200_or_less": 6231.02,
+   "individuals_over_200": 440950.0,
+   "pacs_and_parties": 670789.37,
    "candidate_own": 0.0,
-   "transfers_from_authorized": 409644.8,
-   "other_receipts": 49205.42
+   "transfers_from_authorized": 454966.82,
+   "other_receipts": 49225.42
   },
   "types": [
    [
@@ -1020,11 +1020,11 @@
    ],
    [
     "Individuals giving more than $200",
-    40
+    39
    ],
    [
     "PACs and party committees",
-    59
+    60
    ],
    [
     "Candidate’s own money",
@@ -1156,7 +1156,7 @@
    "note": "Itemized donations from individuals (over $200), grouped by the employer donors listed, as spelled in FEC records. Retired, self-employed and not-employed entries are left out."
   }
  },
- "detail_fetched_ts": 1796387185.9490902,
+ "detail_fetched_ts": 1797130985.4368203,
  "sources": {
   "summary": "FEC candidate summary file (weball)",
   "pac_contributions": "FEC contributions from committees to candidates (pas2), direct and in-kind contributions; outside spending from independent expenditures in the same file",

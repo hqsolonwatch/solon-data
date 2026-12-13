@@ -1331,15 +1331,15 @@
   "committee_id": "C00904367",
   "committee_name": "WALKINSHAW FOR CONGRESS",
   "coverage_start": "2025-05-04T00:00:00",
-  "coverage_end": "2026-10-14T00:00:00",
-  "receipts": 3270621.28,
+  "coverage_end": "2026-11-23T00:00:00",
+  "receipts": 3440824.71,
   "amounts": {
-   "individuals_200_or_less": 453650.95,
-   "individuals_over_200": 1636171.42,
-   "pacs_and_parties": 1150569.42,
+   "individuals_200_or_less": 474345.86,
+   "individuals_over_200": 1703145.17,
+   "pacs_and_parties": 1227319.42,
    "candidate_own": 0.0,
    "transfers_from_authorized": 10000.0,
-   "other_receipts": 12487.71
+   "other_receipts": 14792.48
   },
   "types": [
    [
@@ -1484,7 +1484,7 @@
    "note": "Itemized donations from individuals (over $200), grouped by the employer donors listed, as spelled in FEC records. Retired, self-employed and not-employed entries are left out."
   }
  },
- "detail_fetched_ts": 1796387185.9490902,
+ "detail_fetched_ts": 1797130985.4368203,
  "sources": {
   "summary": "FEC candidate summary file (weball)",
   "pac_contributions": "FEC contributions from committees to candidates (pas2), direct and in-kind contributions; outside spending from independent expenditures in the same file",

@@ -1332,22 +1332,22 @@
    ]
   ],
   "donor_states": {
-   "itemized_total": 816600.73,
+   "itemized_total": 844010.73,
    "home_state": "UT",
-   "home_state_total": 323930.0,
-   "home_state_share": 40,
+   "home_state_total": 328180.0,
+   "home_state_share": 39,
    "top": [
     {
      "state": "UT",
      "state_full": "Utah",
-     "total": 323930.0,
-     "count": 231
+     "total": 328180.0,
+     "count": 236
     },
     {
      "state": "CA",
      "state_full": "California",
-     "total": 123175.0,
-     "count": 51
+     "total": 139335.0,
+     "count": 66
     },
     {
      "state": "VA",
@@ -1380,6 +1380,12 @@
      "count": 10
     },
     {
+     "state": "TX",
+     "state_full": "Texas",
+     "total": 20750.0,
+     "count": 9
+    },
+    {
      "state": "CT",
      "state_full": "Connecticut",
      "total": 18500.0,
@@ -1390,12 +1396,6 @@
      "state_full": "Illinois",
      "total": 17300.0,
      "count": 5
-    },
-    {
-     "state": "TX",
-     "state_full": "Texas",
-     "total": 13750.0,
-     "count": 7
     }
    ],
    "note": "Itemized donations from individuals (over $200), by the donor's state."
@@ -1428,14 +1428,14 @@
      "count": 6
     },
     {
-     "employer": "DUTKO GOVERNMENT AFFAIRS",
-     "total": 8000.0,
-     "count": 7
-    },
-    {
      "employer": "CTC GLOBAL",
      "total": 8000.0,
      "count": 4
+    },
+    {
+     "employer": "DUTKO GOVERNMENT AFFAIRS",
+     "total": 8000.0,
+     "count": 7
     },
     {
      "employer": "THE BERNHARDT GROUP",
@@ -1448,7 +1448,7 @@
      "count": 5
     },
     {
-     "employer": "ALLEGIANCE STRATEGIES, LLC",
+     "employer": "PAYROLL & INSURANCE GROUP",
      "total": 7000.0,
      "count": 2
     }
@@ -1456,7 +1456,7 @@
    "note": "Itemized donations from individuals (over $200), grouped by the employer donors listed, as spelled in FEC records. Retired, self-employed and not-employed entries are left out."
   }
  },
- "detail_fetched_ts": 1796387185.9490902,
+ "detail_fetched_ts": 1797130985.4368203,
  "sources": {
   "summary": "FEC candidate summary file (weball)",
   "pac_contributions": "FEC contributions from committees to candidates (pas2), direct and in-kind contributions; outside spending from independent expenditures in the same file",

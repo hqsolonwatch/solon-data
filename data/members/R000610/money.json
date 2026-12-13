@@ -1821,15 +1821,15 @@
   "committee_id": "C00657833",
   "committee_name": "GUY FOR CONGRESS",
   "coverage_start": "2025-01-01T00:00:00",
-  "coverage_end": "2026-10-14T00:00:00",
-  "receipts": 5037694.9,
+  "coverage_end": "2026-11-23T00:00:00",
+  "receipts": 5349536.27,
   "amounts": {
-   "individuals_200_or_less": 1189784.82,
-   "individuals_over_200": 1733841.9,
-   "pacs_and_parties": 1391650.0,
+   "individuals_200_or_less": 1299262.03,
+   "individuals_over_200": 1841077.42,
+   "pacs_and_parties": 1472725.87,
    "candidate_own": 0.0,
-   "transfers_from_authorized": 706221.24,
-   "other_receipts": 15245.4
+   "transfers_from_authorized": 719390.13,
+   "other_receipts": 16129.28
   },
   "types": [
    [
@@ -1974,7 +1974,7 @@
    "note": "Itemized donations from individuals (over $200), grouped by the employer donors listed, as spelled in FEC records. Retired, self-employed and not-employed entries are left out."
   }
  },
- "detail_fetched_ts": 1796304748.9878907,
+ "detail_fetched_ts": 1797130985.4368203,
  "sources": {
   "summary": "FEC candidate summary file (weball)",
   "pac_contributions": "FEC contributions from committees to candidates (pas2), direct and in-kind contributions; outside spending from independent expenditures in the same file",

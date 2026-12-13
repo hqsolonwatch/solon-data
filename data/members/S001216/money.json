@@ -1795,15 +1795,15 @@
   "committee_id": "C00652628",
   "committee_name": "DR KIM SCHRIER FOR CONGRESS",
   "coverage_start": "2025-01-01T00:00:00",
-  "coverage_end": "2026-10-14T00:00:00",
-  "receipts": 3766607.24,
+  "coverage_end": "2026-11-23T00:00:00",
+  "receipts": 3923295.84,
   "amounts": {
-   "individuals_200_or_less": 222881.2,
-   "individuals_over_200": 2332982.65,
-   "pacs_and_parties": 1139050.0,
+   "individuals_200_or_less": 238262.09,
+   "individuals_over_200": 2403204.15,
+   "pacs_and_parties": 1208550.0,
    "candidate_own": 0.0,
    "transfers_from_authorized": 12407.53,
-   "other_receipts": 34758.74
+   "other_receipts": 36131.95
   },
   "types": [
    [
@@ -1948,7 +1948,7 @@
    "note": "Itemized donations from individuals (over $200), grouped by the employer donors listed, as spelled in FEC records. Retired, self-employed and not-employed entries are left out."
   }
  },
- "detail_fetched_ts": 1796387185.9490902,
+ "detail_fetched_ts": 1797130985.4368203,
  "sources": {
   "summary": "FEC candidate summary file (weball)",
   "pac_contributions": "FEC contributions from committees to candidates (pas2), direct and in-kind contributions; outside spending from independent expenditures in the same file",

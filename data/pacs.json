@@ -13468,8 +13468,8 @@
   },
   {
    "id": "C00377598",
-   "name": "COMMITTEE FOR A SENSIBLE SOUTHERN PINES ABERDEEN PY PASS",
-   "connected_org": null,
+   "name": "COMMITTEE FOR A SENSIBLE SOUTHERN PINES ABERDEEN BY PASS",
+   "connected_org": "NONE",
    "org_type": null,
    "type": "N",
    "designation": "U"
@@ -14813,7 +14813,7 @@
   {
    "id": "C00398248",
    "name": "THE MICRA FEDERAL PAC OF NORCAL MUTUAL INSURANCE COMPANY",
-   "connected_org": "NORCAL MUTUAL INSURANCE COMPANY",
+   "connected_org": null,
    "org_type": "C",
    "type": "Q",
    "designation": "U"
@@ -18661,7 +18661,7 @@
   {
    "id": "C00452383",
    "name": "FAMILY RESEARCH COUNCIL ACTION POLITICAL ACTION COMMITTEE",
-   "connected_org": null,
+   "connected_org": "FAMILY RESEARCH COUNCIL ACTION",
    "org_type": null,
    "type": "Q",
    "designation": "B"
@@ -20773,7 +20773,7 @@
   {
    "id": "C00489625",
    "name": "FAITH FAMILY FREEDOM FUND",
-   "connected_org": null,
+   "connected_org": "NONE",
    "org_type": null,
    "type": "O",
    "designation": "U"
@@ -27877,7 +27877,7 @@
   {
    "id": "C00614917",
    "name": "VALLEY FIRST LEADERSHIP PAC",
-   "connected_org": "REPRESENTATIVE JIM COSTA",
+   "connected_org": null,
    "org_type": null,
    "type": "N",
    "designation": "D"
@@ -34485,7 +34485,7 @@
   {
    "id": "C00710616",
    "name": "AMERICA UNITED",
-   "connected_org": "NONE",
+   "connected_org": null,
    "org_type": null,
    "type": "O",
    "designation": "U"
@@ -43331,6 +43331,54 @@
    "designation": "U"
   },
   {
+   "id": "C00800139",
+   "name": "WORKING MAJORITY PROJECT",
+   "connected_org": "NONE",
+   "org_type": null,
+   "type": "V",
+   "designation": "U"
+  },
+  {
+   "id": "C00800140",
+   "name": "ACCELERATE OUR FUTURE AI",
+   "connected_org": "NONE",
+   "org_type": null,
+   "type": "O",
+   "designation": "U"
+  },
+  {
+   "id": "C00800141",
+   "name": "GOOD BOY PAC",
+   "connected_org": "NONE",
+   "org_type": null,
+   "type": "V",
+   "designation": "U"
+  },
+  {
+   "id": "C00800142",
+   "name": "SHORT GIRL ENERGY PAC",
+   "connected_org": "UPLIFT PAC",
+   "org_type": null,
+   "type": "N",
+   "designation": "D"
+  },
+  {
+   "id": "C00800145",
+   "name": "BRIGHT BLUE PAC",
+   "connected_org": "NONE",
+   "org_type": null,
+   "type": "N",
+   "designation": "U"
+  },
+  {
+   "id": "C00800149",
+   "name": "HELSING INC. POLITICAL ACTION COMMITTEE (HELSING PAC)",
+   "connected_org": "HELSING INC",
+   "org_type": "C",
+   "type": "N",
+   "designation": "B"
+  },
+  {
    "id": "C00800227",
    "name": "DC STATEHOOD PAC",
    "connected_org": null,
@@ -48197,7 +48245,7 @@
   {
    "id": "C00831974",
    "name": "OUTRAGE THEN ACTION",
-   "connected_org": "NONE",
+   "connected_org": null,
    "org_type": null,
    "type": "V",
    "designation": "U"
@@ -51068,11 +51116,11 @@
   },
   {
    "id": "C00848820",
-   "name": "SIEMENS ENERGY, INC. PAC",
-   "connected_org": null,
+   "name": "OMTERRA, INC. PAC",
+   "connected_org": "OMTERRA, INC.",
    "org_type": "C",
    "type": "Q",
-   "designation": "U"
+   "designation": "B"
   },
   {
    "id": "C00848929",
@@ -52901,7 +52949,7 @@
   {
    "id": "C00858050",
    "name": "NORTH AMERICAN EQUIPMENT DEALERS ASSOCIATION PAC",
-   "connected_org": "NORTH AMERICAN EQUIPMENT DEALERS ASSOCIATION",
+   "connected_org": null,
    "org_type": "T",
    "type": "N",
    "designation": "B"
@@ -63933,7 +63981,7 @@
   {
    "id": "C00894139",
    "name": "UPLIFT PAC",
-   "connected_org": null,
+   "connected_org": "MCDONALD RIVET",
    "org_type": null,
    "type": "Q",
    "designation": "D"
@@ -65429,9 +65477,9 @@
   {
    "id": "C00898379",
    "name": "THE NO KINGS PAC",
-   "connected_org": "STOP KINGS",
+   "connected_org": null,
    "org_type": null,
-   "type": "V",
+   "type": "N",
    "designation": "U"
   },
   {
@@ -65709,7 +65757,7 @@
   {
    "id": "C00899096",
    "name": "UNITED FUTURES",
-   "connected_org": "NONE",
+   "connected_org": null,
    "org_type": null,
    "type": "V",
    "designation": "U"
@@ -68573,7 +68621,7 @@
   {
    "id": "C00909242",
    "name": "MAIN STREET ACTION PAC",
-   "connected_org": "NONE",
+   "connected_org": null,
    "org_type": null,
    "type": "V",
    "designation": "U"
@@ -76173,7 +76221,7 @@
   {
    "id": "C00939074",
    "name": "GALLEGO LUJAN PADILLA VICTORY FUND",
-   "connected_org": "NONE",
+   "connected_org": null,
    "org_type": null,
    "type": "N",
    "designation": "J"
@@ -79885,7 +79933,7 @@
   {
    "id": "C00950428",
    "name": "BACKCOUNTRY PAC",
-   "connected_org": "NONE",
+   "connected_org": null,
    "org_type": null,
    "type": "O",
    "designation": "U"
@@ -80525,7 +80573,7 @@
   {
    "id": "C00952093",
    "name": "THE PROGRESS FUND",
-   "connected_org": null,
+   "connected_org": "NONE",
    "org_type": null,
    "type": "V",
    "designation": "U"
@@ -82165,7 +82213,7 @@
   {
    "id": "C00955948",
    "name": "MINNESOTANS FOR PROGRESS PAC",
-   "connected_org": "NONE",
+   "connected_org": null,
    "org_type": null,
    "type": "O",
    "designation": "U"
@@ -85821,7 +85869,7 @@
   {
    "id": "C00962753",
    "name": "SERVING FLORIDA PAC",
-   "connected_org": "NONE",
+   "connected_org": null,
    "org_type": null,
    "type": "O",
    "designation": "U"
