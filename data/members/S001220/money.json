@@ -226,6 +226,12 @@
    "total": 7500.0
   },
   {
+   "committee_id": "C00825364",
+   "name": "GLAUKOS IPAC",
+   "connected_org": null,
+   "total": 7500.0
+  },
+  {
    "committee_id": "C00077321",
    "name": "AMERICAN INSTITUTE OF CERTIFIED PUBLIC ACCOUNTANTS POLITICAL ACTION COMMITTEE",
    "connected_org": "AMERICAN INSTITUTE OF CERTIFIED PUBLIC ACCOUNTANTS",
@@ -340,6 +346,12 @@
    "total": 5000.0
   },
   {
+   "committee_id": "C00010868",
+   "name": "AMERICAN COUNCIL OF ENGINEERING COMPANIES (ACEC/PAC)",
+   "connected_org": "AMERICAN COUNCIL OF ENGINEERING COMPANIES",
+   "total": 5000.0
+  },
+  {
    "committee_id": "C00272724",
    "name": "MAYNARD NEXSEN PAC",
    "connected_org": null,
@@ -355,12 +367,6 @@
    "committee_id": "C00467431",
    "name": "THE EYE OF THE TIGER POLITICAL ACTION COMMITTEE",
    "connected_org": "SCALISE LEADERSHIP FUND",
-   "total": 5000.0
-  },
-  {
-   "committee_id": "C00825364",
-   "name": "GLAUKOS IPAC",
-   "connected_org": null,
    "total": 5000.0
   },
   {
@@ -562,12 +568,6 @@
    "total": 2500.0
   },
   {
-   "committee_id": "C00010868",
-   "name": "AMERICAN COUNCIL OF ENGINEERING COMPANIES (ACEC/PAC)",
-   "connected_org": "AMERICAN COUNCIL OF ENGINEERING COMPANIES",
-   "total": 2500.0
-  },
-  {
    "committee_id": "C00374298",
    "name": "NATIONAL PEANUT BUYING POINTS ASSOCIATION PEANUT BUYING POINT PAC",
    "connected_org": "NATIONAL PEANUT BUYING POINTS ASSOCIATION",
@@ -739,6 +739,12 @@
    "committee_id": "C00588657",
    "name": "TEXANS FOR JODEY ARRINGTON",
    "connected_org": "ARRINGTON VICTORY COMMITTEE",
+   "total": 2000.0
+  },
+  {
+   "committee_id": "C00053553",
+   "name": "NATIONAL RIFLE ASSOCIATION OF AMERICA POLITICAL VICTORY FUND",
+   "connected_org": null,
    "total": 2000.0
   },
   {
@@ -976,12 +982,6 @@
    "total": 1000.0
   },
   {
-   "committee_id": "C00053553",
-   "name": "NATIONAL RIFLE ASSOCIATION OF AMERICA POLITICAL VICTORY FUND",
-   "connected_org": null,
-   "total": 1000.0
-  },
-  {
    "committee_id": "C00287003",
    "name": "WSP USA INC. PAC",
    "connected_org": "WSP USA INC.",
@@ -1093,11 +1093,11 @@
  "pac_by_type": [
   {
    "type": "Corporate PACs",
-   "total": 484920.0
+   "total": 487420.0
   },
   {
    "type": "Trade association PACs",
-   "total": 85500.0
+   "total": 88000.0
   },
   {
    "type": "Other PACs",
@@ -1105,7 +1105,7 @@
   },
   {
    "type": "Membership group PACs",
-   "total": 39494.0
+   "total": 40494.0
   },
   {
    "type": "Leadership PACs (run by other politicians)",

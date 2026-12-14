@@ -82,6 +82,12 @@
    "total": 10000.0
   },
   {
+   "committee_id": "C00023580",
+   "name": "NATIONAL ASSOCIATION OF LETTER CARRIERS OF U.S.A. POLITICAL FUND (LETTER CARRIER POLITICAL FUND)",
+   "connected_org": "BRANCH 193 NATIONAL ASSOCIATION OF LETTER CARRIERS POLITICAL ACTION COMMITTEE",
+   "total": 10000.0
+  },
+  {
    "committee_id": "C00091561",
    "name": "NATIONAL ACTIVE AND RETIRED FEDERAL EMPLOYEES ASSOCIATION POLITICAL ACTION COM (NARFE-PAC)",
    "connected_org": "NATIONAL ACTIVE AND RETIRED FEDERAL EMPLOYEES ASSOCIATION (NARFE)",
@@ -122,6 +128,12 @@
    "name": "AMERICAN ISRAEL PUBLIC AFFAIRS COMMITTEE POLITICAL ACTION COMMITTEE",
    "connected_org": null,
    "total": 9994.0
+  },
+  {
+   "committee_id": "C00822833",
+   "name": "DEFENDING THE AMERICAN DREAM PAC",
+   "connected_org": null,
+   "total": 9000.0
   },
   {
    "committee_id": "C00365502",
@@ -238,6 +250,12 @@
    "total": 5000.0
   },
   {
+   "committee_id": "C00325092",
+   "name": "HUNTINGTON INGALLS INDUSTRIES, INC. EMPLOYEES POLITICAL ACTION COMMITTEE (HIIPAC)",
+   "connected_org": "HUNTINGTON INGALLS INDUSTRIES, INC.",
+   "total": 5000.0
+  },
+  {
    "committee_id": "C00290973",
    "name": "CLEVELAND-CLIFFS INC. POLITICAL ACTION COMMITTEE",
    "connected_org": "CLEVELAND-CLIFFS INC.",
@@ -262,21 +280,15 @@
    "total": 5000.0
   },
   {
-   "committee_id": "C00023580",
-   "name": "NATIONAL ASSOCIATION OF LETTER CARRIERS OF U.S.A. POLITICAL FUND (LETTER CARRIER POLITICAL FUND)",
-   "connected_org": "BRANCH 193 NATIONAL ASSOCIATION OF LETTER CARRIERS POLITICAL ACTION COMMITTEE",
+   "committee_id": "C00004275",
+   "name": "AMERICAN BANKERS ASSOCIATION PAC (BANKPAC)",
+   "connected_org": "AMERICAN BANKERS ASSOCIATION (ABA)",
    "total": 5000.0
   },
   {
    "committee_id": "C00248716",
    "name": "COMCAST CORPORATION & NBCUNIVERSAL POLITICAL ACTION COMMITTEE - FEDERAL",
    "connected_org": "COMCAST CORPORATION",
-   "total": 5000.0
-  },
-  {
-   "committee_id": "C00004275",
-   "name": "AMERICAN BANKERS ASSOCIATION PAC (BANKPAC)",
-   "connected_org": "AMERICAN BANKERS ASSOCIATION (ABA)",
    "total": 5000.0
   },
   {
@@ -331,12 +343,6 @@
    "committee_id": "C00623512",
    "name": "IN THE ARENA PAC",
    "connected_org": "TEAM HILL",
-   "total": 5000.0
-  },
-  {
-   "committee_id": "C00822833",
-   "name": "DEFENDING THE AMERICAN DREAM PAC",
-   "connected_org": null,
    "total": 5000.0
   },
   {
@@ -511,12 +517,6 @@
    "committee_id": "C00557793",
    "name": "BLUE ORIGIN LLC POLITICAL ACTION COMMITTEE (BLUE ORIGIN PAC)",
    "connected_org": "BLUE ORIGIN, LLC",
-   "total": 2000.0
-  },
-  {
-   "committee_id": "C00325092",
-   "name": "HUNTINGTON INGALLS INDUSTRIES, INC. EMPLOYEES POLITICAL ACTION COMMITTEE (HIIPAC)",
-   "connected_org": "HUNTINGTON INGALLS INDUSTRIES, INC.",
    "total": 2000.0
   },
   {
@@ -763,19 +763,19 @@
  "pac_by_type": [
   {
    "type": "Corporate PACs",
-   "total": 202500.0
+   "total": 205500.0
   },
   {
    "type": "Labor union PACs",
-   "total": 150500.0
+   "total": 155500.0
+  },
+  {
+   "type": "Leadership PACs (run by other politicians)",
+   "total": 50500.0
   },
   {
    "type": "Trade association PACs",
    "total": 49500.0
-  },
-  {
-   "type": "Leadership PACs (run by other politicians)",
-   "total": 46500.0
   },
   {
    "type": "Other PACs",

@@ -28,12 +28,6 @@
    "total": 10000.0
   },
   {
-   "committee_id": "C00271338",
-   "name": "AMERIPAC: THE FUND FOR A GREATER AMERICA",
-   "connected_org": "HOYER",
-   "total": 10000.0
-  },
-  {
    "committee_id": "C00617803",
    "name": "JOBS, EDUCATION, & FAMILIES FIRST  JEFF PAC",
    "connected_org": "JEFFRIES",
@@ -46,15 +40,21 @@
    "total": 10000.0
   },
   {
-   "committee_id": "C00418897",
-   "name": "VOTEVETS",
-   "connected_org": "NONE",
+   "committee_id": "C00271338",
+   "name": "AMERIPAC: THE FUND FOR A GREATER AMERICA",
+   "connected_org": "HOYER",
    "total": 10000.0
   },
   {
    "committee_id": "C00029504",
    "name": "ENGINEERS POLITICAL EDUCATION COMMITTEE (EPEC)/INTERNATIONAL UNION OF OPERATING ENGINEERS",
    "connected_org": "INTERNATIONAL UNION OF OPERATING ENGINEERS LOCAL 965 PEF",
+   "total": 10000.0
+  },
+  {
+   "committee_id": "C00418897",
+   "name": "VOTEVETS",
+   "connected_org": "NONE",
    "total": 10000.0
   },
   {
@@ -82,15 +82,15 @@
    "total": 10000.0
   },
   {
-   "committee_id": "C00344234",
-   "name": "PAC TO THE FUTURE",
-   "connected_org": "PELOSI",
-   "total": 10000.0
-  },
-  {
    "committee_id": "C00039578",
    "name": "THE COUNCIL OF INSURANCE AGENTS & BROKERS POLITICAL ACTION COMMITTEE",
    "connected_org": "COUNCIL OF INSURANCE AGENTS & BROKERS",
+   "total": 10000.0
+  },
+  {
+   "committee_id": "C00344234",
+   "name": "PAC TO THE FUTURE",
+   "connected_org": "PELOSI",
    "total": 10000.0
   },
   {
@@ -178,6 +178,18 @@
    "total": 9500.0
   },
   {
+   "committee_id": "C00238725",
+   "name": "NATIONAL AIR TRAFFIC CONTROLLERS ASSOCIATION PAC",
+   "connected_org": "NATIONAL AIR TRAFFIC CONTROLLERS ASSOCIATION",
+   "total": 8500.0
+  },
+  {
+   "committee_id": "C00546234",
+   "name": "LEIDOS INC. POLITICAL ACTION COMMITTEE",
+   "connected_org": "LEIDOS, INC.",
+   "total": 8500.0
+  },
+  {
    "committee_id": "C00762369",
    "name": "SUMMITT PAC",
    "connected_org": "CRAIG",
@@ -193,18 +205,6 @@
    "committee_id": "C00569871",
    "name": "DOING RIGHT - RESULTS ACTION UNITY LEADERSHIP PAC",
    "connected_org": null,
-   "total": 7500.0
-  },
-  {
-   "committee_id": "C00238725",
-   "name": "NATIONAL AIR TRAFFIC CONTROLLERS ASSOCIATION PAC",
-   "connected_org": "NATIONAL AIR TRAFFIC CONTROLLERS ASSOCIATION",
-   "total": 7500.0
-  },
-  {
-   "committee_id": "C00546234",
-   "name": "LEIDOS INC. POLITICAL ACTION COMMITTEE",
-   "connected_org": "LEIDOS, INC.",
    "total": 7500.0
   },
   {
@@ -262,6 +262,12 @@
    "total": 6500.0
   },
   {
+   "committee_id": "C00655423",
+   "name": "BRIDGE THE GAP PAC",
+   "connected_org": "SCHNEIDER",
+   "total": 6000.0
+  },
+  {
    "committee_id": "C00580068",
    "name": "PROGRESSIVE TURNOUT PROJECT",
    "connected_org": "STOP THESE OPPRESSIVE PEOPLE: TYRANTS RACISTS UNQUALIFIEDS MISOGYNISTS PROPAGANDISTS (STOP TRUMP)",
@@ -286,6 +292,12 @@
    "total": 6000.0
   },
   {
+   "committee_id": "C00369751",
+   "name": "DELL TECHNOLOGIES, INC. POLITICAL ACTION COMMITTEE",
+   "connected_org": null,
+   "total": 6000.0
+  },
+  {
    "committee_id": "C00012880",
    "name": "AMERICAN PHYSICAL THERAPY ASSOCIATION PHYSICAL THERAPY POLITICAL ACTION COMMITTEE (PT-PAC)",
    "connected_org": "AMERICAN PHYSICAL THERAPY ASSOCIATION",
@@ -302,12 +314,6 @@
    "name": "SECURE PROGRESS",
    "connected_org": "HELMER",
    "total": 5450.0
-  },
-  {
-   "committee_id": "C00655423",
-   "name": "BRIDGE THE GAP PAC",
-   "connected_org": "SCHNEIDER",
-   "total": 5000.0
   },
   {
    "committee_id": "C00252940",
@@ -340,12 +346,6 @@
    "total": 5000.0
   },
   {
-   "committee_id": "C00495028",
-   "name": "HMP",
-   "connected_org": "MINNESOTA SECOND DISTRICT VICTORY COMMITTEE",
-   "total": 5000.0
-  },
-  {
    "committee_id": "C00013342",
    "name": "UNITED MINE WORKERS OF AMERICA - COAL MINERS POLITICAL ACTION COMMITTEE",
    "connected_org": "UNITED MINE WORKERS OF AMERICA - COAL MINERS POLITICAL ACTION COMMITTEE",
@@ -358,21 +358,33 @@
    "total": 5000.0
   },
   {
-   "committee_id": "C00880062",
-   "name": "ELECT DEMS NOW PAC",
-   "connected_org": null,
-   "total": 5000.0
-  },
-  {
    "committee_id": "C00088591",
    "name": "EMPLOYEES OF NORTHROP GRUMMAN CORPORATION PAC",
    "connected_org": "NORTHROP GRUMMAN CORPORATION",
    "total": 5000.0
   },
   {
+   "committee_id": "C00248716",
+   "name": "COMCAST CORPORATION & NBCUNIVERSAL POLITICAL ACTION COMMITTEE - FEDERAL",
+   "connected_org": "COMCAST CORPORATION",
+   "total": 5000.0
+  },
+  {
+   "committee_id": "C00880062",
+   "name": "ELECT DEMS NOW PAC",
+   "connected_org": null,
+   "total": 5000.0
+  },
+  {
    "committee_id": "C00589309",
    "name": "BLUE MOMENTUM PAC",
    "connected_org": "LIEU",
+   "total": 5000.0
+  },
+  {
+   "committee_id": "C00495028",
+   "name": "HMP",
+   "connected_org": "MINNESOTA SECOND DISTRICT VICTORY COMMITTEE",
    "total": 5000.0
   },
   {
@@ -421,6 +433,12 @@
    "committee_id": "C00027342",
    "name": "INTERNATIONAL BROTHERHOOD OF ELECTRICAL WORKERS POLITICAL ACTION COMMITTEE",
    "connected_org": "INTERNATIONAL BROTHERHOOD OF ELECTRICAL WORKERS",
+   "total": 5000.0
+  },
+  {
+   "committee_id": "C00023580",
+   "name": "NATIONAL ASSOCIATION OF LETTER CARRIERS OF U.S.A. POLITICAL FUND (LETTER CARRIER POLITICAL FUND)",
+   "connected_org": "BRANCH 193 NATIONAL ASSOCIATION OF LETTER CARRIERS POLITICAL ACTION COMMITTEE",
    "total": 5000.0
   },
   {
@@ -532,6 +550,12 @@
    "total": 3500.0
   },
   {
+   "committee_id": "C00079541",
+   "name": "REPRODUCTIVE FREEDOM FOR ALL PAC",
+   "connected_org": null,
+   "total": 3500.0
+  },
+  {
    "committee_id": "C00466813",
    "name": "HUMANE WORLD ACTION FUND POLITICAL ACTION COMMITTEE",
    "connected_org": "HUMANE WORLD ACTION FUND",
@@ -541,12 +565,6 @@
    "committee_id": "C00300418",
    "name": "SCIENCE APPLICATIONS INTERNATIONAL CORPORATION VOLUNTARY POLITICAL ACTION COMMITTEE",
    "connected_org": "SCIENCE APPLICATIONS INTERNATIONAL CORPORATION",
-   "total": 3500.0
-  },
-  {
-   "committee_id": "C00369751",
-   "name": "DELL TECHNOLOGIES, INC. POLITICAL ACTION COMMITTEE",
-   "connected_org": null,
    "total": 3500.0
   },
   {
@@ -736,12 +754,6 @@
    "total": 2695.0
   },
   {
-   "committee_id": "C00079541",
-   "name": "REPRODUCTIVE FREEDOM FOR ALL PAC",
-   "connected_org": null,
-   "total": 2500.0
-  },
-  {
    "committee_id": "C00267849",
    "name": "ALLIED PILOTS ASSOCIATION POLITICAL ACTION COMMITTEE",
    "connected_org": "ALLIED PILOTS ASSOCIATION",
@@ -787,12 +799,6 @@
    "committee_id": "C00073056",
    "name": "MASTERS, MATES AND PILOTS POLITICAL CONTRIBUTION FUND",
    "connected_org": "MASTERS, MATES AND PILOTS POLITICAL CONTRIBUTION FUND",
-   "total": 2500.0
-  },
-  {
-   "committee_id": "C00248716",
-   "name": "COMCAST CORPORATION & NBCUNIVERSAL POLITICAL ACTION COMMITTEE - FEDERAL",
-   "connected_org": "COMCAST CORPORATION",
    "total": 2500.0
   },
   {
@@ -976,15 +982,15 @@
    "total": 2000.0
   },
   {
-   "committee_id": "C00670034",
-   "name": "SHARICE FOR CONGRESS",
-   "connected_org": "NADLER VICTORY FUND",
-   "total": 2000.0
-  },
-  {
    "committee_id": "C00656132",
    "name": "SERVING OUR COUNTRY (SOC) PAC",
    "connected_org": "CARBAJAL",
+   "total": 2000.0
+  },
+  {
+   "committee_id": "C00670034",
+   "name": "SHARICE FOR CONGRESS",
+   "connected_org": "NADLER VICTORY FUND",
    "total": 2000.0
   },
   {
@@ -1086,6 +1092,12 @@
   {
    "committee_id": "C00757344",
    "name": "MAKING A DIFFERENCE PAC",
+   "connected_org": null,
+   "total": 2000.0
+  },
+  {
+   "committee_id": "C00765198",
+   "name": "LEADING PEOPLE FORWARD PAC",
    "connected_org": null,
    "total": 2000.0
   },
@@ -1222,6 +1234,12 @@
    "total": 2000.0
   },
   {
+   "committee_id": "C00881052",
+   "name": "O PAC",
+   "connected_org": null,
+   "total": 1500.0
+  },
+  {
    "committee_id": "C00692590",
    "name": "SUNSHINE ORGANIZATION FOR TREMENDOUS OPPORTUNITIES PAC",
    "connected_org": "SOTO",
@@ -1282,15 +1300,15 @@
    "total": 1250.0
   },
   {
-   "committee_id": "C00786822",
-   "name": "MAXWELL ALEJANDRO FROST FOR CONGRESS",
-   "connected_org": "MADSOUL VICTORY FUND",
-   "total": 1000.0
-  },
-  {
    "committee_id": "C00787812",
    "name": "NIKKI FOR CONGRESS",
    "connected_org": "BUDZINSKI VICTORY FUND",
+   "total": 1000.0
+  },
+  {
+   "committee_id": "C00786822",
+   "name": "MAXWELL ALEJANDRO FROST FOR CONGRESS",
+   "connected_org": "MADSOUL VICTORY FUND",
    "total": 1000.0
   },
   {
@@ -1315,12 +1333,6 @@
    "committee_id": "C00446674",
    "name": "WESTERN SUGAR COOPERATIVE PAC",
    "connected_org": "WESTERN SUGAR COOPERATIVE",
-   "total": 1000.0
-  },
-  {
-   "committee_id": "C00881052",
-   "name": "O PAC",
-   "connected_org": null,
    "total": 1000.0
   },
   {
@@ -1464,12 +1476,6 @@
   {
    "committee_id": "C00892463",
    "name": "THE BLUE RESISTANCE",
-   "connected_org": null,
-   "total": 1000.0
-  },
-  {
-   "committee_id": "C00765198",
-   "name": "LEADING PEOPLE FORWARD PAC",
    "connected_org": null,
    "total": 1000.0
   },
@@ -1813,11 +1819,11 @@
  "pac_by_type": [
   {
    "type": "Leadership PACs (run by other politicians)",
-   "total": 202750.0
+   "total": 205250.0
   },
   {
    "type": "Corporate PACs",
-   "total": 190535.0
+   "total": 196535.0
   },
   {
    "type": "Other PACs",
@@ -1825,7 +1831,7 @@
   },
   {
    "type": "Labor union PACs",
-   "total": 153000.0
+   "total": 159000.0
   },
   {
    "type": "Trade association PACs",
@@ -1833,7 +1839,7 @@
   },
   {
    "type": "Membership group PACs",
-   "total": 74500.0
+   "total": 75500.0
   },
   {
    "type": "Other candidates’ campaigns",

@@ -28,12 +28,6 @@
    "total": 5000.0
   },
   {
-   "committee_id": "C00113241",
-   "name": "NATIONAL APARTMENT ASSOCIATION POLITICAL ACTION COMMITTEE",
-   "connected_org": "NATIONAL APARTMENT ASSOCIATION",
-   "total": 5000.0
-  },
-  {
    "committee_id": "C00012245",
    "name": "UBS AMERICAS INC. POLITICAL ACTION COMMITTEE (UBS PAC)",
    "connected_org": "UBS AMERICAS INC.",
@@ -112,15 +106,15 @@
    "total": 2500.0
   },
   {
-   "committee_id": "C00303024",
-   "name": "LOCKHEED MARTIN CORPORATION EMPLOYEES' POLITICAL ACTION COMMITTEE",
-   "connected_org": "LOCKHEED MARTIN CORPORATION",
-   "total": 2500.0
-  },
-  {
    "committee_id": "C00130773",
    "name": "NATIONAL MULTIFAMILY HOUSING COUNCIL AND REAL ESTATE TECHNOLOGY AND TRANSFORMATION CENTER POLITICAL ACTION COMMITTEE (NMHC PAC)",
    "connected_org": "NATIONAL MULTIFAMILY HOUSING COUNCIL",
+   "total": 2500.0
+  },
+  {
+   "committee_id": "C00303024",
+   "name": "LOCKHEED MARTIN CORPORATION EMPLOYEES' POLITICAL ACTION COMMITTEE",
+   "connected_org": "LOCKHEED MARTIN CORPORATION",
    "total": 2500.0
   },
   {
@@ -220,15 +214,15 @@
    "total": 2500.0
   },
   {
-   "committee_id": "C00030718",
-   "name": "NATIONAL ASSOCIATION OF REALTORS POLITICAL ACTION COMMITTEE",
-   "connected_org": "NATIONAL ASSOCIATION OF REALTORS",
-   "total": 2000.0
-  },
-  {
    "committee_id": "C00542365",
    "name": "TOYOTA MOTOR NORTH AMERICA, INC POLITICAL ACTION COMMITTEE (TOYOTA/LEXUS PAC)",
    "connected_org": "TOYOTA MOTOR NORTH AMERICA, INC",
+   "total": 2000.0
+  },
+  {
+   "committee_id": "C00030718",
+   "name": "NATIONAL ASSOCIATION OF REALTORS POLITICAL ACTION COMMITTEE",
+   "connected_org": "NATIONAL ASSOCIATION OF REALTORS",
    "total": 2000.0
   },
   {
@@ -436,14 +430,14 @@
    "total": 1000.0
   },
   {
-   "committee_id": "C00457234",
-   "name": "MARSH & MCLENNAN COMPANIES, INC. POLITICAL ACTION COMMITTEE (MARSH PAC)",
+   "committee_id": "C00053553",
+   "name": "NATIONAL RIFLE ASSOCIATION OF AMERICA POLITICAL VICTORY FUND",
    "connected_org": null,
    "total": 1000.0
   },
   {
-   "committee_id": "C00053553",
-   "name": "NATIONAL RIFLE ASSOCIATION OF AMERICA POLITICAL VICTORY FUND",
+   "committee_id": "C00457234",
+   "name": "MARSH & MCLENNAN COMPANIES, INC. POLITICAL ACTION COMMITTEE (MARSH PAC)",
    "connected_org": null,
    "total": 1000.0
   },
@@ -457,6 +451,12 @@
    "committee_id": "C00749481",
    "name": "RAPTOR PAC",
    "connected_org": "PFLUGER VICTORY FUND",
+   "total": 0.0
+  },
+  {
+   "committee_id": "C00113241",
+   "name": "NATIONAL APARTMENT ASSOCIATION POLITICAL ACTION COMMITTEE",
+   "connected_org": "NATIONAL APARTMENT ASSOCIATION",
    "total": 0.0
   },
   {
@@ -497,7 +497,7 @@
   },
   {
    "type": "Trade association PACs",
-   "total": 53500.0
+   "total": 48500.0
   },
   {
    "type": "Membership group PACs",

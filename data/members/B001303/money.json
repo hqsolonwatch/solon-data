@@ -82,15 +82,15 @@
    "total": 5000.0
   },
   {
-   "committee_id": "C00764233",
-   "name": "DEFEND THE VOTE",
-   "connected_org": "DEFEND THE VOTE LEADERSHIP FUND",
-   "total": 5000.0
-  },
-  {
    "committee_id": "C00859637",
    "name": "OPTIVER AMERICAS LLC PAC (OPTIVER PAC)",
    "connected_org": null,
+   "total": 5000.0
+  },
+  {
+   "committee_id": "C00764233",
+   "name": "DEFEND THE VOTE",
+   "connected_org": "DEFEND THE VOTE LEADERSHIP FUND",
    "total": 5000.0
   },
   {
@@ -169,6 +169,12 @@
    "committee_id": "C00033969",
    "name": "NOVARTIS CORPORATION POLITICAL ACTION COMMITTEE",
    "connected_org": "NOVARTIS CORPORATION",
+   "total": 4500.0
+  },
+  {
+   "committee_id": "C00830208",
+   "name": "GE HEALTHCARE TECHNOLOGIES INC. PAC",
+   "connected_org": "GE HEALTHCARE TECHNOLOGIES INC.",
    "total": 4500.0
   },
   {
@@ -388,6 +394,12 @@
    "total": 2500.0
   },
   {
+   "committee_id": "C00695254",
+   "name": "BALLARD SPAHR LLP PAC",
+   "connected_org": null,
+   "total": 2500.0
+  },
+  {
    "committee_id": "C00250027",
    "name": "KIRBY CORPORATION POLITICAL ACTION COMMITTEE",
    "connected_org": "KIRBY CORPORATION",
@@ -403,6 +415,12 @@
    "committee_id": "C00227744",
    "name": "ERNST & YOUNG POLITICAL ACTION COMMITTEE",
    "connected_org": null,
+   "total": 2500.0
+  },
+  {
+   "committee_id": "C00450056",
+   "name": "INDEPENDENCE BLUE CROSS LLC PAC",
+   "connected_org": "AMERIHEALTH, INC.",
    "total": 2500.0
   },
   {
@@ -445,12 +463,6 @@
    "committee_id": "C00390583",
    "name": "BHFS-E, PC PAC (BROWNSTEIN HYATT FARBER SCHRECK POLITICAL ACTION COMMITTEE)",
    "connected_org": "BHFS-E, PC",
-   "total": 2000.0
-  },
-  {
-   "committee_id": "C00830208",
-   "name": "GE HEALTHCARE TECHNOLOGIES INC. PAC",
-   "connected_org": "GE HEALTHCARE TECHNOLOGIES INC.",
    "total": 2000.0
   },
   {
@@ -694,15 +706,15 @@
    "total": 1000.0
   },
   {
-   "committee_id": "C00238725",
-   "name": "NATIONAL AIR TRAFFIC CONTROLLERS ASSOCIATION PAC",
-   "connected_org": "NATIONAL AIR TRAFFIC CONTROLLERS ASSOCIATION",
-   "total": 1000.0
-  },
-  {
    "committee_id": "C00038604",
    "name": "AMERICAN FINANCIAL SERVICES ASSOCIATION PAC",
    "connected_org": "AMERICAN FINANCIAL SERVICES ASSOCIATION",
+   "total": 1000.0
+  },
+  {
+   "committee_id": "C00238725",
+   "name": "NATIONAL AIR TRAFFIC CONTROLLERS ASSOCIATION PAC",
+   "connected_org": "NATIONAL AIR TRAFFIC CONTROLLERS ASSOCIATION",
    "total": 1000.0
   },
   {
@@ -760,6 +772,12 @@
    "total": 1000.0
   },
   {
+   "committee_id": "C00722165",
+   "name": "ELANCO US INC. POLITICAL ACTION COMMITTEE ('ELANCO PAC')",
+   "connected_org": null,
+   "total": 1000.0
+  },
+  {
    "committee_id": "C00074096",
    "name": "DOW INC. PAC (DOWPAC)",
    "connected_org": "DOW INC.",
@@ -811,7 +829,7 @@
  "pac_by_type": [
   {
    "type": "Corporate PACs",
-   "total": 223500.0
+   "total": 229500.0
   },
   {
    "type": "Trade association PACs",
@@ -823,7 +841,7 @@
   },
   {
    "type": "Other PACs",
-   "total": 16000.0
+   "total": 18500.0
   },
   {
    "type": "Labor union PACs",

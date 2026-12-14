@@ -52,6 +52,12 @@
    "total": 10000.0
   },
   {
+   "committee_id": "C00193631",
+   "name": "THE FARM CREDIT COUNCIL POLITICAL ACTION COMMITTEE",
+   "connected_org": "THE FARM CREDIT COUNCIL",
+   "total": 10000.0
+  },
+  {
    "committee_id": "C00394650",
    "name": "JBS USA FOOD COMPANY PAC",
    "connected_org": null,
@@ -133,12 +139,6 @@
    "committee_id": "C00013342",
    "name": "UNITED MINE WORKERS OF AMERICA - COAL MINERS POLITICAL ACTION COMMITTEE",
    "connected_org": "UNITED MINE WORKERS OF AMERICA - COAL MINERS POLITICAL ACTION COMMITTEE",
-   "total": 7500.0
-  },
-  {
-   "committee_id": "C00193631",
-   "name": "THE FARM CREDIT COUNCIL POLITICAL ACTION COMMITTEE",
-   "connected_org": "THE FARM CREDIT COUNCIL",
    "total": 7500.0
   },
   {
@@ -484,6 +484,18 @@
    "total": 3500.0
   },
   {
+   "committee_id": "C00274431",
+   "name": "UNITEDHEALTH GROUP INCORPORATED PAC (UNITEDHEALTH GROUP PAC)",
+   "connected_org": "UNITEDHEALTH GROUP INCORPORATED",
+   "total": 3500.0
+  },
+  {
+   "committee_id": "C00248716",
+   "name": "COMCAST CORPORATION & NBCUNIVERSAL POLITICAL ACTION COMMITTEE - FEDERAL",
+   "connected_org": "COMCAST CORPORATION",
+   "total": 3500.0
+  },
+  {
    "committee_id": "C00361758",
    "name": "T-MOBILE US, INC.  POLITICAL ACTION COMMITTEE (T-PAC)",
    "connected_org": "T-MOBILE US, INC.  POLITICAL ACTION COMMITTEE (T-PAC)",
@@ -706,6 +718,12 @@
    "total": 2500.0
   },
   {
+   "committee_id": "C00771238",
+   "name": "DEFEND THE DREAM",
+   "connected_org": "PADILLA",
+   "total": 2500.0
+  },
+  {
    "committee_id": "C00616938",
    "name": "HAIER US APPLIANCE SOLUTIONS, INC., DBA GE APPLIANCES POLITICAL ACTION COMMITTEE",
    "connected_org": null,
@@ -742,15 +760,15 @@
    "total": 2426.0
   },
   {
-   "committee_id": "C00170258",
-   "name": "NATIONAL ASSOCIATION OF MUTUAL INSURANCE COMPANIES PAC",
-   "connected_org": "NATIONAL ASSOCIATION OF MUTUAL INSURANCE COMPANIES",
-   "total": 2000.0
-  },
-  {
    "committee_id": "C00002972",
    "name": "NATIONAL RURAL ELECTRIC COOPERATIVE ASSOCIATION AMERICA'S ELECTRIC COOPERATIVES PAC",
    "connected_org": "NATIONAL RURAL ELECTRIC COOPERATIVE ASSOCIATION (NRECA)",
+   "total": 2000.0
+  },
+  {
+   "committee_id": "C00170258",
+   "name": "NATIONAL ASSOCIATION OF MUTUAL INSURANCE COMPANIES PAC",
+   "connected_org": "NATIONAL ASSOCIATION OF MUTUAL INSURANCE COMPANIES",
    "total": 2000.0
   },
   {
@@ -1030,15 +1048,15 @@
    "total": 1000.0
   },
   {
-   "committee_id": "C00894881",
-   "name": "DEMOCRATS WIN FUND",
-   "connected_org": "DEMOCRATS WIN FUND ACTION",
-   "total": 1000.0
-  },
-  {
    "committee_id": "C00340943",
    "name": "DAVITA INC. POLITICAL ACTION COMMITTEE (DAPAC)",
    "connected_org": "DAVITA INC.",
+   "total": 1000.0
+  },
+  {
+   "committee_id": "C00894881",
+   "name": "DEMOCRATS WIN FUND",
+   "connected_org": "DEMOCRATS WIN FUND ACTION",
    "total": 1000.0
   },
   {
@@ -1075,12 +1093,6 @@
    "committee_id": "C00216127",
    "name": "DENTONS US LLP PAC",
    "connected_org": null,
-   "total": 1000.0
-  },
-  {
-   "committee_id": "C00274431",
-   "name": "UNITEDHEALTH GROUP INCORPORATED PAC (UNITEDHEALTH GROUP PAC)",
-   "connected_org": "UNITEDHEALTH GROUP INCORPORATED",
    "total": 1000.0
   },
   {
@@ -1213,7 +1225,7 @@
  "pac_by_type": [
   {
    "type": "Corporate PACs",
-   "total": 295724.0
+   "total": 301724.0
   },
   {
    "type": "Labor union PACs",
@@ -1221,7 +1233,7 @@
   },
   {
    "type": "Trade association PACs",
-   "total": 131951.0
+   "total": 134451.0
   },
   {
    "type": "Other PACs",
@@ -1237,7 +1249,7 @@
   },
   {
    "type": "Leadership PACs (run by other politicians)",
-   "total": 8000.0
+   "total": 10500.0
   },
   {
    "type": "Other candidates’ campaigns",

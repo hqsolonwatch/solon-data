@@ -574,6 +574,12 @@
    "total": 3500.0
   },
   {
+   "committee_id": "C00734012",
+   "name": "ASCO ASSOCIATION POLITICAL ACTION COMMITTEE (ASCO ASSOCIATION PAC)",
+   "connected_org": "ASCO ASSOCIATION",
+   "total": 3500.0
+  },
+  {
    "committee_id": "C00448324",
    "name": "SMITHS GROUP SERVICES CORPORATION POLITICAL ACTION COMMITTEE",
    "connected_org": null,
@@ -610,15 +616,15 @@
    "total": 3000.0
   },
   {
-   "committee_id": "C00030718",
-   "name": "NATIONAL ASSOCIATION OF REALTORS POLITICAL ACTION COMMITTEE",
-   "connected_org": "NATIONAL ASSOCIATION OF REALTORS",
-   "total": 3000.0
-  },
-  {
    "committee_id": "C00303024",
    "name": "LOCKHEED MARTIN CORPORATION EMPLOYEES' POLITICAL ACTION COMMITTEE",
    "connected_org": "LOCKHEED MARTIN CORPORATION",
+   "total": 3000.0
+  },
+  {
+   "committee_id": "C00030718",
+   "name": "NATIONAL ASSOCIATION OF REALTORS POLITICAL ACTION COMMITTEE",
+   "connected_org": "NATIONAL ASSOCIATION OF REALTORS",
    "total": 3000.0
   },
   {
@@ -628,21 +634,27 @@
    "total": 3000.0
   },
   {
-   "committee_id": "C00384354",
-   "name": "MICHIGAN SUGAR COMPANY GROWERS POLITICAL ACTION COMMITTEE",
-   "connected_org": "MICHIGAN SUGAR COMPANY GROWERS ASSOCIATION",
-   "total": 3000.0
-  },
-  {
    "committee_id": "C00002972",
    "name": "NATIONAL RURAL ELECTRIC COOPERATIVE ASSOCIATION AMERICA'S ELECTRIC COOPERATIVES PAC",
    "connected_org": "NATIONAL RURAL ELECTRIC COOPERATIVE ASSOCIATION (NRECA)",
    "total": 3000.0
   },
   {
+   "committee_id": "C00384354",
+   "name": "MICHIGAN SUGAR COMPANY GROWERS POLITICAL ACTION COMMITTEE",
+   "connected_org": "MICHIGAN SUGAR COMPANY GROWERS ASSOCIATION",
+   "total": 3000.0
+  },
+  {
    "committee_id": "C00385039",
    "name": "NUTRIEN AG SOLUTIONS EMPLOYEE CITIZENSHIP FUND POLITICAL ACTION COMMITTEE  ('NUTRIEN CITIZENSHIP FUND PAC')",
    "connected_org": "NUTRIEN AG SOLUTIONS",
+   "total": 3000.0
+  },
+  {
+   "committee_id": "C00021972",
+   "name": "PHARMACEUTICAL RESEARCH & MANUFACTURERS OF AMERICA BETTER GOVERNMENT COMMITTEE",
+   "connected_org": "PHARMACEUTICAL RESEARCH & MANUFACTURERS OF AMERICA",
    "total": 3000.0
   },
   {
@@ -1030,12 +1042,6 @@
    "total": 2000.0
   },
   {
-   "committee_id": "C00021972",
-   "name": "PHARMACEUTICAL RESEARCH & MANUFACTURERS OF AMERICA BETTER GOVERNMENT COMMITTEE",
-   "connected_org": "PHARMACEUTICAL RESEARCH & MANUFACTURERS OF AMERICA",
-   "total": 2000.0
-  },
-  {
    "committee_id": "C00381954",
    "name": "ATMOS ENERGY CORPORATION PAC",
    "connected_org": "ATMOS ENERGY CORPORATION",
@@ -1084,14 +1090,14 @@
    "total": 2000.0
   },
   {
-   "committee_id": "C00550491",
-   "name": "THOMPSON COBURN POLITICAL ACTION COMMITTEE",
+   "committee_id": "C00379768",
+   "name": "EXPERIAN NORTH AMERICA, INC POLITICAL ACTION COMMITTEE (EXPERIAN PAC)",
    "connected_org": null,
    "total": 2000.0
   },
   {
-   "committee_id": "C00379768",
-   "name": "EXPERIAN NORTH AMERICA, INC POLITICAL ACTION COMMITTEE (EXPERIAN PAC)",
+   "committee_id": "C00550491",
+   "name": "THOMPSON COBURN POLITICAL ACTION COMMITTEE",
    "connected_org": null,
    "total": 2000.0
   },
@@ -1234,12 +1240,6 @@
    "total": 1000.0
   },
   {
-   "committee_id": "C00734012",
-   "name": "ASCO ASSOCIATION POLITICAL ACTION COMMITTEE (ASCO ASSOCIATION PAC)",
-   "connected_org": "ASCO ASSOCIATION",
-   "total": 1000.0
-  },
-  {
    "committee_id": "C00503847",
    "name": "TEXAS CORN PAC OF THE TEXAS CORN PRODUCERS ASSOCIATION",
    "connected_org": "TEXAS CORN PRODUCERS ASSOCIATION",
@@ -1354,15 +1354,15 @@
    "total": 1000.0
   },
   {
-   "committee_id": "C00444885",
-   "name": "ASTELLAS US LLC PAC (ASTELLAS PAC)",
-   "connected_org": "ASTELLAS US LLC",
-   "total": 1000.0
-  },
-  {
    "committee_id": "C00172833",
    "name": "AMERICAN ASSOCIATION OF CROP INSURERS PAC",
    "connected_org": "AMERICAN ASSOCIATION OF CROP INSURERS",
+   "total": 1000.0
+  },
+  {
+   "committee_id": "C00444885",
+   "name": "ASTELLAS US LLC PAC (ASTELLAS PAC)",
+   "connected_org": "ASTELLAS US LLC",
    "total": 1000.0
   },
   {
@@ -1540,27 +1540,27 @@
    "total": 1000.0
   },
   {
-   "committee_id": "C00245548",
-   "name": "NATIONAL MARINE MANUFACTURERS ASSOCIATION AND MARINE RETAILERS ASSOCIATION BOAT PAC",
-   "connected_org": "NATIONAL MARINE MANUFACTURERS ASSOCIATION",
-   "total": 1000.0
-  },
-  {
    "committee_id": "C00236414",
    "name": "TRANSAMERICA CORPORATION PAC",
    "connected_org": "TRANSAMERICA",
    "total": 1000.0
   },
   {
-   "committee_id": "C00169821",
-   "name": "TYSON FOODS INC POLITICAL ACTION COMMITTEE (TYPAC)",
-   "connected_org": "TYSON FOODS INC.",
+   "committee_id": "C00245548",
+   "name": "NATIONAL MARINE MANUFACTURERS ASSOCIATION AND MARINE RETAILERS ASSOCIATION BOAT PAC",
+   "connected_org": "NATIONAL MARINE MANUFACTURERS ASSOCIATION",
    "total": 1000.0
   },
   {
    "committee_id": "C00490235",
    "name": "AMERICA'S FUTURE, TOGETHER",
    "connected_org": null,
+   "total": 1000.0
+  },
+  {
+   "committee_id": "C00169821",
+   "name": "TYSON FOODS INC POLITICAL ACTION COMMITTEE (TYPAC)",
+   "connected_org": "TYSON FOODS INC.",
    "total": 1000.0
   },
   {
@@ -1709,7 +1709,7 @@
   },
   {
    "type": "Trade association PACs",
-   "total": 219000.0
+   "total": 220000.0
   },
   {
    "type": "Other PACs",
@@ -1717,7 +1717,7 @@
   },
   {
    "type": "Membership group PACs",
-   "total": 83994.0
+   "total": 86494.0
   },
   {
    "type": "Leadership PACs (run by other politicians)",

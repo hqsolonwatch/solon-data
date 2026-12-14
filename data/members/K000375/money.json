@@ -256,6 +256,12 @@
    "total": 2500.0
   },
   {
+   "committee_id": "C00546234",
+   "name": "LEIDOS INC. POLITICAL ACTION COMMITTEE",
+   "connected_org": "LEIDOS, INC.",
+   "total": 2500.0
+  },
+  {
    "committee_id": "C00832576",
    "name": "PATRIOT PAC",
    "connected_org": "RYAN",
@@ -295,6 +301,12 @@
    "committee_id": "C00838060",
    "name": "GABE AMO FOR CONGRESS",
    "connected_org": "NONE",
+   "total": 2000.0
+  },
+  {
+   "committee_id": "C00023580",
+   "name": "NATIONAL ASSOCIATION OF LETTER CARRIERS OF U.S.A. POLITICAL FUND (LETTER CARRIER POLITICAL FUND)",
+   "connected_org": "BRANCH 193 NATIONAL ASSOCIATION OF LETTER CARRIERS POLITICAL ACTION COMMITTEE",
    "total": 2000.0
   },
   {
@@ -376,12 +388,6 @@
    "total": 1000.0
   },
   {
-   "committee_id": "C00023580",
-   "name": "NATIONAL ASSOCIATION OF LETTER CARRIERS OF U.S.A. POLITICAL FUND (LETTER CARRIER POLITICAL FUND)",
-   "connected_org": "BRANCH 193 NATIONAL ASSOCIATION OF LETTER CARRIERS POLITICAL ACTION COMMITTEE",
-   "total": 1000.0
-  },
-  {
    "committee_id": "C00001636",
    "name": "SMART TD PAC",
    "connected_org": "SMART TD",
@@ -415,11 +421,11 @@
  "pac_by_type": [
   {
    "type": "Labor union PACs",
-   "total": 85500.0
+   "total": 86500.0
   },
   {
    "type": "Corporate PACs",
-   "total": 53500.0
+   "total": 56000.0
   },
   {
    "type": "Trade association PACs",

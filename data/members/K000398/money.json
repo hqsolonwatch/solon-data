@@ -28,12 +28,6 @@
    "total": 10000.0
   },
   {
-   "committee_id": "C00075820",
-   "name": "NRCC",
-   "connected_org": "COLE COMBINED COMMITTEE",
-   "total": 10000.0
-  },
-  {
    "committee_id": "C00639229",
    "name": "AMERICAN REVIVAL PAC",
    "connected_org": null,
@@ -49,6 +43,12 @@
    "committee_id": "C00467431",
    "name": "THE EYE OF THE TIGER POLITICAL ACTION COMMITTEE",
    "connected_org": "SCALISE LEADERSHIP FUND",
+   "total": 10000.0
+  },
+  {
+   "committee_id": "C00075820",
+   "name": "NRCC",
+   "connected_org": "COLE COMBINED COMMITTEE",
    "total": 10000.0
   },
   {
@@ -79,6 +79,12 @@
    "committee_id": "C00749481",
    "name": "RAPTOR PAC",
    "connected_org": "PFLUGER VICTORY FUND",
+   "total": 10000.0
+  },
+  {
+   "committee_id": "C00426775",
+   "name": "CHARTER COMMUNICATIONS INC. POLITICAL ACTION COMMITTEE",
+   "connected_org": "CHARTER COMMUNICATIONS INC.",
    "total": 10000.0
   },
   {
@@ -268,12 +274,6 @@
    "total": 7500.0
   },
   {
-   "committee_id": "C00426775",
-   "name": "CHARTER COMMUNICATIONS INC. POLITICAL ACTION COMMITTEE",
-   "connected_org": "CHARTER COMMUNICATIONS INC.",
-   "total": 7500.0
-  },
-  {
    "committee_id": "C00383489",
    "name": "PUBLIC SERVICE ENTERPRISE GROUP INC. POLITICAL ACTION COMMITTEE (PEGPAC)",
    "connected_org": "PUBLIC SERVICE ENTERPRISE GROUP",
@@ -367,6 +367,18 @@
    "committee_id": "C00428623",
    "name": "GOOGLE LLC NETPAC",
    "connected_org": "GOOGLE LLC",
+   "total": 6000.0
+  },
+  {
+   "committee_id": "C00040394",
+   "name": "THE WILLIAMS COMPANIES, INC. POLITICAL ACTION COMMITTEE",
+   "connected_org": "THE WILLIAMS COMPANIES, INC.",
+   "total": 6000.0
+  },
+  {
+   "committee_id": "C00116020",
+   "name": "VULCAN MATERIALS COMPANY POLITICAL ACTION COMMITTEE",
+   "connected_org": "VULCAN MATERIALS COMPANY",
    "total": 6000.0
   },
   {
@@ -481,12 +493,6 @@
    "committee_id": "C00631051",
    "name": "ABRAHAM LINCOLN PAC",
    "connected_org": null,
-   "total": 5000.0
-  },
-  {
-   "committee_id": "C00116020",
-   "name": "VULCAN MATERIALS COMPANY POLITICAL ACTION COMMITTEE",
-   "connected_org": "VULCAN MATERIALS COMPANY",
    "total": 5000.0
   },
   {
@@ -694,12 +700,6 @@
    "total": 4000.0
   },
   {
-   "committee_id": "C00394957",
-   "name": "SCALISE FOR CONGRESS",
-   "connected_org": "SCALISE LEADERSHIP FUND",
-   "total": 4000.0
-  },
-  {
    "committee_id": "C00527457",
    "name": "FRIENDS OF DAVE JOYCE",
    "connected_org": "STRATEGIC DEFENSE FUND",
@@ -715,6 +715,12 @@
    "committee_id": "C00165159",
    "name": "REPUBLICAN MAINSTREET PARTNERSHIP PAC",
    "connected_org": "NONE",
+   "total": 4000.0
+  },
+  {
+   "committee_id": "C00394957",
+   "name": "SCALISE FOR CONGRESS",
+   "connected_org": "SCALISE LEADERSHIP FUND",
    "total": 4000.0
   },
   {
@@ -820,27 +826,21 @@
    "total": 3000.0
   },
   {
-   "committee_id": "C00590315",
-   "name": "SAMSUNG ELECTRONICS AMERICA INC POLITICAL ACTION COMMITTEE",
-   "connected_org": null,
-   "total": 3000.0
-  },
-  {
    "committee_id": "C00553883",
    "name": "BUILDING AMERICAN CONSERVATISM PAC",
    "connected_org": "WEBER",
    "total": 3000.0
   },
   {
-   "committee_id": "C00199257",
-   "name": "GENENTECH INC. POLITICAL ACTION COMMITTEE (GENENPAC)",
-   "connected_org": "GENENTECH INC.",
+   "committee_id": "C00590315",
+   "name": "SAMSUNG ELECTRONICS AMERICA INC POLITICAL ACTION COMMITTEE",
+   "connected_org": null,
    "total": 3000.0
   },
   {
-   "committee_id": "C00040394",
-   "name": "THE WILLIAMS COMPANIES, INC. POLITICAL ACTION COMMITTEE",
-   "connected_org": "THE WILLIAMS COMPANIES, INC.",
+   "committee_id": "C00199257",
+   "name": "GENENTECH INC. POLITICAL ACTION COMMITTEE (GENENPAC)",
+   "connected_org": "GENENTECH INC.",
    "total": 3000.0
   },
   {
@@ -1204,15 +1204,15 @@
    "total": 2000.0
   },
   {
-   "committee_id": "C00545749",
-   "name": "EMMER FOR CONGRESS",
-   "connected_org": "EMMER VICTORY COMMITTEE",
-   "total": 2000.0
-  },
-  {
    "committee_id": "C00287912",
    "name": "LUCAS FOR CONGRESS",
    "connected_org": "NONE",
+   "total": 2000.0
+  },
+  {
+   "committee_id": "C00545749",
+   "name": "EMMER FOR CONGRESS",
+   "connected_org": "EMMER VICTORY COMMITTEE",
    "total": 2000.0
   },
   {
@@ -1234,15 +1234,15 @@
    "total": 2000.0
   },
   {
-   "committee_id": "C00501643",
-   "name": "DAVID ROUZER FOR CONGRESS",
-   "connected_org": "ROUZER CONGRESSIONAL TRUST",
-   "total": 2000.0
-  },
-  {
    "committee_id": "C00778308",
    "name": "SOUTHERN STATES PAC",
    "connected_org": null,
+   "total": 2000.0
+  },
+  {
+   "committee_id": "C00501643",
+   "name": "DAVID ROUZER FOR CONGRESS",
+   "connected_org": "ROUZER CONGRESSIONAL TRUST",
    "total": 2000.0
   },
   {
@@ -1300,15 +1300,15 @@
    "total": 2000.0
   },
   {
-   "committee_id": "C00430256",
-   "name": "MOLINA HEALTHCARE, INC. PAC",
-   "connected_org": "MOLINA HEALTHCARE INC",
-   "total": 2000.0
-  },
-  {
    "committee_id": "C00364158",
    "name": "AMERICAN COLLEGE OF OB-GYNS PAC (OB-GYN PAC)",
    "connected_org": null,
+   "total": 2000.0
+  },
+  {
+   "committee_id": "C00430256",
+   "name": "MOLINA HEALTHCARE, INC. PAC",
+   "connected_org": "MOLINA HEALTHCARE INC",
    "total": 2000.0
   },
   {
@@ -1408,12 +1408,6 @@
    "total": 2000.0
   },
   {
-   "committee_id": "C00770438",
-   "name": "JAKE ELLZEY FOR CONGRESS",
-   "connected_org": "JAKE ELLZEY VICTORY FUND",
-   "total": 2000.0
-  },
-  {
    "committee_id": "C00303305",
    "name": "PETE SESSIONS FOR CONGRESS",
    "connected_org": null,
@@ -1441,6 +1435,12 @@
    "committee_id": "C00851386",
    "name": "HAYSTACK PAC",
    "connected_org": "TEAM CELESTE",
+   "total": 2000.0
+  },
+  {
+   "committee_id": "C00770438",
+   "name": "JAKE ELLZEY FOR CONGRESS",
+   "connected_org": "JAKE ELLZEY VICTORY FUND",
    "total": 2000.0
   },
   {
@@ -1822,15 +1822,15 @@
    "total": 1000.0
   },
   {
-   "committee_id": "C00140061",
-   "name": "NATIONAL EMERGENCY MEDICINE POLITICAL ACTION COMMITTEE / AMERICAN COLLEGE OF EMERGENCY PHYSICIANS",
-   "connected_org": "AMERICAN COLLEGE OF EMERGENCY PHYSICIANS",
-   "total": 1000.0
-  },
-  {
    "committee_id": "C00342766",
    "name": "HF SINCLAIR CORPORATION POLITICAL ACTION COMMITTEE (DINO PAC)",
    "connected_org": "HF SINCLAIR  CORPORATION",
+   "total": 1000.0
+  },
+  {
+   "committee_id": "C00140061",
+   "name": "NATIONAL EMERGENCY MEDICINE POLITICAL ACTION COMMITTEE / AMERICAN COLLEGE OF EMERGENCY PHYSICIANS",
+   "connected_org": "AMERICAN COLLEGE OF EMERGENCY PHYSICIANS",
    "total": 1000.0
   },
   {
@@ -2158,6 +2158,12 @@
    "total": 1000.0
   },
   {
+   "committee_id": "C00100107",
+   "name": "AMERICAN BEVERAGE ASSOCIATION POLITICAL ACTION COMMITTEE (AKA AMERICAN BEVERAGE PAC)",
+   "connected_org": "AMERICAN BEVERAGE ASSOCIATION",
+   "total": 1000.0
+  },
+  {
    "committee_id": "C00592485",
    "name": "THE JOCKEY CLUB PAC",
    "connected_org": "THE JOCKEY CLUB",
@@ -2167,6 +2173,12 @@
    "committee_id": "C00034678",
    "name": "AMERICAN WATERWAYS OPERATORS-PAC",
    "connected_org": "THE AMERICAN WATERWAYS OPERATORS",
+   "total": 1000.0
+  },
+  {
+   "committee_id": "C00569152",
+   "name": "ST SHARED SERVICES LLC D/B/A KEENOVA THERAPEUTICS PAC",
+   "connected_org": "ST SHARED SERVICES LLC",
    "total": 1000.0
   },
   {
@@ -2257,7 +2269,7 @@
  "pac_by_type": [
   {
    "type": "Corporate PACs",
-   "total": 351000.0
+   "total": 358500.0
   },
   {
    "type": "Leadership PACs (run by other politicians)",
@@ -2265,7 +2277,7 @@
   },
   {
    "type": "Trade association PACs",
-   "total": 187500.0
+   "total": 188500.0
   },
   {
    "type": "Other candidates’ campaigns",

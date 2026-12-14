@@ -58,6 +58,18 @@
    "total": 9000.0
   },
   {
+   "committee_id": "C00010470",
+   "name": "UNION PACIFIC CORP. FUND FOR EFFECTIVE GOVERNMENT",
+   "connected_org": "UNION PACIFIC CORP.",
+   "total": 9000.0
+  },
+  {
+   "committee_id": "C00235739",
+   "name": "BNSF RAILWAY COMPANY RAILPAC (BNSF RAILPAC)",
+   "connected_org": "BNSF RAILWAY COMPANY",
+   "total": 9000.0
+  },
+  {
    "committee_id": "C00206136",
    "name": "AMEREN CORPORATION FEDERAL POLITICAL ACTION COMMITTEE (AMEREN FEDPAC)",
    "connected_org": "AMEREN CORPORATION",
@@ -68,12 +80,6 @@
    "name": "NATIONAL ASSOCIATION OF REALTORS POLITICAL ACTION COMMITTEE",
    "connected_org": "NATIONAL ASSOCIATION OF REALTORS",
    "total": 8000.0
-  },
-  {
-   "committee_id": "C00235739",
-   "name": "BNSF RAILWAY COMPANY RAILPAC (BNSF RAILPAC)",
-   "connected_org": "BNSF RAILWAY COMPANY",
-   "total": 7500.0
   },
   {
    "committee_id": "C00032995",
@@ -100,12 +106,6 @@
    "total": 7500.0
   },
   {
-   "committee_id": "C00010470",
-   "name": "UNION PACIFIC CORP. FUND FOR EFFECTIVE GOVERNMENT",
-   "connected_org": "UNION PACIFIC CORP.",
-   "total": 6000.0
-  },
-  {
    "committee_id": "C00009282",
    "name": "NORFOLK SOUTHERN CORPORATION GOOD GOVERNMENT FUND",
    "connected_org": "NORFOLK SOUTHERN CORPORATION",
@@ -116,6 +116,18 @@
    "name": "ANHEUSER-BUSCH COMPANIES LLC POLITICAL ACTION COMMITTEE",
    "connected_org": null,
    "total": 6000.0
+  },
+  {
+   "committee_id": "C00274431",
+   "name": "UNITEDHEALTH GROUP INCORPORATED PAC (UNITEDHEALTH GROUP PAC)",
+   "connected_org": "UNITEDHEALTH GROUP INCORPORATED",
+   "total": 5500.0
+  },
+  {
+   "committee_id": "C00010868",
+   "name": "AMERICAN COUNCIL OF ENGINEERING COMPANIES (ACEC/PAC)",
+   "connected_org": "AMERICAN COUNCIL OF ENGINEERING COMPANIES",
+   "total": 5500.0
   },
   {
    "committee_id": "C00552851",
@@ -188,12 +200,6 @@
    "name": "RUDY FOR INDIANA",
    "connected_org": "RUDY VICTORY FUND",
    "total": 4000.0
-  },
-  {
-   "committee_id": "C00010868",
-   "name": "AMERICAN COUNCIL OF ENGINEERING COMPANIES (ACEC/PAC)",
-   "connected_org": "AMERICAN COUNCIL OF ENGINEERING COMPANIES",
-   "total": 3500.0
   },
   {
    "committee_id": "C00084491",
@@ -328,12 +334,6 @@
    "total": 2500.0
   },
   {
-   "committee_id": "C00394957",
-   "name": "SCALISE FOR CONGRESS",
-   "connected_org": "SCALISE LEADERSHIP FUND",
-   "total": 2000.0
-  },
-  {
    "committee_id": "C00169821",
    "name": "TYSON FOODS INC POLITICAL ACTION COMMITTEE (TYPAC)",
    "connected_org": "TYSON FOODS INC.",
@@ -343,6 +343,12 @@
    "committee_id": "C00280743",
    "name": "ASSOCIATION OF AMERICAN RAILROADS POLITICAL ACTION COMMITTEE (RAILPAC)",
    "connected_org": null,
+   "total": 2000.0
+  },
+  {
+   "committee_id": "C00394957",
+   "name": "SCALISE FOR CONGRESS",
+   "connected_org": "SCALISE LEADERSHIP FUND",
    "total": 2000.0
   },
   {
@@ -373,6 +379,12 @@
    "committee_id": "C00004101",
    "name": "NATIONAL UTILITY CONTRACTORS ASSOCIATION LEGISLATIVE INFORMATION AND ACTION COMMITTEE",
    "connected_org": "NATIONAL UTILITY CONTRACTORS ASSOCIATION",
+   "total": 2000.0
+  },
+  {
+   "committee_id": "C00053553",
+   "name": "NATIONAL RIFLE ASSOCIATION OF AMERICA POLITICAL VICTORY FUND",
+   "connected_org": null,
    "total": 2000.0
   },
   {
@@ -421,12 +433,6 @@
    "committee_id": "C00143867",
    "name": "EQUIFAX INC. POLITICAL ACTION COMMITTEE",
    "connected_org": null,
-   "total": 1500.0
-  },
-  {
-   "committee_id": "C00274431",
-   "name": "UNITEDHEALTH GROUP INCORPORATED PAC (UNITEDHEALTH GROUP PAC)",
-   "connected_org": "UNITEDHEALTH GROUP INCORPORATED",
    "total": 1500.0
   },
   {
@@ -523,12 +529,6 @@
    "committee_id": "C00319723",
    "name": "NATIONAL BUSINESS AVIATION ASSOCIATION INC POLITICAL ACTION COMMITTEE (NBAA-PAC)",
    "connected_org": "NATIONAL BUSINESS AVIATION ASSOCIATION",
-   "total": 1000.0
-  },
-  {
-   "committee_id": "C00053553",
-   "name": "NATIONAL RIFLE ASSOCIATION OF AMERICA POLITICAL VICTORY FUND",
-   "connected_org": null,
    "total": 1000.0
   },
   {
@@ -637,15 +637,15 @@
  "pac_by_type": [
   {
    "type": "Corporate PACs",
-   "total": 132500.0
+   "total": 141000.0
   },
   {
    "type": "Trade association PACs",
-   "total": 73500.0
+   "total": 75500.0
   },
   {
    "type": "Membership group PACs",
-   "total": 32494.0
+   "total": 33494.0
   },
   {
    "type": "Leadership PACs (run by other politicians)",

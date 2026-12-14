@@ -370,6 +370,12 @@
    "total": 3500.0
   },
   {
+   "committee_id": "C00306449",
+   "name": "AMERICAN ACADEMY OF OTOLARYNGOLOGY-HEAD AND NECK SURGERY ENT PAC",
+   "connected_org": "AMERICAN ACADEMY OF OTOLARYNGOLOGY - HEAD AND NECK SURGERY ENT PAC",
+   "total": 3500.0
+  },
+  {
    "committee_id": "C00278895",
    "name": "NELSON MULLINS RILEY & SCARBOROUGH, LLP FEDERAL POLITICAL COMMITTEE",
    "connected_org": "NONE",
@@ -514,6 +520,12 @@
    "total": 2500.0
   },
   {
+   "committee_id": "C00443671",
+   "name": "MICRON TECHNOLOGY, INC. EMPLOYEE PAC",
+   "connected_org": null,
+   "total": 2500.0
+  },
+  {
    "committee_id": "C00121368",
    "name": "EXXON MOBIL CORPORATION POLITICAL ACTION COMMITTEE (EXXONMOBIL PAC)",
    "connected_org": "EXXON MOBIL CORPORATION",
@@ -604,15 +616,15 @@
    "total": 1500.0
   },
   {
-   "committee_id": "C00035451",
-   "name": "AIR LINE PILOTS ASSOCIATION PAC",
-   "connected_org": "AIR LINE PILOTS ASSOCIATION",
-   "total": 1500.0
-  },
-  {
    "committee_id": "C00437566",
    "name": "ELBIT SYSTEMS OF AMERICA LLC POLITICAL ACTION COMMITTEE (ELBIT AMERICA PAC)",
    "connected_org": "ELBIT SYSTEMS OF AMERICA LLC",
+   "total": 1500.0
+  },
+  {
+   "committee_id": "C00035451",
+   "name": "AIR LINE PILOTS ASSOCIATION PAC",
+   "connected_org": "AIR LINE PILOTS ASSOCIATION",
    "total": 1500.0
   },
   {
@@ -702,6 +714,12 @@
   {
    "committee_id": "C00394163",
    "name": "PHYSICIAN-LED HEALTHCARE FOR AMERICA POLITICAL ACTION COMMITTEE (PHA PAC)",
+   "connected_org": null,
+   "total": 1500.0
+  },
+  {
+   "committee_id": "C00932871",
+   "name": "HONEYWELL AEROSPACE US LLC PUBLIC AFFAIRS COUNCIL (HONA PAC)",
    "connected_org": null,
    "total": 1500.0
   },
@@ -826,12 +844,6 @@
    "total": 1000.0
   },
   {
-   "committee_id": "C00306449",
-   "name": "AMERICAN ACADEMY OF OTOLARYNGOLOGY-HEAD AND NECK SURGERY ENT PAC",
-   "connected_org": "AMERICAN ACADEMY OF OTOLARYNGOLOGY - HEAD AND NECK SURGERY ENT PAC",
-   "total": 1000.0
-  },
-  {
    "committee_id": "C00946046",
    "name": "MANTARI INDUSTRIES, INC. POLITICAL ACTION COMMITTEE (MANTARI PAC)",
    "connected_org": "MANTARI INDUSTRIES, INC.",
@@ -862,6 +874,12 @@
    "total": 750.0
   },
   {
+   "committee_id": "C00544817",
+   "name": "STATE FARM MUTUAL AUTOMOBILE INSURANCE COMPANY FEDERAL POLITICAL ACTION COMMITTEE (STATE FARM FEDERAL PAC)",
+   "connected_org": "STATE FARM MUTUAL AUTOMOBILE INSURANCE COMPANY",
+   "total": 500.0
+  },
+  {
    "committee_id": "C00782532",
    "name": "SHIELD AI POLITICAL ACTION COMMITTEE (SAIPAC)",
    "connected_org": null,
@@ -877,7 +895,7 @@
  "pac_by_type": [
   {
    "type": "Corporate PACs",
-   "total": 202750.0
+   "total": 207250.0
   },
   {
    "type": "Trade association PACs",
@@ -885,7 +903,7 @@
   },
   {
    "type": "Membership group PACs",
-   "total": 86994.0
+   "total": 89494.0
   },
   {
    "type": "Other PACs",

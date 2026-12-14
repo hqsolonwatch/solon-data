@@ -226,6 +226,12 @@
    "total": 4000.0
   },
   {
+   "committee_id": "C00303024",
+   "name": "LOCKHEED MARTIN CORPORATION EMPLOYEES' POLITICAL ACTION COMMITTEE",
+   "connected_org": "LOCKHEED MARTIN CORPORATION",
+   "total": 4000.0
+  },
+  {
    "committee_id": "C00003251",
    "name": "NEA FUND FOR CHILDREN AND PUBLIC EDUCATION",
    "connected_org": "NATIONAL EDUCATION ASSOCIATION",
@@ -265,6 +271,12 @@
    "committee_id": "C00436188",
    "name": "ALLIANCE FOR RETIRED AMERICANS POLITICAL ACTION FUND",
    "connected_org": "ALLIANCE FOR RETIRED AMERICANS",
+   "total": 3500.0
+  },
+  {
+   "committee_id": "C00023580",
+   "name": "NATIONAL ASSOCIATION OF LETTER CARRIERS OF U.S.A. POLITICAL FUND (LETTER CARRIER POLITICAL FUND)",
+   "connected_org": "BRANCH 193 NATIONAL ASSOCIATION OF LETTER CARRIERS POLITICAL ACTION COMMITTEE",
    "total": 3500.0
   },
   {
@@ -400,12 +412,6 @@
    "total": 2500.0
   },
   {
-   "committee_id": "C00023580",
-   "name": "NATIONAL ASSOCIATION OF LETTER CARRIERS OF U.S.A. POLITICAL FUND (LETTER CARRIER POLITICAL FUND)",
-   "connected_org": "BRANCH 193 NATIONAL ASSOCIATION OF LETTER CARRIERS POLITICAL ACTION COMMITTEE",
-   "total": 2500.0
-  },
-  {
    "committee_id": "C00384818",
    "name": "CVS HEALTH PAC",
    "connected_org": "CVS HEALTH",
@@ -415,6 +421,12 @@
    "committee_id": "C00764233",
    "name": "DEFEND THE VOTE",
    "connected_org": "DEFEND THE VOTE LEADERSHIP FUND",
+   "total": 2500.0
+  },
+  {
+   "committee_id": "C00771238",
+   "name": "DEFEND THE DREAM",
+   "connected_org": "PADILLA",
    "total": 2500.0
   },
   {
@@ -436,6 +448,12 @@
    "total": 2500.0
   },
   {
+   "committee_id": "C00493270",
+   "name": "HEIDELBERG MATERIALS US, INC. POLITICAL ACTION COMMITTEE",
+   "connected_org": "HEIDELBERG MATERIALS US, INC.",
+   "total": 2500.0
+  },
+  {
    "committee_id": "C00078451",
    "name": "GENERAL DYNAMICS CORPORATION POLITICAL ACTION COMMITTEE (GENERAL DYNAMICS EMPLOYEE PAC)",
    "connected_org": "GENERAL DYNAMICS CORPORATION",
@@ -445,12 +463,6 @@
    "committee_id": "C00574970",
    "name": "FAIR SHOT PAC",
    "connected_org": "CLARK",
-   "total": 2000.0
-  },
-  {
-   "committee_id": "C00303024",
-   "name": "LOCKHEED MARTIN CORPORATION EMPLOYEES' POLITICAL ACTION COMMITTEE",
-   "connected_org": "LOCKHEED MARTIN CORPORATION",
    "total": 2000.0
   },
   {
@@ -568,6 +580,12 @@
    "total": 1000.0
   },
   {
+   "committee_id": "C00001016",
+   "name": "CARPENTERS LEGISLATIVE IMPROVEMENT COMMITTEE UNITED BROTHERHOOD OF CARPENTERS AND JOINERS",
+   "connected_org": "UNITED BROTHERHOOD OF CARPENTERS AND JOINERS OF AMERICA",
+   "total": 1000.0
+  },
+  {
    "committee_id": "C00325092",
    "name": "HUNTINGTON INGALLS INDUSTRIES, INC. EMPLOYEES POLITICAL ACTION COMMITTEE (HIIPAC)",
    "connected_org": "HUNTINGTON INGALLS INDUSTRIES, INC.",
@@ -592,15 +610,15 @@
    "total": 1000.0
   },
   {
-   "committee_id": "C00238725",
-   "name": "NATIONAL AIR TRAFFIC CONTROLLERS ASSOCIATION PAC",
-   "connected_org": "NATIONAL AIR TRAFFIC CONTROLLERS ASSOCIATION",
-   "total": 1000.0
-  },
-  {
    "committee_id": "C00012328",
    "name": "FLORIDA SUGAR CANE LEAGUE PAC",
    "connected_org": "FLORIDA SUGAR CANE LEAGUE",
+   "total": 1000.0
+  },
+  {
+   "committee_id": "C00238725",
+   "name": "NATIONAL AIR TRAFFIC CONTROLLERS ASSOCIATION PAC",
+   "connected_org": "NATIONAL AIR TRAFFIC CONTROLLERS ASSOCIATION",
    "total": 1000.0
   },
   {
@@ -820,12 +838,6 @@
    "total": 1000.0
   },
   {
-   "committee_id": "C00001016",
-   "name": "CARPENTERS LEGISLATIVE IMPROVEMENT COMMITTEE UNITED BROTHERHOOD OF CARPENTERS AND JOINERS",
-   "connected_org": "UNITED BROTHERHOOD OF CARPENTERS AND JOINERS OF AMERICA",
-   "total": 500.0
-  },
-  {
    "committee_id": "C00254656",
    "name": "SUGAR CANE GROWERS COOPERATIVE OF FLORIDA (PAC)",
    "connected_org": "SUGAR CANE GROWERS COOPERATIVE OF FLORIDA (PAC)",
@@ -853,11 +865,11 @@
  "pac_by_type": [
   {
    "type": "Corporate PACs",
-   "total": 129250.0
+   "total": 133750.0
   },
   {
    "type": "Labor union PACs",
-   "total": 113500.0
+   "total": 115000.0
   },
   {
    "type": "Other PACs",
@@ -873,7 +885,7 @@
   },
   {
    "type": "Leadership PACs (run by other politicians)",
-   "total": 14000.0
+   "total": 16500.0
   },
   {
    "type": "Cooperative PACs",

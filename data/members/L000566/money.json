@@ -46,6 +46,12 @@
    "total": 10000.0
   },
   {
+   "committee_id": "C00083535",
+   "name": "DUKE ENERGY CORPORATION EMPLOYEE POLITICAL ACTION COMMITTEE (DUKEPAC)",
+   "connected_org": "DUKE ENERGY CORPORATION",
+   "total": 10000.0
+  },
+  {
    "committee_id": "C00096842",
    "name": "THE AMERICAN ELECTRIC POWER COMMITTEE FOR RESPONSIBLE GOVERNMENT",
    "connected_org": "AMERICAN ELECTRIC POWER",
@@ -133,12 +139,6 @@
    "committee_id": "C00040584",
    "name": "CONSUMER HEALTHCARE PRODUCTS ASSOCIATION PAC  (CHPA/PAC)",
    "connected_org": "CONSUMER HEALTHCARE PRODUCTS ASSOCIATION",
-   "total": 9500.0
-  },
-  {
-   "committee_id": "C00083535",
-   "name": "DUKE ENERGY CORPORATION EMPLOYEE POLITICAL ACTION COMMITTEE (DUKEPAC)",
-   "connected_org": "DUKE ENERGY CORPORATION",
    "total": 9500.0
   },
   {
@@ -274,6 +274,12 @@
    "total": 7000.0
   },
   {
+   "committee_id": "C00113241",
+   "name": "NATIONAL APARTMENT ASSOCIATION POLITICAL ACTION COMMITTEE",
+   "connected_org": "NATIONAL APARTMENT ASSOCIATION",
+   "total": 6500.0
+  },
+  {
    "committee_id": "C00197228",
    "name": "ELEVANCE HEALTH, INC. POLITICAL ACTION COMMITTEE (ELEVANCE HEALTH PAC)",
    "connected_org": "ELEVANCE HEALTH, INC.",
@@ -313,6 +319,12 @@
    "committee_id": "C00542365",
    "name": "TOYOTA MOTOR NORTH AMERICA, INC POLITICAL ACTION COMMITTEE (TOYOTA/LEXUS PAC)",
    "connected_org": "TOYOTA MOTOR NORTH AMERICA, INC",
+   "total": 5500.0
+  },
+  {
+   "committee_id": "C00193631",
+   "name": "THE FARM CREDIT COUNCIL POLITICAL ACTION COMMITTEE",
+   "connected_org": "THE FARM CREDIT COUNCIL",
    "total": 5500.0
   },
   {
@@ -514,12 +526,6 @@
    "total": 4500.0
   },
   {
-   "committee_id": "C00113241",
-   "name": "NATIONAL APARTMENT ASSOCIATION POLITICAL ACTION COMMITTEE",
-   "connected_org": "NATIONAL APARTMENT ASSOCIATION",
-   "total": 4500.0
-  },
-  {
    "committee_id": "C00004473",
    "name": "NATIONAL TELECOMMUNICATIONS COOPERATIVE ASSOCIATION RURAL BROADBAND PAC",
    "connected_org": "NATIONAL TELECOMMUNICATIONS COOPERATIVE ASSOCIATION",
@@ -673,6 +679,12 @@
    "committee_id": "C00429662",
    "name": "ENBRIDGE (U.S.) INC. POLITICAL ACTION COMMITTEE (ENBRIDGE PAC)",
    "connected_org": "ENBRIDGE (U.S.) INC.",
+   "total": 3500.0
+  },
+  {
+   "committee_id": "C00010983",
+   "name": "JOHNSON & JOHNSON POLITICAL ACTION COMMITTEE",
+   "connected_org": null,
    "total": 3500.0
   },
   {
@@ -934,6 +946,12 @@
    "total": 2500.0
   },
   {
+   "committee_id": "C00437244",
+   "name": "INVENERGY LLC PAC",
+   "connected_org": "INVENERGY LLC",
+   "total": 2500.0
+  },
+  {
    "committee_id": "C00311308",
    "name": "THE TIMKEN COMPANY GOOD GOVERNMENT FUND",
    "connected_org": "THE TIMKEN COMPANY",
@@ -949,6 +967,12 @@
    "committee_id": "C00142158",
    "name": "REWORLD WASTE, LLC POLITICAL ACTION COMMITTEE (REWORLD WASTE PAC)",
    "connected_org": "REWORLD WASTE, LLC",
+   "total": 2500.0
+  },
+  {
+   "committee_id": "C00493270",
+   "name": "HEIDELBERG MATERIALS US, INC. POLITICAL ACTION COMMITTEE",
+   "connected_org": "HEIDELBERG MATERIALS US, INC.",
    "total": 2500.0
   },
   {
@@ -1018,12 +1042,6 @@
    "total": 2000.0
   },
   {
-   "committee_id": "C00193631",
-   "name": "THE FARM CREDIT COUNCIL POLITICAL ACTION COMMITTEE",
-   "connected_org": "THE FARM CREDIT COUNCIL",
-   "total": 2000.0
-  },
-  {
    "committee_id": "C00520973",
    "name": "ICE MILLER PAC",
    "connected_org": "NONE",
@@ -1078,15 +1096,21 @@
    "total": 2000.0
   },
   {
-   "committee_id": "C00394957",
-   "name": "SCALISE FOR CONGRESS",
-   "connected_org": "SCALISE LEADERSHIP FUND",
+   "committee_id": "C00053553",
+   "name": "NATIONAL RIFLE ASSOCIATION OF AMERICA POLITICAL VICTORY FUND",
+   "connected_org": null,
    "total": 2000.0
   },
   {
    "committee_id": "C00227546",
    "name": "MICROSOFT CORPORATION STAKEHOLDERS VOLUNTARY PAC - MSVPAC",
    "connected_org": "MICROSOFT CORPORATION",
+   "total": 2000.0
+  },
+  {
+   "committee_id": "C00394957",
+   "name": "SCALISE FOR CONGRESS",
+   "connected_org": "SCALISE LEADERSHIP FUND",
    "total": 2000.0
   },
   {
@@ -1108,9 +1132,9 @@
    "total": 2000.0
   },
   {
-   "committee_id": "C00053553",
-   "name": "NATIONAL RIFLE ASSOCIATION OF AMERICA POLITICAL VICTORY FUND",
-   "connected_org": null,
+   "committee_id": "C00302695",
+   "name": "GRANGE MUTUAL HOLDING CO. POLITICAL ACTION COMMITTEE",
+   "connected_org": "GRANGE MUTUAL HOLDING CO.",
    "total": 2000.0
   },
   {
@@ -1366,15 +1390,15 @@
    "total": 1000.0
   },
   {
-   "committee_id": "C00245548",
-   "name": "NATIONAL MARINE MANUFACTURERS ASSOCIATION AND MARINE RETAILERS ASSOCIATION BOAT PAC",
-   "connected_org": "NATIONAL MARINE MANUFACTURERS ASSOCIATION",
-   "total": 1000.0
-  },
-  {
    "committee_id": "C00342113",
    "name": "DYKEMA GOSSETT FEDERAL PAC",
    "connected_org": "DYKEMA GOSSETT PLLC",
+   "total": 1000.0
+  },
+  {
+   "committee_id": "C00245548",
+   "name": "NATIONAL MARINE MANUFACTURERS ASSOCIATION AND MARINE RETAILERS ASSOCIATION BOAT PAC",
+   "connected_org": "NATIONAL MARINE MANUFACTURERS ASSOCIATION",
    "total": 1000.0
   },
   {
@@ -1474,12 +1498,6 @@
    "total": 1000.0
   },
   {
-   "committee_id": "C00302695",
-   "name": "GRANGE MUTUAL HOLDING CO. POLITICAL ACTION COMMITTEE",
-   "connected_org": "GRANGE MUTUAL HOLDING CO.",
-   "total": 1000.0
-  },
-  {
    "committee_id": "C00375360",
    "name": "AMERICAN COLLEGE OF CARDIOLOGY PAC (HEARTPAC)",
    "connected_org": "AMERICAN COLLEGE OF CARDIOLOGY",
@@ -1540,9 +1558,9 @@
    "total": 1000.0
   },
   {
-   "committee_id": "C00010983",
-   "name": "JOHNSON & JOHNSON POLITICAL ACTION COMMITTEE",
-   "connected_org": null,
+   "committee_id": "C00406801",
+   "name": "AVANGRID POLITICAL ACTION COMMITTEE",
+   "connected_org": "AVANGRID",
    "total": 1000.0
   },
   {
@@ -1699,11 +1717,11 @@
  "pac_by_type": [
   {
    "type": "Corporate PACs",
-   "total": 498726.0
+   "total": 508726.0
   },
   {
    "type": "Trade association PACs",
-   "total": 260000.0
+   "total": 265500.0
   },
   {
    "type": "Membership group PACs",

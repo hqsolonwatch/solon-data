@@ -64,15 +64,15 @@
    "total": 3000.0
   },
   {
-   "committee_id": "C00358903",
-   "name": "AMERICAN ASSOCIATION OF NURSE PRACTITIONERS POLITICAL ACTION COMMITTEE",
-   "connected_org": "AMERICAN ASSOCIATION OF NURSE PRACTITIONERS",
-   "total": 2500.0
-  },
-  {
    "committee_id": "C00590471",
    "name": "LOCAL 881 UNITED FOOD AND COMMERCIAL WORKERS POLITICAL ACTION FUND",
    "connected_org": "LOCAL 881 UNITED FOOD AND COMMERCIAL WORKERS UNION",
+   "total": 2500.0
+  },
+  {
+   "committee_id": "C00358903",
+   "name": "AMERICAN ASSOCIATION OF NURSE PRACTITIONERS POLITICAL ACTION COMMITTEE",
+   "connected_org": "AMERICAN ASSOCIATION OF NURSE PRACTITIONERS",
    "total": 2500.0
   },
   {
@@ -172,6 +172,12 @@
    "total": 1500.0
   },
   {
+   "committee_id": "C00685297",
+   "name": "ELECT DEMOCRATIC WOMEN",
+   "connected_org": "PRO-CHOICE WOMEN",
+   "total": 1500.0
+  },
+  {
    "committee_id": "C00060707",
    "name": "NATIONAL ASSOCIATION OF SOCIAL WORKERS INC. POLITICAL ACTION FOR CANDIDATE ELECTION (PACE)",
    "connected_org": "NATIONAL ASSOCIATION OF SOCIAL WORKERS INC.",
@@ -238,12 +244,6 @@
    "total": 1000.0
   },
   {
-   "committee_id": "C00685297",
-   "name": "ELECT DEMOCRATIC WOMEN",
-   "connected_org": "PRO-CHOICE WOMEN",
-   "total": 1000.0
-  },
-  {
    "committee_id": "C00359588",
    "name": "BGR PAC",
    "connected_org": "NONE",
@@ -297,7 +297,7 @@
   },
   {
    "type": "Other PACs",
-   "total": 15551.0
+   "total": 16051.0
   },
   {
    "type": "Corporate PACs",

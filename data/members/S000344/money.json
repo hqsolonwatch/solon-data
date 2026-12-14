@@ -112,15 +112,15 @@
    "total": 10000.0
   },
   {
-   "committee_id": "C00011114",
-   "name": "AMERICAN FEDERATION OF STATE COUNTY & MUNICIPAL EMPLOYEES  P E O P L E",
-   "connected_org": "AMERICAN FEDERATION OF STATE, COUNTY AND MUNICIPAL EMPLOYEES, AFL-CIO",
-   "total": 10000.0
-  },
-  {
    "committee_id": "C00559302",
    "name": "FS PAC",
    "connected_org": "NONE",
+   "total": 10000.0
+  },
+  {
+   "committee_id": "C00011114",
+   "name": "AMERICAN FEDERATION OF STATE COUNTY & MUNICIPAL EMPLOYEES  P E O P L E",
+   "connected_org": "AMERICAN FEDERATION OF STATE, COUNTY AND MUNICIPAL EMPLOYEES, AFL-CIO",
    "total": 10000.0
   },
   {
@@ -592,6 +592,12 @@
    "total": 3500.0
   },
   {
+   "committee_id": "C00023580",
+   "name": "NATIONAL ASSOCIATION OF LETTER CARRIERS OF U.S.A. POLITICAL FUND (LETTER CARRIER POLITICAL FUND)",
+   "connected_org": "BRANCH 193 NATIONAL ASSOCIATION OF LETTER CARRIERS POLITICAL ACTION COMMITTEE",
+   "total": 3500.0
+  },
+  {
    "committee_id": "C00019653",
    "name": "EDISON INTERNATIONAL PAC",
    "connected_org": "EDISON INTERNATIONAL",
@@ -730,12 +736,6 @@
    "total": 2500.0
   },
   {
-   "committee_id": "C00023580",
-   "name": "NATIONAL ASSOCIATION OF LETTER CARRIERS OF U.S.A. POLITICAL FUND (LETTER CARRIER POLITICAL FUND)",
-   "connected_org": "BRANCH 193 NATIONAL ASSOCIATION OF LETTER CARRIERS POLITICAL ACTION COMMITTEE",
-   "total": 2500.0
-  },
-  {
    "committee_id": "C00710848",
    "name": "DMFI PAC",
    "connected_org": "JEWISH DEMOCRACY PROJECT",
@@ -850,6 +850,12 @@
    "total": 2000.0
   },
   {
+   "committee_id": "C00544817",
+   "name": "STATE FARM MUTUAL AUTOMOBILE INSURANCE COMPANY FEDERAL POLITICAL ACTION COMMITTEE (STATE FARM FEDERAL PAC)",
+   "connected_org": "STATE FARM MUTUAL AUTOMOBILE INSURANCE COMPANY",
+   "total": 2000.0
+  },
+  {
    "committee_id": "C00392290",
    "name": "POPULUS FINANCIAL GROUP, INC. PAC",
    "connected_org": "POPULUS FINANCIAL GROUP, INC.",
@@ -952,12 +958,6 @@
    "total": 1000.0
   },
   {
-   "committee_id": "C00544817",
-   "name": "STATE FARM MUTUAL AUTOMOBILE INSURANCE COMPANY FEDERAL POLITICAL ACTION COMMITTEE (STATE FARM FEDERAL PAC)",
-   "connected_org": "STATE FARM MUTUAL AUTOMOBILE INSURANCE COMPANY",
-   "total": 1000.0
-  },
-  {
    "committee_id": "C00411769",
    "name": "QC HOLDINGS, INC. POLITICAL ACTION COMMITTEE",
    "connected_org": "QC HOLDINGS, INC.",
@@ -988,15 +988,15 @@
    "total": 1000.0
   },
   {
-   "committee_id": "C00164939",
-   "name": "MINN-DAK FARMERS COOPERATIVE SUGAR PAC (MDSPAC)",
-   "connected_org": "MINN-DAK FARMERS COOPERATIVE",
-   "total": 1000.0
-  },
-  {
    "committee_id": "C00312777",
    "name": "COZEN O'CONNOR POLITICAL ACTION COMMITTEE",
    "connected_org": "COZEN O'CONNOR",
+   "total": 1000.0
+  },
+  {
+   "committee_id": "C00164939",
+   "name": "MINN-DAK FARMERS COOPERATIVE SUGAR PAC (MDSPAC)",
+   "connected_org": "MINN-DAK FARMERS COOPERATIVE",
    "total": 1000.0
   },
   {
@@ -1117,7 +1117,7 @@
  "pac_by_type": [
   {
    "type": "Corporate PACs",
-   "total": 346000.0
+   "total": 347000.0
   },
   {
    "type": "Trade association PACs",
@@ -1125,7 +1125,7 @@
   },
   {
    "type": "Labor union PACs",
-   "total": 116500.0
+   "total": 117500.0
   },
   {
    "type": "Membership group PACs",

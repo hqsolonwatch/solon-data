@@ -62,7 +62,7 @@ var MEMBERS = [
         ],
         [
           "Labor union PACs",
-          226000
+          233500
         ],
         [
           "Other PACs",
@@ -70,11 +70,11 @@ var MEMBERS = [
         ],
         [
           "Trade association PACs",
-          117500
+          125000
         ],
         [
           "Membership group PACs",
-          110468
+          112968
         ]
       ],
       "sectorsHeading": "PAC money by type",
@@ -140,11 +140,11 @@ var MEMBERS = [
       "sectors": [
         [
           "Corporate PACs",
-          1128363
+          1169863
         ],
         [
           "Trade association PACs",
-          575500
+          584000
         ],
         [
           "Leadership PACs (run by other politicians)",
@@ -156,7 +156,7 @@ var MEMBERS = [
         ],
         [
           "Membership group PACs",
-          195716
+          202216
         ]
       ],
       "sectorsHeading": "PAC money by type",
@@ -559,7 +559,7 @@ var ROLLCALLS = {
 };
 
 var SCHEDULE = {
-  "updated": "2026-12-13",
+  "updated": "2026-12-14",
   "house": {
     "week": "December 14",
     "rows": [

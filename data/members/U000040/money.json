@@ -40,15 +40,15 @@
    "total": 10000.0
   },
   {
-   "committee_id": "C00030718",
-   "name": "NATIONAL ASSOCIATION OF REALTORS POLITICAL ACTION COMMITTEE",
-   "connected_org": "NATIONAL ASSOCIATION OF REALTORS",
-   "total": 10000.0
-  },
-  {
    "committee_id": "C00238725",
    "name": "NATIONAL AIR TRAFFIC CONTROLLERS ASSOCIATION PAC",
    "connected_org": "NATIONAL AIR TRAFFIC CONTROLLERS ASSOCIATION",
+   "total": 10000.0
+  },
+  {
+   "committee_id": "C00030718",
+   "name": "NATIONAL ASSOCIATION OF REALTORS POLITICAL ACTION COMMITTEE",
+   "connected_org": "NATIONAL ASSOCIATION OF REALTORS",
    "total": 10000.0
   },
   {
@@ -514,6 +514,12 @@
    "total": 1500.0
   },
   {
+   "committee_id": "C00493270",
+   "name": "HEIDELBERG MATERIALS US, INC. POLITICAL ACTION COMMITTEE",
+   "connected_org": "HEIDELBERG MATERIALS US, INC.",
+   "total": 1500.0
+  },
+  {
    "committee_id": "C00326389",
    "name": "AMALGAMATED SUGAR COMPANY POLITICAL ACTION COMMITTEE",
    "connected_org": "AMALGAMATED SUGAR COMPANY",
@@ -604,15 +610,15 @@
    "total": 1000.0
   },
   {
-   "committee_id": "C00000729",
-   "name": "AMERICAN DENTAL ASSOCIATION POLITICAL ACTION COMMITTEE",
-   "connected_org": "INDIANA DENTAL PAC",
-   "total": 1000.0
-  },
-  {
    "committee_id": "C00395947",
    "name": "BARNES & THORNBURG POLITICAL ACTION COMMITTEE",
    "connected_org": null,
+   "total": 1000.0
+  },
+  {
+   "committee_id": "C00000729",
+   "name": "AMERICAN DENTAL ASSOCIATION POLITICAL ACTION COMMITTEE",
+   "connected_org": "INDIANA DENTAL PAC",
    "total": 1000.0
   },
   {
@@ -801,7 +807,7 @@
   },
   {
    "type": "Corporate PACs",
-   "total": 3500.0
+   "total": 5000.0
   }
  ],
  "outside_spending": {

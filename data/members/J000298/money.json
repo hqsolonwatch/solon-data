@@ -166,15 +166,15 @@
    "total": 5000.0
   },
   {
-   "committee_id": "C00002089",
-   "name": "COMMUNICATIONS WORKERS OF AMERICA - COPE POLITICAL CONTRIBUTIONS COMMITTEE",
-   "connected_org": "COMMUNICATIONS WORKERS OF AMERICA",
-   "total": 5000.0
-  },
-  {
    "committee_id": "C00806893",
    "name": "JANE FONDA CLIMATE PAC",
    "connected_org": "KEEP THE 49TH CLIMATE ACTION FUND",
+   "total": 5000.0
+  },
+  {
+   "committee_id": "C00002089",
+   "name": "COMMUNICATIONS WORKERS OF AMERICA - COPE POLITICAL CONTRIBUTIONS COMMITTEE",
+   "connected_org": "COMMUNICATIONS WORKERS OF AMERICA",
    "total": 5000.0
   },
   {
@@ -193,6 +193,12 @@
    "committee_id": "C00829671",
    "name": "IMMIGRANT INVESTORS ASSOCIATION, INC./INVEST IN THE USA PAC (IIUSA PAC)",
    "connected_org": null,
+   "total": 5000.0
+  },
+  {
+   "committee_id": "C00314617",
+   "name": "PLANNED PARENTHOOD ACTION FUND INC PAC, DBA PLANNED PARENTHOOD FEDERAL PAC",
+   "connected_org": "PLANNED PARENTHOOD ACTION FUND INC.",
    "total": 5000.0
   },
   {
@@ -224,6 +230,12 @@
    "name": "NATIONAL BEER WHOLESALERS ASSOCIATION POLITICAL ACTION COMMITTEE",
    "connected_org": "NATIONAL BEER WHOLESALERS ASSOCIATION",
    "total": 4000.0
+  },
+  {
+   "committee_id": "C00176214",
+   "name": "INTERNATIONAL LONGSHORE AND WAREHOUSE UNION -- POLITICAL ACTION FUND",
+   "connected_org": "INTERNATIONAL LONGSHORE AND WAREHOUSE UNION",
+   "total": 3500.0
   },
   {
    "committee_id": "C00936815",
@@ -265,12 +277,6 @@
    "committee_id": "C00008268",
    "name": "TRANSPORT WORKERS UNION OF AMERICA POLITICAL CONTRIBUTIONS COMMITTEE",
    "connected_org": "TRANSPORT WORKERS UNION OF AMERICA",
-   "total": 2500.0
-  },
-  {
-   "committee_id": "C00176214",
-   "name": "INTERNATIONAL LONGSHORE AND WAREHOUSE UNION -- POLITICAL ACTION FUND",
-   "connected_org": "INTERNATIONAL LONGSHORE AND WAREHOUSE UNION",
    "total": 2500.0
   },
   {
@@ -439,7 +445,7 @@
  "pac_by_type": [
   {
    "type": "Labor union PACs",
-   "total": 208500.0
+   "total": 209500.0
   },
   {
    "type": "Other PACs",
@@ -447,7 +453,7 @@
   },
   {
    "type": "Membership group PACs",
-   "total": 36500.0
+   "total": 41500.0
   },
   {
    "type": "Trade association PACs",

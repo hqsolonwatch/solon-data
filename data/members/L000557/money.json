@@ -40,12 +40,6 @@
    "total": 12500.0
   },
   {
-   "committee_id": "C00197228",
-   "name": "ELEVANCE HEALTH, INC. POLITICAL ACTION COMMITTEE (ELEVANCE HEALTH PAC)",
-   "connected_org": "ELEVANCE HEALTH, INC.",
-   "total": 12500.0
-  },
-  {
    "committee_id": "C00147066",
    "name": "AMERICAN COUNCIL OF LIFE INSURERS POLITICAL ACTION COMMITTEE",
    "connected_org": "AMERICAN COUNCIL OF LIFE INSURERS",
@@ -88,15 +82,15 @@
    "total": 10000.0
   },
   {
-   "committee_id": "C00030718",
-   "name": "NATIONAL ASSOCIATION OF REALTORS POLITICAL ACTION COMMITTEE",
-   "connected_org": "NATIONAL ASSOCIATION OF REALTORS",
-   "total": 10000.0
-  },
-  {
    "committee_id": "C00173393",
    "name": "THE GUARDIAN LIFE INSURANCE COMPANY OF AMERICA POLITICAL ACTION COMMITTEE - FEDERAL (GUARDIAN LIFE P",
    "connected_org": "THE GUARDIAN LIFE INSURANCE COMPANY OF AMERICA",
+   "total": 10000.0
+  },
+  {
+   "committee_id": "C00030718",
+   "name": "NATIONAL ASSOCIATION OF REALTORS POLITICAL ACTION COMMITTEE",
+   "connected_org": "NATIONAL ASSOCIATION OF REALTORS",
    "total": 10000.0
   },
   {
@@ -136,15 +130,15 @@
    "total": 10000.0
   },
   {
-   "committee_id": "C00039578",
-   "name": "THE COUNCIL OF INSURANCE AGENTS & BROKERS POLITICAL ACTION COMMITTEE",
-   "connected_org": "COUNCIL OF INSURANCE AGENTS & BROKERS",
-   "total": 10000.0
-  },
-  {
    "committee_id": "C00574970",
    "name": "FAIR SHOT PAC",
    "connected_org": "CLARK",
+   "total": 10000.0
+  },
+  {
+   "committee_id": "C00039578",
+   "name": "THE COUNCIL OF INSURANCE AGENTS & BROKERS POLITICAL ACTION COMMITTEE",
+   "connected_org": "COUNCIL OF INSURANCE AGENTS & BROKERS",
    "total": 10000.0
   },
   {
@@ -226,12 +220,6 @@
    "total": 10000.0
   },
   {
-   "committee_id": "C00064766",
-   "name": "UNITED PARCEL SERVICE, INC. PAC (UPSPAC)",
-   "connected_org": "UNITED PARCEL SERVICE, INC.",
-   "total": 10000.0
-  },
-  {
    "committee_id": "C00110338",
    "name": "AMERICAN CRYSTAL SUGAR COMPANY POLITICAL ACTION COMMITTEE",
    "connected_org": "AMERICAN CRYSTAL SUGAR COMPAY",
@@ -250,14 +238,20 @@
    "total": 10000.0
   },
   {
-   "committee_id": "C00521039",
-   "name": "NATIONAL ORGANIZATION OF SOCIAL SECURITY CLAIMANTS' REPRESENTATIVES PAC (NOSSCR PAC)",
-   "connected_org": null,
+   "committee_id": "C00064766",
+   "name": "UNITED PARCEL SERVICE, INC. PAC (UPSPAC)",
+   "connected_org": "UNITED PARCEL SERVICE, INC.",
    "total": 10000.0
   },
   {
    "committee_id": "C00100693",
    "name": "CBOE GLOBAL MARKETS, INC. PAC (CBOE PAC)",
+   "connected_org": null,
+   "total": 10000.0
+  },
+  {
+   "committee_id": "C00521039",
+   "name": "NATIONAL ORGANIZATION OF SOCIAL SECURITY CLAIMANTS' REPRESENTATIVES PAC (NOSSCR PAC)",
    "connected_org": null,
    "total": 10000.0
   },
@@ -295,6 +289,12 @@
    "committee_id": "C00140061",
    "name": "NATIONAL EMERGENCY MEDICINE POLITICAL ACTION COMMITTEE / AMERICAN COLLEGE OF EMERGENCY PHYSICIANS",
    "connected_org": "AMERICAN COLLEGE OF EMERGENCY PHYSICIANS",
+   "total": 10000.0
+  },
+  {
+   "committee_id": "C00197228",
+   "name": "ELEVANCE HEALTH, INC. POLITICAL ACTION COMMITTEE (ELEVANCE HEALTH PAC)",
+   "connected_org": "ELEVANCE HEALTH, INC.",
    "total": 10000.0
   },
   {
@@ -406,6 +406,12 @@
    "total": 7000.0
   },
   {
+   "committee_id": "C00064774",
+   "name": "NEXTERA ENERGY, INC. POLITICAL ACTION COMMITTEE",
+   "connected_org": "NEXTERA ENERGY, INC",
+   "total": 6500.0
+  },
+  {
    "committee_id": "C00142711",
    "name": "THE BOEING COMPANY PAC",
    "connected_org": "THE BOEING COMPANY",
@@ -446,6 +452,12 @@
    "name": "FMR LLC POLITICAL ACTION COMMITTEE - FEDERAL (FIDELITY PAC)",
    "connected_org": null,
    "total": 6000.0
+  },
+  {
+   "committee_id": "C00105981",
+   "name": "INVESTMENT COMPANY INSTITUTE POLITICAL ACTION COMMITTEE (ICI PAC)",
+   "connected_org": "INVESTMENT COMPANY INSTITUTE",
+   "total": 5500.0
   },
   {
    "committee_id": "C00423079",
@@ -772,12 +784,6 @@
    "total": 4625.0
   },
   {
-   "committee_id": "C00064774",
-   "name": "NEXTERA ENERGY, INC. POLITICAL ACTION COMMITTEE",
-   "connected_org": "NEXTERA ENERGY, INC",
-   "total": 4500.0
-  },
-  {
    "committee_id": "C00542365",
    "name": "TOYOTA MOTOR NORTH AMERICA, INC POLITICAL ACTION COMMITTEE (TOYOTA/LEXUS PAC)",
    "connected_org": "TOYOTA MOTOR NORTH AMERICA, INC",
@@ -793,12 +799,6 @@
    "committee_id": "C00278895",
    "name": "NELSON MULLINS RILEY & SCARBOROUGH, LLP FEDERAL POLITICAL COMMITTEE",
    "connected_org": "NONE",
-   "total": 4500.0
-  },
-  {
-   "committee_id": "C00105981",
-   "name": "INVESTMENT COMPANY INSTITUTE POLITICAL ACTION COMMITTEE (ICI PAC)",
-   "connected_org": "INVESTMENT COMPANY INSTITUTE",
    "total": 4500.0
   },
   {
@@ -844,15 +844,15 @@
    "total": 4000.0
   },
   {
-   "committee_id": "C00258475",
-   "name": "ANNA ESHOO FOR CONGRESS",
-   "connected_org": null,
-   "total": 4000.0
-  },
-  {
    "committee_id": "C00890590",
    "name": "AXON ENTERPRISE INC POLITICAL ACTION COMMITTEE",
    "connected_org": "AXON ENTERPRISE INC",
+   "total": 4000.0
+  },
+  {
+   "committee_id": "C00258475",
+   "name": "ANNA ESHOO FOR CONGRESS",
+   "connected_org": null,
    "total": 4000.0
   },
   {
@@ -1102,14 +1102,14 @@
    "total": 2500.0
   },
   {
-   "committee_id": "C00404194",
-   "name": "GENWORTH FINANCIAL, INC. POLITICAL ACTION COMMITTEE (GENWORTH PAC)",
+   "committee_id": "C00417295",
+   "name": "MASS PAC",
    "connected_org": null,
    "total": 2500.0
   },
   {
-   "committee_id": "C00417295",
-   "name": "MASS PAC",
+   "committee_id": "C00404194",
+   "name": "GENWORTH FINANCIAL, INC. POLITICAL ACTION COMMITTEE (GENWORTH PAC)",
    "connected_org": null,
    "total": 2500.0
   },
@@ -1192,15 +1192,15 @@
    "total": 2000.0
   },
   {
-   "committee_id": "C00213512",
-   "name": "NANCY PELOSI FOR CONGRESS",
-   "connected_org": "NONE",
-   "total": 2000.0
-  },
-  {
    "committee_id": "C00458125",
    "name": "JUDY CHU FOR CONGRESS",
    "connected_org": "TOGETHER WE RISE",
+   "total": 2000.0
+  },
+  {
+   "committee_id": "C00213512",
+   "name": "NANCY PELOSI FOR CONGRESS",
+   "connected_org": "NONE",
    "total": 2000.0
   },
   {
@@ -2005,11 +2005,11 @@
  "pac_by_type": [
   {
    "type": "Corporate PACs",
-   "total": 467500.0
+   "total": 467000.0
   },
   {
    "type": "Trade association PACs",
-   "total": 234500.0
+   "total": 235500.0
   },
   {
    "type": "Leadership PACs (run by other politicians)",

@@ -64,6 +64,12 @@
    "total": 4000.0
   },
   {
+   "committee_id": "C00303024",
+   "name": "LOCKHEED MARTIN CORPORATION EMPLOYEES' POLITICAL ACTION COMMITTEE",
+   "connected_org": "LOCKHEED MARTIN CORPORATION",
+   "total": 3500.0
+  },
+  {
    "committee_id": "C00928929",
    "name": "MONUMENTAL SPORTS PAC",
    "connected_org": null,
@@ -115,6 +121,24 @@
    "committee_id": "C00004036",
    "name": "SEIU COPE (SERVICE EMPLOYEES INTERNATIONAL UNION COMMITTEE ON POLITICAL EDUCATION)",
    "connected_org": "SERVICE EMPLOYEES INTERNATIONAL UNION",
+   "total": 2500.0
+  },
+  {
+   "committee_id": "C00284885",
+   "name": "THE HOME DEPOT INC. POLITICAL ACTION COMMITTEE",
+   "connected_org": "THE HOME DEPOT INC.",
+   "total": 2500.0
+  },
+  {
+   "committee_id": "C00251751",
+   "name": "LOWE'S COMPANIES, INC. POLITICAL ACTION COMMITTEE",
+   "connected_org": "LOWE'S COMPANIES, INC.",
+   "total": 2500.0
+  },
+  {
+   "committee_id": "C00248716",
+   "name": "COMCAST CORPORATION & NBCUNIVERSAL POLITICAL ACTION COMMITTEE - FEDERAL",
+   "connected_org": "COMCAST CORPORATION",
    "total": 2500.0
   },
   {
@@ -196,12 +220,6 @@
    "total": 1000.0
   },
   {
-   "committee_id": "C00303024",
-   "name": "LOCKHEED MARTIN CORPORATION EMPLOYEES' POLITICAL ACTION COMMITTEE",
-   "connected_org": "LOCKHEED MARTIN CORPORATION",
-   "total": 1000.0
-  },
-  {
    "committee_id": "C00343749",
    "name": "GOVERNMENT EMPLOYEES INSURANCE COMPANY POLITICAL ACTION COMMITTEE",
    "connected_org": "GOVERNMENT EMPLOYEES INSURANCE COMPANY",
@@ -229,6 +247,30 @@
    "committee_id": "C00466094",
    "name": "FGS GLOBAL (US) LLC POLITICAL ACTION COMMITTEE",
    "connected_org": null,
+   "total": 1000.0
+  },
+  {
+   "committee_id": "C00114132",
+   "name": "AMERICAN VETERINARY MEDICAL ASSOCIATION POLITICAL ACTION COMMITTEE",
+   "connected_org": "AMERICAN VETERINARY MEDICAL ASSOCIATION",
+   "total": 1000.0
+  },
+  {
+   "committee_id": "C00171330",
+   "name": "HOLLAND & KNIGHT COMMITTEE FOR EFFECTIVE GOVERNMENT",
+   "connected_org": "NONE",
+   "total": 1000.0
+  },
+  {
+   "committee_id": "C00010983",
+   "name": "JOHNSON & JOHNSON POLITICAL ACTION COMMITTEE",
+   "connected_org": null,
+   "total": 1000.0
+  },
+  {
+   "committee_id": "C00238725",
+   "name": "NATIONAL AIR TRAFFIC CONTROLLERS ASSOCIATION PAC",
+   "connected_org": "NATIONAL AIR TRAFFIC CONTROLLERS ASSOCIATION",
    "total": 1000.0
   },
   {
@@ -262,6 +304,12 @@
    "total": 1000.0
   },
   {
+   "committee_id": "C00113241",
+   "name": "NATIONAL APARTMENT ASSOCIATION POLITICAL ACTION COMMITTEE",
+   "connected_org": "NATIONAL APARTMENT ASSOCIATION",
+   "total": 1000.0
+  },
+  {
    "committee_id": "C00251009",
    "name": "UNITED PILOTS PAC/UNITED AIRLINES MASTER EXECUTIVE COUNCIL",
    "connected_org": "UNITED AIRLINES MASTER EXECUTIVE COUNCIL (UALMEC)",
@@ -289,23 +337,23 @@
  "pac_by_type": [
   {
    "type": "Corporate PACs",
-   "total": 45000.0
+   "total": 56000.0
   },
   {
    "type": "Labor union PACs",
-   "total": 31500.0
+   "total": 32500.0
   },
   {
    "type": "Other PACs",
-   "total": 14750.0
+   "total": 15750.0
   },
   {
    "type": "Membership group PACs",
-   "total": 10500.0
+   "total": 11500.0
   },
   {
    "type": "Trade association PACs",
-   "total": 3000.0
+   "total": 4000.0
   },
   {
    "type": "Other candidates’ campaigns",

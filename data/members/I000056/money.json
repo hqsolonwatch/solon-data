@@ -22,12 +22,6 @@
    "total": 15000.0
   },
   {
-   "committee_id": "C00019653",
-   "name": "EDISON INTERNATIONAL PAC",
-   "connected_org": "EDISON INTERNATIONAL",
-   "total": 10000.0
-  },
-  {
    "committee_id": "C00077321",
    "name": "AMERICAN INSTITUTE OF CERTIFIED PUBLIC ACCOUNTANTS POLITICAL ACTION COMMITTEE",
    "connected_org": "AMERICAN INSTITUTE OF CERTIFIED PUBLIC ACCOUNTANTS",
@@ -49,6 +43,12 @@
    "committee_id": "C00300418",
    "name": "SCIENCE APPLICATIONS INTERNATIONAL CORPORATION VOLUNTARY POLITICAL ACTION COMMITTEE",
    "connected_org": "SCIENCE APPLICATIONS INTERNATIONAL CORPORATION",
+   "total": 5000.0
+  },
+  {
+   "committee_id": "C00019653",
+   "name": "EDISON INTERNATIONAL PAC",
+   "connected_org": "EDISON INTERNATIONAL",
    "total": 5000.0
   },
   {
@@ -118,14 +118,14 @@
    "total": 5000.0
   },
   {
-   "committee_id": "C00369751",
-   "name": "DELL TECHNOLOGIES, INC. POLITICAL ACTION COMMITTEE",
+   "committee_id": "C00325332",
+   "name": "AMERICAN SENIORS HOUSING ASSOCIATION (SENIORS HOUSING PAC)",
    "connected_org": null,
    "total": 5000.0
   },
   {
-   "committee_id": "C00325332",
-   "name": "AMERICAN SENIORS HOUSING ASSOCIATION (SENIORS HOUSING PAC)",
+   "committee_id": "C00369751",
+   "name": "DELL TECHNOLOGIES, INC. POLITICAL ACTION COMMITTEE",
    "connected_org": null,
    "total": 5000.0
   },
@@ -640,6 +640,12 @@
    "total": 1000.0
   },
   {
+   "committee_id": "C00053553",
+   "name": "NATIONAL RIFLE ASSOCIATION OF AMERICA POLITICAL VICTORY FUND",
+   "connected_org": null,
+   "total": 1000.0
+  },
+  {
    "committee_id": "C00416685",
    "name": "BSA BUSINESS SOFTWARE ALLIANCE, INC. PAC (BSA PAC)",
    "connected_org": "BSA BUSINESS SOFTWARE ALLIANCE, INC.",
@@ -661,12 +667,6 @@
    "committee_id": "C00803676",
    "name": "PIM BRANDS INC. EMPLOYEE PAC",
    "connected_org": "PIM BRANDS INC",
-   "total": 1000.0
-  },
-  {
-   "committee_id": "C00053553",
-   "name": "NATIONAL RIFLE ASSOCIATION OF AMERICA POLITICAL VICTORY FUND",
-   "connected_org": null,
    "total": 1000.0
   },
   {
@@ -715,7 +715,7 @@
  "pac_by_type": [
   {
    "type": "Corporate PACs",
-   "total": 167000.0
+   "total": 162000.0
   },
   {
    "type": "Trade association PACs",

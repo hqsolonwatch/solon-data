@@ -46,6 +46,12 @@
    "total": 10000.0
   },
   {
+   "committee_id": "C00214981",
+   "name": "TEXAS FARM BUREAU AGFUND",
+   "connected_org": "TEXAS FARM BUREAU",
+   "total": 9613.0
+  },
+  {
    "committee_id": "C00030718",
    "name": "NATIONAL ASSOCIATION OF REALTORS POLITICAL ACTION COMMITTEE",
    "connected_org": "NATIONAL ASSOCIATION OF REALTORS",
@@ -61,6 +67,12 @@
    "committee_id": "C00097568",
    "name": "EMPLOYEES OF RTX CORPORATION POLITICAL ACTION COMMITTEE",
    "connected_org": "RTX CORPORATION",
+   "total": 8000.0
+  },
+  {
+   "committee_id": "C00303024",
+   "name": "LOCKHEED MARTIN CORPORATION EMPLOYEES' POLITICAL ACTION COMMITTEE",
+   "connected_org": "LOCKHEED MARTIN CORPORATION",
    "total": 8000.0
   },
   {
@@ -88,21 +100,15 @@
    "total": 7500.0
   },
   {
-   "committee_id": "C00096156",
-   "name": "HONEYWELL INTERNATIONAL INC. TECHNOLOGIES PUBLIC AFFAIRS COUNCIL (HONPAC)",
-   "connected_org": "HONEYWELL INTERNATIONAL INC.",
-   "total": 7500.0
-  },
-  {
    "committee_id": "C00078451",
    "name": "GENERAL DYNAMICS CORPORATION POLITICAL ACTION COMMITTEE (GENERAL DYNAMICS EMPLOYEE PAC)",
    "connected_org": "GENERAL DYNAMICS CORPORATION",
    "total": 7000.0
   },
   {
-   "committee_id": "C00303024",
-   "name": "LOCKHEED MARTIN CORPORATION EMPLOYEES' POLITICAL ACTION COMMITTEE",
-   "connected_org": "LOCKHEED MARTIN CORPORATION",
+   "committee_id": "C00096156",
+   "name": "HONEYWELL INTERNATIONAL INC. TECHNOLOGIES PUBLIC AFFAIRS COUNCIL (HONPAC)",
+   "connected_org": "HONEYWELL INTERNATIONAL INC.",
    "total": 7000.0
   },
   {
@@ -248,12 +254,6 @@
    "name": "AMERICAN ISRAEL PUBLIC AFFAIRS COMMITTEE POLITICAL ACTION COMMITTEE",
    "connected_org": null,
    "total": 4994.0
-  },
-  {
-   "committee_id": "C00214981",
-   "name": "TEXAS FARM BUREAU AGFUND",
-   "connected_org": "TEXAS FARM BUREAU",
-   "total": 4813.0
   },
   {
    "committee_id": "C00015552",
@@ -424,6 +424,12 @@
    "total": 2500.0
   },
   {
+   "committee_id": "C00402669",
+   "name": "SERCO INC. POLITICAL ACTION COMMITTEE (SERCO PAC)",
+   "connected_org": "SERCO INC.",
+   "total": 2500.0
+  },
+  {
    "committee_id": "C00035451",
    "name": "AIR LINE PILOTS ASSOCIATION PAC",
    "connected_org": "AIR LINE PILOTS ASSOCIATION",
@@ -472,15 +478,15 @@
    "total": 2000.0
   },
   {
-   "committee_id": "C00763623",
-   "name": "ANDURIL INDUSTRIES, INC. POLITICAL ACTION COMMITTEE (ANDURIL PAC)",
-   "connected_org": "ANDURIL INDUSTRIES, INC.",
-   "total": 2000.0
-  },
-  {
    "committee_id": "C00007070",
    "name": "TEXAS INSTRUMENTS INCORPORATED POLITICAL ACTION COMMITTEE (TI PAC)",
    "connected_org": "TEXAS INSTRUMENTS INCORPORATED",
+   "total": 2000.0
+  },
+  {
+   "committee_id": "C00763623",
+   "name": "ANDURIL INDUSTRIES, INC. POLITICAL ACTION COMMITTEE (ANDURIL PAC)",
+   "connected_org": "ANDURIL INDUSTRIES, INC.",
    "total": 2000.0
   },
   {
@@ -763,11 +769,11 @@
  "pac_by_type": [
   {
    "type": "Corporate PACs",
-   "total": 223500.0
+   "total": 226500.0
   },
   {
    "type": "Membership group PACs",
-   "total": 58107.0
+   "total": 62907.0
   },
   {
    "type": "Trade association PACs",

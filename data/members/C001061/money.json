@@ -298,6 +298,12 @@
    "total": 6000.0
   },
   {
+   "committee_id": "C00197095",
+   "name": "THE NORTHWESTERN MUTUAL LIFE INSURANCE COMPANY POLITICAL ACTION COMMITTEE (NMPAC)",
+   "connected_org": null,
+   "total": 6000.0
+  },
+  {
    "committee_id": "C00365122",
    "name": "VISA, INC. POLITICAL ACTION COMMITTEE",
    "connected_org": "VISA INC",
@@ -700,15 +706,15 @@
    "total": 3500.0
   },
   {
-   "committee_id": "C00789602",
-   "name": "SYLVAMO CORPORATION PAC",
-   "connected_org": "SYLVAMO CORPORATION",
-   "total": 3500.0
-  },
-  {
    "committee_id": "C00046474",
    "name": "FORD MOTOR COMPANY CIVIC ACTION FUND",
    "connected_org": "FORD MOTOR COMPANY",
+   "total": 3500.0
+  },
+  {
+   "committee_id": "C00789602",
+   "name": "SYLVAMO CORPORATION PAC",
+   "connected_org": "SYLVAMO CORPORATION",
    "total": 3500.0
   },
   {
@@ -829,6 +835,12 @@
    "committee_id": "C00235739",
    "name": "BNSF RAILWAY COMPANY RAILPAC (BNSF RAILPAC)",
    "connected_org": "BNSF RAILWAY COMPANY",
+   "total": 2500.0
+  },
+  {
+   "committee_id": "C00361758",
+   "name": "T-MOBILE US, INC.  POLITICAL ACTION COMMITTEE (T-PAC)",
+   "connected_org": "T-MOBILE US, INC.  POLITICAL ACTION COMMITTEE (T-PAC)",
    "total": 2500.0
   },
   {
@@ -1102,12 +1114,6 @@
    "total": 1500.0
   },
   {
-   "committee_id": "C00361758",
-   "name": "T-MOBILE US, INC.  POLITICAL ACTION COMMITTEE (T-PAC)",
-   "connected_org": "T-MOBILE US, INC.  POLITICAL ACTION COMMITTEE (T-PAC)",
-   "total": 1500.0
-  },
-  {
    "committee_id": "C00431312",
    "name": "SECURITIES INDUSTRY AND FINANCIAL MARKETS ASSOCIATION POLITICAL ACTION COMMITTEE",
    "connected_org": "SECURITIES INDUSTRY AND FINANCIAL MARKETS ASSOCIATION",
@@ -1180,6 +1186,12 @@
    "total": 1500.0
   },
   {
+   "committee_id": "C00830083",
+   "name": "AMERICAN HOMES 4 RENT TRS, LLC POLITICAL ACTION COMMITTEE (AMH PAC)",
+   "connected_org": null,
+   "total": 1500.0
+  },
+  {
    "committee_id": "C00161414",
    "name": "PROTECTIVE LIFE CORPORATION FEDERAL POLITICAL ACTION COMMITTEE ('PROTECTIVEPAC')",
    "connected_org": "PROTECTIVE LIFE CORPORATION",
@@ -1248,12 +1260,6 @@
   {
    "committee_id": "C00521914",
    "name": "PRIMERICA INC POLITICAL ACTION COMMITTEE (PRIMERICA PAC)",
-   "connected_org": null,
-   "total": 1000.0
-  },
-  {
-   "committee_id": "C00197095",
-   "name": "THE NORTHWESTERN MUTUAL LIFE INSURANCE COMPANY POLITICAL ACTION COMMITTEE (NMPAC)",
    "connected_org": null,
    "total": 1000.0
   },
@@ -1420,6 +1426,12 @@
    "total": 1000.0
   },
   {
+   "committee_id": "C00691352",
+   "name": "MOTHER ON A MISSION (MOM PAC)",
+   "connected_org": "MCBATH",
+   "total": 1000.0
+  },
+  {
    "committee_id": "C00611871",
    "name": "BMO FINANCIAL CORP GOOD GOVERNANCE FUND: FEDERAL (BMO PAC)",
    "connected_org": null,
@@ -1519,7 +1531,7 @@
  "pac_by_type": [
   {
    "type": "Corporate PACs",
-   "total": 420500.0
+   "total": 428000.0
   },
   {
    "type": "Trade association PACs",
@@ -1531,7 +1543,7 @@
   },
   {
    "type": "Leadership PACs (run by other politicians)",
-   "total": 87500.0
+   "total": 88500.0
   },
   {
    "type": "Membership group PACs",

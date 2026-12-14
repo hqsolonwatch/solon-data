@@ -328,15 +328,15 @@
    "total": 2500.0
   },
   {
-   "committee_id": "C00085316",
-   "name": "THE CIGNA GROUP EMPLOYEE POLITICAL ACTION COMMITTEE",
-   "connected_org": "THE CIGNA GROUP",
-   "total": 2500.0
-  },
-  {
    "committee_id": "C00302844",
    "name": "HIGHMARK PAC OF HIGHMARK INC.",
    "connected_org": "HIGHMARK INC.",
+   "total": 2500.0
+  },
+  {
+   "committee_id": "C00085316",
+   "name": "THE CIGNA GROUP EMPLOYEE POLITICAL ACTION COMMITTEE",
+   "connected_org": "THE CIGNA GROUP",
    "total": 2500.0
   },
   {
@@ -403,6 +403,12 @@
    "committee_id": "C00457754",
    "name": "U.S. TRAVEL ASSOCIATION PAC",
    "connected_org": "U.S. TRAVEL ASSOCIATION",
+   "total": 2500.0
+  },
+  {
+   "committee_id": "C00325092",
+   "name": "HUNTINGTON INGALLS INDUSTRIES, INC. EMPLOYEES POLITICAL ACTION COMMITTEE (HIIPAC)",
+   "connected_org": "HUNTINGTON INGALLS INDUSTRIES, INC.",
    "total": 2500.0
   },
   {
@@ -550,15 +556,15 @@
    "total": 1500.0
   },
   {
-   "committee_id": "C00345306",
-   "name": "NATIONAL POSTAL MAIL HANDLERS UNION - DIVISION OF LABORERS' INT'L UNION OF NORTH AMERICA",
-   "connected_org": "LABORERS' INTERNATIONAL UNION OF NORTH AMERICA",
-   "total": 1500.0
-  },
-  {
    "committee_id": "C00431072",
    "name": "BAKER DONELSON BEARMAN CALDWELL & BERKOWITZ PC PAC",
    "connected_org": null,
+   "total": 1500.0
+  },
+  {
+   "committee_id": "C00345306",
+   "name": "NATIONAL POSTAL MAIL HANDLERS UNION - DIVISION OF LABORERS' INT'L UNION OF NORTH AMERICA",
+   "connected_org": "LABORERS' INTERNATIONAL UNION OF NORTH AMERICA",
    "total": 1500.0
   },
   {
@@ -736,15 +742,15 @@
    "total": 1000.0
   },
   {
-   "committee_id": "C00081547",
-   "name": "DTE ENERGY COMPANY POLITICAL ACTION COMMITTEE",
-   "connected_org": "DTE ENERGY CO.",
-   "total": 1000.0
-  },
-  {
    "committee_id": "C00711051",
    "name": "SHEEDER LEADERSHIP COMMITTEE",
    "connected_org": "NONE",
+   "total": 1000.0
+  },
+  {
+   "committee_id": "C00081547",
+   "name": "DTE ENERGY COMPANY POLITICAL ACTION COMMITTEE",
+   "connected_org": "DTE ENERGY CO.",
    "total": 1000.0
   },
   {
@@ -898,12 +904,6 @@
    "total": 1000.0
   },
   {
-   "committee_id": "C00325092",
-   "name": "HUNTINGTON INGALLS INDUSTRIES, INC. EMPLOYEES POLITICAL ACTION COMMITTEE (HIIPAC)",
-   "connected_org": "HUNTINGTON INGALLS INDUSTRIES, INC.",
-   "total": 1000.0
-  },
-  {
    "committee_id": "C00893883",
    "name": "AMERICANS FOR RESPONSIBLE INNOVATION LTD. POLITICAL ACTION COMMITTEE (ARI PAC)",
    "connected_org": null,
@@ -1015,7 +1015,7 @@
  "pac_by_type": [
   {
    "type": "Corporate PACs",
-   "total": 220500.0
+   "total": 222000.0
   },
   {
    "type": "Trade association PACs",

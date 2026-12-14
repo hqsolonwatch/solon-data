@@ -79,7 +79,13 @@
    "committee_id": "C00685297",
    "name": "ELECT DEMOCRATIC WOMEN",
    "connected_org": "PRO-CHOICE WOMEN",
-   "total": 8500.0
+   "total": 9500.0
+  },
+  {
+   "committee_id": "C00193631",
+   "name": "THE FARM CREDIT COUNCIL POLITICAL ACTION COMMITTEE",
+   "connected_org": "THE FARM CREDIT COUNCIL",
+   "total": 7500.0
   },
   {
    "committee_id": "C00003251",
@@ -454,12 +460,6 @@
    "total": 2500.0
   },
   {
-   "committee_id": "C00193631",
-   "name": "THE FARM CREDIT COUNCIL POLITICAL ACTION COMMITTEE",
-   "connected_org": "THE FARM CREDIT COUNCIL",
-   "total": 2500.0
-  },
-  {
    "committee_id": "C00028860",
    "name": "AMERICAN FEDERATION OF TEACHERS, AFL-CIO COMMITTEE ON POLITICAL EDUCATION",
    "connected_org": null,
@@ -469,6 +469,12 @@
    "committee_id": "C00087874",
    "name": "CONAGRA BRANDS, INC. GOOD GOVERNMENT ASSOCIATION",
    "connected_org": "CONAGRA BRANDS, INC.",
+   "total": 2500.0
+  },
+  {
+   "committee_id": "C00007922",
+   "name": "LABORERS' INTERNATIONAL UNION OF NORTH AMERICA (LIUNA) PAC",
+   "connected_org": "LABORERS' INTERNATIONAL UNION OF NORTH AMERICA",
    "total": 2500.0
   },
   {
@@ -622,15 +628,15 @@
    "total": 1000.0
   },
   {
-   "committee_id": "C00235036",
-   "name": "ZURICH HOLDING COMPANY OF AMERICA, INC. COMMITTEE FOR GOOD GOVERNMENT (Z-PAC, ZURICH PAC)",
-   "connected_org": null,
-   "total": 1000.0
-  },
-  {
    "committee_id": "C00762369",
    "name": "SUMMITT PAC",
    "connected_org": "CRAIG",
+   "total": 1000.0
+  },
+  {
+   "committee_id": "C00235036",
+   "name": "ZURICH HOLDING COMPANY OF AMERICA, INC. COMMITTEE FOR GOOD GOVERNMENT (Z-PAC, ZURICH PAC)",
+   "connected_org": null,
    "total": 1000.0
   },
   {
@@ -892,6 +898,12 @@
    "total": 1000.0
   },
   {
+   "committee_id": "C00023580",
+   "name": "NATIONAL ASSOCIATION OF LETTER CARRIERS OF U.S.A. POLITICAL FUND (LETTER CARRIER POLITICAL FUND)",
+   "connected_org": "BRANCH 193 NATIONAL ASSOCIATION OF LETTER CARRIERS POLITICAL ACTION COMMITTEE",
+   "total": 1000.0
+  },
+  {
    "committee_id": "C00009985",
    "name": "NATIONAL ASSOCIATION OF BROADCASTERS POLITICAL ACTION COMMITTEE (NABPAC)",
    "connected_org": "NATIONAL ASSOCIATION OF BROADCASTERS",
@@ -994,24 +1006,24 @@
    "total": 149500.0
   },
   {
-   "type": "Other PACs",
-   "total": 75250.0
+   "type": "Trade association PACs",
+   "total": 76500.0
   },
   {
-   "type": "Trade association PACs",
-   "total": 71500.0
+   "type": "Other PACs",
+   "total": 76250.0
   },
   {
    "type": "Membership group PACs",
    "total": 56494.0
   },
   {
-   "type": "Leadership PACs (run by other politicians)",
-   "total": 47000.0
+   "type": "Labor union PACs",
+   "total": 49000.0
   },
   {
-   "type": "Labor union PACs",
-   "total": 45500.0
+   "type": "Leadership PACs (run by other politicians)",
+   "total": 47000.0
   },
   {
    "type": "Cooperative PACs",

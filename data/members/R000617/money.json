@@ -100,6 +100,12 @@
    "total": 8000.0
   },
   {
+   "committee_id": "C00238725",
+   "name": "NATIONAL AIR TRAFFIC CONTROLLERS ASSOCIATION PAC",
+   "connected_org": "NATIONAL AIR TRAFFIC CONTROLLERS ASSOCIATION",
+   "total": 8000.0
+  },
+  {
    "committee_id": "C00009936",
    "name": "AMERICAN FEDERATION OF GOVT. EMPL. POLITICAL ACTION COMMITTEE",
    "connected_org": "AMERICAN FEDERATION OF GOV'T EMPLOYEES",
@@ -122,12 +128,6 @@
    "name": "INTERNATIONAL UNION OF PAINTERS AND ALLIED TRADES POLITICAL ACTION TOGETHER POLITICAL COMMITTEE",
    "connected_org": "INTERNATIONAL UNION OF PAINTERS AND ALLIED TRADES",
    "total": 6500.0
-  },
-  {
-   "committee_id": "C00238725",
-   "name": "NATIONAL AIR TRAFFIC CONTROLLERS ASSOCIATION PAC",
-   "connected_org": "NATIONAL AIR TRAFFIC CONTROLLERS ASSOCIATION",
-   "total": 6000.0
   },
   {
    "committee_id": "C00430280",
@@ -154,15 +154,15 @@
    "total": 5000.0
   },
   {
-   "committee_id": "C00441949",
-   "name": "JSTREETPAC",
-   "connected_org": "J STREET",
-   "total": 5000.0
-  },
-  {
    "committee_id": "C00008268",
    "name": "TRANSPORT WORKERS UNION OF AMERICA POLITICAL CONTRIBUTIONS COMMITTEE",
    "connected_org": "TRANSPORT WORKERS UNION OF AMERICA",
+   "total": 5000.0
+  },
+  {
+   "committee_id": "C00441949",
+   "name": "JSTREETPAC",
+   "connected_org": "J STREET",
    "total": 5000.0
   },
   {
@@ -685,7 +685,7 @@
  "pac_by_type": [
   {
    "type": "Labor union PACs",
-   "total": 206000.0
+   "total": 208000.0
   },
   {
    "type": "Other PACs",

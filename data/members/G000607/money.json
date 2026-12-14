@@ -40,15 +40,15 @@
    "total": 10000.0
   },
   {
-   "committee_id": "C00693796",
-   "name": "BUCKEYE LIBERTY POLITICAL ACTION COMMITTEE",
-   "connected_org": "BUCKEYE VICTORY FUND",
-   "total": 10000.0
-  },
-  {
    "committee_id": "C00592089",
    "name": "ELECTING MAJORITY MAKING EFFECTIVE REPUBLICANS PAC",
    "connected_org": "EMMER VICTORY COMMITTEE",
+   "total": 10000.0
+  },
+  {
+   "committee_id": "C00693796",
+   "name": "BUCKEYE LIBERTY POLITICAL ACTION COMMITTEE",
+   "connected_org": "BUCKEYE VICTORY FUND",
    "total": 10000.0
   },
   {
@@ -196,6 +196,12 @@
    "total": 4000.0
   },
   {
+   "committee_id": "C00482737",
+   "name": "AUSTIN SCOTT FOR CONGRESS INC",
+   "connected_org": "AUSTIN SCOTT VICTORY FUND",
+   "total": 4000.0
+  },
+  {
    "committee_id": "C00394957",
    "name": "SCALISE FOR CONGRESS",
    "connected_org": "SCALISE LEADERSHIP FUND",
@@ -232,8 +238,20 @@
    "total": 3500.0
   },
   {
+   "committee_id": "C00264770",
+   "name": "AGRICULTURAL RETAILERS ASSOCIATION POLITICAL ACTION COMMITTE",
+   "connected_org": "AGRICULTURAL RETAILERS ASSOCIATION",
+   "total": 3500.0
+  },
+  {
    "committee_id": "C00525238",
    "name": "IMPACT COMMITTEE",
+   "connected_org": null,
+   "total": 3500.0
+  },
+  {
+   "committee_id": "C00503680",
+   "name": "CROP INSURANCE PROFESSIONALS ASSOCIATION PAC-CIPA PAC",
    "connected_org": null,
    "total": 3500.0
   },
@@ -298,6 +316,12 @@
    "total": 2500.0
   },
   {
+   "committee_id": "C00247981",
+   "name": "CORTEVA, INC. EMPLOYEES PAC (CORTEVA AGRISCIENCE PAC)",
+   "connected_org": "CORTEVA, INC.",
+   "total": 2500.0
+  },
+  {
    "committee_id": "C00041954",
    "name": "CALIFORNIA FARM BUREAU FEDERATION FUND TO PROTECT THE FAMILY FARM (FARM PAC )",
    "connected_org": "CALIFORNIA FARM BUREAU FEDERATION",
@@ -316,21 +340,15 @@
    "total": 2500.0
   },
   {
-   "committee_id": "C00264770",
-   "name": "AGRICULTURAL RETAILERS ASSOCIATION POLITICAL ACTION COMMITTE",
-   "connected_org": "AGRICULTURAL RETAILERS ASSOCIATION",
-   "total": 2500.0
-  },
-  {
    "committee_id": "C00035451",
    "name": "AIR LINE PILOTS ASSOCIATION PAC",
    "connected_org": "AIR LINE PILOTS ASSOCIATION",
    "total": 2500.0
   },
   {
-   "committee_id": "C00503680",
-   "name": "CROP INSURANCE PROFESSIONALS ASSOCIATION PAC-CIPA PAC",
-   "connected_org": null,
+   "committee_id": "C00193631",
+   "name": "THE FARM CREDIT COUNCIL POLITICAL ACTION COMMITTEE",
+   "connected_org": "THE FARM CREDIT COUNCIL",
    "total": 2500.0
   },
   {
@@ -364,12 +382,6 @@
    "total": 2000.0
   },
   {
-   "committee_id": "C00482737",
-   "name": "AUSTIN SCOTT FOR CONGRESS INC",
-   "connected_org": "AUSTIN SCOTT VICTORY FUND",
-   "total": 2000.0
-  },
-  {
    "committee_id": "C00749481",
    "name": "RAPTOR PAC",
    "connected_org": "PFLUGER VICTORY FUND",
@@ -391,6 +403,12 @@
    "committee_id": "C00244400",
    "name": "LIVESTOCK MARKETING ASSOCIATION POLITICAL ACTION COMMITTEE (LMA-PAC)",
    "connected_org": "LIVESTOCK MARKETING ASSOCIATION POLITICAL ACTION COMMITTEE (LMA-PAC)",
+   "total": 2000.0
+  },
+  {
+   "committee_id": "C00010470",
+   "name": "UNION PACIFIC CORP. FUND FOR EFFECTIVE GOVERNMENT",
+   "connected_org": "UNION PACIFIC CORP.",
    "total": 2000.0
   },
   {
@@ -502,14 +520,20 @@
    "total": 1000.0
   },
   {
-   "committee_id": "C00247981",
-   "name": "CORTEVA, INC. EMPLOYEES PAC (CORTEVA AGRISCIENCE PAC)",
-   "connected_org": "CORTEVA, INC.",
+   "committee_id": "C00837591",
+   "name": "CAPITOL LINCOLN CLUB-FEDERAL",
+   "connected_org": null,
    "total": 1000.0
   },
   {
-   "committee_id": "C00837591",
-   "name": "CAPITOL LINCOLN CLUB-FEDERAL",
+   "committee_id": "C00369751",
+   "name": "DELL TECHNOLOGIES, INC. POLITICAL ACTION COMMITTEE",
+   "connected_org": null,
+   "total": 1000.0
+  },
+  {
+   "committee_id": "C00121582",
+   "name": "CALIFORNIA FRESH FRUIT ASSOCIATION POLITICAL ACTION COMMITTEE",
    "connected_org": null,
    "total": 1000.0
   },
@@ -517,6 +541,12 @@
    "committee_id": "C00034678",
    "name": "AMERICAN WATERWAYS OPERATORS-PAC",
    "connected_org": "THE AMERICAN WATERWAYS OPERATORS",
+   "total": 1000.0
+  },
+  {
+   "committee_id": "C00238725",
+   "name": "NATIONAL AIR TRAFFIC CONTROLLERS ASSOCIATION PAC",
+   "connected_org": "NATIONAL AIR TRAFFIC CONTROLLERS ASSOCIATION",
    "total": 1000.0
   },
   {
@@ -587,7 +617,7 @@
   },
   {
    "type": "Trade association PACs",
-   "total": 45000.0
+   "total": 50500.0
   },
   {
    "type": "Other PACs",
@@ -595,15 +625,15 @@
   },
   {
    "type": "Other candidates’ campaigns",
-   "total": 40480.0
+   "total": 42480.0
   },
   {
    "type": "Corporate PACs",
-   "total": 31500.0
+   "total": 36000.0
   },
   {
    "type": "Labor union PACs",
-   "total": 16000.0
+   "total": 17000.0
   },
   {
    "type": "Cooperative PACs",

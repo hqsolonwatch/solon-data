@@ -340,6 +340,12 @@
    "total": 3000.0
   },
   {
+   "committee_id": "C00458158",
+   "name": "LKQ CORPORATION EMPLOYEE GOOD GOVERNMENT FUND",
+   "connected_org": "LKQ CORPORATION",
+   "total": 3000.0
+  },
+  {
    "committee_id": "C00016386",
    "name": "AMERICAN BAKERS ASSOCIATION AMERICAN BAKERS POLITICAL ACTION COMMITTEE",
    "connected_org": "AMERICAN BAKERS ASSOCIATION",
@@ -418,6 +424,12 @@
    "total": 2500.0
   },
   {
+   "committee_id": "C00096156",
+   "name": "HONEYWELL INTERNATIONAL INC. TECHNOLOGIES PUBLIC AFFAIRS COUNCIL (HONPAC)",
+   "connected_org": "HONEYWELL INTERNATIONAL INC.",
+   "total": 2500.0
+  },
+  {
    "committee_id": "C00028787",
    "name": "NATIONAL CATTLEMEN'S BEEF ASSOCIATION POLITICAL ACTION COMMITTEE (NCBA-PAC)",
    "connected_org": "NATIONAL CATTLEMEN'S BEEF ASSOCIATION",
@@ -472,6 +484,12 @@
    "total": 2000.0
   },
   {
+   "committee_id": "C00274431",
+   "name": "UNITEDHEALTH GROUP INCORPORATED PAC (UNITEDHEALTH GROUP PAC)",
+   "connected_org": "UNITEDHEALTH GROUP INCORPORATED",
+   "total": 2000.0
+  },
+  {
    "committee_id": "C00492579",
    "name": "AMERICAN PRINCIPLES",
    "connected_org": "NONE",
@@ -487,6 +505,12 @@
    "committee_id": "C00008474",
    "name": "CITIGROUP INC. PAC - FEDERAL (CITI PAC - FEDERAL)",
    "connected_org": "CITIGROUP INC.",
+   "total": 2000.0
+  },
+  {
+   "committee_id": "C00053553",
+   "name": "NATIONAL RIFLE ASSOCIATION OF AMERICA POLITICAL VICTORY FUND",
+   "connected_org": null,
    "total": 2000.0
   },
   {
@@ -628,12 +652,6 @@
    "total": 1000.0
   },
   {
-   "committee_id": "C00274431",
-   "name": "UNITEDHEALTH GROUP INCORPORATED PAC (UNITEDHEALTH GROUP PAC)",
-   "connected_org": "UNITEDHEALTH GROUP INCORPORATED",
-   "total": 1000.0
-  },
-  {
    "committee_id": "C00000729",
    "name": "AMERICAN DENTAL ASSOCIATION POLITICAL ACTION COMMITTEE",
    "connected_org": "INDIANA DENTAL PAC",
@@ -688,12 +706,6 @@
    "total": 1000.0
   },
   {
-   "committee_id": "C00053553",
-   "name": "NATIONAL RIFLE ASSOCIATION OF AMERICA POLITICAL VICTORY FUND",
-   "connected_org": null,
-   "total": 1000.0
-  },
-  {
    "committee_id": "C00345793",
    "name": "RELX INC. POLITICAL ACTION COMMITTEE",
    "connected_org": "RELX INC.",
@@ -724,6 +736,12 @@
    "total": 1000.0
   },
   {
+   "committee_id": "C00166348",
+   "name": "SOUTHERN MINNESOTA BEET SUGAR COOPERATIVE POLITICAL ACTION COMMITTEE",
+   "connected_org": "SOUTHERN MINNESOTA BEET SUGAR COOPERATIVE",
+   "total": 1000.0
+  },
+  {
    "committee_id": "C00396895",
    "name": "GILEAD SCIENCES INC HEALTHCARE POLICY PAC",
    "connected_org": "GILEAD SCIENCES, INC.",
@@ -745,7 +763,7 @@
  "pac_by_type": [
   {
    "type": "Corporate PACs",
-   "total": 165000.0
+   "total": 171500.0
   },
   {
    "type": "Trade association PACs",
@@ -757,7 +775,7 @@
   },
   {
    "type": "Membership group PACs",
-   "total": 33494.0
+   "total": 34494.0
   },
   {
    "type": "Other PACs",
@@ -765,7 +783,7 @@
   },
   {
    "type": "Cooperative PACs",
-   "total": 12500.0
+   "total": 13500.0
   },
   {
    "type": "Other candidates’ campaigns",

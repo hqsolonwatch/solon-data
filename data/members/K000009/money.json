@@ -46,15 +46,15 @@
    "total": 10000.0
   },
   {
-   "committee_id": "C00096156",
-   "name": "HONEYWELL INTERNATIONAL INC. TECHNOLOGIES PUBLIC AFFAIRS COUNCIL (HONPAC)",
-   "connected_org": "HONEYWELL INTERNATIONAL INC.",
-   "total": 10000.0
-  },
-  {
    "committee_id": "C00344234",
    "name": "PAC TO THE FUTURE",
    "connected_org": "PELOSI",
+   "total": 10000.0
+  },
+  {
+   "committee_id": "C00096156",
+   "name": "HONEYWELL INTERNATIONAL INC. TECHNOLOGIES PUBLIC AFFAIRS COUNCIL (HONPAC)",
+   "connected_org": "HONEYWELL INTERNATIONAL INC.",
    "total": 10000.0
   },
   {
@@ -64,9 +64,9 @@
    "total": 10000.0
   },
   {
-   "committee_id": "C00271338",
-   "name": "AMERIPAC: THE FUND FOR A GREATER AMERICA",
-   "connected_org": "HOYER",
+   "committee_id": "C00076810",
+   "name": "GENERAL MOTORS COMPANY POLITICAL ACTION COMMITTEE (GM PAC)",
+   "connected_org": "GENERAL MOTORS COMPANY",
    "total": 10000.0
   },
   {
@@ -79,6 +79,12 @@
    "committee_id": "C00024521",
    "name": "AMERICAN ASSOCIATION FOR JUSTICE POLITICAL ACTION COMMITTEE (AAJ PAC)",
    "connected_org": "AMERICAN ASSOCIATION FOR JUSTICE (AAJ)",
+   "total": 10000.0
+  },
+  {
+   "committee_id": "C00271338",
+   "name": "AMERIPAC: THE FUND FOR A GREATER AMERICA",
+   "connected_org": "HOYER",
    "total": 10000.0
   },
   {
@@ -97,6 +103,12 @@
    "committee_id": "C00007542",
    "name": "INTERNATIONAL ASSOCIATION OF SHEET METAL, AIR, RAIL AND TRANSPORTATION WORKERS POLITICAL ACTION LEAGUE",
    "connected_org": "INTERNATIONAL ASSOCIATION OF SHEET METAL, AIR, RAIL AND TRANSPORTATION WORKERS",
+   "total": 10000.0
+  },
+  {
+   "committee_id": "C00477653",
+   "name": "COX ENTERPRISES PAC (COXPAC) INC.",
+   "connected_org": null,
    "total": 10000.0
   },
   {
@@ -238,14 +250,14 @@
    "total": 10000.0
   },
   {
-   "committee_id": "C00100131",
-   "name": "THE GOODYEAR TIRE & RUBBER COMPANY GOOD GOVERNMENT FUND (GOODYEAR GOOD GOVERNMENT FUND)",
+   "committee_id": "C00571943",
+   "name": "FOSTERING PROGRESS PAC",
    "connected_org": null,
    "total": 10000.0
   },
   {
-   "committee_id": "C00002766",
-   "name": "UNITED FOOD AND COMMERCIAL WORKERS INTERNATIONAL UNION ACTIVE BALLOT CLUB",
+   "committee_id": "C00100131",
+   "name": "THE GOODYEAR TIRE & RUBBER COMPANY GOOD GOVERNMENT FUND (GOODYEAR GOOD GOVERNMENT FUND)",
    "connected_org": null,
    "total": 10000.0
   },
@@ -253,6 +265,12 @@
    "committee_id": "C00012476",
    "name": "UA UNION PLUMBERS & PIPEFITTERS VOTE! PAC (UNITED ASSOCIATION OF JOURNEYMEN AND APPRENTICES OF THE PLUMBING & PIPEFITTING INDUSTRY OF THE UNITED STATES AND CANADA)",
    "connected_org": "PLUMBERS & STEAMFITTERS LOCAL 22 PAC INC",
+   "total": 10000.0
+  },
+  {
+   "committee_id": "C00002766",
+   "name": "UNITED FOOD AND COMMERCIAL WORKERS INTERNATIONAL UNION ACTIVE BALLOT CLUB",
+   "connected_org": null,
    "total": 10000.0
   },
   {
@@ -328,9 +346,21 @@
    "total": 8500.0
   },
   {
+   "committee_id": "C00708636",
+   "name": "HOULAPAC",
+   "connected_org": "HOULAHAN",
+   "total": 8000.0
+  },
+  {
    "committee_id": "C00163048",
    "name": "CAP-PAC SEPARATE SEGREGATED FUND OF THE NATIONAL COMMUNITY ACTION FOUNDATION INC",
    "connected_org": "NATIONAL COMMUNITY ACTION FOUNDATION",
+   "total": 8000.0
+  },
+  {
+   "committee_id": "C00303024",
+   "name": "LOCKHEED MARTIN CORPORATION EMPLOYEES' POLITICAL ACTION COMMITTEE",
+   "connected_org": "LOCKHEED MARTIN CORPORATION",
    "total": 8000.0
   },
   {
@@ -340,9 +370,9 @@
    "total": 8000.0
   },
   {
-   "committee_id": "C00076810",
-   "name": "GENERAL MOTORS COMPANY POLITICAL ACTION COMMITTEE (GM PAC)",
-   "connected_org": "GENERAL MOTORS COMPANY",
+   "committee_id": "C00083535",
+   "name": "DUKE ENERGY CORPORATION EMPLOYEE POLITICAL ACTION COMMITTEE (DUKEPAC)",
+   "connected_org": "DUKE ENERGY CORPORATION",
    "total": 7500.0
   },
   {
@@ -358,15 +388,15 @@
    "total": 7500.0
   },
   {
-   "committee_id": "C00002089",
-   "name": "COMMUNICATIONS WORKERS OF AMERICA - COPE POLITICAL CONTRIBUTIONS COMMITTEE",
-   "connected_org": "COMMUNICATIONS WORKERS OF AMERICA",
-   "total": 7500.0
-  },
-  {
    "committee_id": "C00488387",
    "name": "TRI-STATE MAXED-OUT WOMEN",
    "connected_org": null,
+   "total": 7500.0
+  },
+  {
+   "committee_id": "C00002089",
+   "name": "COMMUNICATIONS WORKERS OF AMERICA - COPE POLITICAL CONTRIBUTIONS COMMITTEE",
+   "connected_org": "COMMUNICATIONS WORKERS OF AMERICA",
    "total": 7500.0
   },
   {
@@ -380,18 +410,6 @@
    "name": "NATIONAL RURAL LETTER CARRIERS' ASSOCIATION POLITICAL ACTION COMMITTEE",
    "connected_org": "NATIONAL RURAL LETTER CARRIERS' ASSOCIATION",
    "total": 7500.0
-  },
-  {
-   "committee_id": "C00477653",
-   "name": "COX ENTERPRISES PAC (COXPAC) INC.",
-   "connected_org": null,
-   "total": 7000.0
-  },
-  {
-   "committee_id": "C00303024",
-   "name": "LOCKHEED MARTIN CORPORATION EMPLOYEES' POLITICAL ACTION COMMITTEE",
-   "connected_org": "LOCKHEED MARTIN CORPORATION",
-   "total": 7000.0
   },
   {
    "committee_id": "C00030718",
@@ -448,6 +466,12 @@
    "total": 6000.0
   },
   {
+   "committee_id": "C00886978",
+   "name": "FREEDOM DEMOCRATS",
+   "connected_org": null,
+   "total": 6000.0
+  },
+  {
    "committee_id": "C00580068",
    "name": "PROGRESSIVE TURNOUT PROJECT",
    "connected_org": "STOP THESE OPPRESSIVE PEOPLE: TYRANTS RACISTS UNQUALIFIEDS MISOGYNISTS PROPAGANDISTS (STOP TRUMP)",
@@ -460,9 +484,9 @@
    "total": 5500.0
   },
   {
-   "committee_id": "C00083535",
-   "name": "DUKE ENERGY CORPORATION EMPLOYEE POLITICAL ACTION COMMITTEE (DUKEPAC)",
-   "connected_org": "DUKE ENERGY CORPORATION",
+   "committee_id": "C00370122",
+   "name": "COMMITTEE FOR A DEMOCRATIC FUTURE",
+   "connected_org": null,
    "total": 5000.0
   },
   {
@@ -520,12 +544,6 @@
    "total": 5000.0
   },
   {
-   "committee_id": "C00495028",
-   "name": "HMP",
-   "connected_org": "MINNESOTA SECOND DISTRICT VICTORY COMMITTEE",
-   "total": 5000.0
-  },
-  {
    "committee_id": "C00890830",
    "name": "AMERICAN RHEINMETALL DEFENSE, INC. POLITICAL ACTION COMMITTEE",
    "connected_org": null,
@@ -568,9 +586,9 @@
    "total": 5000.0
   },
   {
-   "committee_id": "C00571943",
-   "name": "FOSTERING PROGRESS PAC",
-   "connected_org": null,
+   "committee_id": "C00495028",
+   "name": "HMP",
+   "connected_org": "MINNESOTA SECOND DISTRICT VICTORY COMMITTEE",
    "total": 5000.0
   },
   {
@@ -652,6 +670,12 @@
    "total": 5000.0
   },
   {
+   "committee_id": "C00563601",
+   "name": "SUPPORTING HOUSE PROBLEM SOLVERS - SHP PAC",
+   "connected_org": null,
+   "total": 5000.0
+  },
+  {
    "committee_id": "C00003632",
    "name": "INT'L UNION OF BRICKLAYERS AND ALLIED CRAFTWORKERS",
    "connected_org": "INT'L UNION OF BRICKLAYERS AND ALLIED CRAFTWORKERS",
@@ -697,6 +721,24 @@
    "committee_id": "C00680132",
    "name": "TRIED-AND-TRUE PAC",
    "connected_org": null,
+   "total": 5000.0
+  },
+  {
+   "committee_id": "C00399196",
+   "name": "BUILDING RELATIONSHIPS IN DIVERSE GEOGRAPHIC ENVIRONMENTS PAC (BRIDGE PAC)",
+   "connected_org": "CLYBURN",
+   "total": 5000.0
+  },
+  {
+   "committee_id": "C00023580",
+   "name": "NATIONAL ASSOCIATION OF LETTER CARRIERS OF U.S.A. POLITICAL FUND (LETTER CARRIER POLITICAL FUND)",
+   "connected_org": "BRANCH 193 NATIONAL ASSOCIATION OF LETTER CARRIERS POLITICAL ACTION COMMITTEE",
+   "total": 5000.0
+  },
+  {
+   "committee_id": "C00248716",
+   "name": "COMCAST CORPORATION & NBCUNIVERSAL POLITICAL ACTION COMMITTEE - FEDERAL",
+   "connected_org": "COMCAST CORPORATION",
    "total": 5000.0
   },
   {
@@ -805,18 +847,6 @@
    "committee_id": "C00213512",
    "name": "NANCY PELOSI FOR CONGRESS",
    "connected_org": "NONE",
-   "total": 4000.0
-  },
-  {
-   "committee_id": "C00708636",
-   "name": "HOULAPAC",
-   "connected_org": "HOULAHAN",
-   "total": 4000.0
-  },
-  {
-   "committee_id": "C00370122",
-   "name": "COMMITTEE FOR A DEMOCRATIC FUTURE",
-   "connected_org": null,
    "total": 4000.0
   },
   {
@@ -976,6 +1006,12 @@
    "total": 3000.0
   },
   {
+   "committee_id": "C00670034",
+   "name": "SHARICE FOR CONGRESS",
+   "connected_org": "NADLER VICTORY FUND",
+   "total": 3000.0
+  },
+  {
    "committee_id": "C00410308",
    "name": "SHORE PAC",
    "connected_org": "PALLONE",
@@ -1027,6 +1063,12 @@
    "committee_id": "C00491142",
    "name": "COMMON SENSE DEMOCRAT PAC",
    "connected_org": "LYNCH",
+   "total": 3000.0
+  },
+  {
+   "committee_id": "C00765198",
+   "name": "LEADING PEOPLE FORWARD PAC",
+   "connected_org": null,
    "total": 3000.0
   },
   {
@@ -1192,12 +1234,6 @@
    "total": 2500.0
   },
   {
-   "committee_id": "C00563601",
-   "name": "SUPPORTING HOUSE PROBLEM SOLVERS - SHP PAC",
-   "connected_org": null,
-   "total": 2500.0
-  },
-  {
    "committee_id": "C00284885",
    "name": "THE HOME DEPOT INC. POLITICAL ACTION COMMITTEE",
    "connected_org": "THE HOME DEPOT INC.",
@@ -1213,6 +1249,12 @@
    "committee_id": "C00714329",
    "name": "TRANSDIGM GROUP INC. EMPLOYEE POLITICAL ACTION COMMITTEE",
    "connected_org": null,
+   "total": 2500.0
+  },
+  {
+   "committee_id": "C00002261",
+   "name": "FEDERATION OF AMERICAN HOSPITALS PAC",
+   "connected_org": "FEDERATION OF AMERICAN HOSPITALS",
    "total": 2500.0
   },
   {
@@ -1279,12 +1321,6 @@
    "committee_id": "C00003251",
    "name": "NEA FUND FOR CHILDREN AND PUBLIC EDUCATION",
    "connected_org": "NATIONAL EDUCATION ASSOCIATION",
-   "total": 2000.0
-  },
-  {
-   "committee_id": "C00670034",
-   "name": "SHARICE FOR CONGRESS",
-   "connected_org": "NADLER VICTORY FUND",
    "total": 2000.0
   },
   {
@@ -1476,6 +1512,12 @@
   {
    "committee_id": "C00667360",
    "name": "TOGETHER WE RISE",
+   "connected_org": null,
+   "total": 2000.0
+  },
+  {
+   "committee_id": "C00912451",
+   "name": "SPACESHIP EARTH PAC",
    "connected_org": null,
    "total": 2000.0
   },
@@ -1750,12 +1792,6 @@
    "total": 1000.0
   },
   {
-   "committee_id": "C00886978",
-   "name": "FREEDOM DEMOCRATS",
-   "connected_org": null,
-   "total": 1000.0
-  },
-  {
    "committee_id": "C00664318",
    "name": "DEMOCRACY SUMMER LEADERSHIP PAC",
    "connected_org": "RASKIN",
@@ -1774,21 +1810,21 @@
    "total": 1000.0
   },
   {
-   "committee_id": "C00861161",
-   "name": "GE VERNOVA INC. POLITICAL ACTION COMMITTEE",
-   "connected_org": null,
-   "total": 1000.0
-  },
-  {
    "committee_id": "C00526301",
    "name": "ATHENA PAC",
    "connected_org": null,
    "total": 1000.0
   },
   {
-   "committee_id": "C00765198",
-   "name": "LEADING PEOPLE FORWARD PAC",
+   "committee_id": "C00861161",
+   "name": "GE VERNOVA INC. POLITICAL ACTION COMMITTEE",
    "connected_org": null,
+   "total": 1000.0
+  },
+  {
+   "committee_id": "C00762427",
+   "name": "APPLIED RESEARCH ASSOCIATES, INC. POLITICAL ACTION COMMITTEE (ARAPAC)",
+   "connected_org": "APPLIED RESEARCH ASSOCIATES, INC.",
    "total": 1000.0
   },
   {
@@ -1807,12 +1843,6 @@
    "committee_id": "C00405050",
    "name": "BRINGING EVERYONE TOGETHER THROUGH ADVOCACY",
    "connected_org": "MCCOLLUM",
-   "total": 1000.0
-  },
-  {
-   "committee_id": "C00762427",
-   "name": "APPLIED RESEARCH ASSOCIATES, INC. POLITICAL ACTION COMMITTEE (ARAPAC)",
-   "connected_org": "APPLIED RESEARCH ASSOCIATES, INC.",
    "total": 1000.0
   },
   {
@@ -2032,6 +2062,24 @@
    "total": 1000.0
   },
   {
+   "committee_id": "C00466094",
+   "name": "FGS GLOBAL (US) LLC POLITICAL ACTION COMMITTEE",
+   "connected_org": null,
+   "total": 1000.0
+  },
+  {
+   "committee_id": "C00295097",
+   "name": "AMERICAN IRON AND STEEL INSTITUTE POLITICAL ACTION COMMITTEE (STEEL PAC)",
+   "connected_org": null,
+   "total": 1000.0
+  },
+  {
+   "committee_id": "C00822478",
+   "name": "SECURING A KINDER DEMOCRACY PAC",
+   "connected_org": null,
+   "total": 1000.0
+  },
+  {
    "committee_id": "C00290973",
    "name": "CLEVELAND-CLIFFS INC. POLITICAL ACTION COMMITTEE",
    "connected_org": "CLEVELAND-CLIFFS INC.",
@@ -2164,6 +2212,12 @@
    "total": 200.0
   },
   {
+   "committee_id": "C00637504",
+   "name": "SOCIAL SECURITY WORKS PAC",
+   "connected_org": null,
+   "total": 150.0
+  },
+  {
    "committee_id": "C00797175",
    "name": "BECCA BALINT FOR VERMONT",
    "connected_org": "NONE",
@@ -2179,31 +2233,31 @@
  "pac_by_type": [
   {
    "type": "Corporate PACs",
-   "total": 293000.0
+   "total": 308000.0
   },
   {
    "type": "Leadership PACs (run by other politicians)",
-   "total": 281000.0
+   "total": 296000.0
   },
   {
    "type": "Labor union PACs",
-   "total": 267000.0
+   "total": 272000.0
   },
   {
    "type": "Other PACs",
-   "total": 216784.0
+   "total": 229284.0
   },
   {
    "type": "Trade association PACs",
-   "total": 129500.0
+   "total": 133000.0
   },
   {
    "type": "Membership group PACs",
-   "total": 88770.0
+   "total": 88920.0
   },
   {
    "type": "Other candidates’ campaigns",
-   "total": 78600.0
+   "total": 79600.0
   },
   {
    "type": "Cooperative PACs",

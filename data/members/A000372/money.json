@@ -406,6 +406,12 @@
    "total": 3000.0
   },
   {
+   "committee_id": "C00010983",
+   "name": "JOHNSON & JOHNSON POLITICAL ACTION COMMITTEE",
+   "connected_org": null,
+   "total": 3000.0
+  },
+  {
    "committee_id": "C00010868",
    "name": "AMERICAN COUNCIL OF ENGINEERING COMPANIES (ACEC/PAC)",
    "connected_org": "AMERICAN COUNCIL OF ENGINEERING COMPANIES",
@@ -469,6 +475,12 @@
    "committee_id": "C00546101",
    "name": "NEWS CORPORATION POLITICAL ACTION COMMITTEE (NEWS CORP PAC)",
    "connected_org": null,
+   "total": 2500.0
+  },
+  {
+   "committee_id": "C00101105",
+   "name": "NATIONAL FEDERATION OF INDEPENDENT BUSINESS FEDERAL POLITICAL ACTION COMMITTEE",
+   "connected_org": "NATIONAL FEDERATION OF INDEPENDENT BUSINESS",
    "total": 2500.0
   },
   {
@@ -622,12 +634,6 @@
    "total": 2000.0
   },
   {
-   "committee_id": "C00101105",
-   "name": "NATIONAL FEDERATION OF INDEPENDENT BUSINESS FEDERAL POLITICAL ACTION COMMITTEE",
-   "connected_org": "NATIONAL FEDERATION OF INDEPENDENT BUSINESS",
-   "total": 2000.0
-  },
-  {
    "committee_id": "C00358440",
    "name": "BALCH AND BINGHAM LLP FEDERAL POLITICAL COMMITTEE",
    "connected_org": "NONE",
@@ -664,6 +670,12 @@
    "total": 2000.0
   },
   {
+   "committee_id": "C00053553",
+   "name": "NATIONAL RIFLE ASSOCIATION OF AMERICA POLITICAL VICTORY FUND",
+   "connected_org": null,
+   "total": 2000.0
+  },
+  {
    "committee_id": "C00010082",
    "name": "NCTA - THE INTERNET & TELEVISION ASSOCIATION POLITICAL ACTION COMMITTEE (NCTAPAC)",
    "connected_org": null,
@@ -673,12 +685,6 @@
    "committee_id": "C00169821",
    "name": "TYSON FOODS INC POLITICAL ACTION COMMITTEE (TYPAC)",
    "connected_org": "TYSON FOODS INC.",
-   "total": 2000.0
-  },
-  {
-   "committee_id": "C00053553",
-   "name": "NATIONAL RIFLE ASSOCIATION OF AMERICA POLITICAL VICTORY FUND",
-   "connected_org": null,
    "total": 2000.0
   },
   {
@@ -736,6 +742,12 @@
    "total": 2000.0
   },
   {
+   "committee_id": "C00466094",
+   "name": "FGS GLOBAL (US) LLC POLITICAL ACTION COMMITTEE",
+   "connected_org": null,
+   "total": 1500.0
+  },
+  {
    "committee_id": "C00033969",
    "name": "NOVARTIS CORPORATION POLITICAL ACTION COMMITTEE",
    "connected_org": "NOVARTIS CORPORATION",
@@ -744,12 +756,6 @@
   {
    "committee_id": "C00029348",
    "name": "AMERICAN FOREST & PAPER ASSOCIATION POLITICAL ACTION COMMITTEE",
-   "connected_org": null,
-   "total": 1500.0
-  },
-  {
-   "committee_id": "C00010983",
-   "name": "JOHNSON & JOHNSON POLITICAL ACTION COMMITTEE",
    "connected_org": null,
    "total": 1500.0
   },
@@ -1012,6 +1018,12 @@
    "total": 1000.0
   },
   {
+   "committee_id": "C00197228",
+   "name": "ELEVANCE HEALTH, INC. POLITICAL ACTION COMMITTEE (ELEVANCE HEALTH PAC)",
+   "connected_org": "ELEVANCE HEALTH, INC.",
+   "total": 1000.0
+  },
+  {
    "committee_id": "C00523381",
    "name": "HEARTDOCPAC",
    "connected_org": null,
@@ -1084,12 +1096,6 @@
    "total": 500.0
   },
   {
-   "committee_id": "C00466094",
-   "name": "FGS GLOBAL (US) LLC POLITICAL ACTION COMMITTEE",
-   "connected_org": null,
-   "total": 0.0
-  },
-  {
    "committee_id": "C00358051",
    "name": "NATIONAL PRO-LIFE ALLIANCE PAC",
    "connected_org": "NATIONAL PRO-LIFE ALLIANCE",
@@ -1105,7 +1111,7 @@
  "pac_by_type": [
   {
    "type": "Corporate PACs",
-   "total": 241500.0
+   "total": 245500.0
   },
   {
    "type": "Trade association PACs",
@@ -1113,7 +1119,7 @@
   },
   {
    "type": "Membership group PACs",
-   "total": 65494.0
+   "total": 65994.0
   },
   {
    "type": "Leadership PACs (run by other politicians)",

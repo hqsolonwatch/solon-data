@@ -46,15 +46,15 @@
    "total": 10000.0
   },
   {
-   "committee_id": "C00030718",
-   "name": "NATIONAL ASSOCIATION OF REALTORS POLITICAL ACTION COMMITTEE",
-   "connected_org": "NATIONAL ASSOCIATION OF REALTORS",
-   "total": 10000.0
-  },
-  {
    "committee_id": "C00255877",
    "name": "THE OPTIONS CLEARING CORPORATION PAC",
    "connected_org": "THE OPTIONS CLEARING CORPORATION",
+   "total": 10000.0
+  },
+  {
+   "committee_id": "C00030718",
+   "name": "NATIONAL ASSOCIATION OF REALTORS POLITICAL ACTION COMMITTEE",
+   "connected_org": "NATIONAL ASSOCIATION OF REALTORS",
    "total": 10000.0
   },
   {
@@ -280,6 +280,12 @@
    "total": 8500.0
   },
   {
+   "committee_id": "C00303339",
+   "name": "NATIONAL ASSOCIATION OF REAL ESTATE INVESTMENT TRUSTS, INC. POLITICAL ACTION COMMITTEE",
+   "connected_org": "NATIONAL ASSOCIATION OF REAL ESTATE INVESTMENT TRUSTS, INC.",
+   "total": 8500.0
+  },
+  {
    "committee_id": "C00268904",
    "name": "TRINITY INDUSTRIES EMPLOYEE POLITICAL ACTION COMMITTEE (SF) INC.",
    "connected_org": "TRINITY INDUSTRIES INC.",
@@ -337,12 +343,6 @@
    "committee_id": "C00347658",
    "name": "AMERICAN PORTABLE DIAGNOSTIC ASSOCIATION  APDA-PAC",
    "connected_org": "AMERICAN PORTABLE DIAGNOSTIC ASSOCIATION",
-   "total": 7500.0
-  },
-  {
-   "committee_id": "C00303339",
-   "name": "NATIONAL ASSOCIATION OF REAL ESTATE INVESTMENT TRUSTS, INC. POLITICAL ACTION COMMITTEE",
-   "connected_org": "NATIONAL ASSOCIATION OF REAL ESTATE INVESTMENT TRUSTS, INC.",
    "total": 7500.0
   },
   {
@@ -784,6 +784,12 @@
    "total": 4500.0
   },
   {
+   "committee_id": "C00235739",
+   "name": "BNSF RAILWAY COMPANY RAILPAC (BNSF RAILPAC)",
+   "connected_org": "BNSF RAILWAY COMPANY",
+   "total": 4500.0
+  },
+  {
    "committee_id": "C00431312",
    "name": "SECURITIES INDUSTRY AND FINANCIAL MARKETS ASSOCIATION POLITICAL ACTION COMMITTEE",
    "connected_org": "SECURITIES INDUSTRY AND FINANCIAL MARKETS ASSOCIATION",
@@ -793,6 +799,12 @@
    "committee_id": "C00686287",
    "name": "PLAINS ALL AMERICAN GP LLC PAC",
    "connected_org": null,
+   "total": 4500.0
+  },
+  {
+   "committee_id": "C00428623",
+   "name": "GOOGLE LLC NETPAC",
+   "connected_org": "GOOGLE LLC",
    "total": 4500.0
   },
   {
@@ -976,6 +988,12 @@
    "total": 3000.0
   },
   {
+   "committee_id": "C00101105",
+   "name": "NATIONAL FEDERATION OF INDEPENDENT BUSINESS FEDERAL POLITICAL ACTION COMMITTEE",
+   "connected_org": "NATIONAL FEDERATION OF INDEPENDENT BUSINESS",
+   "total": 3000.0
+  },
+  {
    "committee_id": "C00546234",
    "name": "LEIDOS INC. POLITICAL ACTION COMMITTEE",
    "connected_org": "LEIDOS, INC.",
@@ -1048,6 +1066,12 @@
    "total": 3000.0
   },
   {
+   "committee_id": "C00274431",
+   "name": "UNITEDHEALTH GROUP INCORPORATED PAC (UNITEDHEALTH GROUP PAC)",
+   "connected_org": "UNITEDHEALTH GROUP INCORPORATED",
+   "total": 3000.0
+  },
+  {
    "committee_id": "C00368142",
    "name": "OFFICE OF THE COMMISSIONER OF MAJOR LEAGUE BASEBALL POLITICAL ACTION COMMITTEE",
    "connected_org": "OFFICE OF THE COMMISSIONER OF MAJOR LEAGUE BASEBALL",
@@ -1063,6 +1087,12 @@
    "committee_id": "C00408518",
    "name": "NATIONAL ATHLETIC TRAINERS' ASSOCIATION INC POLITICAL ACTION COMMITTEE",
    "connected_org": "NATIONAL ATHLETIC TRAINERS' ASSOCIATION INC.",
+   "total": 2500.0
+  },
+  {
+   "committee_id": "C00544817",
+   "name": "STATE FARM MUTUAL AUTOMOBILE INSURANCE COMPANY FEDERAL POLITICAL ACTION COMMITTEE (STATE FARM FEDERAL PAC)",
+   "connected_org": "STATE FARM MUTUAL AUTOMOBILE INSURANCE COMPANY",
    "total": 2500.0
   },
   {
@@ -1318,6 +1348,12 @@
    "total": 2500.0
   },
   {
+   "committee_id": "C00493270",
+   "name": "HEIDELBERG MATERIALS US, INC. POLITICAL ACTION COMMITTEE",
+   "connected_org": "HEIDELBERG MATERIALS US, INC.",
+   "total": 2500.0
+  },
+  {
    "committee_id": "C00312777",
    "name": "COZEN O'CONNOR POLITICAL ACTION COMMITTEE",
    "connected_org": "COZEN O'CONNOR",
@@ -1327,18 +1363,6 @@
    "committee_id": "C00197095",
    "name": "THE NORTHWESTERN MUTUAL LIFE INSURANCE COMPANY POLITICAL ACTION COMMITTEE (NMPAC)",
    "connected_org": null,
-   "total": 2000.0
-  },
-  {
-   "committee_id": "C00101105",
-   "name": "NATIONAL FEDERATION OF INDEPENDENT BUSINESS FEDERAL POLITICAL ACTION COMMITTEE",
-   "connected_org": "NATIONAL FEDERATION OF INDEPENDENT BUSINESS",
-   "total": 2000.0
-  },
-  {
-   "committee_id": "C00544817",
-   "name": "STATE FARM MUTUAL AUTOMOBILE INSURANCE COMPANY FEDERAL POLITICAL ACTION COMMITTEE (STATE FARM FEDERAL PAC)",
-   "connected_org": "STATE FARM MUTUAL AUTOMOBILE INSURANCE COMPANY",
    "total": 2000.0
   },
   {
@@ -1369,12 +1393,6 @@
    "committee_id": "C00486928",
    "name": "ALZHEIMERS IMPACT MOVEMENT POLITICAL ACTION COMMITTEE",
    "connected_org": "ALZHEIMER'S IMPACT MOVEMENT",
-   "total": 2000.0
-  },
-  {
-   "committee_id": "C00235739",
-   "name": "BNSF RAILWAY COMPANY RAILPAC (BNSF RAILPAC)",
-   "connected_org": "BNSF RAILWAY COMPANY",
    "total": 2000.0
   },
   {
@@ -1450,12 +1468,6 @@
    "total": 2000.0
   },
   {
-   "committee_id": "C00428623",
-   "name": "GOOGLE LLC NETPAC",
-   "connected_org": "GOOGLE LLC",
-   "total": 2000.0
-  },
-  {
    "committee_id": "C00789164",
    "name": "FOOD SOLUTIONS ACTION PAC (FSA PAC)",
    "connected_org": null,
@@ -1495,6 +1507,12 @@
    "committee_id": "C00743344",
    "name": "VILLAGEMD PAC",
    "connected_org": null,
+   "total": 2000.0
+  },
+  {
+   "committee_id": "C00830208",
+   "name": "GE HEALTHCARE TECHNOLOGIES INC. PAC",
+   "connected_org": "GE HEALTHCARE TECHNOLOGIES INC.",
    "total": 2000.0
   },
   {
@@ -1828,12 +1846,6 @@
    "total": 1000.0
   },
   {
-   "committee_id": "C00830208",
-   "name": "GE HEALTHCARE TECHNOLOGIES INC. PAC",
-   "connected_org": "GE HEALTHCARE TECHNOLOGIES INC.",
-   "total": 1000.0
-  },
-  {
    "committee_id": "C00825992",
    "name": "ENHABIT, INC. PAC (EHAB PAC)",
    "connected_org": "ENHABIT, INC.",
@@ -2020,6 +2032,18 @@
    "total": 1000.0
   },
   {
+   "committee_id": "C00010983",
+   "name": "JOHNSON & JOHNSON POLITICAL ACTION COMMITTEE",
+   "connected_org": null,
+   "total": 1000.0
+  },
+  {
+   "committee_id": "C00193631",
+   "name": "THE FARM CREDIT COUNCIL POLITICAL ACTION COMMITTEE",
+   "connected_org": "THE FARM CREDIT COUNCIL",
+   "total": 1000.0
+  },
+  {
    "committee_id": "C00225342",
    "name": "MCGUIREWOODS FEDERAL PAC",
    "connected_org": null,
@@ -2113,15 +2137,15 @@
  "pac_by_type": [
   {
    "type": "Corporate PACs",
-   "total": 659500.0
+   "total": 672500.0
   },
   {
    "type": "Trade association PACs",
-   "total": 366465.0
+   "total": 368465.0
   },
   {
    "type": "Membership group PACs",
-   "total": 117307.0
+   "total": 118307.0
   },
   {
    "type": "Other PACs",

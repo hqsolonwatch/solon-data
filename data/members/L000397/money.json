@@ -136,6 +136,12 @@
    "total": 7500.0
   },
   {
+   "committee_id": "C00023580",
+   "name": "NATIONAL ASSOCIATION OF LETTER CARRIERS OF U.S.A. POLITICAL FUND (LETTER CARRIER POLITICAL FUND)",
+   "connected_org": "BRANCH 193 NATIONAL ASSOCIATION OF LETTER CARRIERS POLITICAL ACTION COMMITTEE",
+   "total": 7500.0
+  },
+  {
    "committee_id": "C00772848",
    "name": "NO VOTE LEFT BEHIND PAC",
    "connected_org": "NONE",
@@ -166,6 +172,12 @@
    "total": 7000.0
   },
   {
+   "committee_id": "C00186288",
+   "name": "VERIZON COMMUNICATIONS, INC. POLITICAL ACTION COMMITTEE (VERIZON PAC)",
+   "connected_org": null,
+   "total": 7000.0
+  },
+  {
    "committee_id": "C00126763",
    "name": "NATIONAL ASSOCIATION OF CONVENIENCE STORES POLITICAL ACTION COMMITTEE",
    "connected_org": "NATIONAL ASSOCIATION OF CONVENIENCE STORES",
@@ -175,12 +187,6 @@
    "committee_id": "C00280222",
    "name": "KPMG PARTNERS/PRINCIPALS AND EMPLOYEES PAC",
    "connected_org": "NONE",
-   "total": 5000.0
-  },
-  {
-   "committee_id": "C00023580",
-   "name": "NATIONAL ASSOCIATION OF LETTER CARRIERS OF U.S.A. POLITICAL FUND (LETTER CARRIER POLITICAL FUND)",
-   "connected_org": "BRANCH 193 NATIONAL ASSOCIATION OF LETTER CARRIERS POLITICAL ACTION COMMITTEE",
    "total": 5000.0
   },
   {
@@ -262,14 +268,32 @@
    "total": 5000.0
   },
   {
+   "committee_id": "C00517235",
+   "name": "TURQUOISE PAC",
+   "connected_org": null,
+   "total": 5000.0
+  },
+  {
    "committee_id": "C00950881",
    "name": "DEFEND DEVELOPERS PAC",
    "connected_org": "NONE",
    "total": 5000.0
   },
   {
+   "committee_id": "C00908228",
+   "name": "MCKINSEY & COMPANY, INC. UNITED STATES POLITICAL ACTION COMMITTEE (MCKINSEY PAC)",
+   "connected_org": null,
+   "total": 5000.0
+  },
+  {
    "committee_id": "C00193979",
    "name": "WESTERN GROWERS POLITICAL ACTION COMMITTEE",
+   "connected_org": null,
+   "total": 5000.0
+  },
+  {
+   "committee_id": "C00707232",
+   "name": "BLUE NEVADA PAC",
    "connected_org": null,
    "total": 5000.0
   },
@@ -324,12 +348,6 @@
   {
    "committee_id": "C00014555",
    "name": "FOOD MARKETPLACE INC. POLITICAL ACTION COMMITTEE FMI FOODPAC",
-   "connected_org": null,
-   "total": 3500.0
-  },
-  {
-   "committee_id": "C00186288",
-   "name": "VERIZON COMMUNICATIONS, INC. POLITICAL ACTION COMMITTEE (VERIZON PAC)",
    "connected_org": null,
    "total": 3500.0
   },
@@ -550,6 +568,12 @@
    "total": 2000.0
   },
   {
+   "committee_id": "C00342394",
+   "name": "EBAY INC-COMMITTEE FOR RESPONSIBLE INTERNET COMMERCE, (EBAY PAC)",
+   "connected_org": null,
+   "total": 2000.0
+  },
+  {
    "committee_id": "C00177469",
    "name": "PG&E CORPORATION EMPLOYEES ENERGYPAC",
    "connected_org": "PG&E CORPORATION",
@@ -679,12 +703,6 @@
    "committee_id": "C00254656",
    "name": "SUGAR CANE GROWERS COOPERATIVE OF FLORIDA (PAC)",
    "connected_org": "SUGAR CANE GROWERS COOPERATIVE OF FLORIDA (PAC)",
-   "total": 1000.0
-  },
-  {
-   "committee_id": "C00342394",
-   "name": "EBAY INC-COMMITTEE FOR RESPONSIBLE INTERNET COMMERCE, (EBAY PAC)",
-   "connected_org": null,
    "total": 1000.0
   },
   {
@@ -823,7 +841,7 @@
  "pac_by_type": [
   {
    "type": "Corporate PACs",
-   "total": 141500.0
+   "total": 151000.0
   },
   {
    "type": "Trade association PACs",
@@ -831,7 +849,7 @@
   },
   {
    "type": "Labor union PACs",
-   "total": 75500.0
+   "total": 78000.0
   },
   {
    "type": "Other PACs",
@@ -843,7 +861,7 @@
   },
   {
    "type": "Leadership PACs (run by other politicians)",
-   "total": 36500.0
+   "total": 46500.0
   },
   {
    "type": "Cooperative PACs",

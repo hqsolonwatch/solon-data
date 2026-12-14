@@ -46,15 +46,15 @@
    "total": 10000.0
   },
   {
-   "committee_id": "C00029447",
-   "name": "INTERNATIONAL ASSOCIATION OF FIREFIGHTERS INTERESTED IN REGISTRATION AND EDUCATION PAC",
-   "connected_org": "INTERNATIONAL ASSOCIATION OF FIRE FIGHTERS",
-   "total": 10000.0
-  },
-  {
    "committee_id": "C00234120",
    "name": "UNITED STATES SUGAR CORPORATION EMPLOYEE STOCK OWNERSHIP PLAN POLITICAL ACTION COMMITTEE,",
    "connected_org": "UNITED STATES SUGAR CORPORATION EMPLOYEE STOCK OWNERSHIP PLAN POLITICAL ACTION COMMITTEE,",
+   "total": 10000.0
+  },
+  {
+   "committee_id": "C00029447",
+   "name": "INTERNATIONAL ASSOCIATION OF FIREFIGHTERS INTERESTED IN REGISTRATION AND EDUCATION PAC",
+   "connected_org": "INTERNATIONAL ASSOCIATION OF FIRE FIGHTERS",
    "total": 10000.0
   },
   {
@@ -580,6 +580,12 @@
    "total": 1000.0
   },
   {
+   "committee_id": "C00053553",
+   "name": "NATIONAL RIFLE ASSOCIATION OF AMERICA POLITICAL VICTORY FUND",
+   "connected_org": null,
+   "total": 1000.0
+  },
+  {
    "committee_id": "C00325092",
    "name": "HUNTINGTON INGALLS INDUSTRIES, INC. EMPLOYEES POLITICAL ACTION COMMITTEE (HIIPAC)",
    "connected_org": "HUNTINGTON INGALLS INDUSTRIES, INC.",
@@ -673,7 +679,7 @@
   },
   {
    "type": "Membership group PACs",
-   "total": 34994.0
+   "total": 35994.0
   },
   {
    "type": "Labor union PACs",

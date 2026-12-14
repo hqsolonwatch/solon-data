@@ -394,6 +394,12 @@
    "total": 2500.0
   },
   {
+   "committee_id": "C00495002",
+   "name": "AMERICAN INVESTMENT COUNCIL POLITICAL ACTION COMMITTEE",
+   "connected_org": "AMERICAN INVESTMENT COUNCIL",
+   "total": 2500.0
+  },
+  {
    "committee_id": "C00680504",
    "name": "BROADCOM INC. POLITICAL ACTION COMMITTEE (BROADCOM PAC)",
    "connected_org": "BROADCOM INC.",
@@ -445,6 +451,12 @@
    "committee_id": "C00396895",
    "name": "GILEAD SCIENCES INC HEALTHCARE POLICY PAC",
    "connected_org": "GILEAD SCIENCES, INC.",
+   "total": 2000.0
+  },
+  {
+   "committee_id": "C00544817",
+   "name": "STATE FARM MUTUAL AUTOMOBILE INSURANCE COMPANY FEDERAL POLITICAL ACTION COMMITTEE (STATE FARM FEDERAL PAC)",
+   "connected_org": "STATE FARM MUTUAL AUTOMOBILE INSURANCE COMPANY",
    "total": 2000.0
   },
   {
@@ -529,12 +541,6 @@
    "committee_id": "C00304477",
    "name": "OSHKOSH CORPORATION EMPLOYEES PAC (OCEPAC)",
    "connected_org": "OSHKOSH CORPORATION",
-   "total": 1000.0
-  },
-  {
-   "committee_id": "C00544817",
-   "name": "STATE FARM MUTUAL AUTOMOBILE INSURANCE COMPANY FEDERAL POLITICAL ACTION COMMITTEE (STATE FARM FEDERAL PAC)",
-   "connected_org": "STATE FARM MUTUAL AUTOMOBILE INSURANCE COMPANY",
    "total": 1000.0
   },
   {
@@ -694,6 +700,12 @@
    "total": 1000.0
   },
   {
+   "committee_id": "C00171330",
+   "name": "HOLLAND & KNIGHT COMMITTEE FOR EFFECTIVE GOVERNMENT",
+   "connected_org": "NONE",
+   "total": 1000.0
+  },
+  {
    "committee_id": "C00197749",
    "name": "TWDC ENTERPRISES 18 CORP. EMPLOYEES PAC AKA 'THE WALT DISNEY COMPANY EMPLOYEES PAC' OR 'DISNEY PAC'",
    "connected_org": "TWDC ENTERPRISES 18 CORP.",
@@ -751,19 +763,19 @@
  "pac_by_type": [
   {
    "type": "Corporate PACs",
-   "total": 245000.0
+   "total": 246000.0
   },
   {
    "type": "Trade association PACs",
-   "total": 50500.0
+   "total": 53000.0
+  },
+  {
+   "type": "Other PACs",
+   "total": 12750.0
   },
   {
    "type": "Membership group PACs",
    "total": 12000.0
-  },
-  {
-   "type": "Other PACs",
-   "total": 11750.0
   },
   {
    "type": "Leadership PACs (run by other politicians)",

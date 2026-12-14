@@ -190,15 +190,15 @@
    "total": 2500.0
   },
   {
-   "committee_id": "C00007880",
-   "name": "AMERICA'S CREDIT UNIONS PAC",
-   "connected_org": "AMERICA'S CREDIT UNIONS",
-   "total": 2500.0
-  },
-  {
    "committee_id": "C00284885",
    "name": "THE HOME DEPOT INC. POLITICAL ACTION COMMITTEE",
    "connected_org": "THE HOME DEPOT INC.",
+   "total": 2500.0
+  },
+  {
+   "committee_id": "C00007880",
+   "name": "AMERICA'S CREDIT UNIONS PAC",
+   "connected_org": "AMERICA'S CREDIT UNIONS",
    "total": 2500.0
   },
   {
@@ -322,6 +322,12 @@
    "total": 1000.0
   },
   {
+   "committee_id": "C00544817",
+   "name": "STATE FARM MUTUAL AUTOMOBILE INSURANCE COMPANY FEDERAL POLITICAL ACTION COMMITTEE (STATE FARM FEDERAL PAC)",
+   "connected_org": "STATE FARM MUTUAL AUTOMOBILE INSURANCE COMPANY",
+   "total": 1000.0
+  },
+  {
    "committee_id": "C00002972",
    "name": "NATIONAL RURAL ELECTRIC COOPERATIVE ASSOCIATION AMERICA'S ELECTRIC COOPERATIVES PAC",
    "connected_org": "NATIONAL RURAL ELECTRIC COOPERATIVE ASSOCIATION (NRECA)",
@@ -430,12 +436,6 @@
    "total": 0.0
   },
   {
-   "committee_id": "C00544817",
-   "name": "STATE FARM MUTUAL AUTOMOBILE INSURANCE COMPANY FEDERAL POLITICAL ACTION COMMITTEE (STATE FARM FEDERAL PAC)",
-   "connected_org": "STATE FARM MUTUAL AUTOMOBILE INSURANCE COMPANY",
-   "total": 0.0
-  },
-  {
    "committee_id": "C00001016",
    "name": "CARPENTERS LEGISLATIVE IMPROVEMENT COMMITTEE UNITED BROTHERHOOD OF CARPENTERS AND JOINERS",
    "connected_org": "UNITED BROTHERHOOD OF CARPENTERS AND JOINERS OF AMERICA",
@@ -451,7 +451,7 @@
  "pac_by_type": [
   {
    "type": "Corporate PACs",
-   "total": 103000.0
+   "total": 104000.0
   },
   {
    "type": "Labor union PACs",

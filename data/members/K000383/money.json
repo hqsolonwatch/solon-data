@@ -22,6 +22,12 @@
    "total": 10000.0
   },
   {
+   "committee_id": "C00279216",
+   "name": "IHEARTMEDIA, INC. PAC",
+   "connected_org": "IHEARTMEDIA, INC.",
+   "total": 5000.0
+  },
+  {
    "committee_id": "C00336057",
    "name": "ARRAY DIGITAL INFRASTRUCTURE, INC POLITICAL ACTION COMMITTEE",
    "connected_org": "ARRAY DIGITAL INFRASTRUCTURE, INC.",
@@ -38,12 +44,6 @@
    "name": "MCDONALDS CORPORATION POLITICAL ACTION COMMITTEE",
    "connected_org": "MCDONALDS CORPORATION",
    "total": 4000.0
-  },
-  {
-   "committee_id": "C00279216",
-   "name": "IHEARTMEDIA, INC. PAC",
-   "connected_org": "IHEARTMEDIA, INC.",
-   "total": 2500.0
   },
   {
    "committee_id": "C00003764",
@@ -127,7 +127,7 @@
  "pac_by_type": [
   {
    "type": "Corporate PACs",
-   "total": 19500.0
+   "total": 22000.0
   },
   {
    "type": "Labor union PACs",

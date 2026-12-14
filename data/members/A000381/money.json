@@ -70,6 +70,12 @@
    "total": 7500.0
   },
   {
+   "committee_id": "C00023580",
+   "name": "NATIONAL ASSOCIATION OF LETTER CARRIERS OF U.S.A. POLITICAL FUND (LETTER CARRIER POLITICAL FUND)",
+   "connected_org": "BRANCH 193 NATIONAL ASSOCIATION OF LETTER CARRIERS POLITICAL ACTION COMMITTEE",
+   "total": 7500.0
+  },
+  {
    "committee_id": "C00785816",
    "name": "LIFTOFF PAC",
    "connected_org": "KELLY",
@@ -256,12 +262,6 @@
    "total": 2500.0
   },
   {
-   "committee_id": "C00023580",
-   "name": "NATIONAL ASSOCIATION OF LETTER CARRIERS OF U.S.A. POLITICAL FUND (LETTER CARRIER POLITICAL FUND)",
-   "connected_org": "BRANCH 193 NATIONAL ASSOCIATION OF LETTER CARRIERS POLITICAL ACTION COMMITTEE",
-   "total": 2500.0
-  },
-  {
    "committee_id": "C00001198",
    "name": "AMERICAN HOTEL AND LODGING ASSOCIATION POLITICAL ACTION COMMITTEE ('HOTELPAC')",
    "connected_org": null,
@@ -319,6 +319,12 @@
    "committee_id": "C00510461",
    "name": "PETE AGUILAR FOR CONGRESS",
    "connected_org": "AGUILAR LEADERSHIP FUND",
+   "total": 2000.0
+  },
+  {
+   "committee_id": "C00320101",
+   "name": "FREEPORT-MCMORAN INC. CITIZENSHIP COMMITTEE",
+   "connected_org": "FREEPORT-MCMORAN INC.",
    "total": 2000.0
   },
   {
@@ -517,7 +523,7 @@
  "pac_by_type": [
   {
    "type": "Labor union PACs",
-   "total": 134000.0
+   "total": 139000.0
   },
   {
    "type": "Membership group PACs",
@@ -545,7 +551,7 @@
   },
   {
    "type": "Corporate PACs",
-   "total": -4000.0
+   "total": -2000.0
   }
  ],
  "outside_spending": {

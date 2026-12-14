@@ -196,6 +196,12 @@
    "total": 4000.0
   },
   {
+   "committee_id": "C00023580",
+   "name": "NATIONAL ASSOCIATION OF LETTER CARRIERS OF U.S.A. POLITICAL FUND (LETTER CARRIER POLITICAL FUND)",
+   "connected_org": "BRANCH 193 NATIONAL ASSOCIATION OF LETTER CARRIERS POLITICAL ACTION COMMITTEE",
+   "total": 3500.0
+  },
+  {
    "committee_id": "C00010322",
    "name": "AMERICAN POSTAL WORKERS UNION COMMITTEE ON POLITICAL ACTION",
    "connected_org": "AMERICAN POSTAL WORKERS UNION",
@@ -247,6 +253,12 @@
    "committee_id": "C00401083",
    "name": "SQUIRE PATTON BOGGS POLITICAL ACTION COMMITTEE (SQUIRE PATTON BOGGS PAC)",
    "connected_org": "SQUIRE SANDERS (US) LLP POLITICAL ACTION COMMITTEE (SQUIRE SANDERS PAC)",
+   "total": 2500.0
+  },
+  {
+   "committee_id": "C00636753",
+   "name": "ACADEMY OF RAIL LABOR ATTORNEYS POLITICAL ACTION COMMITTEE",
+   "connected_org": null,
    "total": 2500.0
   },
   {
@@ -328,12 +340,6 @@
    "total": 1000.0
   },
   {
-   "committee_id": "C00023580",
-   "name": "NATIONAL ASSOCIATION OF LETTER CARRIERS OF U.S.A. POLITICAL FUND (LETTER CARRIER POLITICAL FUND)",
-   "connected_org": "BRANCH 193 NATIONAL ASSOCIATION OF LETTER CARRIERS POLITICAL ACTION COMMITTEE",
-   "total": 1000.0
-  },
-  {
    "committee_id": "C00238725",
    "name": "NATIONAL AIR TRAFFIC CONTROLLERS ASSOCIATION PAC",
    "connected_org": "NATIONAL AIR TRAFFIC CONTROLLERS ASSOCIATION",
@@ -373,7 +379,7 @@
  "pac_by_type": [
   {
    "type": "Labor union PACs",
-   "total": 138750.0
+   "total": 141250.0
   },
   {
    "type": "Other PACs",
@@ -381,7 +387,7 @@
   },
   {
    "type": "Membership group PACs",
-   "total": 20804.0
+   "total": 23304.0
   },
   {
    "type": "Trade association PACs",
@@ -406,7 +412,7 @@
  ],
  "outside_spending": {
   "support_total": 31102.0,
-  "oppose_total": 22.0,
+  "oppose_total": 96.0,
   "spenders": [
    {
     "committee_id": "C00606962",
@@ -433,6 +439,12 @@
     "oppose": 0.0
    },
    {
+    "committee_id": "C00172361",
+    "name": "PENNSYLVANIA PRO-LIFE FEDERATION PAC",
+    "support": 0.0,
+    "oppose": 96.0
+   },
+   {
     "committee_id": "C00761064",
     "name": "API PA VOTES",
     "support": 95.0,
@@ -449,12 +461,6 @@
     "name": "THE PEOPLE UNITED PAC",
     "support": 37.0,
     "oppose": 0.0
-   },
-   {
-    "committee_id": "C00172361",
-    "name": "PENNSYLVANIA PRO-LIFE FEDERATION PAC",
-    "support": 0.0,
-    "oppose": 22.0
    },
    {
     "committee_id": "C00483693",

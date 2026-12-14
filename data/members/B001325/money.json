@@ -52,6 +52,12 @@
    "total": 9994.0
   },
   {
+   "committee_id": "C00083535",
+   "name": "DUKE ENERGY CORPORATION EMPLOYEE POLITICAL ACTION COMMITTEE (DUKEPAC)",
+   "connected_org": "DUKE ENERGY CORPORATION",
+   "total": 9500.0
+  },
+  {
    "committee_id": "C00749481",
    "name": "RAPTOR PAC",
    "connected_org": "PFLUGER VICTORY FUND",
@@ -68,12 +74,6 @@
    "name": "AMERICAN CRYSTAL SUGAR COMPANY POLITICAL ACTION COMMITTEE",
    "connected_org": "AMERICAN CRYSTAL SUGAR COMPAY",
    "total": 7500.0
-  },
-  {
-   "committee_id": "C00083535",
-   "name": "DUKE ENERGY CORPORATION EMPLOYEE POLITICAL ACTION COMMITTEE (DUKEPAC)",
-   "connected_org": "DUKE ENERGY CORPORATION",
-   "total": 7000.0
   },
   {
    "committee_id": "C00144766",
@@ -340,6 +340,18 @@
    "total": 2500.0
   },
   {
+   "committee_id": "C00010868",
+   "name": "AMERICAN COUNCIL OF ENGINEERING COMPANIES (ACEC/PAC)",
+   "connected_org": "AMERICAN COUNCIL OF ENGINEERING COMPANIES",
+   "total": 2500.0
+  },
+  {
+   "committee_id": "C00306449",
+   "name": "AMERICAN ACADEMY OF OTOLARYNGOLOGY-HEAD AND NECK SURGERY ENT PAC",
+   "connected_org": "AMERICAN ACADEMY OF OTOLARYNGOLOGY - HEAD AND NECK SURGERY ENT PAC",
+   "total": 2500.0
+  },
+  {
    "committee_id": "C00303024",
    "name": "LOCKHEED MARTIN CORPORATION EMPLOYEES' POLITICAL ACTION COMMITTEE",
    "connected_org": "LOCKHEED MARTIN CORPORATION",
@@ -388,14 +400,14 @@
    "total": 2000.0
   },
   {
-   "committee_id": "C00589994",
-   "name": "BUILDING RENEWAL IN AMERICA NOW PAC",
+   "committee_id": "C00053553",
+   "name": "NATIONAL RIFLE ASSOCIATION OF AMERICA POLITICAL VICTORY FUND",
    "connected_org": null,
    "total": 2000.0
   },
   {
-   "committee_id": "C00053553",
-   "name": "NATIONAL RIFLE ASSOCIATION OF AMERICA POLITICAL VICTORY FUND",
+   "committee_id": "C00589994",
+   "name": "BUILDING RENEWAL IN AMERICA NOW PAC",
    "connected_org": null,
    "total": 2000.0
   },
@@ -424,15 +436,15 @@
    "total": 2000.0
   },
   {
-   "committee_id": "C00394957",
-   "name": "SCALISE FOR CONGRESS",
-   "connected_org": "SCALISE LEADERSHIP FUND",
-   "total": 2000.0
-  },
-  {
    "committee_id": "C00166348",
    "name": "SOUTHERN MINNESOTA BEET SUGAR COOPERATIVE POLITICAL ACTION COMMITTEE",
    "connected_org": "SOUTHERN MINNESOTA BEET SUGAR COOPERATIVE",
+   "total": 2000.0
+  },
+  {
+   "committee_id": "C00394957",
+   "name": "SCALISE FOR CONGRESS",
+   "connected_org": "SCALISE LEADERSHIP FUND",
    "total": 2000.0
   },
   {
@@ -446,6 +458,12 @@
    "name": "CROP INSURANCE PROFESSIONALS ASSOCIATION PAC-CIPA PAC",
    "connected_org": null,
    "total": 2000.0
+  },
+  {
+   "committee_id": "C00493270",
+   "name": "HEIDELBERG MATERIALS US, INC. POLITICAL ACTION COMMITTEE",
+   "connected_org": "HEIDELBERG MATERIALS US, INC.",
+   "total": 1500.0
   },
   {
    "committee_id": "C00012880",
@@ -652,6 +670,12 @@
    "total": 1000.0
   },
   {
+   "committee_id": "C00462630",
+   "name": "COVINGTON AND BURLING LLP PAC",
+   "connected_org": null,
+   "total": 1000.0
+  },
+  {
    "committee_id": "C00536573",
    "name": "ABBVIE POLITICAL ACTION COMMITTEE",
    "connected_org": "ABBVIE",
@@ -715,15 +739,15 @@
  "pac_by_type": [
   {
    "type": "Corporate PACs",
-   "total": 90725.0
+   "total": 94725.0
   },
   {
    "type": "Trade association PACs",
-   "total": 76000.0
+   "total": 78500.0
   },
   {
    "type": "Membership group PACs",
-   "total": 57494.0
+   "total": 59994.0
   },
   {
    "type": "Leadership PACs (run by other politicians)",
@@ -731,7 +755,7 @@
   },
   {
    "type": "Other PACs",
-   "total": 29600.0
+   "total": 30600.0
   },
   {
    "type": "Other candidates’ campaigns",

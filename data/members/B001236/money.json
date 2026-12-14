@@ -154,6 +154,12 @@
    "total": 5000.0
   },
   {
+   "committee_id": "C00817338",
+   "name": "MVL PAC",
+   "connected_org": null,
+   "total": 5000.0
+  },
+  {
    "committee_id": "C00109017",
    "name": "AT&T INC. EMPLOYEE FEDERAL POLITICAL ACTION COMMITTEE (AT&T EMPLOYEE FEDERAL PAC)",
    "connected_org": "AT&T INC.",
@@ -694,6 +700,12 @@
    "total": 1000.0
   },
   {
+   "committee_id": "C00722165",
+   "name": "ELANCO US INC. POLITICAL ACTION COMMITTEE ('ELANCO PAC')",
+   "connected_org": null,
+   "total": 1000.0
+  },
+  {
    "committee_id": "C00390583",
    "name": "BHFS-E, PC PAC (BROWNSTEIN HYATT FARBER SCHRECK POLITICAL ACTION COMMITTEE)",
    "connected_org": "BHFS-E, PC",
@@ -745,7 +757,7 @@
  "pac_by_type": [
   {
    "type": "Corporate PACs",
-   "total": 120700.0
+   "total": 121700.0
   },
   {
    "type": "Trade association PACs",
@@ -762,6 +774,10 @@
   {
    "type": "Cooperative PACs",
    "total": 22000.0
+  },
+  {
+   "type": "Leadership PACs (run by other politicians)",
+   "total": 5000.0
   }
  ],
  "outside_spending": {

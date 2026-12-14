@@ -70,15 +70,15 @@
    "total": 5000.0
   },
   {
-   "committee_id": "C00075341",
-   "name": "MOTOROLA SOLUTIONS, INC. POLITICAL ACTION COMMITTEE",
-   "connected_org": "MOTOROLA SOLUTIONS, INC.",
-   "total": 5000.0
-  },
-  {
    "committee_id": "C00406215",
    "name": "NATIONWIDE MUTUAL INSURANCE COMPANY FINANCIAL & INVESTMENTS POLITICAL ACTION COMMITTEE",
    "connected_org": "NATIONWIDE",
+   "total": 5000.0
+  },
+  {
+   "committee_id": "C00075341",
+   "name": "MOTOROLA SOLUTIONS, INC. POLITICAL ACTION COMMITTEE",
+   "connected_org": "MOTOROLA SOLUTIONS, INC.",
    "total": 5000.0
   },
   {
@@ -400,15 +400,15 @@
    "total": 2500.0
   },
   {
-   "committee_id": "C00391979",
-   "name": "HERZOG PAC",
-   "connected_org": "HERZOG",
-   "total": 2500.0
-  },
-  {
    "committee_id": "C00364471",
    "name": "INGRAM BARGE COMPANY POLITICAL ACTION COMMITTEE",
    "connected_org": "INGRAM BARGE COMPANY",
+   "total": 2500.0
+  },
+  {
+   "committee_id": "C00391979",
+   "name": "HERZOG PAC",
+   "connected_org": "HERZOG",
    "total": 2500.0
   },
   {
@@ -613,6 +613,12 @@
    "committee_id": "C00122499",
    "name": "AMERICAN ACADEMY OF PHYSICIAN ASSOCIATES POLITICAL ACTION COMMITTEE (PA PAC)",
    "connected_org": "AMERICAN ACADEMY OF PHYSICIAN ASSOCIATES",
+   "total": 2500.0
+  },
+  {
+   "committee_id": "C00493270",
+   "name": "HEIDELBERG MATERIALS US, INC. POLITICAL ACTION COMMITTEE",
+   "connected_org": "HEIDELBERG MATERIALS US, INC.",
    "total": 2500.0
   },
   {
@@ -832,6 +838,12 @@
    "total": 2000.0
   },
   {
+   "committee_id": "C00544817",
+   "name": "STATE FARM MUTUAL AUTOMOBILE INSURANCE COMPANY FEDERAL POLITICAL ACTION COMMITTEE (STATE FARM FEDERAL PAC)",
+   "connected_org": "STATE FARM MUTUAL AUTOMOBILE INSURANCE COMPANY",
+   "total": 2000.0
+  },
+  {
    "committee_id": "C00878199",
    "name": "MIZUHO AMERICAS GOOD GOVERNMENT FUND (MIZUHO AMERICAS PAC)",
    "connected_org": "MIZUHO AMERICAS",
@@ -1000,15 +1012,15 @@
    "total": 1000.0
   },
   {
-   "committee_id": "C00007880",
-   "name": "AMERICA'S CREDIT UNIONS PAC",
-   "connected_org": "AMERICA'S CREDIT UNIONS",
-   "total": 1000.0
-  },
-  {
    "committee_id": "C00849919",
    "name": "EARLY CARE & EDUCATION CONSORTIUM POLITICAL ACTION COMMITTEE",
    "connected_org": "EARLY CARE & EDUCATION CONSORTIUM",
+   "total": 1000.0
+  },
+  {
+   "committee_id": "C00007880",
+   "name": "AMERICA'S CREDIT UNIONS PAC",
+   "connected_org": "AMERICA'S CREDIT UNIONS",
    "total": 1000.0
   },
   {
@@ -1078,16 +1090,16 @@
    "total": 0.0
   },
   {
+   "committee_id": "C00109819",
+   "name": "COALPAC, A POLITICAL ACTION COMMITTEE OF THE NATIONAL MINING ASSOCIATION",
+   "connected_org": "MINEPAC, A POLITICAL ACTION COMMITTEE OF THE NATIONAL MINING ASSOCIATION",
+   "total": -1500.0
+  },
+  {
    "committee_id": "C00250027",
    "name": "KIRBY CORPORATION POLITICAL ACTION COMMITTEE",
    "connected_org": "KIRBY CORPORATION",
    "total": -1500.0
-  },
-  {
-   "committee_id": "C00109819",
-   "name": "COALPAC, A POLITICAL ACTION COMMITTEE OF THE NATIONAL MINING ASSOCIATION",
-   "connected_org": "MINEPAC, A POLITICAL ACTION COMMITTEE OF THE NATIONAL MINING ASSOCIATION",
-   "total": -2500.0
   },
   {
    "committee_id": "C00382150",
@@ -1099,11 +1111,11 @@
  "pac_by_type": [
   {
    "type": "Corporate PACs",
-   "total": 288300.0
+   "total": 292800.0
   },
   {
    "type": "Trade association PACs",
-   "total": 103500.0
+   "total": 104500.0
   },
   {
    "type": "Other PACs",

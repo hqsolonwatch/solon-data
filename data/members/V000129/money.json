@@ -112,12 +112,6 @@
    "total": 10000.0
   },
   {
-   "committee_id": "C00075820",
-   "name": "NRCC",
-   "connected_org": "COLE COMBINED COMMITTEE",
-   "total": 10000.0
-  },
-  {
    "committee_id": "C00639229",
    "name": "AMERICAN REVIVAL PAC",
    "connected_org": null,
@@ -136,15 +130,15 @@
    "total": 10000.0
   },
   {
-   "committee_id": "C00030718",
-   "name": "NATIONAL ASSOCIATION OF REALTORS POLITICAL ACTION COMMITTEE",
-   "connected_org": "NATIONAL ASSOCIATION OF REALTORS",
-   "total": 10000.0
-  },
-  {
    "committee_id": "C00078451",
    "name": "GENERAL DYNAMICS CORPORATION POLITICAL ACTION COMMITTEE (GENERAL DYNAMICS EMPLOYEE PAC)",
    "connected_org": "GENERAL DYNAMICS CORPORATION",
+   "total": 10000.0
+  },
+  {
+   "committee_id": "C00030718",
+   "name": "NATIONAL ASSOCIATION OF REALTORS POLITICAL ACTION COMMITTEE",
+   "connected_org": "NATIONAL ASSOCIATION OF REALTORS",
    "total": 10000.0
   },
   {
@@ -169,6 +163,12 @@
    "committee_id": "C00540146",
    "name": "FIRST IN FREEDOM PAC",
    "connected_org": null,
+   "total": 10000.0
+  },
+  {
+   "committee_id": "C00075820",
+   "name": "NRCC",
+   "connected_org": "COLE COMBINED COMMITTEE",
    "total": 10000.0
   },
   {
@@ -232,15 +232,15 @@
    "total": 10000.0
   },
   {
-   "committee_id": "C00267849",
-   "name": "ALLIED PILOTS ASSOCIATION POLITICAL ACTION COMMITTEE",
-   "connected_org": "ALLIED PILOTS ASSOCIATION",
-   "total": 10000.0
-  },
-  {
    "committee_id": "C00358663",
    "name": "AMERICAN RESORT DEVELOPMENT ASSOCIATION RESORT OWNERS COALITION PAC (ARDA-ROC PAC)",
    "connected_org": "AMERICAN RESORT DEVELOPMENT ASSOCIATION",
+   "total": 10000.0
+  },
+  {
+   "committee_id": "C00267849",
+   "name": "ALLIED PILOTS ASSOCIATION POLITICAL ACTION COMMITTEE",
+   "connected_org": "ALLIED PILOTS ASSOCIATION",
    "total": 10000.0
   },
   {
@@ -268,6 +268,12 @@
    "total": 10000.0
   },
   {
+   "committee_id": "C00193631",
+   "name": "THE FARM CREDIT COUNCIL POLITICAL ACTION COMMITTEE",
+   "connected_org": "THE FARM CREDIT COUNCIL",
+   "total": 10000.0
+  },
+  {
    "committee_id": "C00197715",
    "name": "AMERICAN PISTACHIO GROWERS PISTACHIO POLITICAL ACTION COMMITTEE",
    "connected_org": null,
@@ -292,14 +298,14 @@
    "total": 10000.0
   },
   {
-   "committee_id": "C00570226",
-   "name": "SEAL PAC SUPPORTING ELECTING AMERICAN LEADERS PAC",
+   "committee_id": "C00828830",
+   "name": "APPLIED INTUITION, INC. POLITICAL ACTION COMMITTEE (APPLIED PAC)",
    "connected_org": null,
    "total": 10000.0
   },
   {
-   "committee_id": "C00828830",
-   "name": "APPLIED INTUITION, INC. POLITICAL ACTION COMMITTEE (APPLIED PAC)",
+   "committee_id": "C00570226",
+   "name": "SEAL PAC SUPPORTING ELECTING AMERICAN LEADERS PAC",
    "connected_org": null,
    "total": 10000.0
   },
@@ -337,6 +343,12 @@
    "committee_id": "C00103549",
    "name": "PARSONS CORPORATION POLITICAL ACTION COMMITTEE",
    "connected_org": "PARSONS CORPORATION",
+   "total": 10000.0
+  },
+  {
+   "committee_id": "C00010470",
+   "name": "UNION PACIFIC CORP. FUND FOR EFFECTIVE GOVERNMENT",
+   "connected_org": "UNION PACIFIC CORP.",
    "total": 10000.0
   },
   {
@@ -442,6 +454,12 @@
    "total": 9740.0
   },
   {
+   "committee_id": "C00235739",
+   "name": "BNSF RAILWAY COMPANY RAILPAC (BNSF RAILPAC)",
+   "connected_org": "BNSF RAILWAY COMPANY",
+   "total": 9500.0
+  },
+  {
    "committee_id": "C00813063",
    "name": "LEADERSHIP AND LOYALTY ONLY TO AMERICA PAC",
    "connected_org": "NICK",
@@ -488,12 +506,6 @@
    "name": "THIN BLUE LINE PAC",
    "connected_org": null,
    "total": 8500.0
-  },
-  {
-   "committee_id": "C00010470",
-   "name": "UNION PACIFIC CORP. FUND FOR EFFECTIVE GOVERNMENT",
-   "connected_org": "UNION PACIFIC CORP.",
-   "total": 8000.0
   },
   {
    "committee_id": "C00480863",
@@ -556,12 +568,6 @@
    "total": 7500.0
   },
   {
-   "committee_id": "C00193631",
-   "name": "THE FARM CREDIT COUNCIL POLITICAL ACTION COMMITTEE",
-   "connected_org": "THE FARM CREDIT COUNCIL",
-   "total": 7500.0
-  },
-  {
    "committee_id": "C00013961",
    "name": "SHEET METAL & AIR CONDITIONING CONTRACTORS' NATIONAL ASSOC., INC. POLITICAL ACTION COMMITTEE",
    "connected_org": null,
@@ -619,12 +625,6 @@
    "committee_id": "C00865378",
    "name": "MN8 ENERGY LLC POLITICAL ACTION COMMITTEE (MN8 PAC)",
    "connected_org": null,
-   "total": 7000.0
-  },
-  {
-   "committee_id": "C00235739",
-   "name": "BNSF RAILWAY COMPANY RAILPAC (BNSF RAILPAC)",
-   "connected_org": "BNSF RAILWAY COMPANY",
    "total": 7000.0
   },
   {
@@ -712,21 +712,39 @@
    "total": 6000.0
   },
   {
-   "committee_id": "C00428623",
-   "name": "GOOGLE LLC NETPAC",
-   "connected_org": "GOOGLE LLC",
-   "total": 6000.0
-  },
-  {
    "committee_id": "C00002972",
    "name": "NATIONAL RURAL ELECTRIC COOPERATIVE ASSOCIATION AMERICA'S ELECTRIC COOPERATIVES PAC",
    "connected_org": "NATIONAL RURAL ELECTRIC COOPERATIVE ASSOCIATION (NRECA)",
    "total": 6000.0
   },
   {
+   "committee_id": "C00428623",
+   "name": "GOOGLE LLC NETPAC",
+   "connected_org": "GOOGLE LLC",
+   "total": 6000.0
+  },
+  {
    "committee_id": "C00238725",
    "name": "NATIONAL AIR TRAFFIC CONTROLLERS ASSOCIATION PAC",
    "connected_org": "NATIONAL AIR TRAFFIC CONTROLLERS ASSOCIATION",
+   "total": 6000.0
+  },
+  {
+   "committee_id": "C00105981",
+   "name": "INVESTMENT COMPANY INSTITUTE POLITICAL ACTION COMMITTEE (ICI PAC)",
+   "connected_org": "INVESTMENT COMPANY INSTITUTE",
+   "total": 6000.0
+  },
+  {
+   "committee_id": "C00421982",
+   "name": "SOLAR ENERGY INDUSTRIES ASSOCIATION PAC (SOLARPAC)",
+   "connected_org": null,
+   "total": 6000.0
+  },
+  {
+   "committee_id": "C00325092",
+   "name": "HUNTINGTON INGALLS INDUSTRIES, INC. EMPLOYEES POLITICAL ACTION COMMITTEE (HIIPAC)",
+   "connected_org": "HUNTINGTON INGALLS INDUSTRIES, INC.",
    "total": 6000.0
   },
   {
@@ -946,12 +964,6 @@
    "total": 5000.0
   },
   {
-   "committee_id": "C00325092",
-   "name": "HUNTINGTON INGALLS INDUSTRIES, INC. EMPLOYEES POLITICAL ACTION COMMITTEE (HIIPAC)",
-   "connected_org": "HUNTINGTON INGALLS INDUSTRIES, INC.",
-   "total": 5000.0
-  },
-  {
    "committee_id": "C00832568",
    "name": "HIGHWATER PAC",
    "connected_org": null,
@@ -991,6 +1003,12 @@
    "committee_id": "C00611400",
    "name": "NEW ENERGY IN WASHINGTON HOUSE PAC (N.E.W. HOUSE PAC)",
    "connected_org": null,
+   "total": 5000.0
+  },
+  {
+   "committee_id": "C00101105",
+   "name": "NATIONAL FEDERATION OF INDEPENDENT BUSINESS FEDERAL POLITICAL ACTION COMMITTEE",
+   "connected_org": "NATIONAL FEDERATION OF INDEPENDENT BUSINESS",
    "total": 5000.0
   },
   {
@@ -1102,15 +1120,15 @@
    "total": 5000.0
   },
   {
-   "committee_id": "C00572271",
-   "name": "BUILDING AMERICA'S REPUBLICAN REPRESENTATION PAC",
-   "connected_org": null,
-   "total": 5000.0
-  },
-  {
    "committee_id": "C00293910",
    "name": "AMERICAN ASSOCIATION OF ORTHODONTISTS POLITICAL ACTION COMMITTEE",
    "connected_org": "AMERICAN ASSOCIATION OF ORTHODONTISTS",
+   "total": 5000.0
+  },
+  {
+   "committee_id": "C00572271",
+   "name": "BUILDING AMERICA'S REPUBLICAN REPRESENTATION PAC",
+   "connected_org": null,
    "total": 5000.0
   },
   {
@@ -1213,6 +1231,12 @@
    "committee_id": "C00104802",
    "name": "DELTA AIR LINES PAC",
    "connected_org": "DELTA AIRLINES",
+   "total": 5000.0
+  },
+  {
+   "committee_id": "C00778159",
+   "name": "COMMANDER ZINKE LEADERSHIP FUND",
+   "connected_org": null,
    "total": 5000.0
   },
   {
@@ -1324,6 +1348,12 @@
    "total": 4500.0
   },
   {
+   "committee_id": "C00503680",
+   "name": "CROP INSURANCE PROFESSIONALS ASSOCIATION PAC-CIPA PAC",
+   "connected_org": null,
+   "total": 4500.0
+  },
+  {
    "committee_id": "C00024968",
    "name": "AMERICAN OPTOMETRIC ASSOCIATION POLITICAL ACTION COMMITTEE",
    "connected_org": "AMERICAN OPTOMETRIC ASSOCIATION",
@@ -1372,12 +1402,6 @@
    "total": 4000.0
   },
   {
-   "committee_id": "C00394957",
-   "name": "SCALISE FOR CONGRESS",
-   "connected_org": "SCALISE LEADERSHIP FUND",
-   "total": 4000.0
-  },
-  {
    "committee_id": "C00536573",
    "name": "ABBVIE POLITICAL ACTION COMMITTEE",
    "connected_org": "ABBVIE",
@@ -1408,6 +1432,12 @@
    "total": 4000.0
   },
   {
+   "committee_id": "C00394957",
+   "name": "SCALISE FOR CONGRESS",
+   "connected_org": "SCALISE LEADERSHIP FUND",
+   "total": 4000.0
+  },
+  {
    "committee_id": "C00105338",
    "name": "FOLEY & LARDNER POLITICAL FUND, INC.",
    "connected_org": "NONE",
@@ -1435,6 +1465,12 @@
    "committee_id": "C00822767",
    "name": "RUDY FOR INDIANA",
    "connected_org": "RUDY VICTORY FUND",
+   "total": 4000.0
+  },
+  {
+   "committee_id": "C00302240",
+   "name": "EXPRESS SERVICES INC PAC",
+   "connected_org": "EXPRESS SERVICES, INC.",
    "total": 4000.0
   },
   {
@@ -1501,12 +1537,6 @@
    "committee_id": "C00525212",
    "name": "VICTORY AND FREEDOM PAC (VAF PAC)",
    "connected_org": "FOXX",
-   "total": 3500.0
-  },
-  {
-   "committee_id": "C00421982",
-   "name": "SOLAR ENERGY INDUSTRIES ASSOCIATION PAC (SOLARPAC)",
-   "connected_org": null,
    "total": 3500.0
   },
   {
@@ -1642,6 +1672,12 @@
    "total": 3500.0
   },
   {
+   "committee_id": "C00953901",
+   "name": "THE FIGHTIN' IRISHMAN PAC",
+   "connected_org": "GALLAGHER, JAMES",
+   "total": 3500.0
+  },
+  {
    "committee_id": "C00875880",
    "name": "AMERICA'S AWAKENING PAC",
    "connected_org": "HARRIS",
@@ -1657,6 +1693,12 @@
    "committee_id": "C00903898",
    "name": "DELIVER ENERGIZE SUCCEED PAC",
    "connected_org": "DESMOND",
+   "total": 3500.0
+  },
+  {
+   "committee_id": "C00938605",
+   "name": "YORK SPACE SYSTEMS, INC POLITICAL ACTION COMMITTEE (YORK PAC)",
+   "connected_org": null,
    "total": 3500.0
   },
   {
@@ -1723,6 +1765,12 @@
    "committee_id": "C00123612",
    "name": "TEXTRON INC. POLITICAL ACTION COMMITTEE",
    "connected_org": "BEECHCRAFT INC. POLITICAL ACTION COMMITTEE (BEECHCRAFT PAC)",
+   "total": 3000.0
+  },
+  {
+   "committee_id": "C00166348",
+   "name": "SOUTHERN MINNESOTA BEET SUGAR COOPERATIVE POLITICAL ACTION COMMITTEE",
+   "connected_org": "SOUTHERN MINNESOTA BEET SUGAR COOPERATIVE",
    "total": 3000.0
   },
   {
@@ -1804,12 +1852,6 @@
    "total": 2500.0
   },
   {
-   "committee_id": "C00199257",
-   "name": "GENENTECH INC. POLITICAL ACTION COMMITTEE (GENENPAC)",
-   "connected_org": "GENENTECH INC.",
-   "total": 2500.0
-  },
-  {
    "committee_id": "C00147173",
    "name": "WINE AND SPIRITS WHOLESALERS OF AMERICA, INC. POLITICAL ACTION COMMITTEE",
    "connected_org": "WINE & SPIRITS WHOLESALERS OF AMERICA",
@@ -1819,6 +1861,12 @@
    "committee_id": "C00022756",
    "name": "DARIGOLD POLITICAL ACTION COMMITTEE FKA NORTH PACIFIC DAIRY",
    "connected_org": null,
+   "total": 2500.0
+  },
+  {
+   "committee_id": "C00199257",
+   "name": "GENENTECH INC. POLITICAL ACTION COMMITTEE (GENENPAC)",
+   "connected_org": "GENENTECH INC.",
    "total": 2500.0
   },
   {
@@ -1972,12 +2020,6 @@
    "total": 2500.0
   },
   {
-   "committee_id": "C00503680",
-   "name": "CROP INSURANCE PROFESSIONALS ASSOCIATION PAC-CIPA PAC",
-   "connected_org": null,
-   "total": 2500.0
-  },
-  {
    "committee_id": "C00251751",
    "name": "LOWE'S COMPANIES, INC. POLITICAL ACTION COMMITTEE",
    "connected_org": "LOWE'S COMPANIES, INC.",
@@ -2047,6 +2089,12 @@
    "committee_id": "C00504019",
    "name": "RICK W. ALLEN FOR CONGRESS",
    "connected_org": "ALLEN VICTORY FUND",
+   "total": 2000.0
+  },
+  {
+   "committee_id": "C00171330",
+   "name": "HOLLAND & KNIGHT COMMITTEE FOR EFFECTIVE GOVERNMENT",
+   "connected_org": "NONE",
    "total": 2000.0
   },
   {
@@ -2152,12 +2200,6 @@
    "total": 2000.0
   },
   {
-   "committee_id": "C00101105",
-   "name": "NATIONAL FEDERATION OF INDEPENDENT BUSINESS FEDERAL POLITICAL ACTION COMMITTEE",
-   "connected_org": "NATIONAL FEDERATION OF INDEPENDENT BUSINESS",
-   "total": 2000.0
-  },
-  {
    "committee_id": "C00687020",
    "name": "STRENGTHENING THE AMERICAN REPUBLIC (STAR) PAC",
    "connected_org": "RUTHERFORD VICTORY FUND",
@@ -2179,12 +2221,6 @@
    "committee_id": "C00373001",
    "name": "CITIZENS FOR TURNER",
    "connected_org": "TURNER VICTORY FUND",
-   "total": 2000.0
-  },
-  {
-   "committee_id": "C00770438",
-   "name": "JAKE ELLZEY FOR CONGRESS",
-   "connected_org": "JAKE ELLZEY VICTORY FUND",
    "total": 2000.0
   },
   {
@@ -2221,6 +2257,12 @@
    "committee_id": "C00075473",
    "name": "CMS ENERGY CORPORATION EMPLOYEES FOR BETTER GOVERNMENT- FEDERAL",
    "connected_org": "CMS ENERGY CORPORATION",
+   "total": 2000.0
+  },
+  {
+   "committee_id": "C00770438",
+   "name": "JAKE ELLZEY FOR CONGRESS",
+   "connected_org": "JAKE ELLZEY VICTORY FUND",
    "total": 2000.0
   },
   {
@@ -2404,18 +2446,6 @@
    "total": 2000.0
   },
   {
-   "committee_id": "C00166348",
-   "name": "SOUTHERN MINNESOTA BEET SUGAR COOPERATIVE POLITICAL ACTION COMMITTEE",
-   "connected_org": "SOUTHERN MINNESOTA BEET SUGAR COOPERATIVE",
-   "total": 2000.0
-  },
-  {
-   "committee_id": "C00935114",
-   "name": "GALLAGHER FOR CONGRESS",
-   "connected_org": "NONE",
-   "total": 2000.0
-  },
-  {
    "committee_id": "C00870238",
    "name": "ONDER FOR CONGRESS",
    "connected_org": "ONDER VICTORY FUND",
@@ -2467,6 +2497,12 @@
    "committee_id": "C00867218",
    "name": "MESSMER FOR CONGRESS",
    "connected_org": "MESSMER VICTORY FUND",
+   "total": 2000.0
+  },
+  {
+   "committee_id": "C00935114",
+   "name": "GALLAGHER FOR CONGRESS",
+   "connected_org": "NONE",
    "total": 2000.0
   },
   {
@@ -2584,12 +2620,6 @@
    "total": 1000.0
   },
   {
-   "committee_id": "C00171330",
-   "name": "HOLLAND & KNIGHT COMMITTEE FOR EFFECTIVE GOVERNMENT",
-   "connected_org": "NONE",
-   "total": 1000.0
-  },
-  {
    "committee_id": "C00531764",
    "name": "A NEW NATION PAC",
    "connected_org": "WAGNER VICTORY COMMITTEE",
@@ -2644,15 +2674,15 @@
    "total": 1000.0
   },
   {
-   "committee_id": "C00762328",
-   "name": "FIGHT ON PAC",
-   "connected_org": "ARENHOLZ",
-   "total": 1000.0
-  },
-  {
    "committee_id": "C00738864",
    "name": "NEW LEAF ENERGY, INC. POLITICAL ACTION COMMITTEE (NEW LEAF ENERGY PAC)",
    "connected_org": "NEW LEAF ENERGY, INC.",
+   "total": 1000.0
+  },
+  {
+   "committee_id": "C00762328",
+   "name": "FIGHT ON PAC",
+   "connected_org": "ARENHOLZ",
    "total": 1000.0
   },
   {
@@ -2677,12 +2707,6 @@
    "committee_id": "C00774281",
    "name": "DALE STRONG FOR CONGRESS",
    "connected_org": "STRONG VICTORY FUND",
-   "total": 1000.0
-  },
-  {
-   "committee_id": "C00105981",
-   "name": "INVESTMENT COMPANY INSTITUTE POLITICAL ACTION COMMITTEE (ICI PAC)",
-   "connected_org": "INVESTMENT COMPANY INSTITUTE",
    "total": 1000.0
   },
   {
@@ -2932,6 +2956,12 @@
    "total": 1000.0
   },
   {
+   "committee_id": "C00053553",
+   "name": "NATIONAL RIFLE ASSOCIATION OF AMERICA POLITICAL VICTORY FUND",
+   "connected_org": null,
+   "total": 1000.0
+  },
+  {
    "committee_id": "C00228106",
    "name": "PPL CORPORATION PEOPLE FOR GOOD GOVERNMENT",
    "connected_org": "LG&E - KU POLITICAL ACTION COMMITTEE",
@@ -2962,21 +2992,9 @@
    "total": 1000.0
   },
   {
-   "committee_id": "C00053553",
-   "name": "NATIONAL RIFLE ASSOCIATION OF AMERICA POLITICAL VICTORY FUND",
-   "connected_org": null,
-   "total": 1000.0
-  },
-  {
    "committee_id": "C00875781",
    "name": "RIGHT WISCONSIN PAC",
    "connected_org": "TONY WIED VICTORY COMMITTEE",
-   "total": 1000.0
-  },
-  {
-   "committee_id": "C00040394",
-   "name": "THE WILLIAMS COMPANIES, INC. POLITICAL ACTION COMMITTEE",
-   "connected_org": "THE WILLIAMS COMPANIES, INC.",
    "total": 1000.0
   },
   {
@@ -3244,6 +3262,12 @@
    "total": 0.0
   },
   {
+   "committee_id": "C00040394",
+   "name": "THE WILLIAMS COMPANIES, INC. POLITICAL ACTION COMMITTEE",
+   "connected_org": "THE WILLIAMS COMPANIES, INC.",
+   "total": 0.0
+  },
+  {
    "committee_id": "C00196089",
    "name": "THE ESOP ASSOCIATION PAC",
    "connected_org": "THE ESOP ASSOCIATION",
@@ -3265,23 +3289,23 @@
  "pac_by_type": [
   {
    "type": "Corporate PACs",
-   "total": 629740.0
+   "total": 641740.0
   },
   {
    "type": "Leadership PACs (run by other politicians)",
-   "total": 450000.0
+   "total": 458500.0
   },
   {
    "type": "Trade association PACs",
-   "total": 443500.0
+   "total": 455500.0
   },
   {
    "type": "Other PACs",
-   "total": 242010.0
+   "total": 243010.0
   },
   {
    "type": "Membership group PACs",
-   "total": 138494.0
+   "total": 141494.0
   },
   {
    "type": "Other candidates’ campaigns",
@@ -3289,7 +3313,7 @@
   },
   {
    "type": "Cooperative PACs",
-   "total": 74250.0
+   "total": 75250.0
   },
   {
    "type": "Labor union PACs",

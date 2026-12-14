@@ -64,12 +64,6 @@
    "total": 10000.0
   },
   {
-   "committee_id": "C00075820",
-   "name": "NRCC",
-   "connected_org": "COLE COMBINED COMMITTEE",
-   "total": 10000.0
-  },
-  {
    "committee_id": "C00639229",
    "name": "AMERICAN REVIVAL PAC",
    "connected_org": null,
@@ -112,6 +106,12 @@
    "total": 10000.0
   },
   {
+   "committee_id": "C00075820",
+   "name": "NRCC",
+   "connected_org": "COLE COMBINED COMMITTEE",
+   "total": 10000.0
+  },
+  {
    "committee_id": "C00023028",
    "name": "NATIONAL COTTON COUNCIL OF AMERICA COMMITTEE FOR THE ADVANCEMENT OF COTTON",
    "connected_org": "NATIONAL COTTON COUNCIL OF AMERICA",
@@ -130,15 +130,15 @@
    "total": 10000.0
   },
   {
-   "committee_id": "C00267849",
-   "name": "ALLIED PILOTS ASSOCIATION POLITICAL ACTION COMMITTEE",
-   "connected_org": "ALLIED PILOTS ASSOCIATION",
-   "total": 10000.0
-  },
-  {
    "committee_id": "C00077321",
    "name": "AMERICAN INSTITUTE OF CERTIFIED PUBLIC ACCOUNTANTS POLITICAL ACTION COMMITTEE",
    "connected_org": "AMERICAN INSTITUTE OF CERTIFIED PUBLIC ACCOUNTANTS",
+   "total": 10000.0
+  },
+  {
+   "committee_id": "C00267849",
+   "name": "ALLIED PILOTS ASSOCIATION POLITICAL ACTION COMMITTEE",
+   "connected_org": "ALLIED PILOTS ASSOCIATION",
    "total": 10000.0
   },
   {
@@ -490,15 +490,21 @@
    "total": 5000.0
   },
   {
+   "committee_id": "C00402669",
+   "name": "SERCO INC. POLITICAL ACTION COMMITTEE (SERCO PAC)",
+   "connected_org": "SERCO INC.",
+   "total": 5000.0
+  },
+  {
    "committee_id": "C00765982",
    "name": "STAND FOR AMERICA PAC",
    "connected_org": null,
    "total": 5000.0
   },
   {
-   "committee_id": "C00402669",
-   "name": "SERCO INC. POLITICAL ACTION COMMITTEE (SERCO PAC)",
-   "connected_org": "SERCO INC.",
+   "committee_id": "C00818740",
+   "name": "CALL TO SERVICE PAC",
+   "connected_org": "NUNN",
    "total": 5000.0
   },
   {
@@ -598,6 +604,12 @@
    "total": 5000.0
   },
   {
+   "committee_id": "C00426775",
+   "name": "CHARTER COMMUNICATIONS INC. POLITICAL ACTION COMMITTEE",
+   "connected_org": "CHARTER COMMUNICATIONS INC.",
+   "total": 5000.0
+  },
+  {
    "committee_id": "C00863217",
    "name": "TEXAS VALUES PAC",
    "connected_org": "BRANDON GILL VICTORY FUND",
@@ -664,6 +676,12 @@
    "total": 5000.0
   },
   {
+   "committee_id": "C00053553",
+   "name": "NATIONAL RIFLE ASSOCIATION OF AMERICA POLITICAL VICTORY FUND",
+   "connected_org": null,
+   "total": 5000.0
+  },
+  {
    "committee_id": "C00411116",
    "name": "SPACE EXPLORATION TECHNOLOGIES CORP. PAC",
    "connected_org": "SPACE EXPLORATION TECHNOLOGIES CORP.",
@@ -682,9 +700,9 @@
    "total": 5000.0
   },
   {
-   "committee_id": "C00053553",
-   "name": "NATIONAL RIFLE ASSOCIATION OF AMERICA POLITICAL VICTORY FUND",
-   "connected_org": null,
+   "committee_id": "C00040394",
+   "name": "THE WILLIAMS COMPANIES, INC. POLITICAL ACTION COMMITTEE",
+   "connected_org": "THE WILLIAMS COMPANIES, INC.",
    "total": 5000.0
   },
   {
@@ -739,6 +757,12 @@
    "committee_id": "C00764761",
    "name": "START RISING PAC",
    "connected_org": "LETLOW",
+   "total": 5000.0
+  },
+  {
+   "committee_id": "C00778159",
+   "name": "COMMANDER ZINKE LEADERSHIP FUND",
+   "connected_org": null,
    "total": 5000.0
   },
   {
@@ -808,6 +832,12 @@
    "total": 4500.0
   },
   {
+   "committee_id": "C00462630",
+   "name": "COVINGTON AND BURLING LLP PAC",
+   "connected_org": null,
+   "total": 4500.0
+  },
+  {
    "committee_id": "C00024968",
    "name": "AMERICAN OPTOMETRIC ASSOCIATION POLITICAL ACTION COMMITTEE",
    "connected_org": "AMERICAN OPTOMETRIC ASSOCIATION",
@@ -838,21 +868,15 @@
    "total": 4000.0
   },
   {
-   "committee_id": "C00482737",
-   "name": "AUSTIN SCOTT FOR CONGRESS INC",
-   "connected_org": "AUSTIN SCOTT VICTORY FUND",
-   "total": 4000.0
-  },
-  {
    "committee_id": "C00778308",
    "name": "SOUTHERN STATES PAC",
    "connected_org": null,
    "total": 4000.0
   },
   {
-   "committee_id": "C00394957",
-   "name": "SCALISE FOR CONGRESS",
-   "connected_org": "SCALISE LEADERSHIP FUND",
+   "committee_id": "C00482737",
+   "name": "AUSTIN SCOTT FOR CONGRESS INC",
+   "connected_org": "AUSTIN SCOTT VICTORY FUND",
    "total": 4000.0
   },
   {
@@ -892,6 +916,12 @@
    "total": 4000.0
   },
   {
+   "committee_id": "C00394957",
+   "name": "SCALISE FOR CONGRESS",
+   "connected_org": "SCALISE LEADERSHIP FUND",
+   "total": 4000.0
+  },
+  {
    "committee_id": "C00211318",
    "name": "DELOITTE POLITICAL ACTION COMMITTEE",
    "connected_org": "NONE",
@@ -901,6 +931,12 @@
    "committee_id": "C00855361",
    "name": "BRAD KNOTT FOR CONGRESS",
    "connected_org": "NC STRONG BUCKHOUT, HARRIGAN, KNOTT, MCDOWELL, MOORE",
+   "total": 4000.0
+  },
+  {
+   "committee_id": "C00096156",
+   "name": "HONEYWELL INTERNATIONAL INC. TECHNOLOGIES PUBLIC AFFAIRS COUNCIL (HONPAC)",
+   "connected_org": "HONEYWELL INTERNATIONAL INC.",
    "total": 4000.0
   },
   {
@@ -1102,21 +1138,15 @@
    "total": 3000.0
   },
   {
-   "committee_id": "C00360354",
-   "name": "AMAZON.COM SERVICES LLC SEPARATE SEGREGATED FUND (AMAZON PAC)",
-   "connected_org": null,
-   "total": 3000.0
-  },
-  {
    "committee_id": "C00004812",
    "name": "MORTGAGE BANKERS ASSOCIATION POLITICAL ACTION COMMITTEE (MORPAC)",
    "connected_org": "MORTGAGE BANKERS ASSOCIATION",
    "total": 3000.0
   },
   {
-   "committee_id": "C00096156",
-   "name": "HONEYWELL INTERNATIONAL INC. TECHNOLOGIES PUBLIC AFFAIRS COUNCIL (HONPAC)",
-   "connected_org": "HONEYWELL INTERNATIONAL INC.",
+   "committee_id": "C00360354",
+   "name": "AMAZON.COM SERVICES LLC SEPARATE SEGREGATED FUND (AMAZON PAC)",
+   "connected_org": null,
    "total": 3000.0
   },
   {
@@ -1135,6 +1165,12 @@
    "committee_id": "C00502229",
    "name": "WEBER FOR CONGRESS",
    "connected_org": "WEBER VICTORY FUND",
+   "total": 3000.0
+  },
+  {
+   "committee_id": "C00238725",
+   "name": "NATIONAL AIR TRAFFIC CONTROLLERS ASSOCIATION PAC",
+   "connected_org": "NATIONAL AIR TRAFFIC CONTROLLERS ASSOCIATION",
    "total": 3000.0
   },
   {
@@ -1210,15 +1246,15 @@
    "total": 2500.0
   },
   {
-   "committee_id": "C00855288",
-   "name": "TROY DOWNING FOR CONGRESS",
-   "connected_org": "WAR VETERANS FUND 2024",
-   "total": 2500.0
-  },
-  {
    "committee_id": "C00762930",
    "name": "BE VICTORIOUS OVER DEMOCRATS PAC",
    "connected_org": "BETH VICTORY FUND",
+   "total": 2500.0
+  },
+  {
+   "committee_id": "C00855288",
+   "name": "TROY DOWNING FOR CONGRESS",
+   "connected_org": "WAR VETERANS FUND 2024",
    "total": 2500.0
   },
   {
@@ -1267,12 +1303,6 @@
    "committee_id": "C00003764",
    "name": "NATIONAL RESTAURANT ASSOCIATION PAC (RESTAURANT PAC)",
    "connected_org": "NATIONAL RESTAURANT ASSOCIATION",
-   "total": 2500.0
-  },
-  {
-   "committee_id": "C00426775",
-   "name": "CHARTER COMMUNICATIONS INC. POLITICAL ACTION COMMITTEE",
-   "connected_org": "CHARTER COMMUNICATIONS INC.",
    "total": 2500.0
   },
   {
@@ -1474,12 +1504,6 @@
    "total": 2000.0
   },
   {
-   "committee_id": "C00818740",
-   "name": "CALL TO SERVICE PAC",
-   "connected_org": "NUNN",
-   "total": 2000.0
-  },
-  {
    "committee_id": "C00503151",
    "name": "UPPER HAND FUND",
    "connected_org": null,
@@ -1576,12 +1600,6 @@
    "total": 2000.0
   },
   {
-   "committee_id": "C00770438",
-   "name": "JAKE ELLZEY FOR CONGRESS",
-   "connected_org": "JAKE ELLZEY VICTORY FUND",
-   "total": 2000.0
-  },
-  {
    "committee_id": "C00303305",
    "name": "PETE SESSIONS FOR CONGRESS",
    "connected_org": null,
@@ -1597,6 +1615,12 @@
    "committee_id": "C00758433",
    "name": "GREAT PLAINS PAC",
    "connected_org": "MANN VICTORY FUND",
+   "total": 2000.0
+  },
+  {
+   "committee_id": "C00770438",
+   "name": "JAKE ELLZEY FOR CONGRESS",
+   "connected_org": "JAKE ELLZEY VICTORY FUND",
    "total": 2000.0
   },
   {
@@ -1651,12 +1675,6 @@
    "committee_id": "C00577288",
    "name": "OLD NORTH LEADERSHIP PAC",
    "connected_org": "ROUZER",
-   "total": 2000.0
-  },
-  {
-   "committee_id": "C00040394",
-   "name": "THE WILLIAMS COMPANIES, INC. POLITICAL ACTION COMMITTEE",
-   "connected_org": "THE WILLIAMS COMPANIES, INC.",
    "total": 2000.0
   },
   {
@@ -1948,15 +1966,15 @@
    "total": 1000.0
   },
   {
-   "committee_id": "C00390583",
-   "name": "BHFS-E, PC PAC (BROWNSTEIN HYATT FARBER SCHRECK POLITICAL ACTION COMMITTEE)",
-   "connected_org": "BHFS-E, PC",
-   "total": 1000.0
-  },
-  {
    "committee_id": "C00774281",
    "name": "DALE STRONG FOR CONGRESS",
    "connected_org": "STRONG VICTORY FUND",
+   "total": 1000.0
+  },
+  {
+   "committee_id": "C00390583",
+   "name": "BHFS-E, PC PAC (BROWNSTEIN HYATT FARBER SCHRECK POLITICAL ACTION COMMITTEE)",
+   "connected_org": "BHFS-E, PC",
    "total": 1000.0
   },
   {
@@ -2041,12 +2059,6 @@
    "committee_id": "C00842021",
    "name": "VANNEVAR LABS, INC. PAC",
    "connected_org": "VANNEVAR LABS, INC.",
-   "total": 1000.0
-  },
-  {
-   "committee_id": "C00238725",
-   "name": "NATIONAL AIR TRAFFIC CONTROLLERS ASSOCIATION PAC",
-   "connected_org": "NATIONAL AIR TRAFFIC CONTROLLERS ASSOCIATION",
    "total": 1000.0
   },
   {
@@ -2236,6 +2248,12 @@
    "total": 1000.0
   },
   {
+   "committee_id": "C00830208",
+   "name": "GE HEALTHCARE TECHNOLOGIES INC. PAC",
+   "connected_org": "GE HEALTHCARE TECHNOLOGIES INC.",
+   "total": 1000.0
+  },
+  {
    "committee_id": "C00008839",
    "name": "AMERICAN PODIATRIC MEDICAL ASSOCIATION POLITICAL ACTION COMMITTEE",
    "connected_org": "AMERICAN PODIATRIC MEDICAL ASSOCIATION, INC.",
@@ -2389,15 +2407,15 @@
  "pac_by_type": [
   {
    "type": "Corporate PACs",
-   "total": 427750.0
+   "total": 435250.0
   },
   {
    "type": "Leadership PACs (run by other politicians)",
-   "total": 370500.0
+   "total": 378500.0
   },
   {
    "type": "Other PACs",
-   "total": 211612.0
+   "total": 216112.0
   },
   {
    "type": "Trade association PACs",
@@ -2413,7 +2431,7 @@
   },
   {
    "type": "Labor union PACs",
-   "total": 28500.0
+   "total": 30500.0
   },
   {
    "type": "Cooperative PACs",

@@ -34,15 +34,15 @@
    "total": 10000.0
   },
   {
-   "committee_id": "C00030718",
-   "name": "NATIONAL ASSOCIATION OF REALTORS POLITICAL ACTION COMMITTEE",
-   "connected_org": "NATIONAL ASSOCIATION OF REALTORS",
-   "total": 10000.0
-  },
-  {
    "committee_id": "C00088591",
    "name": "EMPLOYEES OF NORTHROP GRUMMAN CORPORATION PAC",
    "connected_org": "NORTHROP GRUMMAN CORPORATION",
+   "total": 10000.0
+  },
+  {
+   "committee_id": "C00030718",
+   "name": "NATIONAL ASSOCIATION OF REALTORS POLITICAL ACTION COMMITTEE",
+   "connected_org": "NATIONAL ASSOCIATION OF REALTORS",
    "total": 10000.0
   },
   {
@@ -64,15 +64,15 @@
    "total": 10000.0
   },
   {
-   "committee_id": "C00142711",
-   "name": "THE BOEING COMPANY PAC",
-   "connected_org": "THE BOEING COMPANY",
-   "total": 10000.0
-  },
-  {
    "committee_id": "C00213348",
    "name": "AMRIZE NORTH AMERICA INC. EMPLOYEES PAC (AKA AMRIZE US EMPLOYEES PAC)",
    "connected_org": "AMRIZE NORTH AMERICA INC.",
+   "total": 10000.0
+  },
+  {
+   "committee_id": "C00142711",
+   "name": "THE BOEING COMPANY PAC",
+   "connected_org": "THE BOEING COMPANY",
    "total": 10000.0
   },
   {
@@ -124,6 +124,12 @@
    "total": 10000.0
   },
   {
+   "committee_id": "C00193631",
+   "name": "THE FARM CREDIT COUNCIL POLITICAL ACTION COMMITTEE",
+   "connected_org": "THE FARM CREDIT COUNCIL",
+   "total": 10000.0
+  },
+  {
    "committee_id": "C00488262",
    "name": "NETJETS ASSOCIATION OF SHARED AIRCRAFT PILOTS PAC; NJASAP PAC",
    "connected_org": null,
@@ -145,6 +151,12 @@
    "committee_id": "C00323048",
    "name": "ORACLE AMERICA, INC. POLITICAL ACTION COMMITTEE (ORACLE PAC)",
    "connected_org": "ORACLE AMERICA, INC.",
+   "total": 10000.0
+  },
+  {
+   "committee_id": "C00023580",
+   "name": "NATIONAL ASSOCIATION OF LETTER CARRIERS OF U.S.A. POLITICAL FUND (LETTER CARRIER POLITICAL FUND)",
+   "connected_org": "BRANCH 193 NATIONAL ASSOCIATION OF LETTER CARRIERS POLITICAL ACTION COMMITTEE",
    "total": 10000.0
   },
   {
@@ -358,18 +370,6 @@
    "total": 5000.0
   },
   {
-   "committee_id": "C00193631",
-   "name": "THE FARM CREDIT COUNCIL POLITICAL ACTION COMMITTEE",
-   "connected_org": "THE FARM CREDIT COUNCIL",
-   "total": 5000.0
-  },
-  {
-   "committee_id": "C00023580",
-   "name": "NATIONAL ASSOCIATION OF LETTER CARRIERS OF U.S.A. POLITICAL FUND (LETTER CARRIER POLITICAL FUND)",
-   "connected_org": "BRANCH 193 NATIONAL ASSOCIATION OF LETTER CARRIERS POLITICAL ACTION COMMITTEE",
-   "total": 5000.0
-  },
-  {
    "committee_id": "C00695254",
    "name": "BALLARD SPAHR LLP PAC",
    "connected_org": null,
@@ -487,6 +487,12 @@
    "committee_id": "C00250753",
    "name": "AUTO CARE ASSOCIATION POLITICAL ACTION COMMITTEE",
    "connected_org": "AUTO CARE ASSOCIATION",
+   "total": 5000.0
+  },
+  {
+   "committee_id": "C00685115",
+   "name": "GROWING OUR OWN DYNAMIC ECONOMY NOW",
+   "connected_org": null,
    "total": 5000.0
   },
   {
@@ -922,6 +928,12 @@
    "total": 2000.0
   },
   {
+   "committee_id": "C00053553",
+   "name": "NATIONAL RIFLE ASSOCIATION OF AMERICA POLITICAL VICTORY FUND",
+   "connected_org": null,
+   "total": 2000.0
+  },
+  {
    "committee_id": "C00325936",
    "name": "SOCIETY OF THORACIC SURGEONS POLITICAL ACTION COMMITTEE",
    "connected_org": "THE SOCIETY OF THORACIC SURGEONS",
@@ -931,12 +943,6 @@
    "committee_id": "C00686402",
    "name": "NOOGA PAC",
    "connected_org": "FLEISCHMANN",
-   "total": 2000.0
-  },
-  {
-   "committee_id": "C00053553",
-   "name": "NATIONAL RIFLE ASSOCIATION OF AMERICA POLITICAL VICTORY FUND",
-   "connected_org": null,
    "total": 2000.0
   },
   {
@@ -1033,6 +1039,12 @@
    "committee_id": "C00553834",
    "name": "OTSUKA AMERICA PHARMACEUTICAL INC. POLITICAL ACTION COMMITTEE (OTSUKA US PAC)",
    "connected_org": "OTSUKA AMERICA PHARMACEUTICAL, INC",
+   "total": 1500.0
+  },
+  {
+   "committee_id": "C00046474",
+   "name": "FORD MOTOR COMPANY CIVIC ACTION FUND",
+   "connected_org": "FORD MOTOR COMPANY",
    "total": 1500.0
   },
   {
@@ -1288,6 +1300,12 @@
    "total": 1000.0
   },
   {
+   "committee_id": "C00274431",
+   "name": "UNITEDHEALTH GROUP INCORPORATED PAC (UNITEDHEALTH GROUP PAC)",
+   "connected_org": "UNITEDHEALTH GROUP INCORPORATED",
+   "total": 1000.0
+  },
+  {
    "committee_id": "C00000422",
    "name": "AMERICAN MEDICAL ASSOCIATION POLITICAL ACTION COMMITTEE",
    "connected_org": "AMERICAN MEDICAL ASSOCIATION",
@@ -1363,15 +1381,15 @@
  "pac_by_type": [
   {
    "type": "Corporate PACs",
-   "total": 400000.0
+   "total": 402500.0
   },
   {
    "type": "Trade association PACs",
-   "total": 150000.0
+   "total": 155000.0
   },
   {
    "type": "Leadership PACs (run by other politicians)",
-   "total": 114525.0
+   "total": 119525.0
   },
   {
    "type": "Membership group PACs",
@@ -1379,7 +1397,7 @@
   },
   {
    "type": "Labor union PACs",
-   "total": 68000.0
+   "total": 73000.0
   },
   {
    "type": "Other PACs",

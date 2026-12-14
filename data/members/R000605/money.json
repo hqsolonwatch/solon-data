@@ -34,15 +34,15 @@
    "total": 10000.0
   },
   {
-   "committee_id": "C00064774",
-   "name": "NEXTERA ENERGY, INC. POLITICAL ACTION COMMITTEE",
-   "connected_org": "NEXTERA ENERGY, INC",
-   "total": 10000.0
-  },
-  {
    "committee_id": "C00039578",
    "name": "THE COUNCIL OF INSURANCE AGENTS & BROKERS POLITICAL ACTION COMMITTEE",
    "connected_org": "COUNCIL OF INSURANCE AGENTS & BROKERS",
+   "total": 10000.0
+  },
+  {
+   "committee_id": "C00064774",
+   "name": "NEXTERA ENERGY, INC. POLITICAL ACTION COMMITTEE",
+   "connected_org": "NEXTERA ENERGY, INC",
    "total": 10000.0
   },
   {
@@ -55,6 +55,12 @@
    "committee_id": "C00088591",
    "name": "EMPLOYEES OF NORTHROP GRUMMAN CORPORATION PAC",
    "connected_org": "NORTHROP GRUMMAN CORPORATION",
+   "total": 10000.0
+  },
+  {
+   "committee_id": "C00193631",
+   "name": "THE FARM CREDIT COUNCIL POLITICAL ACTION COMMITTEE",
+   "connected_org": "THE FARM CREDIT COUNCIL",
    "total": 10000.0
   },
   {
@@ -100,15 +106,15 @@
    "total": 10000.0
   },
   {
-   "committee_id": "C00248716",
-   "name": "COMCAST CORPORATION & NBCUNIVERSAL POLITICAL ACTION COMMITTEE - FEDERAL",
-   "connected_org": "COMCAST CORPORATION",
-   "total": 10000.0
-  },
-  {
    "committee_id": "C00105981",
    "name": "INVESTMENT COMPANY INSTITUTE POLITICAL ACTION COMMITTEE (ICI PAC)",
    "connected_org": "INVESTMENT COMPANY INSTITUTE",
+   "total": 10000.0
+  },
+  {
+   "committee_id": "C00248716",
+   "name": "COMCAST CORPORATION & NBCUNIVERSAL POLITICAL ACTION COMMITTEE - FEDERAL",
+   "connected_org": "COMCAST CORPORATION",
    "total": 10000.0
   },
   {
@@ -154,15 +160,15 @@
    "total": 10000.0
   },
   {
-   "committee_id": "C00077321",
-   "name": "AMERICAN INSTITUTE OF CERTIFIED PUBLIC ACCOUNTANTS POLITICAL ACTION COMMITTEE",
-   "connected_org": "AMERICAN INSTITUTE OF CERTIFIED PUBLIC ACCOUNTANTS",
-   "total": 10000.0
-  },
-  {
    "committee_id": "C00493072",
    "name": "DAKOTA PAC",
    "connected_org": "HOEVEN",
+   "total": 10000.0
+  },
+  {
+   "committee_id": "C00077321",
+   "name": "AMERICAN INSTITUTE OF CERTIFIED PUBLIC ACCOUNTANTS POLITICAL ACTION COMMITTEE",
+   "connected_org": "AMERICAN INSTITUTE OF CERTIFIED PUBLIC ACCOUNTANTS",
    "total": 10000.0
   },
   {
@@ -340,6 +346,12 @@
    "total": 9000.0
   },
   {
+   "committee_id": "C00325092",
+   "name": "HUNTINGTON INGALLS INDUSTRIES, INC. EMPLOYEES POLITICAL ACTION COMMITTEE (HIIPAC)",
+   "connected_org": "HUNTINGTON INGALLS INDUSTRIES, INC.",
+   "total": 9000.0
+  },
+  {
    "committee_id": "C00495002",
    "name": "AMERICAN INVESTMENT COUNCIL POLITICAL ACTION COMMITTEE",
    "connected_org": "AMERICAN INVESTMENT COUNCIL",
@@ -406,12 +418,6 @@
    "total": 8000.0
   },
   {
-   "committee_id": "C00325092",
-   "name": "HUNTINGTON INGALLS INDUSTRIES, INC. EMPLOYEES POLITICAL ACTION COMMITTEE (HIIPAC)",
-   "connected_org": "HUNTINGTON INGALLS INDUSTRIES, INC.",
-   "total": 8000.0
-  },
-  {
    "committee_id": "C00010868",
    "name": "AMERICAN COUNCIL OF ENGINEERING COMPANIES (ACEC/PAC)",
    "connected_org": "AMERICAN COUNCIL OF ENGINEERING COMPANIES",
@@ -439,12 +445,6 @@
    "committee_id": "C00215285",
    "name": "GENERAL ATOMICS POLITICAL ACTION COMMITTEE",
    "connected_org": "GENERAL ATOMICS",
-   "total": 7500.0
-  },
-  {
-   "committee_id": "C00193631",
-   "name": "THE FARM CREDIT COUNCIL POLITICAL ACTION COMMITTEE",
-   "connected_org": "THE FARM CREDIT COUNCIL",
    "total": 7500.0
   },
   {
@@ -487,6 +487,12 @@
    "committee_id": "C00276592",
    "name": "INTERNATIONAL BANK OF COMMERCE COMMITTEE FOR IMPROVEMENT AND BETTERMENT OF THE COUNTRY",
    "connected_org": "INTERNATIONAL BANK OF COMMERCE",
+   "total": 7500.0
+  },
+  {
+   "committee_id": "C00654590",
+   "name": "PATHWARD, N.A. POLITICAL ACTION COMMITTEE",
+   "connected_org": null,
    "total": 7500.0
   },
   {
@@ -616,6 +622,12 @@
    "total": 6500.0
   },
   {
+   "committee_id": "C00083535",
+   "name": "DUKE ENERGY CORPORATION EMPLOYEE POLITICAL ACTION COMMITTEE (DUKEPAC)",
+   "connected_org": "DUKE ENERGY CORPORATION",
+   "total": 6000.0
+  },
+  {
    "committee_id": "C00106146",
    "name": "AMERICAN HOSPITAL ASSOCIATION PAC",
    "connected_org": "AMERICAN HOSPITAL ASSOCIATION",
@@ -724,12 +736,6 @@
    "total": 5000.0
   },
   {
-   "committee_id": "C00083535",
-   "name": "DUKE ENERGY CORPORATION EMPLOYEE POLITICAL ACTION COMMITTEE (DUKEPAC)",
-   "connected_org": "DUKE ENERGY CORPORATION",
-   "total": 5000.0
-  },
-  {
    "committee_id": "C00093054",
    "name": "WALMART INC. PAC FOR RESPONSIBLE GOVERNMENT",
    "connected_org": "WALMART INC.",
@@ -834,12 +840,6 @@
   {
    "committee_id": "C00363838",
    "name": "HUNTSMAN CORPORATION PAC (HUNTSMAN PAC)",
-   "connected_org": null,
-   "total": 5000.0
-  },
-  {
-   "committee_id": "C00654590",
-   "name": "PATHWARD, N.A. POLITICAL ACTION COMMITTEE",
    "connected_org": null,
    "total": 5000.0
   },
@@ -1144,9 +1144,21 @@
    "total": 5000.0
   },
   {
+   "committee_id": "C00908228",
+   "name": "MCKINSEY & COMPANY, INC. UNITED STATES POLITICAL ACTION COMMITTEE (MCKINSEY PAC)",
+   "connected_org": null,
+   "total": 5000.0
+  },
+  {
    "committee_id": "C00834747",
    "name": "HIGGINBOTHAM INSURANCE AGENCY, INC. POLITICAL ACTION COMMITTEE",
    "connected_org": "HIGGINBOTHAM INSURANCE AGENCY, INC.",
+   "total": 5000.0
+  },
+  {
+   "committee_id": "C00817338",
+   "name": "MVL PAC",
+   "connected_org": null,
    "total": 5000.0
   },
   {
@@ -1177,6 +1189,12 @@
    "committee_id": "C00244863",
    "name": "NATIONAL ROOFING CONTRACTORS ASSOCIATION ROOF PAC",
    "connected_org": "NATIONAL ROOFING AND CONTRACTORS ASSOCIATION",
+   "total": 4500.0
+  },
+  {
+   "committee_id": "C00544817",
+   "name": "STATE FARM MUTUAL AUTOMOBILE INSURANCE COMPANY FEDERAL POLITICAL ACTION COMMITTEE (STATE FARM FEDERAL PAC)",
+   "connected_org": "STATE FARM MUTUAL AUTOMOBILE INSURANCE COMPANY",
    "total": 4500.0
   },
   {
@@ -1244,12 +1262,6 @@
    "name": "AMERICAN SOYBEAN ASSOCIATION PAC (SOYPAC)",
    "connected_org": "NONE",
    "total": 4000.0
-  },
-  {
-   "committee_id": "C00544817",
-   "name": "STATE FARM MUTUAL AUTOMOBILE INSURANCE COMPANY FEDERAL POLITICAL ACTION COMMITTEE (STATE FARM FEDERAL PAC)",
-   "connected_org": "STATE FARM MUTUAL AUTOMOBILE INSURANCE COMPANY",
-   "total": 3500.0
   },
   {
    "committee_id": "C00383992",
@@ -1420,15 +1432,15 @@
    "total": 2500.0
   },
   {
-   "committee_id": "C00241851",
-   "name": "BRINKER INTERNATIONAL INC. POLITICAL ACTION COMMITTEE",
-   "connected_org": "BRINKER INTERNATIONAL INC.",
-   "total": 2500.0
-  },
-  {
    "committee_id": "C00337626",
    "name": "MORGAN STANLEY POLITICAL ACTION COMMITTEE",
    "connected_org": null,
+   "total": 2500.0
+  },
+  {
+   "committee_id": "C00241851",
+   "name": "BRINKER INTERNATIONAL INC. POLITICAL ACTION COMMITTEE",
+   "connected_org": "BRINKER INTERNATIONAL INC.",
    "total": 2500.0
   },
   {
@@ -2251,15 +2263,15 @@
  "pac_by_type": [
   {
    "type": "Corporate PACs",
-   "total": 872850.0
+   "total": 883350.0
   },
   {
    "type": "Trade association PACs",
-   "total": 388250.0
+   "total": 390750.0
   },
   {
    "type": "Leadership PACs (run by other politicians)",
-   "total": 196000.0
+   "total": 201000.0
   },
   {
    "type": "Membership group PACs",

@@ -310,6 +310,12 @@
    "total": 2500.0
   },
   {
+   "committee_id": "C00265546",
+   "name": "SOUTHERN STATES POLICE BENEVOLENT ASSOC PAC FUND",
+   "connected_org": null,
+   "total": 2500.0
+  },
+  {
    "committee_id": "C00095869",
    "name": "POWERPAC OF THE EDISON ELECTRIC INSTITUTE",
    "connected_org": "EDISON ELECTRIC INSTITUTE",
@@ -322,9 +328,21 @@
    "total": 2500.0
   },
   {
+   "committee_id": "C00010868",
+   "name": "AMERICAN COUNCIL OF ENGINEERING COMPANIES (ACEC/PAC)",
+   "connected_org": "AMERICAN COUNCIL OF ENGINEERING COMPANIES",
+   "total": 2500.0
+  },
+  {
    "committee_id": "C00005249",
    "name": "NATIONAL ASSOCIATION OF INSURANCE AND FINANCIAL ADVISORS POLITICAL ACTION COMM",
    "connected_org": "NATIONAL ASSOCIATION OF INSURANCE AND FINANCIAL ADVISORS",
+   "total": 2500.0
+  },
+  {
+   "committee_id": "C00493270",
+   "name": "HEIDELBERG MATERIALS US, INC. POLITICAL ACTION COMMITTEE",
+   "connected_org": "HEIDELBERG MATERIALS US, INC.",
    "total": 2500.0
   },
   {
@@ -346,6 +364,12 @@
    "total": 2000.0
   },
   {
+   "committee_id": "C00053553",
+   "name": "NATIONAL RIFLE ASSOCIATION OF AMERICA POLITICAL VICTORY FUND",
+   "connected_org": null,
+   "total": 2000.0
+  },
+  {
    "committee_id": "C00296822",
    "name": "ROLLS-ROYCE NORTH AMERICA HOLDINGS INC. PAC (ROLLS-ROYCE NORTH AMERICA PAC)",
    "connected_org": "ROLLS-ROYCE NORTH AMERICA HOLDINGS INC.",
@@ -355,12 +379,6 @@
    "committee_id": "C00283135",
    "name": "NATIONAL ASSOCIATION OF BENEFITS AND INSURANCE PROFESSIONALS PAC (NABIP PAC)",
    "connected_org": "NATIONAL ASSOCIATION OF BENEFITS AND INSURANCE PROFESSIONALS",
-   "total": 2000.0
-  },
-  {
-   "committee_id": "C00053553",
-   "name": "NATIONAL RIFLE ASSOCIATION OF AMERICA POLITICAL VICTORY FUND",
-   "connected_org": null,
    "total": 2000.0
   },
   {
@@ -622,6 +640,12 @@
    "total": 1000.0
   },
   {
+   "committee_id": "C00101105",
+   "name": "NATIONAL FEDERATION OF INDEPENDENT BUSINESS FEDERAL POLITICAL ACTION COMMITTEE",
+   "connected_org": "NATIONAL FEDERATION OF INDEPENDENT BUSINESS",
+   "total": 1000.0
+  },
+  {
    "committee_id": "C00401083",
    "name": "SQUIRE PATTON BOGGS POLITICAL ACTION COMMITTEE (SQUIRE PATTON BOGGS PAC)",
    "connected_org": "SQUIRE SANDERS (US) LLP POLITICAL ACTION COMMITTEE (SQUIRE SANDERS PAC)",
@@ -667,15 +691,15 @@
  "pac_by_type": [
   {
    "type": "Corporate PACs",
-   "total": 135000.0
+   "total": 137500.0
   },
   {
    "type": "Trade association PACs",
-   "total": 78000.0
+   "total": 80500.0
   },
   {
    "type": "Membership group PACs",
-   "total": 45994.0
+   "total": 49494.0
   },
   {
    "type": "Other PACs",

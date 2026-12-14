@@ -796,6 +796,12 @@
    "total": 2500.0
   },
   {
+   "committee_id": "C00908228",
+   "name": "MCKINSEY & COMPANY, INC. UNITED STATES POLITICAL ACTION COMMITTEE (MCKINSEY PAC)",
+   "connected_org": null,
+   "total": 2500.0
+  },
+  {
    "committee_id": "C00147173",
    "name": "WINE AND SPIRITS WHOLESALERS OF AMERICA, INC. POLITICAL ACTION COMMITTEE",
    "connected_org": "WINE & SPIRITS WHOLESALERS OF AMERICA",
@@ -811,12 +817,6 @@
    "committee_id": "C00458158",
    "name": "LKQ CORPORATION EMPLOYEE GOOD GOVERNMENT FUND",
    "connected_org": "LKQ CORPORATION",
-   "total": 2000.0
-  },
-  {
-   "committee_id": "C00394957",
-   "name": "SCALISE FOR CONGRESS",
-   "connected_org": "SCALISE LEADERSHIP FUND",
    "total": 2000.0
   },
   {
@@ -841,6 +841,12 @@
    "committee_id": "C00311878",
    "name": "MEDTRONIC INC. PAC",
    "connected_org": null,
+   "total": 2000.0
+  },
+  {
+   "committee_id": "C00394957",
+   "name": "SCALISE FOR CONGRESS",
+   "connected_org": "SCALISE LEADERSHIP FUND",
    "total": 2000.0
   },
   {
@@ -889,6 +895,12 @@
    "committee_id": "C00108035",
    "name": "MCKESSON CORPORATION EMPLOYEES POLITICAL FUND",
    "connected_org": "MCKESSON CORPORATION",
+   "total": 2000.0
+  },
+  {
+   "committee_id": "C00053553",
+   "name": "NATIONAL RIFLE ASSOCIATION OF AMERICA POLITICAL VICTORY FUND",
+   "connected_org": null,
    "total": 2000.0
   },
   {
@@ -1090,15 +1102,15 @@
    "total": 1000.0
   },
   {
-   "committee_id": "C00083857",
-   "name": "OCCIDENTAL PETROLEUM CORPORATION POLITICAL ACTION COMMITTEE",
-   "connected_org": null,
-   "total": 1000.0
-  },
-  {
    "committee_id": "C00116020",
    "name": "VULCAN MATERIALS COMPANY POLITICAL ACTION COMMITTEE",
    "connected_org": "VULCAN MATERIALS COMPANY",
+   "total": 1000.0
+  },
+  {
+   "committee_id": "C00083857",
+   "name": "OCCIDENTAL PETROLEUM CORPORATION POLITICAL ACTION COMMITTEE",
+   "connected_org": null,
    "total": 1000.0
   },
   {
@@ -1168,15 +1180,15 @@
    "total": 1000.0
   },
   {
-   "committee_id": "C00164939",
-   "name": "MINN-DAK FARMERS COOPERATIVE SUGAR PAC (MDSPAC)",
-   "connected_org": "MINN-DAK FARMERS COOPERATIVE",
-   "total": 1000.0
-  },
-  {
    "committee_id": "C00312777",
    "name": "COZEN O'CONNOR POLITICAL ACTION COMMITTEE",
    "connected_org": "COZEN O'CONNOR",
+   "total": 1000.0
+  },
+  {
+   "committee_id": "C00164939",
+   "name": "MINN-DAK FARMERS COOPERATIVE SUGAR PAC (MDSPAC)",
+   "connected_org": "MINN-DAK FARMERS COOPERATIVE",
    "total": 1000.0
   },
   {
@@ -1219,12 +1231,6 @@
    "committee_id": "C00340943",
    "name": "DAVITA INC. POLITICAL ACTION COMMITTEE (DAPAC)",
    "connected_org": "DAVITA INC.",
-   "total": 1000.0
-  },
-  {
-   "committee_id": "C00053553",
-   "name": "NATIONAL RIFLE ASSOCIATION OF AMERICA POLITICAL VICTORY FUND",
-   "connected_org": null,
    "total": 1000.0
   },
   {
@@ -1279,6 +1285,12 @@
    "committee_id": "C00281212",
    "name": "BAE SYSTEMS INC. POLITICAL ACTION COMMITTEE (BAE SYSTEMS USA PAC)",
    "connected_org": "BAE SYSTEMS",
+   "total": 1000.0
+  },
+  {
+   "committee_id": "C00544817",
+   "name": "STATE FARM MUTUAL AUTOMOBILE INSURANCE COMPANY FEDERAL POLITICAL ACTION COMMITTEE (STATE FARM FEDERAL PAC)",
+   "connected_org": "STATE FARM MUTUAL AUTOMOBILE INSURANCE COMPANY",
    "total": 1000.0
   },
   {
@@ -1345,7 +1357,7 @@
  "pac_by_type": [
   {
    "type": "Corporate PACs",
-   "total": 349048.0
+   "total": 352548.0
   },
   {
    "type": "Trade association PACs",
@@ -1353,7 +1365,7 @@
   },
   {
    "type": "Membership group PACs",
-   "total": 82617.0
+   "total": 83617.0
   },
   {
    "type": "Other PACs",

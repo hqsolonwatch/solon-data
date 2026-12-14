@@ -52,6 +52,12 @@
    "total": 5000.0
   },
   {
+   "committee_id": "C00468660",
+   "name": "VERTEX PHARMACEUTICALS INCORPORATED POLITICAL ACTION COMMITTEE (VPAC)",
+   "connected_org": "VERTEX PHARMACEUTICALS INCORPORATED",
+   "total": 5000.0
+  },
+  {
    "committee_id": "C00485896",
    "name": "CHS/COMMUNITY HEALTH SYSTEMS, INC. POLITICAL ACTION CMTE (CHS PAC)",
    "connected_org": null,
@@ -100,12 +106,6 @@
    "total": 4500.0
   },
   {
-   "committee_id": "C00468660",
-   "name": "VERTEX PHARMACEUTICALS INCORPORATED POLITICAL ACTION COMMITTEE (VPAC)",
-   "connected_org": "VERTEX PHARMACEUTICALS INCORPORATED",
-   "total": 4500.0
-  },
-  {
    "committee_id": "C00488882",
    "name": "U.S. BANCORP FEDERAL POLITICAL ACTION COMMITTEE",
    "connected_org": "U.S. BANCORP",
@@ -133,6 +133,12 @@
    "committee_id": "C00101766",
    "name": "UNITED AIRLINES, INC. POLITICAL ACTION COMMITTEE (UAPAC)",
    "connected_org": "UNITED AIRLINES, INC.",
+   "total": 3000.0
+  },
+  {
+   "committee_id": "C00279216",
+   "name": "IHEARTMEDIA, INC. PAC",
+   "connected_org": "IHEARTMEDIA, INC.",
    "total": 3000.0
   },
   {
@@ -370,14 +376,14 @@
    "total": 2000.0
   },
   {
-   "committee_id": "C00546101",
-   "name": "NEWS CORPORATION POLITICAL ACTION COMMITTEE (NEWS CORP PAC)",
+   "committee_id": "C00186288",
+   "name": "VERIZON COMMUNICATIONS, INC. POLITICAL ACTION COMMITTEE (VERIZON PAC)",
    "connected_org": null,
    "total": 2000.0
   },
   {
-   "committee_id": "C00186288",
-   "name": "VERIZON COMMUNICATIONS, INC. POLITICAL ACTION COMMITTEE (VERIZON PAC)",
+   "committee_id": "C00546101",
+   "name": "NEWS CORPORATION POLITICAL ACTION COMMITTEE (NEWS CORP PAC)",
    "connected_org": null,
    "total": 2000.0
   },
@@ -439,6 +445,12 @@
    "committee_id": "C00005660",
    "name": "AMERICAN ASSOCIATION OF ORAL & MAXILLOFACIAL SURGEONS POLITICAL ACTION COMMITTEE",
    "connected_org": "AMERICAN ASSOCIATION OF ORAL & MAXILLOFACIAL SURGEONS",
+   "total": 1500.0
+  },
+  {
+   "committee_id": "C00196246",
+   "name": "AMERICAN ACADEMY OF OPHTHALMOLOGY INC POLITICAL COMMITTEE (OPHTHPAC)",
+   "connected_org": "AMERICAN ACADEMY OF OPHTHALMOLOGY",
    "total": 1500.0
   },
   {
@@ -628,6 +640,30 @@
    "total": 1000.0
   },
   {
+   "committee_id": "C00486217",
+   "name": "LPL FINANCIAL LLC POLITICAL ACTION COMMITTEE (LPL PAC)",
+   "connected_org": "LPL FINANCIAL LLC",
+   "total": 1000.0
+  },
+  {
+   "committee_id": "C00830208",
+   "name": "GE HEALTHCARE TECHNOLOGIES INC. PAC",
+   "connected_org": "GE HEALTHCARE TECHNOLOGIES INC.",
+   "total": 1000.0
+  },
+  {
+   "committee_id": "C00059733",
+   "name": "BROWN-FORMAN CORPORATION NON-PARTISAN COMMITTEE FOR RESPONSIBLE GOVERNMENT",
+   "connected_org": "BROWN-FORMAN CORPORATION",
+   "total": 1000.0
+  },
+  {
+   "committee_id": "C00408435",
+   "name": "SOCIETY OF INTERVENTIONAL RADIOLOGY POLITICAL ACTION COMMITTEE",
+   "connected_org": null,
+   "total": 1000.0
+  },
+  {
    "committee_id": "C00197749",
    "name": "TWDC ENTERPRISES 18 CORP. EMPLOYEES PAC AKA 'THE WALT DISNEY COMPANY EMPLOYEES PAC' OR 'DISNEY PAC'",
    "connected_org": "TWDC ENTERPRISES 18 CORP.",
@@ -662,12 +698,6 @@
    "name": "AIR METHODS, LLC POLITICAL ACTION COMMITTEE (AMPAC)",
    "connected_org": "AIR METHODS, LLC",
    "total": 1000.0
-  },
-  {
-   "committee_id": "C00279216",
-   "name": "IHEARTMEDIA, INC. PAC",
-   "connected_org": "IHEARTMEDIA, INC.",
-   "total": 500.0
   },
   {
    "committee_id": "C00213173",
@@ -715,7 +745,7 @@
  "pac_by_type": [
   {
    "type": "Corporate PACs",
-   "total": 153500.0
+   "total": 159500.0
   },
   {
    "type": "Trade association PACs",
@@ -727,7 +757,7 @@
   },
   {
    "type": "Membership group PACs",
-   "total": 14000.0
+   "total": 16500.0
   },
   {
    "type": "Other PACs",

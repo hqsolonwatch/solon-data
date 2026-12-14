@@ -34,6 +34,12 @@
    "total": 10000.0
   },
   {
+   "committee_id": "C00193631",
+   "name": "THE FARM CREDIT COUNCIL POLITICAL ACTION COMMITTEE",
+   "connected_org": "THE FARM CREDIT COUNCIL",
+   "total": 10000.0
+  },
+  {
    "committee_id": "C00030718",
    "name": "NATIONAL ASSOCIATION OF REALTORS POLITICAL ACTION COMMITTEE",
    "connected_org": "NATIONAL ASSOCIATION OF REALTORS",
@@ -44,12 +50,6 @@
    "name": "AMERICAN ISRAEL PUBLIC AFFAIRS COMMITTEE POLITICAL ACTION COMMITTEE",
    "connected_org": null,
    "total": 9994.0
-  },
-  {
-   "committee_id": "C00193631",
-   "name": "THE FARM CREDIT COUNCIL POLITICAL ACTION COMMITTEE",
-   "connected_org": "THE FARM CREDIT COUNCIL",
-   "total": 7500.0
   },
   {
    "committee_id": "C00010421",
@@ -184,6 +184,12 @@
    "total": 3000.0
   },
   {
+   "committee_id": "C00303024",
+   "name": "LOCKHEED MARTIN CORPORATION EMPLOYEES' POLITICAL ACTION COMMITTEE",
+   "connected_org": "LOCKHEED MARTIN CORPORATION",
+   "total": 3000.0
+  },
+  {
    "committee_id": "C00081414",
    "name": "AMERICAN SUGAR CANE LEAGUE OF USA, INC PAC",
    "connected_org": "AMERICAN SUGAR CANE LEAGUE OF USA, INC",
@@ -262,6 +268,12 @@
    "total": 2500.0
   },
   {
+   "committee_id": "C00493270",
+   "name": "HEIDELBERG MATERIALS US, INC. POLITICAL ACTION COMMITTEE",
+   "connected_org": "HEIDELBERG MATERIALS US, INC.",
+   "total": 2500.0
+  },
+  {
    "committee_id": "C00251009",
    "name": "UNITED PILOTS PAC/UNITED AIRLINES MASTER EXECUTIVE COUNCIL",
    "connected_org": "UNITED AIRLINES MASTER EXECUTIVE COUNCIL (UALMEC)",
@@ -301,12 +313,6 @@
    "committee_id": "C00096156",
    "name": "HONEYWELL INTERNATIONAL INC. TECHNOLOGIES PUBLIC AFFAIRS COUNCIL (HONPAC)",
    "connected_org": "HONEYWELL INTERNATIONAL INC.",
-   "total": 2000.0
-  },
-  {
-   "committee_id": "C00303024",
-   "name": "LOCKHEED MARTIN CORPORATION EMPLOYEES' POLITICAL ACTION COMMITTEE",
-   "connected_org": "LOCKHEED MARTIN CORPORATION",
    "total": 2000.0
   },
   {
@@ -430,15 +436,15 @@
    "total": 1000.0
   },
   {
-   "committee_id": "C00480863",
-   "name": "NATIONAL SHOOTING SPORTS FOUNDATION, INC. POLITICAL ACTION COMMITTEE (NSSF PAC)",
-   "connected_org": "NATIONAL SHOOTING SPORTS FOUNDATION, INC.",
-   "total": 1000.0
-  },
-  {
    "committee_id": "C00001388",
    "name": "DAIRY FARMERS OF AMERICA, INC. POLITICAL ACTION COMMITTEE; AKA DFA-PAC",
    "connected_org": "DAIRY FARMERS OF AMERICA, INC.",
+   "total": 1000.0
+  },
+  {
+   "committee_id": "C00480863",
+   "name": "NATIONAL SHOOTING SPORTS FOUNDATION, INC. POLITICAL ACTION COMMITTEE (NSSF PAC)",
+   "connected_org": "NATIONAL SHOOTING SPORTS FOUNDATION, INC.",
    "total": 1000.0
   },
   {
@@ -571,11 +577,11 @@
  "pac_by_type": [
   {
    "type": "Trade association PACs",
-   "total": 94500.0
+   "total": 97000.0
   },
   {
    "type": "Corporate PACs",
-   "total": 65000.0
+   "total": 68500.0
   },
   {
    "type": "Membership group PACs",

@@ -70,15 +70,15 @@
    "total": 10000.0
   },
   {
-   "committee_id": "C00096156",
-   "name": "HONEYWELL INTERNATIONAL INC. TECHNOLOGIES PUBLIC AFFAIRS COUNCIL (HONPAC)",
-   "connected_org": "HONEYWELL INTERNATIONAL INC.",
-   "total": 10000.0
-  },
-  {
    "committee_id": "C00022343",
    "name": "INDEPENDENT INSURANCE AGENTS & BROKERS OF AMERICA, INC. POLITICAL ACTION COMMITTEE (INSURPAC)",
    "connected_org": "INDEPENDENT INSURANCE AGENTS & BROKERS OF AMERICA, INC.",
+   "total": 10000.0
+  },
+  {
+   "committee_id": "C00096156",
+   "name": "HONEYWELL INTERNATIONAL INC. TECHNOLOGIES PUBLIC AFFAIRS COUNCIL (HONPAC)",
+   "connected_org": "HONEYWELL INTERNATIONAL INC.",
    "total": 10000.0
   },
   {
@@ -88,15 +88,15 @@
    "total": 10000.0
   },
   {
-   "committee_id": "C00030718",
-   "name": "NATIONAL ASSOCIATION OF REALTORS POLITICAL ACTION COMMITTEE",
-   "connected_org": "NATIONAL ASSOCIATION OF REALTORS",
-   "total": 10000.0
-  },
-  {
    "committee_id": "C00110338",
    "name": "AMERICAN CRYSTAL SUGAR COMPANY POLITICAL ACTION COMMITTEE",
    "connected_org": "AMERICAN CRYSTAL SUGAR COMPAY",
+   "total": 10000.0
+  },
+  {
+   "committee_id": "C00030718",
+   "name": "NATIONAL ASSOCIATION OF REALTORS POLITICAL ACTION COMMITTEE",
+   "connected_org": "NATIONAL ASSOCIATION OF REALTORS",
    "total": 10000.0
   },
   {
@@ -136,6 +136,12 @@
    "total": 8500.0
   },
   {
+   "committee_id": "C00546234",
+   "name": "LEIDOS INC. POLITICAL ACTION COMMITTEE",
+   "connected_org": "LEIDOS, INC.",
+   "total": 8500.0
+  },
+  {
    "committee_id": "C00365502",
    "name": "BWX TECHNOLOGIES, INC POLITICAL ACTION COMMITTEE",
    "connected_org": "BWX TECHNOLOGIES INC",
@@ -172,9 +178,9 @@
    "total": 7500.0
   },
   {
-   "committee_id": "C00546234",
-   "name": "LEIDOS INC. POLITICAL ACTION COMMITTEE",
-   "connected_org": "LEIDOS, INC.",
+   "committee_id": "C00458158",
+   "name": "LKQ CORPORATION EMPLOYEE GOOD GOVERNMENT FUND",
+   "connected_org": "LKQ CORPORATION",
    "total": 7500.0
   },
   {
@@ -394,6 +400,12 @@
    "total": 4000.0
   },
   {
+   "committee_id": "C00303024",
+   "name": "LOCKHEED MARTIN CORPORATION EMPLOYEES' POLITICAL ACTION COMMITTEE",
+   "connected_org": "LOCKHEED MARTIN CORPORATION",
+   "total": 4000.0
+  },
+  {
    "committee_id": "C00169821",
    "name": "TYSON FOODS INC POLITICAL ACTION COMMITTEE (TYPAC)",
    "connected_org": "TYSON FOODS INC.",
@@ -532,6 +544,12 @@
    "total": 3000.0
   },
   {
+   "committee_id": "C00171330",
+   "name": "HOLLAND & KNIGHT COMMITTEE FOR EFFECTIVE GOVERNMENT",
+   "connected_org": "NONE",
+   "total": 3000.0
+  },
+  {
    "committee_id": "C00130773",
    "name": "NATIONAL MULTIFAMILY HOUSING COUNCIL AND REAL ESTATE TECHNOLOGY AND TRANSFORMATION CENTER POLITICAL ACTION COMMITTEE (NMHC PAC)",
    "connected_org": "NATIONAL MULTIFAMILY HOUSING COUNCIL",
@@ -541,12 +559,6 @@
    "committee_id": "C00016683",
    "name": "PFIZER INC. PAC",
    "connected_org": "PFIZER INC.",
-   "total": 3000.0
-  },
-  {
-   "committee_id": "C00303024",
-   "name": "LOCKHEED MARTIN CORPORATION EMPLOYEES' POLITICAL ACTION COMMITTEE",
-   "connected_org": "LOCKHEED MARTIN CORPORATION",
    "total": 3000.0
   },
   {
@@ -652,12 +664,6 @@
    "total": 2500.0
   },
   {
-   "committee_id": "C00458158",
-   "name": "LKQ CORPORATION EMPLOYEE GOOD GOVERNMENT FUND",
-   "connected_org": "LKQ CORPORATION",
-   "total": 2500.0
-  },
-  {
    "committee_id": "C00376376",
    "name": "THE TRAVELERS COMPANIES, INC. POLITICAL ACTION COMMITTEE (T-PAC)",
    "connected_org": "THE TRAVELERS COMPANIES INC.",
@@ -673,6 +679,12 @@
    "committee_id": "C00383521",
    "name": "INTERNATIONAL FOODSERVICE DISTRIBUTORS ASSOCIATION POLITICAL ACTION COMMITTEE",
    "connected_org": "INTERNATIONAL FOODSERVICE DISTRIBUTORS ASSOCIATION",
+   "total": 2500.0
+  },
+  {
+   "committee_id": "C00279216",
+   "name": "IHEARTMEDIA, INC. PAC",
+   "connected_org": "IHEARTMEDIA, INC.",
    "total": 2500.0
   },
   {
@@ -724,15 +736,15 @@
    "total": 2500.0
   },
   {
+   "committee_id": "C00855767",
+   "name": "LIBERTY HALL PAC",
+   "connected_org": null,
+   "total": 2500.0
+  },
+  {
    "committee_id": "C00238725",
    "name": "NATIONAL AIR TRAFFIC CONTROLLERS ASSOCIATION PAC",
    "connected_org": "NATIONAL AIR TRAFFIC CONTROLLERS ASSOCIATION",
-   "total": 2000.0
-  },
-  {
-   "committee_id": "C00171330",
-   "name": "HOLLAND & KNIGHT COMMITTEE FOR EFFECTIVE GOVERNMENT",
-   "connected_org": "NONE",
    "total": 2000.0
   },
   {
@@ -784,6 +796,12 @@
    "total": 2000.0
   },
   {
+   "committee_id": "C00101105",
+   "name": "NATIONAL FEDERATION OF INDEPENDENT BUSINESS FEDERAL POLITICAL ACTION COMMITTEE",
+   "connected_org": "NATIONAL FEDERATION OF INDEPENDENT BUSINESS",
+   "total": 2000.0
+  },
+  {
    "committee_id": "C00652701",
    "name": "VNA HOLDING INC. POLITICAL ACTION COMMITTEE (VG PAC)",
    "connected_org": "VNA HOLDING INC.",
@@ -808,21 +826,27 @@
    "total": 2000.0
   },
   {
-   "committee_id": "C00408468",
-   "name": "AMERICAN SOYBEAN ASSOCIATION PAC (SOYPAC)",
-   "connected_org": "NONE",
-   "total": 2000.0
-  },
-  {
    "committee_id": "C00053553",
    "name": "NATIONAL RIFLE ASSOCIATION OF AMERICA POLITICAL VICTORY FUND",
    "connected_org": null,
    "total": 2000.0
   },
   {
+   "committee_id": "C00408468",
+   "name": "AMERICAN SOYBEAN ASSOCIATION PAC (SOYPAC)",
+   "connected_org": "NONE",
+   "total": 2000.0
+  },
+  {
    "committee_id": "C00010983",
    "name": "JOHNSON & JOHNSON POLITICAL ACTION COMMITTEE",
    "connected_org": null,
+   "total": 2000.0
+  },
+  {
+   "committee_id": "C00544817",
+   "name": "STATE FARM MUTUAL AUTOMOBILE INSURANCE COMPANY FEDERAL POLITICAL ACTION COMMITTEE (STATE FARM FEDERAL PAC)",
+   "connected_org": "STATE FARM MUTUAL AUTOMOBILE INSURANCE COMPANY",
    "total": 2000.0
   },
   {
@@ -847,6 +871,12 @@
    "committee_id": "C00479246",
    "name": "BLACKROCK FUNDS SERVICES GROUP LLC POLITICAL ACTION COMMITTEE (BLACKROCK PAC)",
    "connected_org": "BLACKROCK FUNDS SERVICES GROUP LLC",
+   "total": 2000.0
+  },
+  {
+   "committee_id": "C00468405",
+   "name": "ROBERT HURT FOR CONGRESS",
+   "connected_org": null,
    "total": 2000.0
   },
   {
@@ -922,12 +952,6 @@
    "total": 1500.0
   },
   {
-   "committee_id": "C00279216",
-   "name": "IHEARTMEDIA, INC. PAC",
-   "connected_org": "IHEARTMEDIA, INC.",
-   "total": 1500.0
-  },
-  {
    "committee_id": "C00003855",
    "name": "NATIONAL CONFECTIONERS ASSOCIATION OF THE UNITED STATES, INC. POLITICAL ACTION COMMITTEE (CANDY PAC)",
    "connected_org": "NATIONAL CONFECTIONERS ASSOCIATION",
@@ -937,6 +961,12 @@
    "committee_id": "C00082917",
    "name": "ASSOCIATED GENERAL CONTRACTORS OF AMERICA POLITICAL ACTION COMMITTEE",
    "connected_org": "ASSOCIATED GENERAL CONTRACTORS OF AMERICA",
+   "total": 1500.0
+  },
+  {
+   "committee_id": "C00382150",
+   "name": "THE GEO GROUP, INC. POLITICAL ACTION COMMITTEE",
+   "connected_org": "THE GEO GROUP, INC.",
    "total": 1500.0
   },
   {
@@ -1015,12 +1045,6 @@
    "committee_id": "C00335091",
    "name": "TRANSPORTATION INTERMEDIARIES ASSOCIATION'S TIAPAC",
    "connected_org": "TRANSPORTATION INTERMEDIARIES ASSOCIATION",
-   "total": 1000.0
-  },
-  {
-   "committee_id": "C00101105",
-   "name": "NATIONAL FEDERATION OF INDEPENDENT BUSINESS FEDERAL POLITICAL ACTION COMMITTEE",
-   "connected_org": "NATIONAL FEDERATION OF INDEPENDENT BUSINESS",
    "total": 1000.0
   },
   {
@@ -1138,12 +1162,6 @@
    "total": 1000.0
   },
   {
-   "committee_id": "C00544817",
-   "name": "STATE FARM MUTUAL AUTOMOBILE INSURANCE COMPANY FEDERAL POLITICAL ACTION COMMITTEE (STATE FARM FEDERAL PAC)",
-   "connected_org": "STATE FARM MUTUAL AUTOMOBILE INSURANCE COMPANY",
-   "total": 1000.0
-  },
-  {
    "committee_id": "C00483677",
    "name": "AMERICAN PETROLEUM INSTITUTE POLITICAL ACTION COMMITTEE (API PAC)",
    "connected_org": null,
@@ -1224,6 +1242,12 @@
   {
    "committee_id": "C00607861",
    "name": "NATIONAL ACADEMY OF RECORDING ARTS & SCIENCES, INC. POLITICAL ACTION COMMITTEE (A.K.A. GRAMMY FUND FOR MUSIC CREATORS)",
+   "connected_org": null,
+   "total": 1000.0
+  },
+  {
+   "committee_id": "C00342394",
+   "name": "EBAY INC-COMMITTEE FOR RESPONSIBLE INTERNET COMMERCE, (EBAY PAC)",
    "connected_org": null,
    "total": 1000.0
   },
@@ -1315,7 +1339,7 @@
  "pac_by_type": [
   {
    "type": "Corporate PACs",
-   "total": 310106.0
+   "total": 321606.0
   },
   {
    "type": "Trade association PACs",
@@ -1323,19 +1347,19 @@
   },
   {
    "type": "Membership group PACs",
-   "total": 73494.0
+   "total": 74494.0
   },
   {
    "type": "Leadership PACs (run by other politicians)",
-   "total": 62500.0
+   "total": 65000.0
   },
   {
    "type": "Other PACs",
-   "total": 56170.0
+   "total": 57170.0
   },
   {
    "type": "Other candidates’ campaigns",
-   "total": 16500.0
+   "total": 18500.0
   },
   {
    "type": "Cooperative PACs",

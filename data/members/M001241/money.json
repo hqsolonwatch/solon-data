@@ -22,15 +22,15 @@
    "total": 10000.0
   },
   {
-   "committee_id": "C00271338",
-   "name": "AMERIPAC: THE FUND FOR A GREATER AMERICA",
-   "connected_org": "HOYER",
-   "total": 10000.0
-  },
-  {
    "committee_id": "C00024521",
    "name": "AMERICAN ASSOCIATION FOR JUSTICE POLITICAL ACTION COMMITTEE (AAJ PAC)",
    "connected_org": "AMERICAN ASSOCIATION FOR JUSTICE (AAJ)",
+   "total": 10000.0
+  },
+  {
+   "committee_id": "C00271338",
+   "name": "AMERIPAC: THE FUND FOR A GREATER AMERICA",
+   "connected_org": "HOYER",
    "total": 10000.0
   },
   {
@@ -202,15 +202,15 @@
    "total": 5000.0
   },
   {
-   "committee_id": "C00685552",
-   "name": "MEDICARE FOR ALL",
-   "connected_org": "JAYAPAL",
-   "total": 5000.0
-  },
-  {
    "committee_id": "C00617803",
    "name": "JOBS, EDUCATION, & FAMILIES FIRST  JEFF PAC",
    "connected_org": "JEFFRIES",
+   "total": 5000.0
+  },
+  {
+   "committee_id": "C00685552",
+   "name": "MEDICARE FOR ALL",
+   "connected_org": "JAYAPAL",
    "total": 5000.0
   },
   {
@@ -223,12 +223,6 @@
    "committee_id": "C00892901",
    "name": "INNOVATION FOR GOOD PAC",
    "connected_org": null,
-   "total": 5000.0
-  },
-  {
-   "committee_id": "C00580068",
-   "name": "PROGRESSIVE TURNOUT PROJECT",
-   "connected_org": "STOP THESE OPPRESSIVE PEOPLE: TYRANTS RACISTS UNQUALIFIEDS MISOGYNISTS PROPAGANDISTS (STOP TRUMP)",
    "total": 5000.0
   },
   {
@@ -247,6 +241,12 @@
    "committee_id": "C00569871",
    "name": "DOING RIGHT - RESULTS ACTION UNITY LEADERSHIP PAC",
    "connected_org": null,
+   "total": 5000.0
+  },
+  {
+   "committee_id": "C00580068",
+   "name": "PROGRESSIVE TURNOUT PROJECT",
+   "connected_org": "STOP THESE OPPRESSIVE PEOPLE: TYRANTS RACISTS UNQUALIFIEDS MISOGYNISTS PROPAGANDISTS (STOP TRUMP)",
    "total": 5000.0
   },
   {
@@ -274,12 +274,6 @@
    "total": 5000.0
   },
   {
-   "committee_id": "C00495028",
-   "name": "HMP",
-   "connected_org": "MINNESOTA SECOND DISTRICT VICTORY COMMITTEE",
-   "total": 5000.0
-  },
-  {
    "committee_id": "C00035451",
    "name": "AIR LINE PILOTS ASSOCIATION PAC",
    "connected_org": "AIR LINE PILOTS ASSOCIATION",
@@ -304,6 +298,12 @@
    "total": 5000.0
   },
   {
+   "committee_id": "C00495028",
+   "name": "HMP",
+   "connected_org": "MINNESOTA SECOND DISTRICT VICTORY COMMITTEE",
+   "total": 5000.0
+  },
+  {
    "committee_id": "C00004036",
    "name": "SEIU COPE (SERVICE EMPLOYEES INTERNATIONAL UNION COMMITTEE ON POLITICAL EDUCATION)",
    "connected_org": "SERVICE EMPLOYEES INTERNATIONAL UNION",
@@ -319,6 +319,12 @@
    "committee_id": "C00251009",
    "name": "UNITED PILOTS PAC/UNITED AIRLINES MASTER EXECUTIVE COUNCIL",
    "connected_org": "UNITED AIRLINES MASTER EXECUTIVE COUNCIL (UALMEC)",
+   "total": 5000.0
+  },
+  {
+   "committee_id": "C00023580",
+   "name": "NATIONAL ASSOCIATION OF LETTER CARRIERS OF U.S.A. POLITICAL FUND (LETTER CARRIER POLITICAL FUND)",
+   "connected_org": "BRANCH 193 NATIONAL ASSOCIATION OF LETTER CARRIERS POLITICAL ACTION COMMITTEE",
    "total": 5000.0
   },
   {
@@ -694,12 +700,6 @@
    "total": 1000.0
   },
   {
-   "committee_id": "C00786822",
-   "name": "MAXWELL ALEJANDRO FROST FOR CONGRESS",
-   "connected_org": "MADSOUL VICTORY FUND",
-   "total": 1000.0
-  },
-  {
    "committee_id": "C00765099",
    "name": "MELANIE FOR NEW MEXICO",
    "connected_org": "NEW MEXICO HOUSE VICTORY FUND 2028",
@@ -709,6 +709,12 @@
    "committee_id": "C00787812",
    "name": "NIKKI FOR CONGRESS",
    "connected_org": "BUDZINSKI VICTORY FUND",
+   "total": 1000.0
+  },
+  {
+   "committee_id": "C00786822",
+   "name": "MAXWELL ALEJANDRO FROST FOR CONGRESS",
+   "connected_org": "MADSOUL VICTORY FUND",
    "total": 1000.0
   },
   {
@@ -772,15 +778,15 @@
    "total": 1000.0
   },
   {
-   "committee_id": "C00692319",
-   "name": "VPP",
-   "connected_org": "UNITEDEMOCRATS PAC",
-   "total": 1000.0
-  },
-  {
    "committee_id": "C00326389",
    "name": "AMALGAMATED SUGAR COMPANY POLITICAL ACTION COMMITTEE",
    "connected_org": "AMALGAMATED SUGAR COMPANY",
+   "total": 1000.0
+  },
+  {
+   "committee_id": "C00692319",
+   "name": "VPP",
+   "connected_org": "UNITEDEMOCRATS PAC",
    "total": 1000.0
   },
   {
@@ -1201,7 +1207,7 @@
  "pac_by_type": [
   {
    "type": "Labor union PACs",
-   "total": 167000.0
+   "total": 172000.0
   },
   {
    "type": "Leadership PACs (run by other politicians)",
@@ -1237,7 +1243,7 @@
   }
  ],
  "outside_spending": {
-  "support_total": 129997.0,
+  "support_total": 130127.0,
   "oppose_total": 4548.0,
   "spenders": [
    {
@@ -1279,7 +1285,7 @@
    {
     "committee_id": "C00675058",
     "name": "ALISO NIGUEL DEMOCRATIC CLUB",
-    "support": 320.0,
+    "support": 450.0,
     "oppose": 0.0
    },
    {

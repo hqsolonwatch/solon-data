@@ -34,12 +34,6 @@
    "total": 7500.0
   },
   {
-   "committee_id": "C00363879",
-   "name": "ENTERGY CORPORATION EMPLOYEE POLITICAL ACTION COMMITTEE (ENPAC)",
-   "connected_org": "ENTERGY CORPORATION",
-   "total": 6500.0
-  },
-  {
    "committee_id": "C00651265",
    "name": "LOUISIANA HEALTH SERVICE & INDEMNITY COMPANY DBA BLUE CROSS & BLUE SHIELD OF LOUISIANA PAC",
    "connected_org": "BLUEPAC - BLUE CROSS BLUE SHIELD ASSOCIATION PAC",
@@ -98,6 +92,12 @@
    "name": "LABORERS' INTERNATIONAL UNION OF NORTH AMERICA (LIUNA) PAC",
    "connected_org": "LABORERS' INTERNATIONAL UNION OF NORTH AMERICA",
    "total": 5000.0
+  },
+  {
+   "committee_id": "C00363879",
+   "name": "ENTERGY CORPORATION EMPLOYEE POLITICAL ACTION COMMITTEE (ENPAC)",
+   "connected_org": "ENTERGY CORPORATION",
+   "total": 4000.0
   },
   {
    "committee_id": "C00432252",
@@ -426,11 +426,11 @@
  ],
  "pac_by_type": [
   {
-   "type": "Corporate PACs",
-   "total": 48500.0
+   "type": "Trade association PACs",
+   "total": 46000.0
   },
   {
-   "type": "Trade association PACs",
+   "type": "Corporate PACs",
    "total": 46000.0
   },
   {

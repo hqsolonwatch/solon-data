@@ -400,6 +400,12 @@
    "total": 3000.0
   },
   {
+   "committee_id": "C00303024",
+   "name": "LOCKHEED MARTIN CORPORATION EMPLOYEES' POLITICAL ACTION COMMITTEE",
+   "connected_org": "LOCKHEED MARTIN CORPORATION",
+   "total": 3000.0
+  },
+  {
    "committee_id": "C00401687",
    "name": "BUNGE NORTH AMERICA INC POLITICAL ACTION COMMITTEE",
    "connected_org": null,
@@ -502,15 +508,15 @@
    "total": 2500.0
   },
   {
-   "committee_id": "C00076810",
-   "name": "GENERAL MOTORS COMPANY POLITICAL ACTION COMMITTEE (GM PAC)",
-   "connected_org": "GENERAL MOTORS COMPANY",
-   "total": 2500.0
-  },
-  {
    "committee_id": "C00148031",
    "name": "CATERPILLAR INC. POLITICAL ACTION COMMITTEE (CATPAC)",
    "connected_org": "CATERPILLAR INC.",
+   "total": 2500.0
+  },
+  {
+   "committee_id": "C00076810",
+   "name": "GENERAL MOTORS COMPANY POLITICAL ACTION COMMITTEE (GM PAC)",
+   "connected_org": "GENERAL MOTORS COMPANY",
    "total": 2500.0
   },
   {
@@ -520,15 +526,15 @@
    "total": 2500.0
   },
   {
-   "committee_id": "C00204099",
-   "name": "DEERE & COMPANY PAC (AKA JOHN DEERE PAC)",
-   "connected_org": "DEERE & COMPANY",
-   "total": 2500.0
-  },
-  {
    "committee_id": "C00366468",
    "name": "CORECIVIC, INC. POLITICAL ACTION COMMITTEE (CORECIVIC PAC)",
    "connected_org": "CORECIVIC, INC.",
+   "total": 2500.0
+  },
+  {
+   "committee_id": "C00204099",
+   "name": "DEERE & COMPANY PAC (AKA JOHN DEERE PAC)",
+   "connected_org": "DEERE & COMPANY",
    "total": 2500.0
   },
   {
@@ -634,12 +640,6 @@
    "total": 2000.0
   },
   {
-   "committee_id": "C00303024",
-   "name": "LOCKHEED MARTIN CORPORATION EMPLOYEES' POLITICAL ACTION COMMITTEE",
-   "connected_org": "LOCKHEED MARTIN CORPORATION",
-   "total": 2000.0
-  },
-  {
    "committee_id": "C00722165",
    "name": "ELANCO US INC. POLITICAL ACTION COMMITTEE ('ELANCO PAC')",
    "connected_org": null,
@@ -688,9 +688,21 @@
    "total": 2000.0
   },
   {
+   "committee_id": "C00462630",
+   "name": "COVINGTON AND BURLING LLP PAC",
+   "connected_org": null,
+   "total": 2000.0
+  },
+  {
    "committee_id": "C00392464",
    "name": "UNIVERSAL MUSIC GROUP EMPLOYEE ACTION FUND",
    "connected_org": "UNIVERSAL MUSIC GROUP",
+   "total": 2000.0
+  },
+  {
+   "committee_id": "C00053553",
+   "name": "NATIONAL RIFLE ASSOCIATION OF AMERICA POLITICAL VICTORY FUND",
+   "connected_org": null,
    "total": 2000.0
   },
   {
@@ -714,12 +726,6 @@
   {
    "committee_id": "C00114025",
    "name": "NATIONAL READY MIXED CONCRETE ASSN. PAC (CONCRETEPAC)",
-   "connected_org": null,
-   "total": 2000.0
-  },
-  {
-   "committee_id": "C00053553",
-   "name": "NATIONAL RIFLE ASSOCIATION OF AMERICA POLITICAL VICTORY FUND",
    "connected_org": null,
    "total": 2000.0
   },
@@ -793,6 +799,12 @@
    "committee_id": "C00554444",
    "name": "ONE GAS, INC. POLITICAL ACTION COMMITTEE",
    "connected_org": "ONE GAS INC.",
+   "total": 1500.0
+  },
+  {
+   "committee_id": "C00172833",
+   "name": "AMERICAN ASSOCIATION OF CROP INSURERS PAC",
+   "connected_org": "AMERICAN ASSOCIATION OF CROP INSURERS",
    "total": 1500.0
   },
   {
@@ -886,15 +898,15 @@
    "total": 1000.0
   },
   {
-   "committee_id": "C00607721",
-   "name": "LAND OF OPPORTUNITY PAC",
-   "connected_org": "WESTERMAN VICTORY FUND",
-   "total": 1000.0
-  },
-  {
    "committee_id": "C00009985",
    "name": "NATIONAL ASSOCIATION OF BROADCASTERS POLITICAL ACTION COMMITTEE (NABPAC)",
    "connected_org": "NATIONAL ASSOCIATION OF BROADCASTERS",
+   "total": 1000.0
+  },
+  {
+   "committee_id": "C00607721",
+   "name": "LAND OF OPPORTUNITY PAC",
+   "connected_org": "WESTERMAN VICTORY FUND",
    "total": 1000.0
   },
   {
@@ -942,12 +954,6 @@
   {
    "committee_id": "C00215384",
    "name": "ONEOK INC. EMPLOYEE POLITICAL ACTION COMMITTEE",
-   "connected_org": null,
-   "total": 1000.0
-  },
-  {
-   "committee_id": "C00462630",
-   "name": "COVINGTON AND BURLING LLP PAC",
    "connected_org": null,
    "total": 1000.0
   },
@@ -1135,11 +1141,11 @@
  "pac_by_type": [
   {
    "type": "Corporate PACs",
-   "total": 198000.0
+   "total": 199000.0
   },
   {
    "type": "Trade association PACs",
-   "total": 147500.0
+   "total": 149000.0
   },
   {
    "type": "Leadership PACs (run by other politicians)",
@@ -1151,7 +1157,7 @@
   },
   {
    "type": "Other PACs",
-   "total": 52500.0
+   "total": 53500.0
   },
   {
    "type": "Cooperative PACs",

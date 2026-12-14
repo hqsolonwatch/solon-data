@@ -148,6 +148,12 @@
    "total": 6000.0
   },
   {
+   "committee_id": "C00161190",
+   "name": "INTERNATIONAL WOOD PRODUCTS ASSOCIATION",
+   "connected_org": null,
+   "total": 6000.0
+  },
+  {
    "committee_id": "C00793711",
    "name": "CONSTELLATION ENERGY CORPORATION EMPLOYEE POLITICAL ACTION COMMITTEE (CEPAC)",
    "connected_org": "CONSTELLATION ENERGY CORPORATION",
@@ -334,6 +340,12 @@
    "total": 3500.0
   },
   {
+   "committee_id": "C00040279",
+   "name": "ABBOTT LABORATORIES EMPLOYEE POLITICAL ACTION COMMITTEE",
+   "connected_org": "ABBOTT LABORATORIES",
+   "total": 3500.0
+  },
+  {
    "committee_id": "C00002972",
    "name": "NATIONAL RURAL ELECTRIC COOPERATIVE ASSOCIATION AMERICA'S ELECTRIC COOPERATIVES PAC",
    "connected_org": "NATIONAL RURAL ELECTRIC COOPERATIVE ASSOCIATION (NRECA)",
@@ -367,12 +379,6 @@
    "committee_id": "C00245548",
    "name": "NATIONAL MARINE MANUFACTURERS ASSOCIATION AND MARINE RETAILERS ASSOCIATION BOAT PAC",
    "connected_org": "NATIONAL MARINE MANUFACTURERS ASSOCIATION",
-   "total": 3000.0
-  },
-  {
-   "committee_id": "C00161190",
-   "name": "INTERNATIONAL WOOD PRODUCTS ASSOCIATION",
-   "connected_org": null,
    "total": 3000.0
   },
   {
@@ -592,14 +598,14 @@
    "total": 2000.0
   },
   {
-   "committee_id": "C00235036",
-   "name": "ZURICH HOLDING COMPANY OF AMERICA, INC. COMMITTEE FOR GOOD GOVERNMENT (Z-PAC, ZURICH PAC)",
+   "committee_id": "C00279505",
+   "name": "RAIN AND HAIL INSURANCE SOCIETY POLITICAL ACTION COMMITTEE",
    "connected_org": null,
    "total": 2000.0
   },
   {
-   "committee_id": "C00279505",
-   "name": "RAIN AND HAIL INSURANCE SOCIETY POLITICAL ACTION COMMITTEE",
+   "committee_id": "C00235036",
+   "name": "ZURICH HOLDING COMPANY OF AMERICA, INC. COMMITTEE FOR GOOD GOVERNMENT (Z-PAC, ZURICH PAC)",
    "connected_org": null,
    "total": 2000.0
   },
@@ -622,6 +628,12 @@
    "total": 2000.0
   },
   {
+   "committee_id": "C00101105",
+   "name": "NATIONAL FEDERATION OF INDEPENDENT BUSINESS FEDERAL POLITICAL ACTION COMMITTEE",
+   "connected_org": "NATIONAL FEDERATION OF INDEPENDENT BUSINESS",
+   "total": 2000.0
+  },
+  {
    "committee_id": "C00441808",
    "name": "AMERICAN KENNEL CLUB",
    "connected_org": "AMERICAN KENNEL CLUB INC POLITICAL ACTION COMMITTEE",
@@ -637,6 +649,12 @@
    "committee_id": "C00244863",
    "name": "NATIONAL ROOFING CONTRACTORS ASSOCIATION ROOF PAC",
    "connected_org": "NATIONAL ROOFING AND CONTRACTORS ASSOCIATION",
+   "total": 2000.0
+  },
+  {
+   "committee_id": "C00053553",
+   "name": "NATIONAL RIFLE ASSOCIATION OF AMERICA POLITICAL VICTORY FUND",
+   "connected_org": null,
    "total": 2000.0
   },
   {
@@ -718,12 +736,6 @@
    "total": 1000.0
   },
   {
-   "committee_id": "C00101105",
-   "name": "NATIONAL FEDERATION OF INDEPENDENT BUSINESS FEDERAL POLITICAL ACTION COMMITTEE",
-   "connected_org": "NATIONAL FEDERATION OF INDEPENDENT BUSINESS",
-   "total": 1000.0
-  },
-  {
    "committee_id": "C00401083",
    "name": "SQUIRE PATTON BOGGS POLITICAL ACTION COMMITTEE (SQUIRE PATTON BOGGS PAC)",
    "connected_org": "SQUIRE SANDERS (US) LLP POLITICAL ACTION COMMITTEE (SQUIRE SANDERS PAC)",
@@ -754,12 +766,6 @@
    "total": 1000.0
   },
   {
-   "committee_id": "C00040279",
-   "name": "ABBOTT LABORATORIES EMPLOYEE POLITICAL ACTION COMMITTEE",
-   "connected_org": "ABBOTT LABORATORIES",
-   "total": 1000.0
-  },
-  {
    "committee_id": "C00248849",
    "name": "CROPLIFE AMERICA POLITICAL ACTION COMMITTEE",
    "connected_org": null,
@@ -781,12 +787,6 @@
    "committee_id": "C00063164",
    "name": "MCDONALDS CORPORATION POLITICAL ACTION COMMITTEE",
    "connected_org": "MCDONALDS CORPORATION",
-   "total": 1000.0
-  },
-  {
-   "committee_id": "C00053553",
-   "name": "NATIONAL RIFLE ASSOCIATION OF AMERICA POLITICAL VICTORY FUND",
-   "connected_org": null,
    "total": 1000.0
   },
   {
@@ -889,15 +889,15 @@
  "pac_by_type": [
   {
    "type": "Trade association PACs",
-   "total": 236040.0
+   "total": 239040.0
   },
   {
    "type": "Corporate PACs",
-   "total": 121500.0
+   "total": 124000.0
   },
   {
    "type": "Membership group PACs",
-   "total": 65494.0
+   "total": 67494.0
   },
   {
    "type": "Other PACs",

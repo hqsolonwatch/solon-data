@@ -106,6 +106,12 @@
    "total": 2000.0
   },
   {
+   "committee_id": "C00053553",
+   "name": "NATIONAL RIFLE ASSOCIATION OF AMERICA POLITICAL VICTORY FUND",
+   "connected_org": null,
+   "total": 2000.0
+  },
+  {
    "committee_id": "C00360669",
    "name": "SOUTHWEST AIRLINES PILOTS ASSOCIATION POLITICAL ACTION COMMITTEE (SWAPA PAC)",
    "connected_org": null,
@@ -181,12 +187,6 @@
    "committee_id": "C00101105",
    "name": "NATIONAL FEDERATION OF INDEPENDENT BUSINESS FEDERAL POLITICAL ACTION COMMITTEE",
    "connected_org": "NATIONAL FEDERATION OF INDEPENDENT BUSINESS",
-   "total": 1000.0
-  },
-  {
-   "committee_id": "C00053553",
-   "name": "NATIONAL RIFLE ASSOCIATION OF AMERICA POLITICAL VICTORY FUND",
-   "connected_org": null,
    "total": 1000.0
   },
   {
@@ -271,7 +271,7 @@
  "pac_by_type": [
   {
    "type": "Membership group PACs",
-   "total": 26500.0
+   "total": 27500.0
   },
   {
    "type": "Trade association PACs",

@@ -172,12 +172,6 @@
    "total": 2000.0
   },
   {
-   "committee_id": "C00382424",
-   "name": "AMERICAN COLLEGE OF SURGEONS PROFESSIONAL ASSOCIATION PAC",
-   "connected_org": "AMERICAN COLLEGE OF SURGEONS PROFESSIONAL ASSOCIATION",
-   "total": 2000.0
-  },
-  {
    "committee_id": "C00364158",
    "name": "AMERICAN COLLEGE OF OB-GYNS PAC (OB-GYN PAC)",
    "connected_org": null,
@@ -187,6 +181,12 @@
    "committee_id": "C00027359",
    "name": "INT'L ASSOCIATION OF BRIDGE, STRUCTURAL, ORNAMENTAL AND REINFORCING IRON WORKERS (IPAL)",
    "connected_org": "INT'L ASSOCIATION OF BRIDGE, STRUCTURAL, ORNAMENTAL AND REINFORCING IRON WORKERS",
+   "total": 2000.0
+  },
+  {
+   "committee_id": "C00382424",
+   "name": "AMERICAN COLLEGE OF SURGEONS PROFESSIONAL ASSOCIATION PAC",
+   "connected_org": "AMERICAN COLLEGE OF SURGEONS PROFESSIONAL ASSOCIATION",
    "total": 2000.0
   },
   {
@@ -250,6 +250,12 @@
    "total": 2000.0
   },
   {
+   "committee_id": "C00023580",
+   "name": "NATIONAL ASSOCIATION OF LETTER CARRIERS OF U.S.A. POLITICAL FUND (LETTER CARRIER POLITICAL FUND)",
+   "connected_org": "BRANCH 193 NATIONAL ASSOCIATION OF LETTER CARRIERS POLITICAL ACTION COMMITTEE",
+   "total": 2000.0
+  },
+  {
    "committee_id": "C00459008",
    "name": "BROOKDALE SENIOR LIVING PAC",
    "connected_org": "BROOKDALE SENIOR LIVING INC.",
@@ -292,15 +298,15 @@
    "total": 1000.0
   },
   {
-   "committee_id": "C00076810",
-   "name": "GENERAL MOTORS COMPANY POLITICAL ACTION COMMITTEE (GM PAC)",
-   "connected_org": "GENERAL MOTORS COMPANY",
-   "total": 1000.0
-  },
-  {
    "committee_id": "C00435933",
    "name": "AMERICAN ACADEMY OF NEUROLOGY BRAINPAC",
    "connected_org": "AMERICAN ACADEMY OF NEUROLOGY",
+   "total": 1000.0
+  },
+  {
+   "committee_id": "C00076810",
+   "name": "GENERAL MOTORS COMPANY POLITICAL ACTION COMMITTEE (GM PAC)",
+   "connected_org": "GENERAL MOTORS COMPANY",
    "total": 1000.0
   },
   {
@@ -358,15 +364,15 @@
    "total": 1000.0
   },
   {
-   "committee_id": "C00369751",
-   "name": "DELL TECHNOLOGIES, INC. POLITICAL ACTION COMMITTEE",
-   "connected_org": null,
-   "total": 1000.0
-  },
-  {
    "committee_id": "C00000729",
    "name": "AMERICAN DENTAL ASSOCIATION POLITICAL ACTION COMMITTEE",
    "connected_org": "INDIANA DENTAL PAC",
+   "total": 1000.0
+  },
+  {
+   "committee_id": "C00369751",
+   "name": "DELL TECHNOLOGIES, INC. POLITICAL ACTION COMMITTEE",
+   "connected_org": null,
    "total": 1000.0
   },
   {
@@ -409,7 +415,7 @@
  "pac_by_type": [
   {
    "type": "Labor union PACs",
-   "total": 53000.0
+   "total": 55000.0
   },
   {
    "type": "Trade association PACs",

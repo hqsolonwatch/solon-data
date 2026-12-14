@@ -334,12 +334,6 @@
    "total": 5000.0
   },
   {
-   "committee_id": "C00693796",
-   "name": "BUCKEYE LIBERTY POLITICAL ACTION COMMITTEE",
-   "connected_org": "BUCKEYE VICTORY FUND",
-   "total": 5000.0
-  },
-  {
    "committee_id": "C00736124",
    "name": "METROPOLITAN ANESTHESIA CONSULTANTS POLITICAL ACTION COMMITTEE",
    "connected_org": null,
@@ -376,6 +370,12 @@
    "total": 5000.0
   },
   {
+   "committee_id": "C00818740",
+   "name": "CALL TO SERVICE PAC",
+   "connected_org": "NUNN",
+   "total": 5000.0
+  },
+  {
    "committee_id": "C00570226",
    "name": "SEAL PAC SUPPORTING ELECTING AMERICAN LEADERS PAC",
    "connected_org": null,
@@ -385,6 +385,12 @@
    "committee_id": "C00877621",
    "name": "MAINTAINING AMERICAN COMPETITIVENESS PAC",
    "connected_org": "MACKENZIE",
+   "total": 5000.0
+  },
+  {
+   "committee_id": "C00693796",
+   "name": "BUCKEYE LIBERTY POLITICAL ACTION COMMITTEE",
+   "connected_org": "BUCKEYE VICTORY FUND",
    "total": 5000.0
   },
   {
@@ -412,15 +418,15 @@
    "total": 4000.0
   },
   {
-   "committee_id": "C00394957",
-   "name": "SCALISE FOR CONGRESS",
-   "connected_org": "SCALISE LEADERSHIP FUND",
-   "total": 4000.0
-  },
-  {
    "committee_id": "C00015552",
    "name": "BEEF-PAC (BEEF POLITICAL ACTION COMMITTEE OF TEXAS CATTLE FEEDERS ASSOCIATION)",
    "connected_org": "TEXAS CATTLE FEEDERS ASSOCIATION",
+   "total": 4000.0
+  },
+  {
+   "committee_id": "C00394957",
+   "name": "SCALISE FOR CONGRESS",
+   "connected_org": "SCALISE LEADERSHIP FUND",
    "total": 4000.0
   },
   {
@@ -963,7 +969,7 @@
   },
   {
    "type": "Leadership PACs (run by other politicians)",
-   "total": 124000.0
+   "total": 129000.0
   },
   {
    "type": "Trade association PACs",

@@ -238,6 +238,12 @@
    "total": 2500.0
   },
   {
+   "committee_id": "C00722165",
+   "name": "ELANCO US INC. POLITICAL ACTION COMMITTEE ('ELANCO PAC')",
+   "connected_org": null,
+   "total": 2500.0
+  },
+  {
    "committee_id": "C00369751",
    "name": "DELL TECHNOLOGIES, INC. POLITICAL ACTION COMMITTEE",
    "connected_org": null,
@@ -514,12 +520,6 @@
    "total": 1000.0
   },
   {
-   "committee_id": "C00153577",
-   "name": "ERIE INDEMNITY COMPANY PAC - FEDERAL",
-   "connected_org": null,
-   "total": 1000.0
-  },
-  {
    "committee_id": "C00147066",
    "name": "AMERICAN COUNCIL OF LIFE INSURERS POLITICAL ACTION COMMITTEE",
    "connected_org": "AMERICAN COUNCIL OF LIFE INSURERS",
@@ -622,6 +622,12 @@
    "total": 0.0
   },
   {
+   "committee_id": "C00153577",
+   "name": "ERIE INDEMNITY COMPANY PAC - FEDERAL",
+   "connected_org": null,
+   "total": 0.0
+  },
+  {
    "committee_id": "C00525055",
    "name": "TRANSCANADA USA SERVICES, INC. PAC (TC PAC)",
    "connected_org": "TRANSCANADA USA SERVICES, INC.",
@@ -643,7 +649,7 @@
  "pac_by_type": [
   {
    "type": "Corporate PACs",
-   "total": 125500.0
+   "total": 127000.0
   },
   {
    "type": "Trade association PACs",

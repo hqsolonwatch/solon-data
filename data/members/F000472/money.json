@@ -286,6 +286,12 @@
    "total": 4000.0
   },
   {
+   "committee_id": "C00546234",
+   "name": "LEIDOS INC. POLITICAL ACTION COMMITTEE",
+   "connected_org": "LEIDOS, INC.",
+   "total": 4000.0
+  },
+  {
    "committee_id": "C00319723",
    "name": "NATIONAL BUSINESS AVIATION ASSOCIATION INC POLITICAL ACTION COMMITTEE (NBAA-PAC)",
    "connected_org": "NATIONAL BUSINESS AVIATION ASSOCIATION",
@@ -379,12 +385,6 @@
    "committee_id": "C00097568",
    "name": "EMPLOYEES OF RTX CORPORATION POLITICAL ACTION COMMITTEE",
    "connected_org": "RTX CORPORATION",
-   "total": 3000.0
-  },
-  {
-   "committee_id": "C00546234",
-   "name": "LEIDOS INC. POLITICAL ACTION COMMITTEE",
-   "connected_org": "LEIDOS, INC.",
    "total": 3000.0
   },
   {
@@ -610,6 +610,18 @@
    "total": 2000.0
   },
   {
+   "committee_id": "C00083535",
+   "name": "DUKE ENERGY CORPORATION EMPLOYEE POLITICAL ACTION COMMITTEE (DUKEPAC)",
+   "connected_org": "DUKE ENERGY CORPORATION",
+   "total": 2000.0
+  },
+  {
+   "committee_id": "C00053553",
+   "name": "NATIONAL RIFLE ASSOCIATION OF AMERICA POLITICAL VICTORY FUND",
+   "connected_org": null,
+   "total": 2000.0
+  },
+  {
    "committee_id": "C00545749",
    "name": "EMMER FOR CONGRESS",
    "connected_org": "EMMER VICTORY COMMITTEE",
@@ -676,15 +688,15 @@
    "total": 1000.0
   },
   {
-   "committee_id": "C00064774",
-   "name": "NEXTERA ENERGY, INC. POLITICAL ACTION COMMITTEE",
-   "connected_org": "NEXTERA ENERGY, INC",
-   "total": 1000.0
-  },
-  {
    "committee_id": "C00558668",
    "name": "ULTRA ELECTRONICS INC POLITICAL ACTION COMMITTEE",
    "connected_org": null,
+   "total": 1000.0
+  },
+  {
+   "committee_id": "C00064774",
+   "name": "NEXTERA ENERGY, INC. POLITICAL ACTION COMMITTEE",
+   "connected_org": "NEXTERA ENERGY, INC",
    "total": 1000.0
   },
   {
@@ -736,12 +748,6 @@
    "total": 1000.0
   },
   {
-   "committee_id": "C00083535",
-   "name": "DUKE ENERGY CORPORATION EMPLOYEE POLITICAL ACTION COMMITTEE (DUKEPAC)",
-   "connected_org": "DUKE ENERGY CORPORATION",
-   "total": 1000.0
-  },
-  {
    "committee_id": "C00089136",
    "name": "ALTRIA GROUP,  INC. POLITICAL ACTION COMMITTEE (ALTRIAPAC)",
    "connected_org": "ALTRIA GROUP, INC.",
@@ -781,7 +787,7 @@
  "pac_by_type": [
   {
    "type": "Corporate PACs",
-   "total": 220000.0
+   "total": 222000.0
   },
   {
    "type": "Trade association PACs",
@@ -793,7 +799,7 @@
   },
   {
    "type": "Membership group PACs",
-   "total": 44994.0
+   "total": 46994.0
   },
   {
    "type": "Other PACs",

@@ -244,9 +244,21 @@
    "total": 2000.0
   },
   {
+   "committee_id": "C00426775",
+   "name": "CHARTER COMMUNICATIONS INC. POLITICAL ACTION COMMITTEE",
+   "connected_org": "CHARTER COMMUNICATIONS INC.",
+   "total": 2000.0
+  },
+  {
    "committee_id": "C00360354",
    "name": "AMAZON.COM SERVICES LLC SEPARATE SEGREGATED FUND (AMAZON PAC)",
    "connected_org": null,
+   "total": 2000.0
+  },
+  {
+   "committee_id": "C00358234",
+   "name": "HEINEKEN USA INC GOOD GOVERNMENT FUND",
+   "connected_org": "HEINEKEN USA INC.",
    "total": 2000.0
   },
   {
@@ -277,6 +289,12 @@
    "committee_id": "C00091561",
    "name": "NATIONAL ACTIVE AND RETIRED FEDERAL EMPLOYEES ASSOCIATION POLITICAL ACTION COM (NARFE-PAC)",
    "connected_org": "NATIONAL ACTIVE AND RETIRED FEDERAL EMPLOYEES ASSOCIATION (NARFE)",
+   "total": 2000.0
+  },
+  {
+   "committee_id": "C00303024",
+   "name": "LOCKHEED MARTIN CORPORATION EMPLOYEES' POLITICAL ACTION COMMITTEE",
+   "connected_org": "LOCKHEED MARTIN CORPORATION",
    "total": 2000.0
   },
   {
@@ -352,12 +370,6 @@
    "total": 1000.0
   },
   {
-   "committee_id": "C00426775",
-   "name": "CHARTER COMMUNICATIONS INC. POLITICAL ACTION COMMITTEE",
-   "connected_org": "CHARTER COMMUNICATIONS INC.",
-   "total": 1000.0
-  },
-  {
    "committee_id": "C00039321",
    "name": "PEPSICO, INC. CONCERNED CITIZENS FUND",
    "connected_org": "PEPSICO, INC.",
@@ -367,12 +379,6 @@
    "committee_id": "C00040923",
    "name": "METLIFE INC. EMPLOYEES' POLITICAL PARTICIPATION FUND A",
    "connected_org": "METLIFE INC.",
-   "total": 1000.0
-  },
-  {
-   "committee_id": "C00358234",
-   "name": "HEINEKEN USA INC GOOD GOVERNMENT FUND",
-   "connected_org": "HEINEKEN USA INC.",
    "total": 1000.0
   },
   {
@@ -466,12 +472,6 @@
    "total": 1000.0
   },
   {
-   "committee_id": "C00303024",
-   "name": "LOCKHEED MARTIN CORPORATION EMPLOYEES' POLITICAL ACTION COMMITTEE",
-   "connected_org": "LOCKHEED MARTIN CORPORATION",
-   "total": 1000.0
-  },
-  {
    "committee_id": "C00494534",
    "name": "THE BANK OF NEW YORK MELLON CORPORATION FEDERAL PAC (BNY FEDPAC)",
    "connected_org": "THE BANK OF THE NEW YORK MELLON CORPORATION",
@@ -509,7 +509,7 @@
   },
   {
    "type": "Corporate PACs",
-   "total": 61000.0
+   "total": 64000.0
   },
   {
    "type": "Membership group PACs",

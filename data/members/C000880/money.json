@@ -136,15 +136,15 @@
    "total": 5000.0
   },
   {
-   "committee_id": "C00496307",
-   "name": "MARATHON PETROLEUM CORPORATION EMPLOYEES POLITICAL ACTION COMMITTEE (MPAC)",
-   "connected_org": "MARATHON PETROLEUM CORPORATION",
-   "total": 5000.0
-  },
-  {
    "committee_id": "C00244863",
    "name": "NATIONAL ROOFING CONTRACTORS ASSOCIATION ROOF PAC",
    "connected_org": "NATIONAL ROOFING AND CONTRACTORS ASSOCIATION",
+   "total": 5000.0
+  },
+  {
+   "committee_id": "C00496307",
+   "name": "MARATHON PETROLEUM CORPORATION EMPLOYEES POLITICAL ACTION COMMITTEE (MPAC)",
+   "connected_org": "MARATHON PETROLEUM CORPORATION",
    "total": 5000.0
   },
   {
@@ -364,6 +364,12 @@
    "total": 5000.0
   },
   {
+   "committee_id": "C00817338",
+   "name": "MVL PAC",
+   "connected_org": null,
+   "total": 5000.0
+  },
+  {
    "committee_id": "C00770255",
    "name": "SIX PAC",
    "connected_org": "MILLER-MEEKS VICTORY FUND",
@@ -538,15 +544,15 @@
    "total": 2500.0
   },
   {
-   "committee_id": "C00686055",
-   "name": "JACKSON HOLDINGS LLC AND JACKSON NATIONAL LIFE INSURANCE COMPANY FEDERAL SSF (JACKSON NATIONAL FEDER",
-   "connected_org": null,
-   "total": 2500.0
-  },
-  {
    "committee_id": "C00196246",
    "name": "AMERICAN ACADEMY OF OPHTHALMOLOGY INC POLITICAL COMMITTEE (OPHTHPAC)",
    "connected_org": "AMERICAN ACADEMY OF OPHTHALMOLOGY",
+   "total": 2500.0
+  },
+  {
+   "committee_id": "C00686055",
+   "name": "JACKSON HOLDINGS LLC AND JACKSON NATIONAL LIFE INSURANCE COMPANY FEDERAL SSF (JACKSON NATIONAL FEDER",
+   "connected_org": null,
    "total": 2500.0
   },
   {
@@ -1018,6 +1024,12 @@
    "total": 1000.0
   },
   {
+   "committee_id": "C00544817",
+   "name": "STATE FARM MUTUAL AUTOMOBILE INSURANCE COMPANY FEDERAL POLITICAL ACTION COMMITTEE (STATE FARM FEDERAL PAC)",
+   "connected_org": "STATE FARM MUTUAL AUTOMOBILE INSURANCE COMPANY",
+   "total": 1000.0
+  },
+  {
    "committee_id": "C00906776",
    "name": "SOLAR FOR AMERICAN ENERGY DOMINACE PAC",
    "connected_org": null,
@@ -1051,7 +1063,7 @@
  "pac_by_type": [
   {
    "type": "Corporate PACs",
-   "total": 405975.0
+   "total": 406975.0
   },
   {
    "type": "Trade association PACs",
@@ -1067,7 +1079,7 @@
   },
   {
    "type": "Leadership PACs (run by other politicians)",
-   "total": 5000.0
+   "total": 10000.0
   },
   {
    "type": "Cooperative PACs",

@@ -34,12 +34,6 @@
    "total": 5000.0
   },
   {
-   "committee_id": "C00075820",
-   "name": "NRCC",
-   "connected_org": "COLE COMBINED COMMITTEE",
-   "total": 5000.0
-  },
-  {
    "committee_id": "C00639229",
    "name": "AMERICAN REVIVAL PAC",
    "connected_org": null,
@@ -64,14 +58,20 @@
    "total": 5000.0
   },
   {
-   "committee_id": "C00807412",
-   "name": "HELLFIRE PAC",
-   "connected_org": null,
+   "committee_id": "C00075820",
+   "name": "NRCC",
+   "connected_org": "COLE COMBINED COMMITTEE",
    "total": 5000.0
   },
   {
    "committee_id": "C00400424",
    "name": "TORCH TECHNOLOGIES, INC POLITICAL ACTION COMMITTEE",
+   "connected_org": null,
+   "total": 5000.0
+  },
+  {
+   "committee_id": "C00807412",
+   "name": "HELLFIRE PAC",
    "connected_org": null,
    "total": 5000.0
   },
@@ -274,15 +274,15 @@
    "total": 2000.0
   },
   {
-   "committee_id": "C00545749",
-   "name": "EMMER FOR CONGRESS",
-   "connected_org": "EMMER VICTORY COMMITTEE",
-   "total": 2000.0
-  },
-  {
    "committee_id": "C00287912",
    "name": "LUCAS FOR CONGRESS",
    "connected_org": "NONE",
+   "total": 2000.0
+  },
+  {
+   "committee_id": "C00545749",
+   "name": "EMMER FOR CONGRESS",
+   "connected_org": "EMMER VICTORY COMMITTEE",
    "total": 2000.0
   },
   {
@@ -304,9 +304,9 @@
    "total": 2000.0
   },
   {
-   "committee_id": "C00501643",
-   "name": "DAVID ROUZER FOR CONGRESS",
-   "connected_org": "ROUZER CONGRESSIONAL TRUST",
+   "committee_id": "C00778308",
+   "name": "SOUTHERN STATES PAC",
+   "connected_org": null,
    "total": 2000.0
   },
   {
@@ -316,9 +316,9 @@
    "total": 2000.0
   },
   {
-   "committee_id": "C00778308",
-   "name": "SOUTHERN STATES PAC",
-   "connected_org": null,
+   "committee_id": "C00501643",
+   "name": "DAVID ROUZER FOR CONGRESS",
+   "connected_org": "ROUZER CONGRESSIONAL TRUST",
    "total": 2000.0
   },
   {
@@ -364,12 +364,6 @@
    "total": 2000.0
   },
   {
-   "committee_id": "C00770438",
-   "name": "JAKE ELLZEY FOR CONGRESS",
-   "connected_org": "JAKE ELLZEY VICTORY FUND",
-   "total": 2000.0
-  },
-  {
    "committee_id": "C00303305",
    "name": "PETE SESSIONS FOR CONGRESS",
    "connected_org": null,
@@ -391,6 +385,12 @@
    "committee_id": "C00758433",
    "name": "GREAT PLAINS PAC",
    "connected_org": "MANN VICTORY FUND",
+   "total": 2000.0
+  },
+  {
+   "committee_id": "C00770438",
+   "name": "JAKE ELLZEY FOR CONGRESS",
+   "connected_org": "JAKE ELLZEY VICTORY FUND",
    "total": 2000.0
   },
   {
@@ -668,11 +668,11 @@
    "total": 12500.0
   },
   {
-   "type": "Party committees",
+   "type": "Membership group PACs",
    "total": 5000.0
   },
   {
-   "type": "Membership group PACs",
+   "type": "Party committees",
    "total": 5000.0
   },
   {

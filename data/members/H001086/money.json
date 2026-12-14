@@ -46,15 +46,15 @@
    "total": 10000.0
   },
   {
-   "committee_id": "C00040279",
-   "name": "ABBOTT LABORATORIES EMPLOYEE POLITICAL ACTION COMMITTEE",
-   "connected_org": "ABBOTT LABORATORIES",
-   "total": 10000.0
-  },
-  {
    "committee_id": "C00365502",
    "name": "BWX TECHNOLOGIES, INC POLITICAL ACTION COMMITTEE",
    "connected_org": "BWX TECHNOLOGIES INC",
+   "total": 10000.0
+  },
+  {
+   "committee_id": "C00040279",
+   "name": "ABBOTT LABORATORIES EMPLOYEE POLITICAL ACTION COMMITTEE",
+   "connected_org": "ABBOTT LABORATORIES",
    "total": 10000.0
   },
   {
@@ -235,6 +235,12 @@
    "committee_id": "C00144774",
    "name": "SOUTHERN COMPANY EMPLOYEES PAC",
    "connected_org": null,
+   "total": 5500.0
+  },
+  {
+   "committee_id": "C00306449",
+   "name": "AMERICAN ACADEMY OF OTOLARYNGOLOGY-HEAD AND NECK SURGERY ENT PAC",
+   "connected_org": "AMERICAN ACADEMY OF OTOLARYNGOLOGY - HEAD AND NECK SURGERY ENT PAC",
    "total": 5500.0
   },
   {
@@ -550,12 +556,6 @@
    "total": 3000.0
   },
   {
-   "committee_id": "C00306449",
-   "name": "AMERICAN ACADEMY OF OTOLARYNGOLOGY-HEAD AND NECK SURGERY ENT PAC",
-   "connected_org": "AMERICAN ACADEMY OF OTOLARYNGOLOGY - HEAD AND NECK SURGERY ENT PAC",
-   "total": 3000.0
-  },
-  {
    "committee_id": "C00868885",
    "name": "ARDELYX, INC. POLITICAL ACTION COMMITTEE (ARDX PAC)",
    "connected_org": null,
@@ -850,6 +850,12 @@
    "total": 2500.0
   },
   {
+   "committee_id": "C00297739",
+   "name": "NATURAL PRODUCTS ASSOCIATION PAC",
+   "connected_org": "NATURAL PRODUCTS ASSOCIATION",
+   "total": 2500.0
+  },
+  {
    "committee_id": "C00104901",
    "name": "AKIN GUMP STRAUSS HAUER & FELD LLP CIVIC ACTION COMMITTEE (AKA AKIN GUMP PAC)",
    "connected_org": "NONE",
@@ -922,6 +928,12 @@
    "total": 2000.0
   },
   {
+   "committee_id": "C00053553",
+   "name": "NATIONAL RIFLE ASSOCIATION OF AMERICA POLITICAL VICTORY FUND",
+   "connected_org": null,
+   "total": 2000.0
+  },
+  {
    "committee_id": "C00897470",
    "name": "ACADIA HEALTHCARE COMPANY, INC. PAC",
    "connected_org": null,
@@ -931,12 +943,6 @@
    "committee_id": "C00350884",
    "name": "RESOLUTE FOREST PRODUCTS INC. POLITICAL ACTION COMMITTEE AKA DOMTAR PAC",
    "connected_org": "RESOLUTE FOREST PRODUCTS INC.",
-   "total": 2000.0
-  },
-  {
-   "committee_id": "C00053553",
-   "name": "NATIONAL RIFLE ASSOCIATION OF AMERICA POLITICAL VICTORY FUND",
-   "connected_org": null,
    "total": 2000.0
   },
   {
@@ -1099,6 +1105,12 @@
    "committee_id": "C00479998",
    "name": "TENASKA INC EMPLOYEES POLITICAL ACTION COMMITTEE",
    "connected_org": null,
+   "total": 1500.0
+  },
+  {
+   "committee_id": "C00734012",
+   "name": "ASCO ASSOCIATION POLITICAL ACTION COMMITTEE (ASCO ASSOCIATION PAC)",
+   "connected_org": "ASCO ASSOCIATION",
    "total": 1500.0
   },
   {
@@ -1330,6 +1342,12 @@
    "total": 1000.0
   },
   {
+   "committee_id": "C00197228",
+   "name": "ELEVANCE HEALTH, INC. POLITICAL ACTION COMMITTEE (ELEVANCE HEALTH PAC)",
+   "connected_org": "ELEVANCE HEALTH, INC.",
+   "total": 1000.0
+  },
+  {
    "committee_id": "C00410654",
    "name": "PHARMAVITE LLC POLITICAL ACTION COMMITTEE (PHARMAVITE PAC)",
    "connected_org": "OTSUKA AMERICA, INC.",
@@ -1405,15 +1423,15 @@
  "pac_by_type": [
   {
    "type": "Corporate PACs",
-   "total": 375500.0
+   "total": 376500.0
   },
   {
    "type": "Trade association PACs",
-   "total": 176000.0
+   "total": 178500.0
   },
   {
    "type": "Membership group PACs",
-   "total": 122994.0
+   "total": 126994.0
   },
   {
    "type": "Other PACs",

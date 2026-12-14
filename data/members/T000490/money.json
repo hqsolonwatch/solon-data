@@ -130,6 +130,12 @@
    "total": 5000.0
   },
   {
+   "committee_id": "C00193631",
+   "name": "THE FARM CREDIT COUNCIL POLITICAL ACTION COMMITTEE",
+   "connected_org": "THE FARM CREDIT COUNCIL",
+   "total": 5000.0
+  },
+  {
    "committee_id": "C00319723",
    "name": "NATIONAL BUSINESS AVIATION ASSOCIATION INC POLITICAL ACTION COMMITTEE (NBAA-PAC)",
    "connected_org": "NATIONAL BUSINESS AVIATION ASSOCIATION",
@@ -151,6 +157,12 @@
    "committee_id": "C00236489",
    "name": "KOCH, INC. POLITICAL ACTION COMMITTEE (KOCHPAC)",
    "connected_org": "KOCH, INC.",
+   "total": 5000.0
+  },
+  {
+   "committee_id": "C00426775",
+   "name": "CHARTER COMMUNICATIONS INC. POLITICAL ACTION COMMITTEE",
+   "connected_org": "CHARTER COMMUNICATIONS INC.",
    "total": 5000.0
   },
   {
@@ -218,12 +230,6 @@
    "name": "BUCKEYE LIBERTY POLITICAL ACTION COMMITTEE",
    "connected_org": "BUCKEYE VICTORY FUND",
    "total": 5000.0
-  },
-  {
-   "committee_id": "C00193631",
-   "name": "THE FARM CREDIT COUNCIL POLITICAL ACTION COMMITTEE",
-   "connected_org": "THE FARM CREDIT COUNCIL",
-   "total": 4500.0
   },
   {
    "committee_id": "C00089458",
@@ -328,6 +334,12 @@
    "total": 3000.0
   },
   {
+   "committee_id": "C00113241",
+   "name": "NATIONAL APARTMENT ASSOCIATION POLITICAL ACTION COMMITTEE",
+   "connected_org": "NATIONAL APARTMENT ASSOCIATION",
+   "total": 3000.0
+  },
+  {
    "committee_id": "C00016386",
    "name": "AMERICAN BAKERS ASSOCIATION AMERICAN BAKERS POLITICAL ACTION COMMITTEE",
    "connected_org": "AMERICAN BAKERS ASSOCIATION",
@@ -379,12 +391,6 @@
    "committee_id": "C00082917",
    "name": "ASSOCIATED GENERAL CONTRACTORS OF AMERICA POLITICAL ACTION COMMITTEE",
    "connected_org": "ASSOCIATED GENERAL CONTRACTORS OF AMERICA",
-   "total": 2500.0
-  },
-  {
-   "committee_id": "C00426775",
-   "name": "CHARTER COMMUNICATIONS INC. POLITICAL ACTION COMMITTEE",
-   "connected_org": "CHARTER COMMUNICATIONS INC.",
    "total": 2500.0
   },
   {
@@ -562,6 +568,12 @@
    "total": 2000.0
   },
   {
+   "committee_id": "C00053553",
+   "name": "NATIONAL RIFLE ASSOCIATION OF AMERICA POLITICAL VICTORY FUND",
+   "connected_org": null,
+   "total": 2000.0
+  },
+  {
    "committee_id": "C00408468",
    "name": "AMERICAN SOYBEAN ASSOCIATION PAC (SOYPAC)",
    "connected_org": "NONE",
@@ -583,18 +595,6 @@
    "committee_id": "C00863373",
    "name": "BEST AT BRINGING ENTREPRENEURIAL RESULTS NEVER IMAGINED OR ENVISIONED PAC",
    "connected_org": "MORENO",
-   "total": 2000.0
-  },
-  {
-   "committee_id": "C00053553",
-   "name": "NATIONAL RIFLE ASSOCIATION OF AMERICA POLITICAL VICTORY FUND",
-   "connected_org": null,
-   "total": 2000.0
-  },
-  {
-   "committee_id": "C00113241",
-   "name": "NATIONAL APARTMENT ASSOCIATION POLITICAL ACTION COMMITTEE",
-   "connected_org": "NATIONAL APARTMENT ASSOCIATION",
    "total": 2000.0
   },
   {
@@ -688,6 +688,12 @@
    "total": 1500.0
   },
   {
+   "committee_id": "C00493270",
+   "name": "HEIDELBERG MATERIALS US, INC. POLITICAL ACTION COMMITTEE",
+   "connected_org": "HEIDELBERG MATERIALS US, INC.",
+   "total": 1500.0
+  },
+  {
    "committee_id": "C00446674",
    "name": "WESTERN SUGAR COOPERATIVE PAC",
    "connected_org": "WESTERN SUGAR COOPERATIVE",
@@ -718,15 +724,15 @@
    "total": 1000.0
   },
   {
-   "committee_id": "C00040394",
-   "name": "THE WILLIAMS COMPANIES, INC. POLITICAL ACTION COMMITTEE",
-   "connected_org": "THE WILLIAMS COMPANIES, INC.",
-   "total": 1000.0
-  },
-  {
    "committee_id": "C00400333",
    "name": "INTERDIGITAL, INC., PAC",
    "connected_org": null,
+   "total": 1000.0
+  },
+  {
+   "committee_id": "C00040394",
+   "name": "THE WILLIAMS COMPANIES, INC. POLITICAL ACTION COMMITTEE",
+   "connected_org": "THE WILLIAMS COMPANIES, INC.",
    "total": 1000.0
   },
   {
@@ -874,12 +880,6 @@
    "total": 1000.0
   },
   {
-   "committee_id": "C00245548",
-   "name": "NATIONAL MARINE MANUFACTURERS ASSOCIATION AND MARINE RETAILERS ASSOCIATION BOAT PAC",
-   "connected_org": "NATIONAL MARINE MANUFACTURERS ASSOCIATION",
-   "total": 1000.0
-  },
-  {
    "committee_id": "C00499343",
    "name": "STRATEGIC PUBLIC PARTNERS LLC PAC (SPP-PAC)",
    "connected_org": "STRATEGIC PUBLIC PARTNERS LLC PAC (SPP-PAC)",
@@ -889,6 +889,12 @@
    "committee_id": "C00824425",
    "name": "TAFT STETTINIUS & HOLLISTER LLP POLITICAL ACTION COMMITTEE",
    "connected_org": null,
+   "total": 1000.0
+  },
+  {
+   "committee_id": "C00245548",
+   "name": "NATIONAL MARINE MANUFACTURERS ASSOCIATION AND MARINE RETAILERS ASSOCIATION BOAT PAC",
+   "connected_org": "NATIONAL MARINE MANUFACTURERS ASSOCIATION",
    "total": 1000.0
   },
   {
@@ -970,6 +976,12 @@
    "total": 1000.0
   },
   {
+   "committee_id": "C00477653",
+   "name": "COX ENTERPRISES PAC (COXPAC) INC.",
+   "connected_org": null,
+   "total": 1000.0
+  },
+  {
    "committee_id": "C00005249",
    "name": "NATIONAL ASSOCIATION OF INSURANCE AND FINANCIAL ADVISORS POLITICAL ACTION COMM",
    "connected_org": "NATIONAL ASSOCIATION OF INSURANCE AND FINANCIAL ADVISORS",
@@ -1033,11 +1045,11 @@
  "pac_by_type": [
   {
    "type": "Trade association PACs",
-   "total": 158500.0
+   "total": 160000.0
   },
   {
    "type": "Corporate PACs",
-   "total": 117500.0
+   "total": 122500.0
   },
   {
    "type": "Leadership PACs (run by other politicians)",
