@@ -170,16 +170,16 @@ var MEMBERS = [
     "name": "Rep. Katherine Clark",
     "role": "U.S. House, Massachusetts District 5",
     "vote": {
-      "bill": "H.R. 11270",
-      "url": "https://www.congress.gov/bill/119th-congress/house-bill/11270",
-      "title": "Farm, Food, and National Security Act of 2026",
-      "summary": "(commonly known as the farm bill) reauthorizes through FY2031 and modifies Department of Agriculture programs that address commodity support, conservation, trade and international food aid, nutrition assistance, farm credit, rural development, research and extension activities, forestry, energy, horticulture, crop…",
+      "bill": "H.R. 11373",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/11373",
+      "title": "SECURE 2.0 Technical Corrections Act of 2026",
+      "summary": "[One plain-English sentence on what the bill does.]",
       "points": [],
       "replaced": null,
       "cast": "Yea",
-      "result": "Passed 376 to 43",
-      "date": "December 11, 2026",
-      "source": "clerk.house.gov, roll call 355, 2026"
+      "result": "Passed 355 to 9",
+      "date": "December 14, 2026",
+      "source": "clerk.house.gov, roll call 357, 2026"
     },
     "lobbying": {
       "cycle": "2026 cycle",
@@ -207,16 +207,16 @@ var MEMBERS = [
     "name": "Rep. Tom Emmer",
     "role": "U.S. House, Minnesota District 6",
     "vote": {
-      "bill": "H.R. 11270",
-      "url": "https://www.congress.gov/bill/119th-congress/house-bill/11270",
-      "title": "Farm, Food, and National Security Act of 2026",
-      "summary": "(commonly known as the farm bill) reauthorizes through FY2031 and modifies Department of Agriculture programs that address commodity support, conservation, trade and international food aid, nutrition assistance, farm credit, rural development, research and extension activities, forestry, energy, horticulture, crop…",
+      "bill": "H.R. 11373",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/11373",
+      "title": "SECURE 2.0 Technical Corrections Act of 2026",
+      "summary": "[One plain-English sentence on what the bill does.]",
       "points": [],
       "replaced": null,
       "cast": "Yea",
-      "result": "Passed 376 to 43",
-      "date": "December 11, 2026",
-      "source": "clerk.house.gov, roll call 355, 2026"
+      "result": "Passed 355 to 9",
+      "date": "December 14, 2026",
+      "source": "clerk.house.gov, roll call 357, 2026"
     },
     "lobbying": {
       "cycle": "2026 cycle",
@@ -541,14 +541,14 @@ var ROLLCALLS = {
     ],
     [
       "Dec 2026",
-      26,
-      26
+      28,
+      27
     ]
   ],
   "meta": {
     "start": "January 3, 2025",
-    "through": "December 11, 2026",
-    "total": 1682,
+    "through": "December 14, 2026",
+    "total": 1685,
     "election": {
       "date": "November 3, 2026",
       "month": "Nov 2026",
@@ -559,7 +559,7 @@ var ROLLCALLS = {
 };
 
 var SCHEDULE = {
-  "updated": "2026-12-14",
+  "updated": "2026-12-15",
   "house": {
     "week": "December 14",
     "rows": [
@@ -592,7 +592,7 @@ var SCHEDULE = {
         "url": "https://www.congress.gov/bill/119th-congress/house-bill/1144"
       }
     ],
-    "listed": 38,
+    "listed": 39,
     "source": "docs.house.gov floor schedule",
     "upcoming": 38,
     "over": false
@@ -602,7 +602,7 @@ var SCHEDULE = {
       "bill": "H.R. 11270",
       "title": "Farm, Food, and National Security Act of 2026",
       "url": "https://www.congress.gov/bill/119th-congress/house-bill/11270",
-      "note": "Farm, Food, and National Security Act of 2026. Latest action, December 11: Cloture motion on the motion to proceed to the measure presented in Senate.",
+      "note": "The Senate voted 83 to 6 on December 14 to end debate on the motion to proceed to the bill. More votes on it are expected.",
       "status": "Expected"
     }
   ],

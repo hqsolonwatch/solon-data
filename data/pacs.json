@@ -3077,7 +3077,7 @@
   {
    "id": "C00100693",
    "name": "CBOE GLOBAL MARKETS, INC. PAC (CBOE PAC)",
-   "connected_org": null,
+   "connected_org": "CBOE GLOBAL MARKETS, INC.",
    "org_type": "C",
    "type": "Q",
    "designation": "B"
@@ -21356,7 +21356,7 @@
   },
   {
    "id": "C00494021",
-   "name": "CATHOLICVOTE.ORG CANDIDATE FUND",
+   "name": "CATHOLICVOTE SUPER PAC",
    "connected_org": "NONE",
    "org_type": null,
    "type": "O",
@@ -27405,7 +27405,7 @@
   {
    "id": "C00602805",
    "name": "AMERICA'S ESSENTIAL HOSPITALS POLITICAL ACTION COMMITTEE, (ESSENTIAL HOSPITALS PAC)",
-   "connected_org": null,
+   "connected_org": "AMERICA'S ESSENTIAL HOSPITALS",
    "org_type": "T",
    "type": "Q",
    "designation": "B"
@@ -41756,8 +41756,8 @@
   },
   {
    "id": "C00788380",
-   "name": "ALLIANCE FOR CHANGE AND EQUALITY PAC",
-   "connected_org": null,
+   "name": "MAGNOLIA MAJORITY",
+   "connected_org": "NONE",
    "org_type": null,
    "type": "N",
    "designation": "U"
@@ -42908,7 +42908,7 @@
   },
   {
    "id": "C00800041",
-   "name": "PIVOTAL HEALTH TECHNOLOGIES, INC. POLITICAL ACTION COMMITTEE (PIVOTAL HEALTH POLITICAL ACTION COMMITTEE)",
+   "name": "PIVOTAL HEALTH TECHNOLOGIES, INC. POLITICAL ACTION COMMITTEE",
    "connected_org": "PIVOTAL HEALTH TECHNOLOGIES, INC.",
    "org_type": "C",
    "type": "N",
@@ -43377,6 +43377,30 @@
    "org_type": "C",
    "type": "N",
    "designation": "B"
+  },
+  {
+   "id": "C00800155",
+   "name": "DRAFT JON OSSOFF",
+   "connected_org": "NONE",
+   "org_type": null,
+   "type": "V",
+   "designation": "U"
+  },
+  {
+   "id": "C00800156",
+   "name": "SMBC AMERICAS HOLDINGS, INC. POLITICAL ACTION COMMITTEE",
+   "connected_org": "SMBC AMERICAS HOLDINGS, INC.",
+   "org_type": "C",
+   "type": "N",
+   "designation": "B"
+  },
+  {
+   "id": "C00800158",
+   "name": "DRAFT ABDUL",
+   "connected_org": "NONE",
+   "org_type": null,
+   "type": "O",
+   "designation": "U"
   },
   {
    "id": "C00800227",
@@ -61198,7 +61222,7 @@
    "id": "C00887844",
    "name": "MI 4TH CONGRESSIONAL DISTRICT DEMOCRATS PAC",
    "connected_org": "NONE",
-   "org_type": "M",
+   "org_type": null,
    "type": "N",
    "designation": "U"
   },
@@ -69581,7 +69605,7 @@
   {
    "id": "C00913657",
    "name": "UPPER POTTSGROVE UNITED",
-   "connected_org": "NONE",
+   "connected_org": null,
    "org_type": null,
    "type": "N",
    "designation": "U"
@@ -75582,7 +75606,7 @@
    "id": "C00936872",
    "name": "NORTH CENTRAL TEXAS DEMOCRATIC BLACK CAUCUS FEDERAL PAC",
    "connected_org": "NORTH CENTRAL TEXAS DEMOCRATIC BLACK CAUCUS",
-   "org_type": "M",
+   "org_type": null,
    "type": "N",
    "designation": "U"
   },
@@ -76926,7 +76950,7 @@
    "id": "C00941781",
    "name": "CALIFORNIA LIFE SCIENCES POLITICAL ACTION COMMITTEE",
    "connected_org": null,
-   "org_type": "M",
+   "org_type": null,
    "type": "Q",
    "designation": "U"
   },

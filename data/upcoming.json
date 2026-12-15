@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14",
+ "updated": "2026-12-15",
  "house": [
   {
    "bill": {
@@ -239,7 +239,7 @@
     "label": "H.Res. 1696",
     "id": "hres1696-119"
    },
-   "description": "Amending the Rules of the House of Representatives to provide for criminal background checks of certain employees of the House, and for other purposes.",
+   "description": "Amending the Rules of the House of Representatives to provide for criminal background checks of certain employees of the House, and for other purposes., as amended",
    "category": "",
    "week_of": "2026-12-14"
   },
@@ -272,7 +272,7 @@
     "label": "H.R. 11115",
     "id": "hr11115-119"
    },
-   "description": "Fuel Freedom Act of 2026",
+   "description": "Corn Ethanol Mandate Elimination Act of 2026, as amended",
    "category": "",
    "week_of": "2026-12-14"
   },
@@ -349,7 +349,7 @@
     "label": "H.R. 11373",
     "id": "hr11373-119"
    },
-   "description": "SECURE 2.0 Technical Corrections Act of 2026",
+   "description": "SECURE 2.0 Technical Corrections Act of 2026, as amended",
    "category": "",
    "week_of": "2026-12-14"
   },
@@ -399,6 +399,17 @@
   },
   {
    "bill": {
+    "type": "hr",
+    "number": 2290,
+    "label": "H.R. 2290",
+    "id": "hr2290-119"
+   },
+   "description": "Providing for the concurrence by the House in the Senate amendments to H.R. 2290, with amendments. (Health Care Extenders and Improvement Act)",
+   "category": "",
+   "week_of": "2026-12-14"
+  },
+  {
+   "bill": {
     "type": "s",
     "number": 4668,
     "label": "S. 4668",
@@ -429,6 +440,39 @@
    "description": "Foreign Intelligence Accountability Act",
    "category": "",
    "week_of": "2026-12-14"
+  },
+  {
+   "bill": {
+    "type": "hres",
+    "number": 1698,
+    "label": "H.Res. 1698",
+    "id": "hres1698-119"
+   },
+   "description": "Providing for consideration of the bill (S. 4668) to protect the name, image, and likeness rights of, and provide protections for, student athletes and to promote fair competition among intercollegiate athletics, and for other purposes.",
+   "category": "",
+   "week_of": "2026-12-14"
+  },
+  {
+   "bill": {
+    "type": "hres",
+    "number": 1699,
+    "label": "H.Res. 1699",
+    "id": "hres1699-119"
+   },
+   "description": "Providing for consideration of the bill (H.R. 11244) to authorize appropriations for fiscal year 2027 for military activities of the Department of Defense, for military construction, and for defense activities of the Department of Energy, to prescribe military personnel strengths for such fiscal year, and for other purposes, and providing for disposition of the Senate amendment to the bill (H.R. 2",
+   "category": "",
+   "week_of": "2026-12-14"
+  },
+  {
+   "bill": {
+    "type": "hres",
+    "number": 1700,
+    "label": "H.Res. 1700",
+    "id": "hres1700-119"
+   },
+   "description": "Providing for consideration of the bill (H.R. 11245) to reauthorize title VII of the Foreign Intelligence Surveillance Act of 1978, and for other purposes; and for other purposes.",
+   "category": "",
+   "week_of": "2026-12-14"
   }
  ],
  "senate": [
@@ -439,9 +483,9 @@
     "label": "H.R. 11270",
     "id": "hr11270-119"
    },
-   "description": "Farm, Food, and National Security Act of 2026. Latest action, December 11: Cloture motion on the motion to proceed to the measure presented in Senate.",
+   "description": "The Senate voted 83 to 6 on December 14 to end debate on the motion to proceed to the bill. More votes on it are expected.",
    "category": "expected",
-   "basis": "congress.gov action"
+   "basis": "senate roll call 307"
   }
  ],
  "sources": {

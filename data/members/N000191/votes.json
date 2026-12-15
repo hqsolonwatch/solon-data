@@ -1,27 +1,69 @@
 {
  "bioguide": "N000191",
  "latest_passage_vote": {
-  "vote_id": "house-119-2-355",
-  "date": "2026-12-11",
+  "vote_id": "house-119-2-357",
+  "date": "2026-12-14",
   "vote": "Yea",
   "kind": "passage",
-  "question": "On Passage",
+  "question": "On Motion to Suspend the Rules and Pass, as Amended",
   "result": "Passed",
   "bill": {
    "type": "hr",
-   "number": 11270,
-   "label": "H.R. 11270",
-   "id": "hr11270-119"
+   "number": 11373,
+   "label": "H.R. 11373",
+   "id": "hr11373-119"
   },
   "totals": {
-   "yea": 376,
-   "nay": 43,
+   "yea": 355,
+   "nay": 9,
    "present": 0,
-   "not_voting": 12
+   "not_voting": 67
   },
-  "source_url": "https://clerk.house.gov/evs/2026/roll355.xml"
+  "source_url": "https://clerk.house.gov/evs/2026/roll357.xml"
  },
  "votes": [
+  {
+   "vote_id": "house-119-2-357",
+   "date": "2026-12-14",
+   "vote": "Yea",
+   "kind": "passage",
+   "question": "On Motion to Suspend the Rules and Pass, as Amended",
+   "result": "Passed",
+   "bill": {
+    "type": "hr",
+    "number": 11373,
+    "label": "H.R. 11373",
+    "id": "hr11373-119"
+   },
+   "totals": {
+    "yea": 355,
+    "nay": 9,
+    "present": 0,
+    "not_voting": 67
+   },
+   "source_url": "https://clerk.house.gov/evs/2026/roll357.xml"
+  },
+  {
+   "vote_id": "house-119-2-356",
+   "date": "2026-12-14",
+   "vote": "Yea",
+   "kind": "passage",
+   "question": "On Motion to Suspend the Rules and Agree",
+   "result": "Passed",
+   "bill": {
+    "type": "hres",
+    "number": 1697,
+    "label": "H.Res. 1697",
+    "id": "hres1697-119"
+   },
+   "totals": {
+    "yea": 358,
+    "nay": 6,
+    "present": 0,
+    "not_voting": 67
+   },
+   "source_url": "https://clerk.house.gov/evs/2026/roll356.xml"
+  },
   {
    "vote_id": "house-119-2-355",
    "date": "2026-12-11",
