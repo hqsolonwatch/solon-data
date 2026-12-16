@@ -14,6 +14,16 @@
     "coverage_end": "11/23/2026"
    },
    {
+    "bioguide": "B000944",
+    "name": "Sherrod Brown",
+    "party": "Democrat",
+    "chamber": "senate",
+    "state": "OH",
+    "district": null,
+    "receipts": 77242027.47,
+    "coverage_end": "11/23/2026"
+   },
+   {
     "bioguide": "K000377",
     "name": "Mark Kelly",
     "party": "Democrat",
@@ -242,16 +252,6 @@
     "district": null,
     "receipts": 2519524.84,
     "coverage_end": "09/30/2026"
-   },
-   {
-    "bioguide": "V000128",
-    "name": "Chris Van Hollen",
-    "party": "Democrat",
-    "chamber": "senate",
-    "state": "MD",
-    "district": null,
-    "receipts": 2503116.41,
-    "coverage_end": "09/30/2026"
    }
   ],
   "senate_republican": [
@@ -263,16 +263,6 @@
     "state": "ME",
     "district": null,
     "receipts": 24288260.55,
-    "coverage_end": "11/23/2026"
-   },
-   {
-    "bioguide": "H001104",
-    "name": "Jon Husted",
-    "party": "Republican",
-    "chamber": "senate",
-    "state": "OH",
-    "district": null,
-    "receipts": 21314581.85,
     "coverage_end": "11/23/2026"
    },
    {
@@ -504,6 +494,16 @@
     "district": null,
     "receipts": 4009215.09,
     "coverage_end": "11/23/2026"
+   },
+   {
+    "bioguide": "M001242",
+    "name": "Bernie Moreno",
+    "party": "Republican",
+    "chamber": "senate",
+    "state": "OH",
+    "district": null,
+    "receipts": 3244299.27,
+    "coverage_end": "09/30/2026"
    }
   ],
   "senate_independent": [

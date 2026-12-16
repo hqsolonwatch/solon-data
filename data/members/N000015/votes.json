@@ -1,27 +1,174 @@
 {
  "bioguide": "N000015",
  "latest_passage_vote": {
-  "vote_id": "house-119-2-357",
-  "date": "2026-12-14",
-  "vote": "Yea",
+  "vote_id": "house-119-2-364",
+  "date": "2026-12-15",
+  "vote": "Nay",
   "kind": "passage",
-  "question": "On Motion to Suspend the Rules and Pass, as Amended",
+  "question": "On Passage",
   "result": "Passed",
   "bill": {
-   "type": "hr",
-   "number": 11373,
-   "label": "H.R. 11373",
-   "id": "hr11373-119"
+   "type": "s",
+   "number": 4668,
+   "label": "S. 4668",
+   "id": "s4668-119"
   },
   "totals": {
-   "yea": 355,
-   "nay": 9,
+   "yea": 218,
+   "nay": 205,
    "present": 0,
-   "not_voting": 67
+   "not_voting": 9
   },
-  "source_url": "https://clerk.house.gov/evs/2026/roll357.xml"
+  "source_url": "https://clerk.house.gov/evs/2026/roll364.xml"
  },
  "votes": [
+  {
+   "vote_id": "house-119-2-364",
+   "date": "2026-12-15",
+   "vote": "Nay",
+   "kind": "passage",
+   "question": "On Passage",
+   "result": "Passed",
+   "bill": {
+    "type": "s",
+    "number": 4668,
+    "label": "S. 4668",
+    "id": "s4668-119"
+   },
+   "totals": {
+    "yea": 218,
+    "nay": 205,
+    "present": 0,
+    "not_voting": 9
+   },
+   "source_url": "https://clerk.house.gov/evs/2026/roll364.xml"
+  },
+  {
+   "vote_id": "house-119-2-363",
+   "date": "2026-12-15",
+   "vote": "Yea",
+   "kind": "procedural",
+   "question": "On Motion to Commit",
+   "result": "Failed",
+   "bill": {
+    "type": "s",
+    "number": 4668,
+    "label": "S. 4668",
+    "id": "s4668-119"
+   },
+   "totals": {
+    "yea": 208,
+    "nay": 209,
+    "present": 0,
+    "not_voting": 14
+   },
+   "source_url": "https://clerk.house.gov/evs/2026/roll363.xml"
+  },
+  {
+   "vote_id": "house-119-2-362",
+   "date": "2026-12-15",
+   "vote": "Nay",
+   "kind": "passage",
+   "question": "On Motion to Suspend the Rules and Agree, as Amended",
+   "result": "Failed",
+   "bill": {
+    "type": "hres",
+    "number": 1696,
+    "label": "H.Res. 1696",
+    "id": "hres1696-119"
+   },
+   "totals": {
+    "yea": 220,
+    "nay": 202,
+    "present": 0,
+    "not_voting": 9
+   },
+   "source_url": "https://clerk.house.gov/evs/2026/roll362.xml"
+  },
+  {
+   "vote_id": "house-119-2-361",
+   "date": "2026-12-15",
+   "vote": "Nay",
+   "kind": "resolution",
+   "question": "On Agreeing to the Resolution",
+   "result": "Passed",
+   "bill": {
+    "type": "hres",
+    "number": 1698,
+    "label": "H.Res. 1698",
+    "id": "hres1698-119"
+   },
+   "totals": {
+    "yea": 213,
+    "nay": 211,
+    "present": 0,
+    "not_voting": 8
+   },
+   "source_url": "https://clerk.house.gov/evs/2026/roll361.xml"
+  },
+  {
+   "vote_id": "house-119-2-360",
+   "date": "2026-12-15",
+   "vote": "Nay",
+   "kind": "procedural",
+   "question": "On Ordering the Previous Question",
+   "result": "Passed",
+   "bill": {
+    "type": "hres",
+    "number": 1698,
+    "label": "H.Res. 1698",
+    "id": "hres1698-119"
+   },
+   "totals": {
+    "yea": 212,
+    "nay": 211,
+    "present": 0,
+    "not_voting": 9
+   },
+   "source_url": "https://clerk.house.gov/evs/2026/roll360.xml"
+  },
+  {
+   "vote_id": "house-119-2-359",
+   "date": "2026-12-15",
+   "vote": "Nay",
+   "kind": "resolution",
+   "question": "On Agreeing to the Resolution",
+   "result": "Failed",
+   "bill": {
+    "type": "hres",
+    "number": 1699,
+    "label": "H.Res. 1699",
+    "id": "hres1699-119"
+   },
+   "totals": {
+    "yea": 212,
+    "nay": 216,
+    "present": 0,
+    "not_voting": 4
+   },
+   "source_url": "https://clerk.house.gov/evs/2026/roll359.xml"
+  },
+  {
+   "vote_id": "house-119-2-358",
+   "date": "2026-12-15",
+   "vote": "Nay",
+   "kind": "procedural",
+   "question": "On Ordering the Previous Question",
+   "result": "Passed",
+   "bill": {
+    "type": "hres",
+    "number": 1699,
+    "label": "H.Res. 1699",
+    "id": "hres1699-119"
+   },
+   "totals": {
+    "yea": 213,
+    "nay": 210,
+    "present": 0,
+    "not_voting": 9
+   },
+   "source_url": "https://clerk.house.gov/evs/2026/roll358.xml"
+  },
   {
    "vote_id": "house-119-2-357",
    "date": "2026-12-14",

@@ -4,8 +4,8 @@
   2025,
   2026
  ],
- "fetched_ts": 1795005379,
- "report_count": 204,
+ "fetched_ts": 1797398155,
+ "report_count": 205,
  "clients": [
   {
    "client": "AMAZON.COM SERVICES LLC",
@@ -377,16 +377,6 @@
    "reports": 2,
    "latest_report_amount": 90000.0,
    "latest_report": "ed978166-4a6a-41a2-9bce-a008b2dc5810",
-   "latest_report_period": "2026 third_quarter",
-   "pac_ids": [],
-   "pac_names": []
-  },
-  {
-   "client": "SAVING COLLEGE SPORTS",
-   "display_name": "Saving College Sports",
-   "reports": 6,
-   "latest_report_amount": 90000.0,
-   "latest_report": "fb9db96c-e69b-477e-9591-3643beba40cd",
    "latest_report_period": "2026 third_quarter",
    "pac_ids": [],
    "pac_names": []
@@ -1014,6 +1004,16 @@
    "latest_report_amount": 10000.0,
    "latest_report": "d3597cb6-a2ef-4d00-8bd1-57a9a9157ebe",
    "latest_report_period": "2026 third_quarter",
+   "pac_ids": [],
+   "pac_names": []
+  },
+  {
+   "client": "SAVING COLLEGE SPORTS",
+   "display_name": "Saving College Sports",
+   "reports": 7,
+   "latest_report_amount": null,
+   "latest_report": "9a281099-97ed-4174-8662-2f3dba74f407",
+   "latest_report_period": "2026 fourth_quarter",
    "pac_ids": [],
    "pac_names": []
   },
@@ -3141,6 +3141,16 @@
    "registrant": "CROSSROADS STRATEGIES, LLC",
    "client": "EXCEL SPORTS MANAGEMENT",
    "url": "https://lda.gov/filings/public/filing/5eafe879-64bb-4c16-a81f-130a04edc134/print/"
+  },
+  {
+   "filing_uuid": "9a281099-97ed-4174-8662-2f3dba74f407",
+   "year": 2026,
+   "period": "fourth_quarter",
+   "posted": "2026-12-10T17:48:51-05:00",
+   "amount": null,
+   "registrant": "OGR",
+   "client": "SAVING COLLEGE SPORTS",
+   "url": "https://lda.gov/filings/public/filing/9a281099-97ed-4174-8662-2f3dba74f407/print/"
   },
   {
    "filing_uuid": "36ace046-0ce8-4e91-ab16-f78e92c93274",
