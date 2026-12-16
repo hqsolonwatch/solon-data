@@ -568,13 +568,13 @@ var ROLLCALLS = {
     [
       "Dec 2026",
       35,
-      28
+      29
     ]
   ],
   "meta": {
     "start": "January 3, 2025",
-    "through": "December 15, 2026",
-    "total": 1693,
+    "through": "December 16, 2026",
+    "total": 1694,
     "election": {
       "date": "November 3, 2026",
       "month": "Nov 2026",
@@ -618,9 +618,9 @@ var SCHEDULE = {
         "url": "https://www.congress.gov/bill/119th-congress/house-bill/1144"
       }
     ],
-    "listed": 40,
+    "listed": 48,
     "source": "docs.house.gov floor schedule",
-    "upcoming": 31,
+    "upcoming": 39,
     "over": false
   },
   "senate": [
