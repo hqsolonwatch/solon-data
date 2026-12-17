@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16",
+ "updated": "2026-12-17",
  "house": [
   {
    "bill": {
@@ -426,7 +426,7 @@
     "label": "H.R. 6703",
     "id": "hr6703-119"
    },
-   "description": "America the Beautiful Act",
+   "description": "Providing for the concurrence by the House in the Senate amendment to H.R. 6703, with amendments. (America the Beautiful Act)",
    "category": "",
    "week_of": "2026-12-14"
   },
@@ -470,7 +470,7 @@
     "label": "H.R. 11424",
     "id": "hr11424-119"
    },
-   "description": "Water Resources Development Act of 2026",
+   "description": "Water Resources Development Act of 2026, as amended",
    "category": "",
    "week_of": "2026-12-14"
   },
@@ -487,12 +487,12 @@
   },
   {
    "bill": {
-    "type": "hr",
-    "number": 11245,
-    "label": "H.R. 11245",
-    "id": "hr11245-119"
+    "type": "s",
+    "number": 1353,
+    "label": "S. 1353",
+    "id": "s1353-119"
    },
-   "description": "Foreign Intelligence Accountability Act, as amended",
+   "description": "Foreign Intelligence Accountability Act",
    "category": "",
    "week_of": "2026-12-14"
   },
@@ -504,6 +504,28 @@
     "id": "s5985-119"
    },
    "description": "Export Import Bank Reauthorization of 2027",
+   "category": "",
+   "week_of": "2026-12-14"
+  },
+  {
+   "bill": {
+    "type": "s",
+    "number": 6019,
+    "label": "S. 6019",
+    "id": "s6019-119"
+   },
+   "description": "James T. Woods Community Safety Act",
+   "category": "",
+   "week_of": "2026-12-14"
+  },
+  {
+   "bill": {
+    "type": "hr",
+    "number": 8730,
+    "label": "H.R. 8730",
+    "id": "hr8730-119"
+   },
+   "description": "Connected Vehicle Security Act of 2026",
    "category": "",
    "week_of": "2026-12-14"
   },

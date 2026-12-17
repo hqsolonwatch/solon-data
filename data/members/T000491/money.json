@@ -2254,64 +2254,64 @@
    ]
   ],
   "donor_states": {
-   "itemized_total": 3621633.0,
+   "itemized_total": 3709829.02,
    "home_state": "CA",
-   "home_state_total": 2167391.82,
+   "home_state_total": 2231269.96,
    "home_state_share": 60,
    "top": [
     {
      "state": "CA",
      "state_full": "California",
-     "total": 2167391.82,
-     "count": 5238
+     "total": 2231269.96,
+     "count": 5483
     },
     {
      "state": "NY",
      "state_full": "New York",
-     "total": 244035.43,
-     "count": 255
+     "total": 244045.43,
+     "count": 256
     },
     {
      "state": "MA",
      "state_full": "Massachusetts",
-     "total": 241410.27,
-     "count": 350
+     "total": 242075.27,
+     "count": 355
     },
     {
      "state": "IL",
      "state_full": "Illinois",
-     "total": 155079.24,
-     "count": 257
+     "total": 160907.57,
+     "count": 265
     },
     {
      "state": "MD",
      "state_full": "Maryland",
-     "total": 130733.55,
-     "count": 184
+     "total": 131268.55,
+     "count": 186
     },
     {
      "state": "DC",
      "state_full": "District Of Columbia",
-     "total": 104412.19,
-     "count": 179
+     "total": 104419.33,
+     "count": 180
     },
     {
      "state": "TX",
      "state_full": "Texas",
-     "total": 93048.35,
-     "count": 64
+     "total": 93058.35,
+     "count": 65
     },
     {
      "state": "VA",
      "state_full": "Virginia",
-     "total": 80131.12,
-     "count": 145
+     "total": 84651.12,
+     "count": 148
     },
     {
      "state": "FL",
      "state_full": "Florida",
-     "total": 62919.21,
-     "count": 118
+     "total": 62954.21,
+     "count": 119
     },
     {
      "state": "CO",
@@ -2350,6 +2350,11 @@
      "count": 13
     },
     {
+     "employer": "ANDURIL INDUSTRIES INC",
+     "total": 14000.0,
+     "count": 4
+    },
+    {
      "employer": "ANTHROPIC PBC",
      "total": 13000.0,
      "count": 4
@@ -2365,12 +2370,7 @@
      "count": 3
     },
     {
-     "employer": "THE CARLYLE GROUP INC",
-     "total": 10500.0,
-     "count": 3
-    },
-    {
-     "employer": "ANDURIL INDUSTRIES INC",
+     "employer": "SANDERSON J. RAY DEVELOPMENT",
      "total": 10500.0,
      "count": 3
     }
@@ -2378,7 +2378,7 @@
    "note": "Itemized donations from individuals (over $200), grouped by the employer donors listed, as spelled in FEC records. Retired, self-employed and not-employed entries are left out."
   }
  },
- "detail_fetched_ts": 1796907386.2015693,
+ "detail_fetched_ts": 1797527766.5791013,
  "sources": {
   "summary": "FEC candidate summary file (weball)",
   "pac_contributions": "FEC contributions from committees to candidates (pas2), direct and in-kind contributions; outside spending from independent expenditures in the same file",

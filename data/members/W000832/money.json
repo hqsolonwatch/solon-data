@@ -294,10 +294,10 @@
   "committee_name": "DR. AISHA WAHAB FOR CONGRESS",
   "coverage_start": "2026-01-01T00:00:00",
   "coverage_end": "2026-11-23T00:00:00",
-  "receipts": 1297345.43,
+  "receipts": 1307345.43,
   "amounts": {
    "individuals_200_or_less": 133066.2,
-   "individuals_over_200": 844853.23,
+   "individuals_over_200": 854853.23,
    "pacs_and_parties": 279483.03,
    "candidate_own": 38500.0,
    "transfers_from_authorized": 0.0,
@@ -310,11 +310,11 @@
    ],
    [
     "Individuals giving more than $200",
-    65
+    66
    ],
    [
     "PACs and party committees",
-    22
+    21
    ],
    [
     "Candidate’s own money",
@@ -403,17 +403,12 @@
      "count": 3
     },
     {
-     "employer": "ADVANCED MICRO DEVICES (AMD)",
+     "employer": "AMIR NATHOO",
      "total": 7000.0,
      "count": 2
     },
     {
-     "employer": "RIPPLE LABS, INC.",
-     "total": 7000.0,
-     "count": 2
-    },
-    {
-     "employer": "CAVIUM",
+     "employer": "EPLANET CAPITAL",
      "total": 7000.0,
      "count": 2
     },
@@ -423,17 +418,22 @@
      "count": 2
     },
     {
+     "employer": "RIPPLE LABS, INC.",
+     "total": 7000.0,
+     "count": 2
+    },
+    {
+     "employer": "ADVANCED MICRO DEVICES (AMD)",
+     "total": 7000.0,
+     "count": 2
+    },
+    {
+     "employer": "CAVIUM",
+     "total": 7000.0,
+     "count": 2
+    },
+    {
      "employer": "OPERATIVO",
-     "total": 7000.0,
-     "count": 2
-    },
-    {
-     "employer": "AMIR NATHOO",
-     "total": 7000.0,
-     "count": 2
-    },
-    {
-     "employer": "EPLANET CAPITAL",
      "total": 7000.0,
      "count": 2
     },
@@ -446,7 +446,7 @@
    "note": "Itemized donations from individuals (over $200), grouped by the employer donors listed, as spelled in FEC records. Retired, self-employed and not-employed entries are left out."
   }
  },
- "detail_fetched_ts": 1796907386.2015693,
+ "detail_fetched_ts": 1797527766.5791013,
  "sources": {
   "summary": "FEC candidate summary file (weball)",
   "pac_contributions": "FEC contributions from committees to candidates (pas2), direct and in-kind contributions; outside spending from independent expenditures in the same file",

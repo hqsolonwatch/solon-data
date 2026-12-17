@@ -672,28 +672,28 @@
    ]
   ],
   "donor_states": {
-   "itemized_total": 102826.88,
+   "itemized_total": 105045.63,
    "home_state": "IN",
-   "home_state_total": 71871.72,
-   "home_state_share": 70,
+   "home_state_total": 72471.72,
+   "home_state_share": 69,
    "top": [
     {
      "state": "IN",
      "state_full": "Indiana",
-     "total": 71871.72,
-     "count": 94
+     "total": 72471.72,
+     "count": 97
     },
     {
      "state": "CA",
      "state_full": "California",
-     "total": 7439.25,
-     "count": 26
+     "total": 7463.0,
+     "count": 27
     },
     {
      "state": "NC",
      "state_full": "North Carolina",
-     "total": 5500.0,
-     "count": 3
+     "total": 7000.0,
+     "count": 4
     },
     {
      "state": "NH",
@@ -716,8 +716,8 @@
     {
      "state": "FL",
      "state_full": "Florida",
-     "total": 1739.03,
-     "count": 11
+     "total": 1834.03,
+     "count": 12
     },
     {
      "state": "VA",
@@ -748,9 +748,9 @@
      "count": 3
     },
     {
-     "employer": "GAYLOR ELECTRIC, INC.",
+     "employer": "NICOSON FARMING INC",
      "total": 3500.0,
-     "count": 1
+     "count": 2
     },
     {
      "employer": "BOSE MCKINNEY  EVANS",
@@ -758,9 +758,9 @@
      "count": 1
     },
     {
-     "employer": "NICOSON FARMING INC",
+     "employer": "GAYLOR ELECTRIC, INC.",
      "total": 3500.0,
-     "count": 2
+     "count": 1
     },
     {
      "employer": "A10 ASSOCIATES",
@@ -788,7 +788,7 @@
      "count": 4
     },
     {
-     "employer": "RHEUMATOLOGY INDIANA",
+     "employer": "RJL SOLUTIONS",
      "total": 1500.0,
      "count": 1
     }
@@ -796,7 +796,7 @@
    "note": "Itemized donations from individuals (over $200), grouped by the employer donors listed, as spelled in FEC records. Retired, self-employed and not-employed entries are left out."
   }
  },
- "detail_fetched_ts": 1796907386.2015693,
+ "detail_fetched_ts": 1797527766.5791013,
  "sources": {
   "summary": "FEC candidate summary file (weball)",
   "pac_contributions": "FEC contributions from committees to candidates (pas2), direct and in-kind contributions; outside spending from independent expenditures in the same file",

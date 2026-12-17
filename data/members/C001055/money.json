@@ -929,28 +929,28 @@
    ]
   ],
   "donor_states": {
-   "itemized_total": 677876.06,
+   "itemized_total": 683061.06,
    "home_state": "HI",
-   "home_state_total": 206337.46,
+   "home_state_total": 206687.46,
    "home_state_share": 30,
    "top": [
     {
      "state": "HI",
      "state_full": "Hawaii",
-     "total": 206337.46,
-     "count": 233
+     "total": 206687.46,
+     "count": 235
     },
     {
      "state": "CA",
      "state_full": "California",
-     "total": 86085.0,
-     "count": 51
+     "total": 87620.0,
+     "count": 54
     },
     {
      "state": "VA",
      "state_full": "Virginia",
-     "total": 82025.0,
-     "count": 57
+     "total": 82525.0,
+     "count": 58
     },
     {
      "state": "NY",
@@ -985,8 +985,8 @@
     {
      "state": "AZ",
      "state_full": "Arizona",
-     "total": 10500.0,
-     "count": 3
+     "total": 10800.0,
+     "count": 4
     },
     {
      "state": "NV",
@@ -1025,9 +1025,14 @@
      "count": 4
     },
     {
-     "employer": "SUTHERLAND CAPITAL MGMT, INC.",
+     "employer": "DOWLING COMPANY, INC.",
      "total": 7000.0,
      "count": 2
+    },
+    {
+     "employer": "WALLACE THEATERS MGMT CORP",
+     "total": 7000.0,
+     "count": 3
     },
     {
      "employer": "PETERSON MANAGEMENT LLC",
@@ -1035,25 +1040,20 @@
      "count": 2
     },
     {
-     "employer": "RAFT LLC",
+     "employer": "HUNT COMPANIES, INC.",
      "total": 7000.0,
      "count": 2
     },
     {
-     "employer": "DOWLING COMPANY, INC.",
+     "employer": "PACIFIC MARINE AND SUPPLY COMP",
      "total": 7000.0,
-     "count": 2
-    },
-    {
-     "employer": "BESSEMER VENTURE CAPITAL",
-     "total": 7000.0,
-     "count": 2
+     "count": 3
     }
    ],
    "note": "Itemized donations from individuals (over $200), grouped by the employer donors listed, as spelled in FEC records. Retired, self-employed and not-employed entries are left out."
   }
  },
- "detail_fetched_ts": 1796907386.2015693,
+ "detail_fetched_ts": 1797527766.5791013,
  "sources": {
   "summary": "FEC candidate summary file (weball)",
   "pac_contributions": "FEC contributions from committees to candidates (pas2), direct and in-kind contributions; outside spending from independent expenditures in the same file",

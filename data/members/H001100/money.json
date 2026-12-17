@@ -4,14 +4,14 @@
  "cycle": 2026,
  "candidate_id": "H4CO03357",
  "summary": {
-  "receipts": 4542120.0,
+  "receipts": 4539120.0,
   "individual_contributions": 2431876.73,
-  "pac_contributions": 850600.55,
+  "pac_contributions": 847600.55,
   "party_contributions": 4349.0,
   "candidate_contributions": 0.0,
   "candidate_loans": 0.0,
   "transfers_from_authorized": 1157760.32,
-  "cash_on_hand": 112943.94,
+  "cash_on_hand": 110063.94,
   "coverage_end": "11/23/2026"
  },
  "pac_contributions": [
@@ -1406,11 +1406,11 @@
   "committee_name": "JEFF HURD FOR CONGRESS",
   "coverage_start": "2025-01-01T00:00:00",
   "coverage_end": "2026-11-23T00:00:00",
-  "receipts": 4542120.0,
+  "receipts": 4539120.0,
   "amounts": {
    "individuals_200_or_less": 97545.08,
    "individuals_over_200": 2334331.65,
-   "pacs_and_parties": 854949.55,
+   "pacs_and_parties": 851949.55,
    "candidate_own": 0.0,
    "transfers_from_authorized": 1157760.32,
    "other_receipts": 84757.29
@@ -1525,12 +1525,12 @@
      "count": 7
     },
     {
-     "employer": "FULL CIRCLE",
+     "employer": "ULINE",
      "total": 14000.0,
      "count": 4
     },
     {
-     "employer": "ULINE",
+     "employer": "FULL CIRCLE",
      "total": 14000.0,
      "count": 4
     },
@@ -1540,14 +1540,14 @@
      "count": 4
     },
     {
-     "employer": "MOUNTAIN PACIFIC PROPERTIES",
-     "total": 14000.0,
-     "count": 3
-    },
-    {
      "employer": "SHAW CONSTRUCTION",
      "total": 14000.0,
      "count": 4
+    },
+    {
+     "employer": "MOUNTAIN PACIFIC PROPERTIES",
+     "total": 14000.0,
+     "count": 3
     },
     {
      "employer": "ENSTROM CANDIES",
@@ -1558,7 +1558,7 @@
    "note": "Itemized donations from individuals (over $200), grouped by the employer donors listed, as spelled in FEC records. Retired, self-employed and not-employed entries are left out."
   }
  },
- "detail_fetched_ts": 1796907386.2015693,
+ "detail_fetched_ts": 1797527766.5791013,
  "sources": {
   "summary": "FEC candidate summary file (weball)",
   "pac_contributions": "FEC contributions from committees to candidates (pas2), direct and in-kind contributions; outside spending from independent expenditures in the same file",

@@ -170,47 +170,47 @@ var MEMBERS = [
     "name": "Rep. Katherine Clark",
     "role": "U.S. House, Massachusetts District 5",
     "vote": {
-      "bill": "S. 4668",
-      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/4668",
-      "title": "Protect College Sports Act of 2026",
-      "summary": "Sets rules for name, image and likeness (NIL) deals for college athletes, caps sports agent fees at 5 percent, and gives schools and conferences a limited antitrust exemption to sell some media rights together.",
+      "bill": "H.R. 7273",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/7273",
+      "title": "NASA Reauthorization Act of 2026",
+      "summary": "Reauthorizes through FY2027 the programs and activities of the National Aeronautics and Space Administration (NASA).",
       "points": [],
       "replaced": null,
-      "cast": "Nay",
-      "result": "Passed 218 to 205",
-      "date": "December 15, 2026",
-      "source": "clerk.house.gov, roll call 364, 2026"
+      "cast": "Yea",
+      "result": "Passed 413 to 10",
+      "date": "December 16, 2026",
+      "source": "clerk.house.gov, roll call 377, 2026"
     },
     "lobbying": {
       "cycle": "2026 cycle",
       "groups": [
         [
-          "Amazon",
-          10000,
-          4490000
-        ],
-        [
-          "National Association of Broadcasters",
-          10100,
+          "The Boeing Company",
+          9000,
           2700000
         ],
         [
-          "Charter Communications",
+          "Northrop Grumman",
           10000,
-          2230000
+          2190000
         ],
         [
-          "Entertainment Software Association",
-          0,
-          1370000
+          "Blue Origin",
+          1000,
+          510000
         ],
         [
-          "AFL-CIO",
+          "L3harris Technologies",
           0,
-          920000
+          510000
+        ],
+        [
+          "Relativity Space",
+          0,
+          470000
         ]
       ],
-      "source": "Lobbying reports naming this bill, filed under the Lobbying Disclosure Act (lda.gov). Shown: up to 5 groups with a federal PAC, ranked by the amount on their latest report naming the bill. Lobbying amounts are that report's total, across all issues. Donations: FEC contributions from committees to candidates, 2025 to 2026, from each group's PAC: Amazon (C00360354); National Association of Broadcasters (C00009985); Charter Communications (C00426775); Entertainment Software Association (C00439216); AFL-CIO (C00003806)"
+      "source": "Lobbying reports naming this bill, filed under the Lobbying Disclosure Act (lda.gov). Shown: up to 5 groups with a federal PAC, ranked by the amount on their latest report naming the bill. Lobbying amounts are that report's total, across all issues. Donations: FEC contributions from committees to candidates, 2025 to 2026, from each group's PAC: The Boeing Company (C00142711); Northrop Grumman (C00088591); Blue Origin (C00557793); L3harris Technologies (C00100321); Relativity Space (C00856013)"
     }
   },
   {
@@ -220,47 +220,47 @@ var MEMBERS = [
     "name": "Rep. Tom Emmer",
     "role": "U.S. House, Minnesota District 6",
     "vote": {
-      "bill": "S. 4668",
-      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/4668",
-      "title": "Protect College Sports Act of 2026",
-      "summary": "Sets rules for name, image and likeness (NIL) deals for college athletes, caps sports agent fees at 5 percent, and gives schools and conferences a limited antitrust exemption to sell some media rights together.",
+      "bill": "H.R. 7273",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/7273",
+      "title": "NASA Reauthorization Act of 2026",
+      "summary": "Reauthorizes through FY2027 the programs and activities of the National Aeronautics and Space Administration (NASA).",
       "points": [],
       "replaced": null,
       "cast": "Yea",
-      "result": "Passed 218 to 205",
-      "date": "December 15, 2026",
-      "source": "clerk.house.gov, roll call 364, 2026"
+      "result": "Passed 413 to 10",
+      "date": "December 16, 2026",
+      "source": "clerk.house.gov, roll call 377, 2026"
     },
     "lobbying": {
       "cycle": "2026 cycle",
       "groups": [
         [
-          "Amazon",
+          "The Boeing Company",
           10000,
-          4490000
-        ],
-        [
-          "National Association of Broadcasters",
-          0,
           2700000
         ],
         [
-          "Charter Communications",
+          "Northrop Grumman",
           10000,
-          2230000
+          2190000
         ],
         [
-          "Entertainment Software Association",
+          "Blue Origin",
           0,
-          1370000
+          510000
         ],
         [
-          "AFL-CIO",
+          "L3harris Technologies",
+          2500,
+          510000
+        ],
+        [
+          "Relativity Space",
           0,
-          920000
+          470000
         ]
       ],
-      "source": "Lobbying reports naming this bill, filed under the Lobbying Disclosure Act (lda.gov). Shown: up to 5 groups with a federal PAC, ranked by the amount on their latest report naming the bill. Lobbying amounts are that report's total, across all issues. Donations: FEC contributions from committees to candidates, 2025 to 2026, from each group's PAC: Amazon (C00360354); National Association of Broadcasters (C00009985); Charter Communications (C00426775); Entertainment Software Association (C00439216); AFL-CIO (C00003806)"
+      "source": "Lobbying reports naming this bill, filed under the Lobbying Disclosure Act (lda.gov). Shown: up to 5 groups with a federal PAC, ranked by the amount on their latest report naming the bill. Lobbying amounts are that report's total, across all issues. Donations: FEC contributions from committees to candidates, 2025 to 2026, from each group's PAC: The Boeing Company (C00142711); Northrop Grumman (C00088591); Blue Origin (C00557793); L3harris Technologies (C00100321); Relativity Space (C00856013)"
     }
   }
 ];
@@ -567,14 +567,14 @@ var ROLLCALLS = {
     ],
     [
       "Dec 2026",
-      35,
-      29
+      51,
+      34
     ]
   ],
   "meta": {
     "start": "January 3, 2025",
-    "through": "December 16, 2026",
-    "total": 1694,
+    "through": "December 17, 2026",
+    "total": 1715,
     "election": {
       "date": "November 3, 2026",
       "month": "Nov 2026",
@@ -585,7 +585,7 @@ var ROLLCALLS = {
 };
 
 var SCHEDULE = {
-  "updated": "2026-12-16",
+  "updated": "2026-12-17",
   "house": {
     "week": "December 14",
     "rows": [
@@ -611,16 +611,16 @@ var SCHEDULE = {
         "url": "https://www.congress.gov/bill/119th-congress/senate-bill/1744"
       },
       {
-        "bill": "H.R. 1144",
-        "title": "Frederick Douglass Trafficking Victims Prevention and Protection Reauthorization Act of…",
+        "bill": "H.R. 255",
+        "title": "To name the Department of Veterans Affairs community-based outpatient clinic in Lubbock…",
         "status": "Coming up",
         "roll": null,
-        "url": "https://www.congress.gov/bill/119th-congress/house-bill/1144"
+        "url": "https://www.congress.gov/bill/119th-congress/house-bill/255"
       }
     ],
-    "listed": 48,
+    "listed": 50,
     "source": "docs.house.gov floor schedule",
-    "upcoming": 39,
+    "upcoming": 28,
     "over": false
   },
   "senate": [

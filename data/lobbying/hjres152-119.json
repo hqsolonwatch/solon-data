@@ -1,0 +1,56 @@
+{
+ "bill": "hjres152-119",
+ "filing_years": [
+  2025,
+  2026
+ ],
+ "fetched_ts": 1797528854,
+ "report_count": 3,
+ "clients": [
+  {
+   "client": "AMERICANS FOR CITIZEN VOTING",
+   "display_name": "Americans for Citizen Voting",
+   "reports": 3,
+   "latest_report_amount": 80000.0,
+   "latest_report": "59f76390-f406-4141-830e-d3896d8babb1",
+   "latest_report_period": "2026 third_quarter",
+   "pac_ids": [],
+   "pac_names": []
+  }
+ ],
+ "groups_shown": [],
+ "rule": "Groups shown: up to 5 groups that have a federal PAC, ranked by the lobbying amount on their latest report naming the bill.",
+ "filings": [
+  {
+   "filing_uuid": "63e20f0b-e181-4e96-a593-77db64d0c5c7",
+   "year": 2026,
+   "period": "first_quarter",
+   "posted": "2026-04-17T17:45:51-04:00",
+   "amount": 80000.0,
+   "registrant": "BROWNSTEIN HYATT FARBER SCHRECK, LLP",
+   "client": "AMERICANS FOR CITIZEN VOTING",
+   "url": "https://lda.gov/filings/public/filing/63e20f0b-e181-4e96-a593-77db64d0c5c7/print/"
+  },
+  {
+   "filing_uuid": "cc4231f0-ae01-49d0-9436-b105ce951894",
+   "year": 2026,
+   "period": "second_quarter",
+   "posted": "2026-07-16T13:01:07-04:00",
+   "amount": 80000.0,
+   "registrant": "BROWNSTEIN HYATT FARBER SCHRECK, LLP",
+   "client": "AMERICANS FOR CITIZEN VOTING",
+   "url": "https://lda.gov/filings/public/filing/cc4231f0-ae01-49d0-9436-b105ce951894/print/"
+  },
+  {
+   "filing_uuid": "59f76390-f406-4141-830e-d3896d8babb1",
+   "year": 2026,
+   "period": "third_quarter",
+   "posted": "2026-10-16T11:06:22-04:00",
+   "amount": 80000.0,
+   "registrant": "BROWNSTEIN HYATT FARBER SCHRECK, LLP",
+   "client": "AMERICANS FOR CITIZEN VOTING",
+   "url": "https://lda.gov/filings/public/filing/59f76390-f406-4141-830e-d3896d8babb1/print/"
+  }
+ ],
+ "source": "Lobbying Disclosure Act reports, lda.gov; PACs from the FEC committee file"
+}

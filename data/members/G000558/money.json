@@ -3425,8 +3425,8 @@
   },
   {
    "committee_id": "C00952564",
-   "name": "X-ENERGY INC. EMPLOYEE PAC",
-   "connected_org": "X-ENERGY, INC.",
+   "name": "X-ENERGY EMPLOYEE PAC",
+   "connected_org": null,
    "total": 2000.0
   },
   {
@@ -4055,8 +4055,8 @@
   },
   {
    "committee_id": "C00778308",
-   "name": "SOUTHERN STATES PAC",
-   "connected_org": null,
+   "name": "WARHORSE PAC (FORMERLY SOUTHERN STATES PAC)",
+   "connected_org": "KELLY",
    "total": 1000.0
   },
   {
@@ -4308,34 +4308,34 @@
    ]
   ],
   "donor_states": {
-   "itemized_total": 2529321.66,
+   "itemized_total": 2547592.17,
    "home_state": "KY",
-   "home_state_total": 427594.2,
+   "home_state_total": 430344.2,
    "home_state_share": 17,
    "top": [
     {
      "state": "KY",
      "state_full": "Kentucky",
-     "total": 427594.2,
-     "count": 352
+     "total": 430344.2,
+     "count": 354
     },
     {
      "state": "VA",
      "state_full": "Virginia",
-     "total": 363582.99,
-     "count": 252
+     "total": 366103.5,
+     "count": 255
     },
     {
      "state": "DC",
      "state_full": "District Of Columbia",
-     "total": 312162.68,
-     "count": 227
+     "total": 315662.68,
+     "count": 229
     },
     {
      "state": "CA",
      "state_full": "California",
-     "total": 220634.58,
-     "count": 79
+     "total": 224134.58,
+     "count": 80
     },
     {
      "state": "TX",
@@ -4352,14 +4352,14 @@
     {
      "state": "FL",
      "state_full": "Florida",
-     "total": 111414.85,
-     "count": 69
+     "total": 112414.85,
+     "count": 70
     },
     {
      "state": "MD",
      "state_full": "Maryland",
-     "total": 76173.06,
-     "count": 56
+     "total": 76673.06,
+     "count": 57
     },
     {
      "state": "WA",
@@ -4432,7 +4432,7 @@
    "note": "Itemized donations from individuals (over $200), grouped by the employer donors listed, as spelled in FEC records. Retired, self-employed and not-employed entries are left out."
   }
  },
- "detail_fetched_ts": 1796907386.2015693,
+ "detail_fetched_ts": 1797527766.5791013,
  "sources": {
   "summary": "FEC candidate summary file (weball)",
   "pac_contributions": "FEC contributions from committees to candidates (pas2), direct and in-kind contributions; outside spending from independent expenditures in the same file",

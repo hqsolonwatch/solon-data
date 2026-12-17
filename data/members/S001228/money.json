@@ -1211,16 +1211,16 @@
    ]
   ],
   "donor_states": {
-   "itemized_total": 1046491.7,
+   "itemized_total": 1071861.45,
    "home_state": "KS",
-   "home_state_total": 903469.32,
-   "home_state_share": 86,
+   "home_state_total": 928839.07,
+   "home_state_share": 87,
    "top": [
     {
      "state": "KS",
      "state_full": "Kansas",
-     "total": 903469.32,
-     "count": 934
+     "total": 928839.07,
+     "count": 981
     },
     {
      "state": "MO",
@@ -1302,6 +1302,11 @@
      "count": 5
     },
     {
+     "employer": "THE MONARCH CEMENT COMPANY",
+     "total": 7750.0,
+     "count": 6
+    },
+    {
      "employer": "PRETECH CORPORATION",
      "total": 7231.4,
      "count": 4
@@ -1312,30 +1317,25 @@
      "count": 4
     },
     {
+     "employer": "BASYS",
+     "total": 7000.0,
+     "count": 2
+    },
+    {
+     "employer": "SILVER LAKE BANK",
+     "total": 7000.0,
+     "count": 2
+    },
+    {
      "employer": "FOCUS WORKFORCES",
      "total": 7000.0,
      "count": 5
-    },
-    {
-     "employer": "CROSSLAND COMPANIES",
-     "total": 7000.0,
-     "count": 2
-    },
-    {
-     "employer": "MURFIN, INC.",
-     "total": 7000.0,
-     "count": 5
-    },
-    {
-     "employer": "MILLER'S PROFESSIONAL IMAGING",
-     "total": 7000.0,
-     "count": 2
     }
    ],
    "note": "Itemized donations from individuals (over $200), grouped by the employer donors listed, as spelled in FEC records. Retired, self-employed and not-employed entries are left out."
   }
  },
- "detail_fetched_ts": 1796907386.2015693,
+ "detail_fetched_ts": 1797527766.5791013,
  "sources": {
   "summary": "FEC candidate summary file (weball)",
   "pac_contributions": "FEC contributions from committees to candidates (pas2), direct and in-kind contributions; outside spending from independent expenditures in the same file",

@@ -1525,16 +1525,16 @@
    ]
   ],
   "donor_states": {
-   "itemized_total": 1079115.05,
+   "itemized_total": 1116944.5,
    "home_state": "AR",
-   "home_state_total": 479846.5,
-   "home_state_share": 44,
+   "home_state_total": 507121.5,
+   "home_state_share": 45,
    "top": [
     {
      "state": "AR",
      "state_full": "Arkansas",
-     "total": 479846.5,
-     "count": 410
+     "total": 507121.5,
+     "count": 446
     },
     {
      "state": "VA",
@@ -1575,8 +1575,8 @@
     {
      "state": "NY",
      "state_full": "New York",
-     "total": 35019.8,
-     "count": 12
+     "total": 39529.7,
+     "count": 16
     },
     {
      "state": "MD",
@@ -1587,8 +1587,8 @@
     {
      "state": "OK",
      "state_full": "Oklahoma",
-     "total": 18300.0,
-     "count": 8
+     "total": 21800.0,
+     "count": 9
     }
    ],
    "note": "Itemized donations from individuals (over $200), by the donor's state."
@@ -1612,8 +1612,13 @@
     },
     {
      "employer": "TYSON FOODS",
-     "total": 18500.0,
-     "count": 11
+     "total": 19000.0,
+     "count": 12
+    },
+    {
+     "employer": "W&W AFCO STEEL",
+     "total": 17750.0,
+     "count": 7
     },
     {
      "employer": "MCKEE FOODS CORPORATION",
@@ -1626,22 +1631,17 @@
      "count": 9
     },
     {
-     "employer": "W&W AFCO STEEL",
-     "total": 13700.0,
-     "count": 4
-    },
-    {
      "employer": "LINDSEY & ASSOCIATES",
      "total": 11738.17,
      "count": 11
     },
     {
-     "employer": "APOLLO GLOBAL MANAGEMENT",
+     "employer": "RUNWAY GROUP LLC",
      "total": 10500.0,
      "count": 3
     },
     {
-     "employer": "RUNWAY GROUP LLC",
+     "employer": "APOLLO GLOBAL MANAGEMENT",
      "total": 10500.0,
      "count": 3
     }
@@ -1649,7 +1649,7 @@
    "note": "Itemized donations from individuals (over $200), grouped by the employer donors listed, as spelled in FEC records. Retired, self-employed and not-employed entries are left out."
   }
  },
- "detail_fetched_ts": 1796907386.2015693,
+ "detail_fetched_ts": 1797527766.5791013,
  "sources": {
   "summary": "FEC candidate summary file (weball)",
   "pac_contributions": "FEC contributions from committees to candidates (pas2), direct and in-kind contributions; outside spending from independent expenditures in the same file",

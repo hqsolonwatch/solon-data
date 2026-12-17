@@ -686,70 +686,70 @@
    ]
   ],
   "donor_states": {
-   "itemized_total": 1532736.35,
+   "itemized_total": 1546991.4,
    "home_state": "FL",
-   "home_state_total": 634183.12,
+   "home_state_total": 638909.55,
    "home_state_share": 41,
    "top": [
     {
      "state": "FL",
      "state_full": "Florida",
-     "total": 634183.12,
-     "count": 7062
+     "total": 638909.55,
+     "count": 7227
     },
     {
      "state": "CA",
      "state_full": "California",
-     "total": 276612.7,
-     "count": 3410
+     "total": 278473.32,
+     "count": 3500
     },
     {
      "state": "NY",
      "state_full": "New York",
-     "total": 96209.07,
-     "count": 1344
+     "total": 97242.07,
+     "count": 1377
     },
     {
      "state": "IL",
      "state_full": "Illinois",
-     "total": 62600.98,
-     "count": 481
+     "total": 63977.98,
+     "count": 491
     },
     {
      "state": "MA",
      "state_full": "Massachusetts",
-     "total": 60955.5,
-     "count": 497
+     "total": 61189.5,
+     "count": 505
     },
     {
      "state": "DC",
      "state_full": "District Of Columbia",
-     "total": 53812.0,
-     "count": 207
+     "total": 53917.0,
+     "count": 211
     },
     {
      "state": "WA",
      "state_full": "Washington",
-     "total": 29928.75,
-     "count": 734
+     "total": 30285.75,
+     "count": 757
     },
     {
      "state": "CT",
      "state_full": "Connecticut",
-     "total": 27333.35,
-     "count": 299
+     "total": 27520.85,
+     "count": 310
     },
     {
      "state": "TX",
      "state_full": "Texas",
-     "total": 25500.51,
-     "count": 630
+     "total": 25781.51,
+     "count": 642
     },
     {
      "state": "VA",
      "state_full": "Virginia",
-     "total": 20235.5,
-     "count": 386
+     "total": 20375.5,
+     "count": 392
     }
    ],
    "note": "Itemized donations from individuals (over $200), by the donor's state."
@@ -768,21 +768,16 @@
     },
     {
      "employer": "LOSEY PLLC",
-     "total": 7432.0,
-     "count": 18
+     "total": 7459.0,
+     "count": 19
     },
     {
-     "employer": "TRUSTLY, INC.",
+     "employer": "LINKEDIN",
      "total": 7000.0,
      "count": 2
     },
     {
-     "employer": "NBC",
-     "total": 7000.0,
-     "count": 2
-    },
-    {
-     "employer": "BADIA SPICES",
+     "employer": "SPOTLIGHT POWER LLC",
      "total": 7000.0,
      "count": 2
     },
@@ -792,7 +787,17 @@
      "count": 2
     },
     {
-     "employer": "LINKEDIN",
+     "employer": "EVERGREEN WEALTH",
+     "total": 7000.0,
+     "count": 2
+    },
+    {
+     "employer": "BODEEN MUSIC AND SOUND DESIGN LLC",
+     "total": 7000.0,
+     "count": 2
+    },
+    {
+     "employer": "BADIA SPICES",
      "total": 7000.0,
      "count": 2
     },
@@ -800,17 +805,12 @@
      "employer": "BUCHANAN INGERSOLL & ROONEY",
      "total": 7000.0,
      "count": 3
-    },
-    {
-     "employer": "EVERGREEN WEALTH",
-     "total": 7000.0,
-     "count": 2
     }
    ],
    "note": "Itemized donations from individuals (over $200), grouped by the employer donors listed, as spelled in FEC records. Retired, self-employed and not-employed entries are left out."
   }
  },
- "detail_fetched_ts": 1796907386.2015693,
+ "detail_fetched_ts": 1797527766.5791013,
  "sources": {
   "summary": "FEC candidate summary file (weball)",
   "pac_contributions": "FEC contributions from committees to candidates (pas2), direct and in-kind contributions; outside spending from independent expenditures in the same file",

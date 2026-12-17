@@ -334,46 +334,58 @@
    ]
   ],
   "donor_states": {
-   "itemized_total": 947221.5,
+   "itemized_total": 1009798.53,
    "home_state": "IN",
-   "home_state_total": 421736.1,
-   "home_state_share": 45,
+   "home_state_total": 437631.1,
+   "home_state_share": 43,
    "top": [
     {
      "state": "IN",
      "state_full": "Indiana",
-     "total": 421736.1,
-     "count": 635
-    },
-    {
-     "state": "FL",
-     "state_full": "Florida",
-     "total": 100077.0,
-     "count": 109
+     "total": 437631.1,
+     "count": 669
     },
     {
      "state": "TX",
      "state_full": "Texas",
-     "total": 97837.0,
-     "count": 208
+     "total": 111537.0,
+     "count": 218
+    },
+    {
+     "state": "FL",
+     "state_full": "Florida",
+     "total": 110777.0,
+     "count": 113
     },
     {
      "state": "CA",
      "state_full": "California",
-     "total": 36543.0,
-     "count": 210
+     "total": 37496.0,
+     "count": 218
     },
     {
      "state": "NY",
      "state_full": "New York",
-     "total": 33846.0,
-     "count": 80
+     "total": 34021.0,
+     "count": 83
+    },
+    {
+     "state": "MA",
+     "state_full": "Massachusetts",
+     "total": 23915.0,
+     "count": 55
     },
     {
      "state": "PA",
      "state_full": "Pennsylvania",
-     "total": 22555.0,
-     "count": 123
+     "total": 23375.0,
+     "count": 128
+    },
+    {
+     "state": "CT",
+     "state_full": "Connecticut",
+     "total": 21730.0,
+     "count": 25
     },
     {
      "state": "DC",
@@ -382,22 +394,10 @@
      "count": 3
     },
     {
-     "state": "CT",
-     "state_full": "Connecticut",
-     "total": 20730.0,
-     "count": 24
-    },
-    {
      "state": "IL",
      "state_full": "Illinois",
-     "total": 16152.0,
-     "count": 119
-    },
-    {
-     "state": "MA",
-     "state_full": "Massachusetts",
-     "total": 13465.0,
-     "count": 51
+     "total": 16352.0,
+     "count": 122
     }
    ],
    "note": "Itemized donations from individuals (over $200), by the donor's state."
@@ -406,13 +406,23 @@
    "top": [
     {
      "employer": "INDIANA SPINE GROUP",
-     "total": 47500.0,
-     "count": 26
+     "total": 57000.0,
+     "count": 29
     },
     {
      "employer": "PRIME STONE GROUP, LLC",
      "total": 14000.0,
      "count": 4
+    },
+    {
+     "employer": "MPOWERHEALTH",
+     "total": 10500.0,
+     "count": 2
+    },
+    {
+     "employer": "A10 ASSOCIATES",
+     "total": 10300.0,
+     "count": 3
     },
     {
      "employer": "THE MEGA COMPANY",
@@ -425,40 +435,30 @@
      "count": 3
     },
     {
-     "employer": "MPOWERHEALTH",
-     "total": 7500.0,
-     "count": 1
-    },
-    {
      "employer": "BOOTH DERMATOLOGY",
      "total": 7500.0,
      "count": 3
     },
     {
-     "employer": "BOWEN ENGINEERING",
-     "total": 7000.0,
-     "count": 6
-    },
-    {
-     "employer": "DAWES FRETZIN DERMATOLOGY",
-     "total": 7000.0,
-     "count": 1
-    },
-    {
-     "employer": "GOODMAN CAMPBELL BRAIN AND SPINE / NOR",
+     "employer": "ISG",
      "total": 7000.0,
      "count": 2
     },
     {
-     "employer": "FAST FOOD SYSTEMS, INC.",
+     "employer": "EKF MANAGEMENT",
      "total": 7000.0,
-     "count": 2
+     "count": 3
+    },
+    {
+     "employer": "CORNERSTONE  INDUSTRIES CORP",
+     "total": 7000.0,
+     "count": 3
     }
    ],
    "note": "Itemized donations from individuals (over $200), grouped by the employer donors listed, as spelled in FEC records. Retired, self-employed and not-employed entries are left out."
   }
  },
- "detail_fetched_ts": 1796907386.2015693,
+ "detail_fetched_ts": 1797527766.5791013,
  "sources": {
   "summary": "FEC candidate summary file (weball)",
   "pac_contributions": "FEC contributions from committees to candidates (pas2), direct and in-kind contributions; outside spending from independent expenditures in the same file",

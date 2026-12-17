@@ -137,8 +137,8 @@
   },
   {
    "committee_id": "C00778308",
-   "name": "SOUTHERN STATES PAC",
-   "connected_org": null,
+   "name": "WARHORSE PAC (FORMERLY SOUTHERN STATES PAC)",
+   "connected_org": "KELLY",
    "total": 1000.0
   },
   {
@@ -226,34 +226,46 @@
    ]
   ],
   "donor_states": {
-   "itemized_total": 395807.94,
+   "itemized_total": 501451.98,
    "home_state": "AZ",
-   "home_state_total": 280585.91,
-   "home_state_share": 71,
+   "home_state_total": 360300.48,
+   "home_state_share": 72,
    "top": [
     {
      "state": "AZ",
      "state_full": "Arizona",
-     "total": 280585.91,
-     "count": 380
+     "total": 360300.48,
+     "count": 598
     },
     {
      "state": "TX",
      "state_full": "Texas",
-     "total": 37883.08,
-     "count": 41
+     "total": 42328.49,
+     "count": 64
     },
     {
      "state": "CA",
      "state_full": "California",
-     "total": 31194.52,
-     "count": 38
+     "total": 37689.17,
+     "count": 67
     },
     {
      "state": "VA",
      "state_full": "Virginia",
-     "total": 17098.93,
-     "count": 15
+     "total": 18212.41,
+     "count": 19
+    },
+    {
+     "state": "KS",
+     "state_full": "Kansas",
+     "total": 8500.0,
+     "count": 2
+    },
+    {
+     "state": "NV",
+     "state_full": "Nevada",
+     "total": 5500.0,
+     "count": 4
     },
     {
      "state": "DC",
@@ -262,34 +274,22 @@
      "count": 3
     },
     {
-     "state": "NV",
-     "state_full": "Nevada",
-     "total": 5000.0,
-     "count": 3
+     "state": "FL",
+     "state_full": "Florida",
+     "total": 4915.0,
+     "count": 16
+    },
+    {
+     "state": "IL",
+     "state_full": "Illinois",
+     "total": 4640.25,
+     "count": 10
     },
     {
      "state": "MD",
      "state_full": "Maryland",
      "total": 4500.0,
      "count": 4
-    },
-    {
-     "state": "IL",
-     "state_full": "Illinois",
-     "total": 4460.25,
-     "count": 7
-    },
-    {
-     "state": "FL",
-     "state_full": "Florida",
-     "total": 4090.0,
-     "count": 8
-    },
-    {
-     "state": "OK",
-     "state_full": "Oklahoma",
-     "total": 1500.0,
-     "count": 2
     }
    ],
    "note": "Itemized donations from individuals (over $200), by the donor's state."
@@ -298,8 +298,18 @@
    "top": [
     {
      "employer": "SELF - EMPLOYED",
-     "total": 14629.1,
-     "count": 18
+     "total": 17437.25,
+     "count": 24
+    },
+    {
+     "employer": "UNITED STATES ANTIMONY CORPORATION",
+     "total": 9100.0,
+     "count": 5
+    },
+    {
+     "employer": "HSL PROPERTIES INC",
+     "total": 8800.0,
+     "count": 4
     },
     {
      "employer": "DELTA FRESH",
@@ -307,7 +317,7 @@
      "count": 3
     },
     {
-     "employer": "MARWEST SERVICES",
+     "employer": "EL DORADO HOLDINGS",
      "total": 7000.0,
      "count": 2
     },
@@ -317,7 +327,7 @@
      "count": 3
     },
     {
-     "employer": "HCSS",
+     "employer": "NOGALES PROPERTY MANAGEMENT",
      "total": 7000.0,
      "count": 2
     },
@@ -327,22 +337,12 @@
      "count": 2
     },
     {
-     "employer": "CAS",
+     "employer": "SAFTI",
      "total": 7000.0,
-     "count": 2
+     "count": 5
     },
     {
-     "employer": "BAKER HOSTETLER",
-     "total": 7000.0,
-     "count": 2
-    },
-    {
-     "employer": "BILL LUKE DODGE CHRYSLER JEEP",
-     "total": 7000.0,
-     "count": 2
-    },
-    {
-     "employer": "EL DORADO HOLDINGS",
+     "employer": "HCSS",
      "total": 7000.0,
      "count": 2
     }
@@ -350,7 +350,7 @@
    "note": "Itemized donations from individuals (over $200), grouped by the employer donors listed, as spelled in FEC records. Retired, self-employed and not-employed entries are left out."
   }
  },
- "detail_fetched_ts": 1796907386.2015693,
+ "detail_fetched_ts": 1797527766.5791013,
  "sources": {
   "summary": "FEC candidate summary file (weball)",
   "pac_contributions": "FEC contributions from committees to candidates (pas2), direct and in-kind contributions; outside spending from independent expenditures in the same file",
