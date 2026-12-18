@@ -688,8 +688,8 @@
   "coverage_end": "2026-11-23T00:00:00",
   "receipts": 1779902.19,
   "amounts": {
-   "individuals_200_or_less": 733167.39,
-   "individuals_over_200": 667508.78,
+   "individuals_200_or_less": 715487.63,
+   "individuals_over_200": 685188.54,
    "pacs_and_parties": 333005.0,
    "candidate_own": 0.0,
    "transfers_from_authorized": 22158.65,
@@ -698,11 +698,11 @@
   "types": [
    [
     "Individuals giving $200 or less",
-    42
+    41
    ],
    [
     "Individuals giving more than $200",
-    39
+    40
    ],
    [
     "PACs and party committees",
@@ -795,17 +795,7 @@
      "count": 8
     },
     {
-     "employer": "MINISTRY PRESBYTERIAN CHURCH",
-     "total": 7000.0,
-     "count": 2
-    },
-    {
      "employer": "HUNTER ENGINEERING",
-     "total": 7000.0,
-     "count": 2
-    },
-    {
-     "employer": "KEMMERER MANAGEMENT CORP",
      "total": 7000.0,
      "count": 2
     },
@@ -815,14 +805,24 @@
      "count": 2
     },
     {
-     "employer": "MA TRADERS",
-     "total": 7000.0,
-     "count": 7
-    },
-    {
      "employer": "FITBRAZIL",
      "total": 7000.0,
      "count": 3
+    },
+    {
+     "employer": "MINISTRY PRESBYTERIAN CHURCH",
+     "total": 7000.0,
+     "count": 2
+    },
+    {
+     "employer": "KEMMERER MANAGEMENT CORP",
+     "total": 7000.0,
+     "count": 2
+    },
+    {
+     "employer": "MA TRADERS",
+     "total": 7000.0,
+     "count": 7
     },
     {
      "employer": "SPACEX",
@@ -838,7 +838,7 @@
    "note": "Itemized donations from individuals (over $200), grouped by the employer donors listed, as spelled in FEC records. Retired, self-employed and not-employed entries are left out."
   }
  },
- "detail_fetched_ts": 1796993323.0116527,
+ "detail_fetched_ts": 1797612686.6199558,
  "sources": {
   "summary": "FEC candidate summary file (weball)",
   "pac_contributions": "FEC contributions from committees to candidates (pas2), direct and in-kind contributions; outside spending from independent expenditures in the same file",

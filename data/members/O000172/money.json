@@ -160,70 +160,70 @@
    ]
   ],
   "donor_states": {
-   "itemized_total": 12655602.48,
+   "itemized_total": 12944981.8,
    "home_state": "NY",
-   "home_state_total": 1564703.93,
+   "home_state_total": 1601748.41,
    "home_state_share": 12,
    "top": [
     {
      "state": "CA",
      "state_full": "California",
-     "total": 3018761.99,
-     "count": 88623
+     "total": 3088190.5,
+     "count": 91091
     },
     {
      "state": "NY",
      "state_full": "New York",
-     "total": 1564703.93,
-     "count": 43766
+     "total": 1601748.41,
+     "count": 45094
     },
     {
      "state": "WA",
      "state_full": "Washington",
-     "total": 690231.32,
-     "count": 21613
+     "total": 706482.76,
+     "count": 22251
     },
     {
      "state": "MA",
      "state_full": "Massachusetts",
-     "total": 637568.33,
-     "count": 18236
+     "total": 650105.59,
+     "count": 18742
     },
     {
      "state": "TX",
      "state_full": "Texas",
-     "total": 535467.4,
-     "count": 16349
+     "total": 545761.23,
+     "count": 16807
     },
     {
      "state": "FL",
      "state_full": "Florida",
-     "total": 498530.86,
-     "count": 16565
+     "total": 514988.17,
+     "count": 17002
     },
     {
      "state": "OR",
      "state_full": "Oregon",
-     "total": 398463.61,
-     "count": 13163
+     "total": 407163.72,
+     "count": 13524
     },
     {
      "state": "IL",
      "state_full": "Illinois",
-     "total": 385223.25,
-     "count": 12233
+     "total": 392995.5,
+     "count": 12587
     },
     {
      "state": "PA",
      "state_full": "Pennsylvania",
-     "total": 367874.85,
-     "count": 11754
+     "total": 377541.45,
+     "count": 12103
     },
     {
      "state": "CO",
      "state_full": "Colorado",
-     "total": 329834.97,
-     "count": 9611
+     "total": 336860.58,
+     "count": 9901
     }
    ],
    "note": "Itemized donations from individuals (over $200), by the donor's state."
@@ -232,28 +232,28 @@
    "top": [
     {
      "employer": "GOOGLE",
-     "total": 48949.25,
-     "count": 885
+     "total": 49461.75,
+     "count": 907
     },
     {
      "employer": "MICROSOFT",
-     "total": 20109.0,
-     "count": 420
+     "total": 20349.0,
+     "count": 431
     },
     {
      "employer": "APPLE",
-     "total": 14163.13,
-     "count": 188
+     "total": 14285.13,
+     "count": 193
     },
     {
      "employer": "AMAZON",
-     "total": 12803.75,
-     "count": 306
+     "total": 14012.75,
+     "count": 318
     },
     {
      "employer": "NYU",
-     "total": 12695.0,
-     "count": 153
+     "total": 12735.0,
+     "count": 155
     },
     {
      "employer": "NVIDIA CORPORATION",
@@ -262,29 +262,29 @@
     },
     {
      "employer": "COLUMBIA UNIVERSITY",
-     "total": 11685.39,
-     "count": 364
+     "total": 12090.39,
+     "count": 379
     },
     {
      "employer": "APPLE INC",
-     "total": 11390.0,
-     "count": 199
+     "total": 11505.0,
+     "count": 205
     },
     {
      "employer": "META",
-     "total": 10870.0,
-     "count": 154
+     "total": 11070.0,
+     "count": 159
     },
     {
      "employer": "UNIVERSITY OF CALIFORNIA",
-     "total": 10097.25,
-     "count": 225
+     "total": 10349.25,
+     "count": 231
     }
    ],
    "note": "Itemized donations from individuals (over $200), grouped by the employer donors listed, as spelled in FEC records. Retired, self-employed and not-employed entries are left out."
   }
  },
- "detail_fetched_ts": 1796993323.0116527,
+ "detail_fetched_ts": 1797612686.6199558,
  "sources": {
   "summary": "FEC candidate summary file (weball)",
   "pac_contributions": "FEC contributions from committees to candidates (pas2), direct and in-kind contributions; outside spending from independent expenditures in the same file",

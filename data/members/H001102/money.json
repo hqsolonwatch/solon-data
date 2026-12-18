@@ -137,40 +137,40 @@
    ]
   ],
   "donor_states": {
-   "itemized_total": 821180.78,
+   "itemized_total": 906282.53,
    "home_state": "NC",
-   "home_state_total": 694195.9,
+   "home_state_total": 767254.23,
    "home_state_share": 85,
    "top": [
     {
      "state": "NC",
      "state_full": "North Carolina",
-     "total": 694195.9,
-     "count": 624
+     "total": 767254.23,
+     "count": 669
     },
     {
      "state": "SC",
      "state_full": "South Carolina",
-     "total": 30322.06,
-     "count": 23
+     "total": 37332.47,
+     "count": 26
     },
     {
      "state": "NY",
      "state_full": "New York",
-     "total": 20150.79,
-     "count": 17
+     "total": 23650.79,
+     "count": 18
     },
     {
      "state": "TN",
      "state_full": "Tennessee",
-     "total": 17407.09,
-     "count": 89
+     "total": 17407.19,
+     "count": 90
     },
     {
      "state": "TX",
      "state_full": "Texas",
-     "total": 16830.54,
-     "count": 141
+     "total": 16875.34,
+     "count": 143
     },
     {
      "state": "AZ",
@@ -181,14 +181,14 @@
     {
      "state": "CA",
      "state_full": "California",
-     "total": 5946.87,
-     "count": 114
+     "total": 6164.3,
+     "count": 121
     },
     {
      "state": "IL",
      "state_full": "Illinois",
-     "total": 4906.01,
-     "count": 26
+     "total": 4918.01,
+     "count": 29
     },
     {
      "state": "DC",
@@ -199,8 +199,8 @@
     {
      "state": "FL",
      "state_full": "Florida",
-     "total": 3783.56,
-     "count": 75
+     "total": 4027.24,
+     "count": 84
     }
    ],
    "note": "Itemized donations from individuals (over $200), by the donor's state."
@@ -214,8 +214,8 @@
     },
     {
      "employer": "NO EMPLOYER",
-     "total": 21500.0,
-     "count": 11
+     "total": 23000.0,
+     "count": 12
     },
     {
      "employer": "NJR GROUP",
@@ -228,14 +228,19 @@
      "count": 6
     },
     {
+     "employer": "HORNE HEATING AND AIR CONDITIONING",
+     "total": 9000.0,
+     "count": 4
+    },
+    {
      "employer": "COX BROTHERS FARMS",
      "total": 7500.0,
      "count": 6
     },
     {
-     "employer": "YAGER GROUP",
+     "employer": "CAPITAL AUTOMOTIVE",
      "total": 7000.0,
-     "count": 2
+     "count": 4
     },
     {
      "employer": "FALLING OAK",
@@ -243,25 +248,20 @@
      "count": 10
     },
     {
-     "employer": "BLACKSTONE",
+     "employer": "GILLESPIE PROPERTIES",
      "total": 7000.0,
      "count": 3
     },
     {
-     "employer": "SIDES CONTRACTING CO., INC.",
+     "employer": "MAXWELL GROUP, INC.",
      "total": 7000.0,
      "count": 4
-    },
-    {
-     "employer": "FIRST INDUSTRIAL BUILDINGS & LAND",
-     "total": 7000.0,
-     "count": 3
     }
    ],
    "note": "Itemized donations from individuals (over $200), grouped by the employer donors listed, as spelled in FEC records. Retired, self-employed and not-employed entries are left out."
   }
  },
- "detail_fetched_ts": 1796993323.0116527,
+ "detail_fetched_ts": 1797612686.6199558,
  "sources": {
   "summary": "FEC candidate summary file (weball)",
   "pac_contributions": "FEC contributions from committees to candidates (pas2), direct and in-kind contributions; outside spending from independent expenditures in the same file",

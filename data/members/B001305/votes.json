@@ -1,27 +1,90 @@
 {
  "bioguide": "B001305",
  "latest_passage_vote": {
-  "vote_id": "senate-119-2-294",
-  "date": "2026-12-07",
+  "vote_id": "senate-119-2-317",
+  "date": "2026-12-18",
   "vote": "Yea",
   "kind": "passage",
-  "question": "On the Resolution",
-  "result": "Resolution Agreed to (51-43)",
+  "question": "On Passage of the Bill",
+  "result": "Bill Passed (88-9)",
   "bill": {
-   "type": "sres",
-   "number": 979,
-   "label": "S.Res. 979",
-   "id": "sres979-119"
+   "type": "hr",
+   "number": 11270,
+   "label": "H.R. 11270",
+   "id": "hr11270-119"
   },
   "totals": {
-   "yea": 51,
-   "nay": 43,
+   "yea": 88,
+   "nay": 9,
    "present": 0,
-   "not_voting": 6
+   "not_voting": 3
   },
-  "source_url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00294.xml"
+  "source_url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00317.xml"
  },
  "votes": [
+  {
+   "vote_id": "senate-119-2-317",
+   "date": "2026-12-18",
+   "vote": "Yea",
+   "kind": "passage",
+   "question": "On Passage of the Bill",
+   "result": "Bill Passed (88-9)",
+   "bill": {
+    "type": "hr",
+    "number": 11270,
+    "label": "H.R. 11270",
+    "id": "hr11270-119"
+   },
+   "totals": {
+    "yea": 88,
+    "nay": 9,
+    "present": 0,
+    "not_voting": 3
+   },
+   "source_url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00317.xml"
+  },
+  {
+   "vote_id": "senate-119-2-316",
+   "date": "2026-12-17",
+   "vote": "Yea",
+   "kind": "final_action",
+   "question": "On Overriding the Veto",
+   "result": "Veto Overridden (98-1, 2/3 majority required)",
+   "bill": {
+    "type": "hr",
+    "number": 185,
+    "label": "H.R. 185",
+    "id": "hr185-119"
+   },
+   "totals": {
+    "yea": 98,
+    "nay": 1,
+    "present": 0,
+    "not_voting": 1
+   },
+   "source_url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00316.xml"
+  },
+  {
+   "vote_id": "senate-119-2-315",
+   "date": "2026-12-17",
+   "vote": "Yea",
+   "kind": "cloture",
+   "question": "On the Cloture Motion",
+   "result": "Cloture Motion Agreed to (92-7, 3/5 majority required)",
+   "bill": {
+    "type": "hr",
+    "number": 11270,
+    "label": "H.R. 11270",
+    "id": "hr11270-119"
+   },
+   "totals": {
+    "yea": 92,
+    "nay": 7,
+    "present": 0,
+    "not_voting": 1
+   },
+   "source_url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00315.xml"
+  },
   {
    "vote_id": "senate-119-2-314",
    "date": "2026-12-16",

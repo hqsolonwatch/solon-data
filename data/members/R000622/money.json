@@ -1606,70 +1606,70 @@
    ]
   ],
   "donor_states": {
-   "itemized_total": 4372284.51,
+   "itemized_total": 4465930.47,
    "home_state": "NY",
-   "home_state_total": 2170684.7,
+   "home_state_total": 2226335.28,
    "home_state_share": 50,
    "top": [
     {
      "state": "NY",
      "state_full": "New York",
-     "total": 2170684.7,
-     "count": 7718
+     "total": 2226335.28,
+     "count": 8047
     },
     {
      "state": "CA",
      "state_full": "California",
-     "total": 522808.01,
-     "count": 872
+     "total": 527373.01,
+     "count": 890
     },
     {
      "state": "MA",
      "state_full": "Massachusetts",
-     "total": 271511.19,
-     "count": 310
+     "total": 274794.35,
+     "count": 323
     },
     {
      "state": "MD",
      "state_full": "Maryland",
-     "total": 204626.13,
-     "count": 295
+     "total": 205551.13,
+     "count": 300
     },
     {
      "state": "DC",
      "state_full": "District Of Columbia",
-     "total": 200082.66,
-     "count": 264
+     "total": 201657.66,
+     "count": 267
     },
     {
      "state": "IL",
      "state_full": "Illinois",
-     "total": 180497.7,
-     "count": 242
+     "total": 185247.7,
+     "count": 247
     },
     {
      "state": "FL",
      "state_full": "Florida",
-     "total": 129998.9,
-     "count": 183
-    },
-    {
-     "state": "NJ",
-     "state_full": "New Jersey",
-     "total": 106332.15,
-     "count": 194
-    },
-    {
-     "state": "CT",
-     "state_full": "Connecticut",
-     "total": 105445.18,
-     "count": 272
+     "total": 137767.9,
+     "count": 190
     },
     {
      "state": "VA",
      "state_full": "Virginia",
-     "total": 103460.56,
-     "count": 173
+     "total": 108685.56,
+     "count": 180
+    },
+    {
+     "state": "CT",
+     "state_full": "Connecticut",
+     "total": 107380.18,
+     "count": 278
+    },
+    {
+     "state": "NJ",
+     "state_full": "New Jersey",
+     "total": 106710.15,
+     "count": 201
     }
    ],
    "note": "Itemized donations from individuals (over $200), by the donor's state."
@@ -1683,8 +1683,8 @@
     },
     {
      "employer": "JENNER & BLOCK, LLP",
-     "total": 38600.0,
-     "count": 36
+     "total": 38850.0,
+     "count": 37
     },
     {
      "employer": "PALANTIR TECHNOLOGIES",
@@ -1692,19 +1692,19 @@
      "count": 12
     },
     {
+     "employer": "CORNELL UNIVERSITY",
+     "total": 24325.5,
+     "count": 218
+    },
+    {
      "employer": "APPLE, INC.",
      "total": 23125.0,
      "count": 13
     },
     {
-     "employer": "CORNELL UNIVERSITY",
-     "total": 22995.5,
-     "count": 207
-    },
-    {
      "employer": "KING & SPALDING, LLP",
-     "total": 19500.0,
-     "count": 13
+     "total": 19525.0,
+     "count": 14
     },
     {
      "employer": "COVINGTON & BURLING, LLP",
@@ -1717,20 +1717,20 @@
      "count": 4
     },
     {
-     "employer": "PAUL, WEISS, RIFKIND, ET AL., LLP",
+     "employer": "JANE STREET GROUP",
      "total": 14000.0,
      "count": 6
     },
     {
-     "employer": "BAIN CAPITAL",
+     "employer": "PAUL, WEISS, RIFKIND, ET AL., LLP",
      "total": 14000.0,
-     "count": 5
+     "count": 6
     }
    ],
    "note": "Itemized donations from individuals (over $200), grouped by the employer donors listed, as spelled in FEC records. Retired, self-employed and not-employed entries are left out."
   }
  },
- "detail_fetched_ts": 1796993323.0116527,
+ "detail_fetched_ts": 1797612686.6199558,
  "sources": {
   "summary": "FEC candidate summary file (weball)",
   "pac_contributions": "FEC contributions from committees to candidates (pas2), direct and in-kind contributions; outside spending from independent expenditures in the same file",

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17",
+ "updated": "2026-12-18",
  "house": [
   {
    "bill": {
@@ -596,19 +596,7 @@
    "week_of": "2026-12-14"
   }
  ],
- "senate": [
-  {
-   "bill": {
-    "type": "hr",
-    "number": 11270,
-    "label": "H.R. 11270",
-    "id": "hr11270-119"
-   },
-   "description": "The Senate voted 83 to 6 on December 14 to end debate on the motion to proceed to the bill. More votes on it are expected.",
-   "category": "expected",
-   "basis": "senate roll call 307"
-  }
- ],
+ "senate": [],
  "sources": {
   "house": "House Majority Leader floor schedule, docs.house.gov",
   "senate": "Expected, not scheduled: Senate roll calls (senate.gov), bill actions (Congress.gov) and the senate.gov floor schedule"

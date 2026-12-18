@@ -750,7 +750,7 @@
   {
    "committee_id": "C00501429",
    "name": "TD BANK US HOLDING COMPANY POLITICAL ACTION COMMITTEE (TD BANK PAC)",
-   "connected_org": "TD BANK US HOLDING COMPANY",
+   "connected_org": null,
    "total": 10000.0
   },
   {
@@ -2850,70 +2850,70 @@
    ]
   ],
   "donor_states": {
-   "itemized_total": 6654837.12,
+   "itemized_total": 6807834.18,
    "home_state": "NY",
-   "home_state_total": 1340935.95,
+   "home_state_total": 1375423.95,
    "home_state_share": 20,
    "top": [
     {
      "state": "NY",
      "state_full": "New York",
-     "total": 1340935.95,
-     "count": 10427
+     "total": 1375423.95,
+     "count": 10703
     },
     {
      "state": "CA",
      "state_full": "California",
-     "total": 1147109.35,
-     "count": 20956
+     "total": 1167385.7,
+     "count": 21598
     },
     {
      "state": "TX",
      "state_full": "Texas",
-     "total": 374179.82,
-     "count": 5555
+     "total": 384583.82,
+     "count": 5705
     },
     {
      "state": "FL",
      "state_full": "Florida",
-     "total": 328309.9,
-     "count": 5466
+     "total": 334524.4,
+     "count": 5607
     },
     {
      "state": "DC",
      "state_full": "District Of Columbia",
-     "total": 323882.92,
-     "count": 900
+     "total": 327200.92,
+     "count": 919
     },
     {
      "state": "MD",
      "state_full": "Maryland",
-     "total": 306377.6,
-     "count": 4076
+     "total": 314133.6,
+     "count": 4221
     },
     {
      "state": "MA",
      "state_full": "Massachusetts",
-     "total": 260616.56,
-     "count": 4373
+     "total": 267809.56,
+     "count": 4489
     },
     {
      "state": "IL",
      "state_full": "Illinois",
-     "total": 226562.36,
-     "count": 2847
+     "total": 232814.86,
+     "count": 2958
     },
     {
      "state": "VA",
      "state_full": "Virginia",
-     "total": 216432.75,
-     "count": 3147
+     "total": 222554.85,
+     "count": 3244
     },
     {
      "state": "PA",
      "state_full": "Pennsylvania",
-     "total": 188178.95,
-     "count": 3680
+     "total": 194476.45,
+     "count": 3788
     }
    ],
    "note": "Itemized donations from individuals (over $200), by the donor's state."
@@ -2922,8 +2922,8 @@
    "top": [
     {
      "employer": "CAPITAL GROUP",
-     "total": 62740.0,
-     "count": 45
+     "total": 62760.0,
+     "count": 46
     },
     {
      "employer": "MARQUIS MANAGEMENT, LLC",
@@ -2956,25 +2956,25 @@
      "count": 19
     },
     {
+     "employer": "TIBER CREEK GROUP",
+     "total": 16000.0,
+     "count": 9
+    },
+    {
      "employer": "AMERICAN UNIVERSITY",
      "total": 14100.0,
      "count": 4
     },
     {
-     "employer": "INTERSYSTEMS CORPORATION",
+     "employer": "ZAREMBA BROWN PLLC",
      "total": 14000.0,
      "count": 4
-    },
-    {
-     "employer": "DAVIDSON KEMPNER",
-     "total": 14000.0,
-     "count": 8
     }
    ],
    "note": "Itemized donations from individuals (over $200), grouped by the employer donors listed, as spelled in FEC records. Retired, self-employed and not-employed entries are left out."
   }
  },
- "detail_fetched_ts": 1796993323.0116527,
+ "detail_fetched_ts": 1797612686.6199558,
  "sources": {
   "summary": "FEC candidate summary file (weball)",
   "pac_contributions": "FEC contributions from committees to candidates (pas2), direct and in-kind contributions; outside spending from independent expenditures in the same file",

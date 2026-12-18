@@ -260,70 +260,70 @@
    ]
   ],
   "donor_states": {
-   "itemized_total": 2205246.93,
+   "itemized_total": 2605311.47,
    "home_state": "MN",
-   "home_state_total": 197344.27,
-   "home_state_share": 9,
+   "home_state_total": 217943.77,
+   "home_state_share": 8,
    "top": [
     {
      "state": "CA",
      "state_full": "California",
-     "total": 525937.88,
-     "count": 8547
-    },
-    {
-     "state": "MN",
-     "state_full": "Minnesota",
-     "total": 197344.27,
-     "count": 3467
+     "total": 600842.88,
+     "count": 9236
     },
     {
      "state": "NY",
      "state_full": "New York",
-     "total": 194962.37,
-     "count": 3949
+     "total": 227290.49,
+     "count": 4266
     },
     {
-     "state": "IL",
-     "state_full": "Illinois",
-     "total": 135291.13,
-     "count": 1553
+     "state": "MN",
+     "state_full": "Minnesota",
+     "total": 217943.77,
+     "count": 3754
     },
     {
      "state": "TX",
      "state_full": "Texas",
-     "total": 133873.39,
-     "count": 1272
+     "total": 149929.89,
+     "count": 1408
+    },
+    {
+     "state": "IL",
+     "state_full": "Illinois",
+     "total": 148856.63,
+     "count": 1677
     },
     {
      "state": "FL",
      "state_full": "Florida",
-     "total": 128833.73,
-     "count": 1573
-    },
-    {
-     "state": "MA",
-     "state_full": "Massachusetts",
-     "total": 86401.14,
-     "count": 1795
-    },
-    {
-     "state": "MD",
-     "state_full": "Maryland",
-     "total": 68656.94,
-     "count": 1116
+     "total": 143908.73,
+     "count": 1702
     },
     {
      "state": "WA",
      "state_full": "Washington",
-     "total": 65662.12,
-     "count": 1887
+     "total": 126517.39,
+     "count": 2105
+    },
+    {
+     "state": "MA",
+     "state_full": "Massachusetts",
+     "total": 109199.14,
+     "count": 1992
+    },
+    {
+     "state": "MD",
+     "state_full": "Maryland",
+     "total": 78440.64,
+     "count": 1223
     },
     {
      "state": "CO",
      "state_full": "Colorado",
-     "total": 61410.33,
-     "count": 722
+     "total": 72147.83,
+     "count": 794
     }
    ],
    "note": "Itemized donations from individuals (over $200), by the donor's state."
@@ -332,18 +332,18 @@
    "top": [
     {
      "employer": "NVIDIA",
-     "total": 12600.0,
-     "count": 13
+     "total": 13600.0,
+     "count": 14
     },
     {
      "employer": "HCA",
-     "total": 10653.13,
-     "count": 16
+     "total": 10778.13,
+     "count": 18
     },
     {
      "employer": "ORACLE CORPORATION",
-     "total": 8999.99,
-     "count": 5
+     "total": 10099.99,
+     "count": 7
     },
     {
      "employer": "RICELAND HEALTHCARE",
@@ -351,17 +351,12 @@
      "count": 4
     },
     {
-     "employer": "FUEL LINE",
-     "total": 7000.0,
-     "count": 2
+     "employer": "SEHC",
+     "total": 7750.0,
+     "count": 5
     },
     {
-     "employer": "ACS/EZ REAL ESTATE",
-     "total": 7000.0,
-     "count": 2
-    },
-    {
-     "employer": "SOTERI",
+     "employer": "APEX GROUP",
      "total": 7000.0,
      "count": 2
     },
@@ -371,12 +366,17 @@
      "count": 2
     },
     {
-     "employer": "SEHC",
+     "employer": "LAW OFFICES OF OMAR KHAWAJA",
      "total": 7000.0,
-     "count": 3
+     "count": 2
     },
     {
-     "employer": "LAW OFFICES OF OMAR KHAWAJA",
+     "employer": "SOTERI",
+     "total": 7000.0,
+     "count": 2
+    },
+    {
+     "employer": "SHOWCASE COMMERCE",
      "total": 7000.0,
      "count": 2
     }
@@ -384,7 +384,7 @@
    "note": "Itemized donations from individuals (over $200), grouped by the employer donors listed, as spelled in FEC records. Retired, self-employed and not-employed entries are left out."
   }
  },
- "detail_fetched_ts": 1796993323.0116527,
+ "detail_fetched_ts": 1797612686.6199558,
  "sources": {
   "summary": "FEC candidate summary file (weball)",
   "pac_contributions": "FEC contributions from committees to candidates (pas2), direct and in-kind contributions; outside spending from independent expenditures in the same file",

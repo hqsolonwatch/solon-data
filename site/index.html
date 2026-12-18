@@ -287,38 +287,40 @@ ol.steps li::before{content:counter(s);font-family:var(--mono);font-size:15px;co
 /* PAGE DATA START */
 var MEMBERS = [
   {
-    "sample": false,
+    "sample": true,
     "party": "Democrat",
     "chamber": "senate",
     "name": "Sen. Jon Ossoff",
     "role": "U.S. Senator, Georgia",
     "vote": {
-      "bill": "H.J.Res. 213",
-      "url": "https://www.congress.gov/bill/119th-congress/house-joint-resolution/213",
-      "title": "Providing for congressional disapproval under chapter 8 of title 5, United States Code, of the rule issued by the Environmental Protection Agency relating to the \"California State Nonroad Engine Pollution Control Standards; Commercial Harbor Craft Regulations; Notice of Decision\".",
-      "summary": "Revokes the partial authorization granted to the California Air Resources Board (CARB) to amend its Commercial Harbor Craft regulation.",
+      "bill": "H.R. 11270",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/11270",
+      "title": "Farm, Food, and National Security Act of 2026",
+      "summary": "(commonly known as the farm bill) reauthorizes through FY2031 and modifies Department of Agriculture programs that address commodity support, conservation, trade and international food aid, nutrition assistance, farm credit, rural development, research and extension activities, forestry, energy, horticulture, crop…",
       "points": [],
       "replaced": null,
-      "cast": "Nay",
-      "result": "Passed 50 to 39",
-      "date": "December 3, 2026",
-      "source": "senate.gov, roll call vote 291, 119th Congress, session 2"
+      "cast": "Yea",
+      "result": "Passed 88 to 9",
+      "date": "December 18, 2026",
+      "source": "senate.gov, roll call vote 317, 119th Congress, session 2"
     },
     "lobbying": {
       "cycle": "2026 cycle",
       "groups": [
         [
-          "Phillips 66",
-          0,
-          1280000
+          "[Organization A]",
+          0
         ],
         [
-          "League of Conservation Voters",
-          1000,
-          220000
+          "[Organization B]",
+          0
+        ],
+        [
+          "[Organization C]",
+          0
         ]
       ],
-      "source": "Lobbying reports naming this bill, filed under the Lobbying Disclosure Act (lda.gov). Shown: up to 5 groups with a federal PAC, ranked by the amount on their latest report naming the bill. Lobbying amounts are that report's total, across all issues. Donations: FEC contributions from committees to candidates, 2025 to 2026, from each group's PAC: Phillips 66 (C00513549); League of Conservation Voters (C00252940)"
+      "source": "[Lobbying source]"
     },
     "money": {
       "cycle": "2026 cycle",
@@ -369,38 +371,40 @@ var MEMBERS = [
     }
   },
   {
-    "sample": false,
+    "sample": true,
     "party": "Republican",
     "chamber": "senate",
     "name": "Sen. Susan Collins",
     "role": "U.S. Senator, Maine",
     "vote": {
-      "bill": "H.J.Res. 213",
-      "url": "https://www.congress.gov/bill/119th-congress/house-joint-resolution/213",
-      "title": "Providing for congressional disapproval under chapter 8 of title 5, United States Code, of the rule issued by the Environmental Protection Agency relating to the \"California State Nonroad Engine Pollution Control Standards; Commercial Harbor Craft Regulations; Notice of Decision\".",
-      "summary": "Revokes the partial authorization granted to the California Air Resources Board (CARB) to amend its Commercial Harbor Craft regulation.",
+      "bill": "H.R. 11270",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/11270",
+      "title": "Farm, Food, and National Security Act of 2026",
+      "summary": "(commonly known as the farm bill) reauthorizes through FY2031 and modifies Department of Agriculture programs that address commodity support, conservation, trade and international food aid, nutrition assistance, farm credit, rural development, research and extension activities, forestry, energy, horticulture, crop…",
       "points": [],
       "replaced": null,
       "cast": "Yea",
-      "result": "Passed 50 to 39",
-      "date": "December 3, 2026",
-      "source": "senate.gov, roll call vote 291, 119th Congress, session 2"
+      "result": "Passed 88 to 9",
+      "date": "December 18, 2026",
+      "source": "senate.gov, roll call vote 317, 119th Congress, session 2"
     },
     "lobbying": {
       "cycle": "2026 cycle",
       "groups": [
         [
-          "Phillips 66",
-          10000,
-          1280000
+          "[Organization A]",
+          0
         ],
         [
-          "League of Conservation Voters",
-          0,
-          220000
+          "[Organization B]",
+          0
+        ],
+        [
+          "[Organization C]",
+          0
         ]
       ],
-      "source": "Lobbying reports naming this bill, filed under the Lobbying Disclosure Act (lda.gov). Shown: up to 5 groups with a federal PAC, ranked by the amount on their latest report naming the bill. Lobbying amounts are that report's total, across all issues. Donations: FEC contributions from committees to candidates, 2025 to 2026, from each group's PAC: Phillips 66 (C00513549); League of Conservation Voters (C00252940)"
+      "source": "[Lobbying source]"
     },
     "money": {
       "cycle": "2026 cycle",
@@ -855,13 +859,13 @@ var ROLLCALLS = {
     [
       "Dec 2026",
       51,
-      34
+      37
     ]
   ],
   "meta": {
     "start": "January 3, 2025",
-    "through": "December 17, 2026",
-    "total": 1715,
+    "through": "December 18, 2026",
+    "total": 1718,
     "election": {
       "date": "November 3, 2026",
       "month": "Nov 2026",
@@ -872,7 +876,7 @@ var ROLLCALLS = {
 };
 
 var SCHEDULE = {
-  "updated": "2026-12-17",
+  "updated": "2026-12-18",
   "house": {
     "week": "December 14",
     "rows": [
@@ -910,31 +914,15 @@ var SCHEDULE = {
     "upcoming": 28,
     "over": false
   },
-  "senate": [
+  "senate": [],
+  "senate_recent": [
     {
       "bill": "H.R. 11270",
       "title": "Farm, Food, and National Security Act of 2026",
       "url": "https://www.congress.gov/bill/119th-congress/house-bill/11270",
-      "note": "The Senate voted 83 to 6 on December 14 to end debate on the motion to proceed to the bill. More votes on it are expected.",
-      "status": "Expected"
-    }
-  ],
-  "senate_recent": [
-    {
-      "bill": "H.J.Res. 213",
-      "title": "Providing for congressional disapproval under chapter 8 of title 5, United States Code, of the rule issued by the Environmental Protection Agency relating to the \"California State Nonroad Engine Pollution Control Standards; Commercial Harbor Craft Regulations; Notice of Decision\".",
-      "url": "https://www.congress.gov/bill/119th-congress/house-joint-resolution/213",
-      "status": "Passed 50 to 39",
-      "date": "December 3, 2026",
-      "roll": 291
-    },
-    {
-      "bill": "H.J.Res. 210",
-      "title": "Providing for congressional disapproval under chapter 8 of title 5, United States Code, of the rule submitted by the Environmental Protection Agency relating to \"California State Nonroad Engine Pollution Control Standards; Ocean-Going Vessels At-Berth; Notice of Decision\".",
-      "url": "https://www.congress.gov/bill/119th-congress/house-joint-resolution/210",
-      "status": "Passed 51 to 46",
-      "date": "December 3, 2026",
-      "roll": 288
+      "status": "Passed 88 to 9",
+      "date": "December 18, 2026",
+      "roll": 317
     }
   ]
 };

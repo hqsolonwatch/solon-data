@@ -828,7 +828,7 @@
   {
    "committee_id": "C00501429",
    "name": "TD BANK US HOLDING COMPANY POLITICAL ACTION COMMITTEE (TD BANK PAC)",
-   "connected_org": "TD BANK US HOLDING COMPANY",
+   "connected_org": null,
    "total": 4000.0
   },
   {
@@ -1488,7 +1488,7 @@
   {
    "committee_id": "C00490474",
    "name": "INSURED RETIREMENT INSTITUTE POLITICAL ACTION COMMITTEE (IRI PAC)",
-   "connected_org": null,
+   "connected_org": "INSURED RETIREMENT INSTITUTE",
    "total": 2500.0
   },
   {
@@ -3084,7 +3084,7 @@
    "note": "Itemized donations from individuals (over $200), grouped by the employer donors listed, as spelled in FEC records. Retired, self-employed and not-employed entries are left out."
   }
  },
- "detail_fetched_ts": 1796993323.0116527,
+ "detail_fetched_ts": 1797612686.6199558,
  "sources": {
   "summary": "FEC candidate summary file (weball)",
   "pac_contributions": "FEC contributions from committees to candidates (pas2), direct and in-kind contributions; outside spending from independent expenditures in the same file",
