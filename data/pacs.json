@@ -3100,8 +3100,8 @@
   },
   {
    "id": "C00101204",
-   "name": "NATIONAL FISHERIES INSTITUTE (FISHPAC)",
-   "connected_org": "NATIONAL FISHERIES INSTITUTE",
+   "name": "NATION SEAFOOD ASSOCIATION (FISHPAC)",
+   "connected_org": "NATIONAL SEAFOOD ASSOCIATION",
    "org_type": "T",
    "type": "Q",
    "designation": "B"
@@ -4469,7 +4469,7 @@
   {
    "id": "C00135855",
    "name": "DIAMONDBACK ENERGY, INC. POLITICAL ACTION COMMITTEE (DIAMONDBACK ENERGY PAC)",
-   "connected_org": null,
+   "connected_org": "DIAMONDBACK ENERGY, INC.",
    "org_type": "C",
    "type": "Q",
    "designation": "U"
@@ -11253,7 +11253,7 @@
   {
    "id": "C00337733",
    "name": "MASON TENDERS DISTRICT COUNCIL OF GREATER NEW YORK & LI PAC - FEDERAL",
-   "connected_org": "LIUNA PAC",
+   "connected_org": "LABORERS' INTERNATIONAL UNION OF NORTH AMERICA (LIUNA) PAC",
    "org_type": "L",
    "type": "Q",
    "designation": "U"
@@ -14292,8 +14292,8 @@
   },
   {
    "id": "C00388819",
-   "name": "PHARMACEUTICAL CARE MANAGEMENT ASSOCIATION POLITICAL ACTION COMMITTEE (PCMA PAC)",
-   "connected_org": "PHARMACEUTICAL CARE MANAGEMENT ASSOCIATION",
+   "name": "PHARMACY BENEFITS ALLIANCE, INC. POLITICAL ACTION COMMITTEE (PBA PAC)",
+   "connected_org": "PHARMACY BENEFITS ALLIANCE, INC.",
    "org_type": "T",
    "type": "N",
    "designation": "B"
@@ -17493,7 +17493,7 @@
   {
    "id": "C00432617",
    "name": "GENERATION BLUE",
-   "connected_org": "NONE",
+   "connected_org": null,
    "org_type": null,
    "type": "Q",
    "designation": "D"
@@ -43467,6 +43467,38 @@
    "designation": "U"
   },
   {
+   "id": "C00800182",
+   "name": "VALLEYCRAT",
+   "connected_org": "VILLEGAS",
+   "org_type": null,
+   "type": "N",
+   "designation": "D"
+  },
+  {
+   "id": "C00800183",
+   "name": "KEEP PLOWIN PAC, INC",
+   "connected_org": "NONE",
+   "org_type": null,
+   "type": "O",
+   "designation": "U"
+  },
+  {
+   "id": "C00800184",
+   "name": "PIKES PAC",
+   "connected_org": "KILLIN",
+   "org_type": null,
+   "type": "N",
+   "designation": "D"
+  },
+  {
+   "id": "C00800186",
+   "name": "SCALE AI, INC. PAC (SCALE PAC)",
+   "connected_org": "SCALE AI, INC.",
+   "org_type": "C",
+   "type": "N",
+   "designation": "B"
+  },
+  {
    "id": "C00800227",
    "name": "DC STATEHOOD PAC",
    "connected_org": null,
@@ -50695,7 +50727,7 @@
    "name": "AEVEX HOLDING LLC PAC (AEVEX PAC)",
    "connected_org": null,
    "org_type": "C",
-   "type": "N",
+   "type": "Q",
    "designation": "U"
   },
   {
@@ -70567,7 +70599,7 @@
    "name": "ELECTING WOMEN NATIONAL CAPITAL REGION PAC",
    "connected_org": null,
    "org_type": null,
-   "type": "N",
+   "type": "Q",
    "designation": "U"
   },
   {
@@ -82893,7 +82925,7 @@
   {
    "id": "C00957217",
    "name": "NH REPUBLICAN SENATE VICTORY",
-   "connected_org": "NONE",
+   "connected_org": null,
    "org_type": null,
    "type": "N",
    "designation": "J"
