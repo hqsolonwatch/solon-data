@@ -520,40 +520,40 @@
    ]
   ],
   "donor_states": {
-   "itemized_total": 1371129.79,
+   "itemized_total": 1409024.75,
    "home_state": "WA",
-   "home_state_total": 911949.84,
-   "home_state_share": 67,
+   "home_state_total": 931808.8,
+   "home_state_share": 66,
    "top": [
     {
      "state": "WA",
      "state_full": "Washington",
-     "total": 911949.84,
-     "count": 7391
+     "total": 931808.8,
+     "count": 7619
     },
     {
      "state": "CA",
      "state_full": "California",
-     "total": 204602.7,
-     "count": 1655
+     "total": 218494.7,
+     "count": 1723
     },
     {
      "state": "NY",
      "state_full": "New York",
-     "total": 40185.0,
-     "count": 299
+     "total": 41028.0,
+     "count": 314
     },
     {
      "state": "MA",
      "state_full": "Massachusetts",
-     "total": 35841.0,
-     "count": 266
+     "total": 35866.0,
+     "count": 268
     },
     {
      "state": "IL",
      "state_full": "Illinois",
-     "total": 19223.5,
-     "count": 105
+     "total": 19320.5,
+     "count": 108
     },
     {
      "state": "DC",
@@ -564,26 +564,26 @@
     {
      "state": "TX",
      "state_full": "Texas",
-     "total": 15300.5,
-     "count": 99
+     "total": 15421.5,
+     "count": 105
     },
     {
      "state": "PA",
      "state_full": "Pennsylvania",
-     "total": 12385.2,
-     "count": 270
+     "total": 12516.2,
+     "count": 283
     },
     {
      "state": "OR",
      "state_full": "Oregon",
-     "total": 9940.0,
-     "count": 189
+     "total": 10781.0,
+     "count": 201
     },
     {
      "state": "CO",
      "state_full": "Colorado",
-     "total": 9814.0,
-     "count": 114
+     "total": 10136.0,
+     "count": 119
     }
    ],
    "note": "Itemized donations from individuals (over $200), by the donor's state."
@@ -611,12 +611,17 @@
      "count": 3
     },
     {
-     "employer": "AMAZON.COM INC",
+     "employer": "LAW OFFICES OF JAMES DEGEL",
      "total": 7000.0,
      "count": 2
     },
     {
-     "employer": "SOROS FUND MANAGEMENT",
+     "employer": "FSO",
+     "total": 7000.0,
+     "count": 2
+    },
+    {
+     "employer": "DAVID SKINNER",
      "total": 7000.0,
      "count": 2
     },
@@ -626,17 +631,12 @@
      "count": 2
     },
     {
-     "employer": "ANTHROPIC PBC",
+     "employer": "BLOCK",
      "total": 7000.0,
      "count": 2
     },
     {
-     "employer": "JREI",
-     "total": 7000.0,
-     "count": 2
-    },
-    {
-     "employer": "LAW OFFICES OF JAMES DEGEL",
+     "employer": "VALVE CORPORATION",
      "total": 7000.0,
      "count": 2
     }
@@ -644,7 +644,7 @@
    "note": "Itemized donations from individuals (over $200), grouped by the employer donors listed, as spelled in FEC records. Retired, self-employed and not-employed entries are left out."
   }
  },
- "detail_fetched_ts": 1797130985.4368203,
+ "detail_fetched_ts": 1797783297.9882846,
  "sources": {
   "summary": "FEC candidate summary file (weball)",
   "pac_contributions": "FEC contributions from committees to candidates (pas2), direct and in-kind contributions; outside spending from independent expenditures in the same file",

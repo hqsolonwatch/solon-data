@@ -1,6 +1,6 @@
 var MEMBERS = [
   {
-    "sample": true,
+    "sample": false,
     "party": "Democrat",
     "chamber": "senate",
     "name": "Sen. Jon Ossoff",
@@ -21,19 +21,12 @@ var MEMBERS = [
       "cycle": "2026 cycle",
       "groups": [
         [
-          "[Organization A]",
-          0
-        ],
-        [
-          "[Organization B]",
-          0
-        ],
-        [
-          "[Organization C]",
-          0
+          "Freeport-mcmoran",
+          0,
+          40000
         ]
       ],
-      "source": "[Lobbying source]"
+      "source": "Lobbying reports naming this bill, filed under the Lobbying Disclosure Act (lda.gov). Shown: up to 5 groups with a federal PAC, ranked by the amount on their latest report naming the bill. Lobbying amounts are that report's total, across all issues. Donations: FEC contributions from committees to candidates, 2025 to 2026, from each group's PAC: Freeport-mcmoran (C00320101)"
     },
     "money": {
       "cycle": "2026 cycle",
@@ -84,7 +77,7 @@ var MEMBERS = [
     }
   },
   {
-    "sample": true,
+    "sample": false,
     "party": "Republican",
     "chamber": "senate",
     "name": "Sen. Susan Collins",
@@ -105,19 +98,12 @@ var MEMBERS = [
       "cycle": "2026 cycle",
       "groups": [
         [
-          "[Organization A]",
-          0
-        ],
-        [
-          "[Organization B]",
-          0
-        ],
-        [
-          "[Organization C]",
-          0
+          "Freeport-mcmoran",
+          0,
+          40000
         ]
       ],
-      "source": "[Lobbying source]"
+      "source": "Lobbying reports naming this bill, filed under the Lobbying Disclosure Act (lda.gov). Shown: up to 5 groups with a federal PAC, ranked by the amount on their latest report naming the bill. Lobbying amounts are that report's total, across all issues. Donations: FEC contributions from committees to candidates, 2025 to 2026, from each group's PAC: Freeport-mcmoran (C00320101)"
     },
     "money": {
       "cycle": "2026 cycle",
@@ -572,13 +558,13 @@ var ROLLCALLS = {
     [
       "Dec 2026",
       51,
-      49
+      60
     ]
   ],
   "meta": {
     "start": "January 3, 2025",
-    "through": "December 19, 2026",
-    "total": 1730,
+    "through": "December 20, 2026",
+    "total": 1741,
     "election": {
       "date": "November 3, 2026",
       "month": "Nov 2026",
@@ -589,7 +575,7 @@ var ROLLCALLS = {
 };
 
 var SCHEDULE = {
-  "updated": "2026-12-19",
+  "updated": "2026-12-20",
   "house": {
     "week": "December 21",
     "rows": [

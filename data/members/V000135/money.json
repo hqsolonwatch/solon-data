@@ -2044,76 +2044,81 @@
    ]
   ],
   "donor_states": {
-   "itemized_total": 5434676.53,
+   "itemized_total": 5601318.04,
    "home_state": "WI",
-   "home_state_total": 988602.96,
+   "home_state_total": 1013354.77,
    "home_state_share": 18,
    "top": [
     {
      "state": "WI",
      "state_full": "Wisconsin",
-     "total": 988602.96,
-     "count": 5142
+     "total": 1013354.77,
+     "count": 5277
     },
     {
      "state": "TX",
      "state_full": "Texas",
-     "total": 736918.46,
-     "count": 16341
+     "total": 761673.9,
+     "count": 16536
     },
     {
      "state": "FL",
      "state_full": "Florida",
-     "total": 715109.06,
-     "count": 13767
+     "total": 735460.89,
+     "count": 13948
     },
     {
      "state": "CA",
      "state_full": "California",
-     "total": 448092.21,
-     "count": 11985
+     "total": 457594.67,
+     "count": 12207
     },
     {
      "state": "IL",
      "state_full": "Illinois",
-     "total": 246035.51,
-     "count": 4663
+     "total": 252556.36,
+     "count": 4769
     },
     {
      "state": "NY",
      "state_full": "New York",
-     "total": 240555.59,
-     "count": 3281
+     "total": 251781.46,
+     "count": 3297
     },
     {
      "state": "VA",
      "state_full": "Virginia",
-     "total": 146004.67,
-     "count": 6006
+     "total": 148158.95,
+     "count": 6089
     },
     {
      "state": "MN",
      "state_full": "Minnesota",
-     "total": 124366.26,
-     "count": 2423
+     "total": 124863.2,
+     "count": 2437
     },
     {
      "state": "LA",
      "state_full": "Louisiana",
-     "total": 120656.97,
-     "count": 1635
+     "total": 124156.97,
+     "count": 1636
     },
     {
      "state": "MI",
      "state_full": "Michigan",
-     "total": 109843.37,
-     "count": 3046
+     "total": 116182.93,
+     "count": 3098
     }
    ],
    "note": "Itemized donations from individuals (over $200), by the donor's state."
   },
   "donor_employers": {
    "top": [
+    {
+     "employer": "VALMORE GP",
+     "total": 14000.0,
+     "count": 6
+    },
     {
      "employer": "STARKEY HEARING TECHNOLOGIES",
      "total": 14000.0,
@@ -2123,11 +2128,6 @@
      "employer": "WINKLEVOSS CAPITAL MANAGEMENT",
      "total": 14000.0,
      "count": 4
-    },
-    {
-     "employer": "VALMORE GP",
-     "total": 14000.0,
-     "count": 6
     },
     {
      "employer": "FOUNDERS FUND",
@@ -2156,19 +2156,19 @@
     },
     {
      "employer": "SPENCER ENTERPRISES",
-     "total": 8297.58,
-     "count": 4
+     "total": 9004.14,
+     "count": 5
     },
     {
-     "employer": "EDW. C. LEVY CO.",
-     "total": 7505.37,
-     "count": 33
+     "employer": "WAMPOLD COMPANIES",
+     "total": 8131.56,
+     "count": 3
     }
    ],
    "note": "Itemized donations from individuals (over $200), grouped by the employer donors listed, as spelled in FEC records. Retired, self-employed and not-employed entries are left out."
   }
  },
- "detail_fetched_ts": 1797130985.4368203,
+ "detail_fetched_ts": 1797783297.9882846,
  "sources": {
   "summary": "FEC candidate summary file (weball)",
   "pac_contributions": "FEC contributions from committees to candidates (pas2), direct and in-kind contributions; outside spending from independent expenditures in the same file",

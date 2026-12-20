@@ -1021,16 +1021,16 @@
    ]
   ],
   "donor_states": {
-   "itemized_total": 728305.88,
+   "itemized_total": 750605.88,
    "home_state": "TX",
-   "home_state_total": 577576.67,
-   "home_state_share": 79,
+   "home_state_total": 597576.67,
+   "home_state_share": 80,
    "top": [
     {
      "state": "TX",
      "state_full": "Texas",
-     "total": 577576.67,
-     "count": 585
+     "total": 597576.67,
+     "count": 605
     },
     {
      "state": "VA",
@@ -1041,8 +1041,8 @@
     {
      "state": "CA",
      "state_full": "California",
-     "total": 24572.76,
-     "count": 14
+     "total": 26872.76,
+     "count": 15
     },
     {
      "state": "FL",
@@ -1112,17 +1112,17 @@
      "count": 2
     },
     {
-     "employer": "SHORELINE/MARINE",
-     "total": 7000.0,
-     "count": 2
-    },
-    {
      "employer": "CASSIDY ASSOCIATES",
      "total": 7000.0,
      "count": 7
     },
     {
-     "employer": "WISMER DISTRIBUTING CO.",
+     "employer": "RETIRED/THE MODERN GROUP, LTD",
+     "total": 7000.0,
+     "count": 2
+    },
+    {
+     "employer": "STI GROUP",
      "total": 7000.0,
      "count": 2
     },
@@ -1132,12 +1132,12 @@
      "count": 2
     },
     {
-     "employer": "STAR MFG",
+     "employer": "TRANS-GLOBAL SOLUTIONS INC.",
      "total": 7000.0,
      "count": 2
     },
     {
-     "employer": "STI GROUP",
+     "employer": "STAR MFG",
      "total": 7000.0,
      "count": 2
     }
@@ -1145,7 +1145,7 @@
    "note": "Itemized donations from individuals (over $200), grouped by the employer donors listed, as spelled in FEC records. Retired, self-employed and not-employed entries are left out."
   }
  },
- "detail_fetched_ts": 1797130985.4368203,
+ "detail_fetched_ts": 1797783297.9882846,
  "sources": {
   "summary": "FEC candidate summary file (weball)",
   "pac_contributions": "FEC contributions from committees to candidates (pas2), direct and in-kind contributions; outside spending from independent expenditures in the same file",

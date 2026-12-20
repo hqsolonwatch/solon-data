@@ -948,70 +948,70 @@
    ]
   ],
   "donor_states": {
-   "itemized_total": 3193704.88,
+   "itemized_total": 3439140.82,
    "home_state": "TX",
-   "home_state_total": 1255546.17,
+   "home_state_total": 1328017.3,
    "home_state_share": 39,
    "top": [
     {
      "state": "TX",
      "state_full": "Texas",
-     "total": 1255546.17,
-     "count": 17052
+     "total": 1328017.3,
+     "count": 17911
     },
     {
      "state": "FL",
      "state_full": "Florida",
-     "total": 328723.48,
-     "count": 10276
+     "total": 355091.8,
+     "count": 10664
     },
     {
      "state": "CA",
      "state_full": "California",
-     "total": 268206.99,
-     "count": 8956
+     "total": 293901.12,
+     "count": 9442
     },
     {
      "state": "VA",
      "state_full": "Virginia",
-     "total": 89248.61,
-     "count": 2802
+     "total": 94824.19,
+     "count": 2908
     },
     {
      "state": "NY",
      "state_full": "New York",
-     "total": 76198.74,
-     "count": 2078
+     "total": 81295.19,
+     "count": 2161
     },
     {
      "state": "GA",
      "state_full": "Georgia",
-     "total": 76146.64,
-     "count": 3702
-    },
-    {
-     "state": "OH",
-     "state_full": "Ohio",
-     "total": 65430.97,
-     "count": 2355
-    },
-    {
-     "state": "TN",
-     "state_full": "Tennessee",
-     "total": 65333.64,
-     "count": 2072
+     "total": 81229.77,
+     "count": 3834
     },
     {
      "state": "AZ",
      "state_full": "Arizona",
-     "total": 64719.79,
-     "count": 2000
+     "total": 71477.76,
+     "count": 2104
+    },
+    {
+     "state": "TN",
+     "state_full": "Tennessee",
+     "total": 69627.31,
+     "count": 2158
+    },
+    {
+     "state": "OH",
+     "state_full": "Ohio",
+     "total": 68564.52,
+     "count": 2449
     },
     {
      "state": "PA",
      "state_full": "Pennsylvania",
-     "total": 60086.53,
-     "count": 2833
+     "total": 66385.34,
+     "count": 2940
     }
    ],
    "note": "Itemized donations from individuals (over $200), by the donor's state."
@@ -1020,8 +1020,8 @@
    "top": [
     {
      "employer": "ENTREPRENEUR",
-     "total": 33717.45,
-     "count": 366
+     "total": 37106.63,
+     "count": 380
     },
     {
      "employer": "CNA METALS",
@@ -1049,14 +1049,14 @@
      "count": 7
     },
     {
-     "employer": "JAIN & JAIN PC",
-     "total": 14000.0,
-     "count": 4
-    },
-    {
      "employer": "WINKLEVOSS CAPITAL MANAGEMENT",
      "total": 14000.0,
      "count": 8
+    },
+    {
+     "employer": "JAIN & JAIN PC",
+     "total": 14000.0,
+     "count": 4
     },
     {
      "employer": "LEGACY MEDICAL CONSULTANTS",
@@ -1072,7 +1072,7 @@
    "note": "Itemized donations from individuals (over $200), grouped by the employer donors listed, as spelled in FEC records. Retired, self-employed and not-employed entries are left out."
   }
  },
- "detail_fetched_ts": 1797130985.4368203,
+ "detail_fetched_ts": 1797783297.9882846,
  "sources": {
   "summary": "FEC candidate summary file (weball)",
   "pac_contributions": "FEC contributions from committees to candidates (pas2), direct and in-kind contributions; outside spending from independent expenditures in the same file",

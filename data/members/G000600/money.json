@@ -1968,22 +1968,27 @@
      "count": 60
     },
     {
-     "employer": "EVERCORE PARTNERS LLC",
-     "total": 14000.0,
-     "count": 5
-    },
-    {
-     "employer": "CENTERVIEW PARTNERS",
-     "total": 14000.0,
-     "count": 6
-    },
-    {
      "employer": "SSW PARTNERS",
      "total": 14000.0,
      "count": 4
     },
     {
+     "employer": "EVERCORE PARTNERS LLC",
+     "total": 14000.0,
+     "count": 5
+    },
+    {
      "employer": "D4 INVESTMENTS LLC",
+     "total": 14000.0,
+     "count": 4
+    },
+    {
+     "employer": "LAUDER PARTNERS LLC",
+     "total": 14000.0,
+     "count": 4
+    },
+    {
+     "employer": "BESSEMER VENTURE PARTNERS",
      "total": 14000.0,
      "count": 4
     },
@@ -1993,20 +1998,15 @@
      "count": 4
     },
     {
-     "employer": "D.E. SHAW & CO, LP",
+     "employer": "CENTERVIEW PARTNERS",
      "total": 14000.0,
-     "count": 4
-    },
-    {
-     "employer": "BESSEMER VENTURE PARTNERS",
-     "total": 14000.0,
-     "count": 4
+     "count": 6
     }
    ],
    "note": "Itemized donations from individuals (over $200), grouped by the employer donors listed, as spelled in FEC records. Retired, self-employed and not-employed entries are left out."
   }
  },
- "detail_fetched_ts": 1797130985.4368203,
+ "detail_fetched_ts": 1797783297.9882846,
  "sources": {
   "summary": "FEC candidate summary file (weball)",
   "pac_contributions": "FEC contributions from committees to candidates (pas2), direct and in-kind contributions; outside spending from independent expenditures in the same file",

@@ -563,7 +563,22 @@
      "count": 3
     },
     {
+     "employer": "BEAMAN VENTURES",
+     "total": 7000.0,
+     "count": 2
+    },
+    {
+     "employer": "DEROYAL INDUSTRIES",
+     "total": 7000.0,
+     "count": 1
+    },
+    {
      "employer": "ADVANCED FINANCIAL",
+     "total": 7000.0,
+     "count": 2
+    },
+    {
+     "employer": "ELLIOTT INVESTMENT MANAGEMENT",
      "total": 7000.0,
      "count": 2
     },
@@ -578,29 +593,14 @@
      "count": 4
     },
     {
-     "employer": "DEROYAL INDUSTRIES",
-     "total": 7000.0,
-     "count": 1
-    },
-    {
-     "employer": "BEAMAN VENTURES",
-     "total": 7000.0,
-     "count": 2
-    },
-    {
-     "employer": "ELLIOTT INVESTMENT MANAGEMENT",
-     "total": 7000.0,
+     "employer": "GRAHAM CORPORATION",
+     "total": 6000.0,
      "count": 2
     },
     {
      "employer": "MASSMUTUAL",
      "total": 6000.0,
      "count": 3
-    },
-    {
-     "employer": "GRAHAM CORPORATION",
-     "total": 6000.0,
-     "count": 2
     },
     {
      "employer": "LENOIR CITY UTILITIES BOARD",
@@ -611,7 +611,7 @@
    "note": "Itemized donations from individuals (over $200), grouped by the employer donors listed, as spelled in FEC records. Retired, self-employed and not-employed entries are left out."
   }
  },
- "detail_fetched_ts": 1797130985.4368203,
+ "detail_fetched_ts": 1797783297.9882846,
  "sources": {
   "summary": "FEC candidate summary file (weball)",
   "pac_contributions": "FEC contributions from committees to candidates (pas2), direct and in-kind contributions; outside spending from independent expenditures in the same file",

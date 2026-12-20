@@ -23,6 +23,202 @@
  },
  "votes": [
   {
+   "vote_id": "senate-119-2-340",
+   "date": "2026-12-20",
+   "vote": "Yea",
+   "kind": "cloture",
+   "question": "On Cloture on the Motion to Proceed",
+   "result": "Cloture on the Motion to Proceed Rejected (56-42, 3/5 majority required)",
+   "bill": {
+    "type": "s",
+    "number": 4784,
+    "label": "S. 4784",
+    "id": "s4784-119"
+   },
+   "totals": {
+    "yea": 56,
+    "nay": 42,
+    "present": 0,
+    "not_voting": 2
+   },
+   "source_url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00340.xml"
+  },
+  {
+   "vote_id": "senate-119-2-339",
+   "date": "2026-12-20",
+   "vote": "Nay",
+   "kind": "other",
+   "question": "On the Motion",
+   "result": "Motion Agreed to (73-25, 3/5 majority required)",
+   "bill": {
+    "type": "s",
+    "number": 1353,
+    "label": "S. 1353",
+    "id": "s1353-119"
+   },
+   "totals": {
+    "yea": 73,
+    "nay": 25,
+    "present": 0,
+    "not_voting": 2
+   },
+   "source_url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00339.xml"
+  },
+  {
+   "vote_id": "senate-119-2-338",
+   "date": "2026-12-20",
+   "vote": "Yea",
+   "kind": "nomination",
+   "question": "On the Nomination",
+   "result": "Nomination Confirmed (51-47)",
+   "bill": null,
+   "totals": {
+    "yea": 51,
+    "nay": 47,
+    "present": 0,
+    "not_voting": 2
+   },
+   "source_url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00338.xml"
+  },
+  {
+   "vote_id": "senate-119-2-337",
+   "date": "2026-12-20",
+   "vote": "Yea",
+   "kind": "nomination",
+   "question": "On the Nomination",
+   "result": "Nomination Rejected (44-54)",
+   "bill": null,
+   "totals": {
+    "yea": 44,
+    "nay": 54,
+    "present": 0,
+    "not_voting": 2
+   },
+   "source_url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00337.xml"
+  },
+  {
+   "vote_id": "senate-119-2-336",
+   "date": "2026-12-20",
+   "vote": "Yea",
+   "kind": "nomination",
+   "question": "On the Nomination",
+   "result": "Nomination Confirmed (51-47)",
+   "bill": null,
+   "totals": {
+    "yea": 51,
+    "nay": 47,
+    "present": 0,
+    "not_voting": 2
+   },
+   "source_url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00336.xml"
+  },
+  {
+   "vote_id": "senate-119-2-335",
+   "date": "2026-12-20",
+   "vote": "Yea",
+   "kind": "nomination",
+   "question": "On the Nomination",
+   "result": "Nomination Confirmed (51-47)",
+   "bill": null,
+   "totals": {
+    "yea": 51,
+    "nay": 47,
+    "present": 0,
+    "not_voting": 2
+   },
+   "source_url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00335.xml"
+  },
+  {
+   "vote_id": "senate-119-2-334",
+   "date": "2026-12-20",
+   "vote": "Yea",
+   "kind": "nomination",
+   "question": "On the Nomination",
+   "result": "Nomination Rejected (47-51)",
+   "bill": null,
+   "totals": {
+    "yea": 47,
+    "nay": 51,
+    "present": 0,
+    "not_voting": 2
+   },
+   "source_url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00334.xml"
+  },
+  {
+   "vote_id": "senate-119-2-333",
+   "date": "2026-12-20",
+   "vote": "Nay",
+   "kind": "other",
+   "question": "On the Motion",
+   "result": "Motion Agreed to (71-27)",
+   "bill": {
+    "type": "s",
+    "number": 4668,
+    "label": "S. 4668",
+    "id": "s4668-119"
+   },
+   "totals": {
+    "yea": 71,
+    "nay": 27,
+    "present": 0,
+    "not_voting": 2
+   },
+   "source_url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00333.xml"
+  },
+  {
+   "vote_id": "senate-119-2-332",
+   "date": "2026-12-20",
+   "vote": "Nay",
+   "kind": "cloture",
+   "question": "On the Cloture Motion",
+   "result": "Cloture Motion Agreed to (71-27, 3/5 majority required)",
+   "bill": {
+    "type": "s",
+    "number": 4668,
+    "label": "S. 4668",
+    "id": "s4668-119"
+   },
+   "totals": {
+    "yea": 71,
+    "nay": 27,
+    "present": 0,
+    "not_voting": 2
+   },
+   "source_url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00332.xml"
+  },
+  {
+   "vote_id": "senate-119-2-331",
+   "date": "2026-12-20",
+   "vote": "Yea",
+   "kind": "nomination",
+   "question": "On the Nomination",
+   "result": "Nomination Confirmed (50-47)",
+   "bill": null,
+   "totals": {
+    "yea": 50,
+    "nay": 47,
+    "present": 0,
+    "not_voting": 3
+   },
+   "source_url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00331.xml"
+  },
+  {
+   "vote_id": "senate-119-2-330",
+   "date": "2026-12-19",
+   "vote": "Yea",
+   "kind": "nomination",
+   "question": "On the Nomination",
+   "result": "Nomination Confirmed (51-47)",
+   "bill": null,
+   "totals": {
+    "yea": 51,
+    "nay": 47,
+    "present": 0,
+    "not_voting": 2
+   },
+   "source_url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00330.xml"
+  },
+  {
    "vote_id": "senate-119-2-329",
    "date": "2026-12-19",
    "vote": "Yea",
