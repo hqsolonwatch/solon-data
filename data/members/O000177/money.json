@@ -238,6 +238,12 @@
    "total": 1000.0
   },
   {
+   "committee_id": "C00081414",
+   "name": "AMERICAN SUGAR CANE LEAGUE OF USA, INC PAC",
+   "connected_org": "AMERICAN SUGAR CANE LEAGUE OF USA, INC",
+   "total": 1000.0
+  },
+  {
    "committee_id": "C00462630",
    "name": "COVINGTON AND BURLING LLP PAC",
    "connected_org": null,
@@ -266,16 +272,22 @@
    "name": "VIZIENT, INC., POLITICAL ACTION COMMITTEE",
    "connected_org": "VIZIENT, INC.",
    "total": 500.0
+  },
+  {
+   "committee_id": "C00000901",
+   "name": "BUILD POLITICAL ACTION COMMITTEE OF THE NATIONAL ASSOCIATION OF HOME BUILDERS (BUILDPAC)",
+   "connected_org": "NATIONAL ASSOCIATION OF HOME BUILDERS",
+   "total": -2500.0
   }
  ],
  "pac_by_type": [
   {
    "type": "Membership group PACs",
-   "total": 27500.0
+   "total": 28500.0
   },
   {
    "type": "Trade association PACs",
-   "total": 24000.0
+   "total": 21500.0
   },
   {
    "type": "Other PACs",

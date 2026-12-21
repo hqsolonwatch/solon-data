@@ -88,15 +88,15 @@
    "total": 10000.0
   },
   {
-   "committee_id": "C00284885",
-   "name": "THE HOME DEPOT INC. POLITICAL ACTION COMMITTEE",
-   "connected_org": "THE HOME DEPOT INC.",
-   "total": 10000.0
-  },
-  {
    "committee_id": "C00147173",
    "name": "WINE AND SPIRITS WHOLESALERS OF AMERICA, INC. POLITICAL ACTION COMMITTEE",
    "connected_org": "WINE & SPIRITS WHOLESALERS OF AMERICA",
+   "total": 10000.0
+  },
+  {
+   "committee_id": "C00284885",
+   "name": "THE HOME DEPOT INC. POLITICAL ACTION COMMITTEE",
+   "connected_org": "THE HOME DEPOT INC.",
    "total": 10000.0
   },
   {
@@ -160,15 +160,15 @@
    "total": 10000.0
   },
   {
-   "committee_id": "C00030718",
-   "name": "NATIONAL ASSOCIATION OF REALTORS POLITICAL ACTION COMMITTEE",
-   "connected_org": "NATIONAL ASSOCIATION OF REALTORS",
-   "total": 10000.0
-  },
-  {
    "committee_id": "C00016386",
    "name": "AMERICAN BAKERS ASSOCIATION AMERICAN BAKERS POLITICAL ACTION COMMITTEE",
    "connected_org": "AMERICAN BAKERS ASSOCIATION",
+   "total": 10000.0
+  },
+  {
+   "committee_id": "C00030718",
+   "name": "NATIONAL ASSOCIATION OF REALTORS POLITICAL ACTION COMMITTEE",
+   "connected_org": "NATIONAL ASSOCIATION OF REALTORS",
    "total": 10000.0
   },
   {
@@ -322,6 +322,12 @@
    "total": 7000.0
   },
   {
+   "committee_id": "C00000901",
+   "name": "BUILD POLITICAL ACTION COMMITTEE OF THE NATIONAL ASSOCIATION OF HOME BUILDERS (BUILDPAC)",
+   "connected_org": "NATIONAL ASSOCIATION OF HOME BUILDERS",
+   "total": 7000.0
+  },
+  {
    "committee_id": "C00029447",
    "name": "INTERNATIONAL ASSOCIATION OF FIREFIGHTERS INTERESTED IN REGISTRATION AND EDUCATION PAC",
    "connected_org": "INTERNATIONAL ASSOCIATION OF FIRE FIGHTERS",
@@ -400,15 +406,15 @@
    "total": 5000.0
   },
   {
-   "committee_id": "C00343459",
-   "name": "AMERICAN COLLEGE OF RADIOLOGY ASSOCIATION PAC",
-   "connected_org": "AMERICAN COLLEGE OF RADIOLOGY ASSOCIATION",
-   "total": 5000.0
-  },
-  {
    "committee_id": "C00346353",
    "name": "CRH AMERICAS, INC. PAC",
    "connected_org": "CRH AMERICAS, INC.",
+   "total": 5000.0
+  },
+  {
+   "committee_id": "C00343459",
+   "name": "AMERICAN COLLEGE OF RADIOLOGY ASSOCIATION PAC",
+   "connected_org": "AMERICAN COLLEGE OF RADIOLOGY ASSOCIATION",
    "total": 5000.0
   },
   {
@@ -499,6 +505,12 @@
    "committee_id": "C00165159",
    "name": "REPUBLICAN MAINSTREET PARTNERSHIP PAC",
    "connected_org": "NONE",
+   "total": 5000.0
+  },
+  {
+   "committee_id": "C00493502",
+   "name": "VSP HOLDING COMPANY INC POLITICAL ACTION COMMITTEE",
+   "connected_org": "VSP HOLDING COMPANY, INC.",
    "total": 5000.0
   },
   {
@@ -676,6 +688,12 @@
    "total": 4500.0
   },
   {
+   "committee_id": "C00450916",
+   "name": "ASURION LLC POLITICAL ACTION COMMITTEE (ASURION PAC)",
+   "connected_org": null,
+   "total": 4500.0
+  },
+  {
    "committee_id": "C00010983",
    "name": "JOHNSON & JOHNSON POLITICAL ACTION COMMITTEE",
    "connected_org": null,
@@ -790,12 +808,6 @@
    "total": 3500.0
   },
   {
-   "committee_id": "C00493502",
-   "name": "VSP HOLDING COMPANY INC POLITICAL ACTION COMMITTEE",
-   "connected_org": "VSP HOLDING COMPANY, INC.",
-   "total": 3500.0
-  },
-  {
    "committee_id": "C00388827",
    "name": "ROCKET LIMITED PARTNERSHIP PAC (ROCKET PAC)",
    "connected_org": "ROCKET LIMITED PARTNERSHIP",
@@ -814,9 +826,9 @@
    "total": 3500.0
   },
   {
-   "committee_id": "C00000901",
-   "name": "BUILD POLITICAL ACTION COMMITTEE OF THE NATIONAL ASSOCIATION OF HOME BUILDERS (BUILDPAC)",
-   "connected_org": "NATIONAL ASSOCIATION OF HOME BUILDERS",
+   "committee_id": "C00410407",
+   "name": "EDJ HOLDING COMPANY, INC. POLITICAL ACTION COMMITTEE (EDWARD JONES PAC)",
+   "connected_org": "EDJ HOLDING COMPANY, INC.",
    "total": 3500.0
   },
   {
@@ -847,12 +859,6 @@
    "committee_id": "C00004812",
    "name": "MORTGAGE BANKERS ASSOCIATION POLITICAL ACTION COMMITTEE (MORPAC)",
    "connected_org": "MORTGAGE BANKERS ASSOCIATION",
-   "total": 3000.0
-  },
-  {
-   "committee_id": "C00450916",
-   "name": "ASURION LLC POLITICAL ACTION COMMITTEE (ASURION PAC)",
-   "connected_org": null,
    "total": 3000.0
   },
   {
@@ -895,6 +901,12 @@
    "committee_id": "C00169821",
    "name": "TYSON FOODS INC POLITICAL ACTION COMMITTEE (TYPAC)",
    "connected_org": "TYSON FOODS INC.",
+   "total": 3000.0
+  },
+  {
+   "committee_id": "C00903955",
+   "name": "EPIC SYSTEMS CORPORATION PAC (EPIC PAC)",
+   "connected_org": null,
    "total": 3000.0
   },
   {
@@ -1084,6 +1096,12 @@
    "total": 2500.0
   },
   {
+   "committee_id": "C00012468",
+   "name": "THE COCA-COLA COMPANY NONPARTISAN COMMITTEE FOR GOOD GOVERNMENT",
+   "connected_org": "THE COCA-COLA COMPANY",
+   "total": 2500.0
+  },
+  {
    "committee_id": "C00817338",
    "name": "MVL PAC",
    "connected_org": null,
@@ -1123,6 +1141,12 @@
    "committee_id": "C00296822",
    "name": "ROLLS-ROYCE NORTH AMERICA HOLDINGS INC. PAC (ROLLS-ROYCE NORTH AMERICA PAC)",
    "connected_org": "ROLLS-ROYCE NORTH AMERICA HOLDINGS INC.",
+   "total": 2000.0
+  },
+  {
+   "committee_id": "C00400929",
+   "name": "CENCORA, INC. PAC",
+   "connected_org": "CENCORA, INC.",
    "total": 2000.0
   },
   {
@@ -1264,15 +1288,15 @@
    "total": 2000.0
   },
   {
-   "committee_id": "C00562546",
-   "name": "NOVOCURE INC. PAC (A.K.A. NOVOCURE PAC)",
-   "connected_org": "NOVOCURE INC.",
-   "total": 2000.0
-  },
-  {
    "committee_id": "C00142711",
    "name": "THE BOEING COMPANY PAC",
    "connected_org": "THE BOEING COMPANY",
+   "total": 2000.0
+  },
+  {
+   "committee_id": "C00562546",
+   "name": "NOVOCURE INC. PAC (A.K.A. NOVOCURE PAC)",
+   "connected_org": "NOVOCURE INC.",
    "total": 2000.0
   },
   {
@@ -1327,6 +1351,12 @@
    "committee_id": "C00822833",
    "name": "DEFENDING THE AMERICAN DREAM PAC",
    "connected_org": null,
+   "total": 2000.0
+  },
+  {
+   "committee_id": "C00252338",
+   "name": "AMERICAN CHEMISTRY COUNCIL PAC",
+   "connected_org": "AMERICAN CHEMISTRY COUNCIL",
    "total": 2000.0
   },
   {
@@ -1438,21 +1468,15 @@
    "total": 1000.0
   },
   {
-   "committee_id": "C00400929",
-   "name": "CENCORA, INC. PAC",
-   "connected_org": "CENCORA, INC.",
+   "committee_id": "C00238725",
+   "name": "NATIONAL AIR TRAFFIC CONTROLLERS ASSOCIATION PAC",
+   "connected_org": "NATIONAL AIR TRAFFIC CONTROLLERS ASSOCIATION",
    "total": 1000.0
   },
   {
    "committee_id": "C00420398",
    "name": "BOEHRINGER INGELHEIM USA CORPORATION POLITICAL ACTION COMMITTEE (BOEHRINGER PAC)",
    "connected_org": "BOEHRINGER INGELHEIM USA CORPORATION",
-   "total": 1000.0
-  },
-  {
-   "committee_id": "C00238725",
-   "name": "NATIONAL AIR TRAFFIC CONTROLLERS ASSOCIATION PAC",
-   "connected_org": "NATIONAL AIR TRAFFIC CONTROLLERS ASSOCIATION",
    "total": 1000.0
   },
   {
@@ -1540,15 +1564,15 @@
    "total": 1000.0
   },
   {
-   "committee_id": "C00435933",
-   "name": "AMERICAN ACADEMY OF NEUROLOGY BRAINPAC",
-   "connected_org": "AMERICAN ACADEMY OF NEUROLOGY",
-   "total": 1000.0
-  },
-  {
    "committee_id": "C00161141",
    "name": "GUIDEWELL MUTUAL HOLDING CORPORATION POLITICAL ACTION COMMITTEE (GUIDEWELL PAC)",
    "connected_org": "GUIDEWELL MUTUAL HOLDING CORPORATION",
+   "total": 1000.0
+  },
+  {
+   "committee_id": "C00435933",
+   "name": "AMERICAN ACADEMY OF NEUROLOGY BRAINPAC",
+   "connected_org": "AMERICAN ACADEMY OF NEUROLOGY",
    "total": 1000.0
   },
   {
@@ -1564,15 +1588,21 @@
    "total": 1000.0
   },
   {
+   "committee_id": "C00346288",
+   "name": "THE PREMIER, INC. EMPLOYEES' CIVIC ACTION FUND",
+   "connected_org": "PREMIER INC.",
+   "total": 1000.0
+  },
+  {
    "committee_id": "C00332833",
    "name": "CARDINAL HEALTH INC. PAC",
    "connected_org": null,
    "total": 1000.0
   },
   {
-   "committee_id": "C00346288",
-   "name": "THE PREMIER, INC. EMPLOYEES' CIVIC ACTION FUND",
-   "connected_org": "PREMIER INC.",
+   "committee_id": "C00245548",
+   "name": "NATIONAL MARINE MANUFACTURERS ASSOCIATION AND MARINE RETAILERS ASSOCIATION BOAT PAC",
+   "connected_org": "NATIONAL MARINE MANUFACTURERS ASSOCIATION",
    "total": 1000.0
   },
   {
@@ -1585,12 +1615,6 @@
    "committee_id": "C00890590",
    "name": "AXON ENTERPRISE INC POLITICAL ACTION COMMITTEE",
    "connected_org": "AXON ENTERPRISE INC",
-   "total": 1000.0
-  },
-  {
-   "committee_id": "C00245548",
-   "name": "NATIONAL MARINE MANUFACTURERS ASSOCIATION AND MARINE RETAILERS ASSOCIATION BOAT PAC",
-   "connected_org": "NATIONAL MARINE MANUFACTURERS ASSOCIATION",
    "total": 1000.0
   },
   {
@@ -1615,12 +1639,6 @@
    "committee_id": "C00395723",
    "name": "ALSTON & BIRD PAC",
    "connected_org": null,
-   "total": 1000.0
-  },
-  {
-   "committee_id": "C00410407",
-   "name": "EDJ HOLDING COMPANY, INC. POLITICAL ACTION COMMITTEE (EDWARD JONES PAC)",
-   "connected_org": "EDJ HOLDING COMPANY, INC.",
    "total": 1000.0
   },
   {
@@ -1810,6 +1828,12 @@
    "total": 1000.0
   },
   {
+   "committee_id": "C00077701",
+   "name": "THE KRAFT HEINZ COMPANY POLITICAL ACTION COMMITTEE (KRAFTHEINZPAC)",
+   "connected_org": null,
+   "total": 1000.0
+  },
+  {
    "committee_id": "C00358903",
    "name": "AMERICAN ASSOCIATION OF NURSE PRACTITIONERS POLITICAL ACTION COMMITTEE",
    "connected_org": "AMERICAN ASSOCIATION OF NURSE PRACTITIONERS",
@@ -1864,15 +1888,15 @@
    "total": 1000.0
   },
   {
-   "committee_id": "C00903955",
-   "name": "EPIC SYSTEMS CORPORATION PAC (EPIC PAC)",
-   "connected_org": null,
-   "total": 1000.0
-  },
-  {
    "committee_id": "C00009357",
    "name": "THE RECORDING INDUSTRY ASSOCIATION OF AMERICA, INC. POLITICAL ACTION COMMITTEE",
    "connected_org": "THE RECORDING INDUSTRY ASSOCIATION OF AMERICA, INC.",
+   "total": 1000.0
+  },
+  {
+   "committee_id": "C00035675",
+   "name": "BRISTOL-MYERS SQUIBB COMPANY POLITICAL ACTION COMMITTEE",
+   "connected_org": "BRISTOL-MYERS SQUIBB COMPANY",
    "total": 1000.0
   },
   {
@@ -1921,11 +1945,11 @@
  "pac_by_type": [
   {
    "type": "Corporate PACs",
-   "total": 538500.0
+   "total": 551500.0
   },
   {
    "type": "Trade association PACs",
-   "total": 295500.0
+   "total": 301000.0
   },
   {
    "type": "Other PACs",

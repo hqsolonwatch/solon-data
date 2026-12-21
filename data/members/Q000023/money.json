@@ -238,12 +238,6 @@
    "total": 5500.0
   },
   {
-   "committee_id": "C00000901",
-   "name": "BUILD POLITICAL ACTION COMMITTEE OF THE NATIONAL ASSOCIATION OF HOME BUILDERS (BUILDPAC)",
-   "connected_org": "NATIONAL ASSOCIATION OF HOME BUILDERS",
-   "total": 5500.0
-  },
-  {
    "committee_id": "C00286807",
    "name": "PROFESSIONAL AVIATION SAFETY SPECIALISTS PAC",
    "connected_org": "PROFESSIONAL AVIATION SAFETY SPECIALISTS",
@@ -553,6 +547,12 @@
    "committee_id": "C00581785",
    "name": "SUSTAINABLE ENERGY AND ENVIRONMENT COALITION PAC (SEEC PAC)",
    "connected_org": null,
+   "total": 2500.0
+  },
+  {
+   "committee_id": "C00000901",
+   "name": "BUILD POLITICAL ACTION COMMITTEE OF THE NATIONAL ASSOCIATION OF HOME BUILDERS (BUILDPAC)",
+   "connected_org": "NATIONAL ASSOCIATION OF HOME BUILDERS",
    "total": 2500.0
   },
   {
@@ -886,6 +886,12 @@
    "total": 1000.0
   },
   {
+   "committee_id": "C00420596",
+   "name": "CURTISS WRIGHT CORPORATION EMPLOYEES POLITICAL ACTION COMMITTEE",
+   "connected_org": null,
+   "total": 1000.0
+  },
+  {
    "committee_id": "C00450692",
    "name": "POET PAC",
    "connected_org": "NONE",
@@ -919,11 +925,11 @@
  "pac_by_type": [
   {
    "type": "Corporate PACs",
-   "total": 297000.0
+   "total": 298000.0
   },
   {
    "type": "Trade association PACs",
-   "total": 111000.0
+   "total": 108000.0
   },
   {
    "type": "Labor union PACs",

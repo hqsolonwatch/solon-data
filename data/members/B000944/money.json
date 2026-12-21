@@ -64,6 +64,12 @@
    "total": 10000.0
   },
   {
+   "committee_id": "C00761957",
+   "name": "IN OUR HANDS",
+   "connected_org": "KIM",
+   "total": 10000.0
+  },
+  {
    "committee_id": "C00003590",
    "name": "UNITED STEELWORKERS POLITICAL ACTION FUND",
    "connected_org": "UNITED STEELWORKERS",
@@ -92,12 +98,6 @@
    "name": "DEMOCRACY ENGINE, INC., PAC",
    "connected_org": "DEMOCRACY ENGINE, INC.",
    "total": 8343.0
-  },
-  {
-   "committee_id": "C00761957",
-   "name": "IN OUR HANDS",
-   "connected_org": "KIM",
-   "total": 7500.0
   },
   {
    "committee_id": "C00032995",
@@ -286,6 +286,12 @@
    "total": 2000.0
   },
   {
+   "committee_id": "C00736637",
+   "name": "COMMITTEE TO PROTECT HEALTH CARE PAC",
+   "connected_org": null,
+   "total": 1000.0
+  },
+  {
    "committee_id": "C00471540",
    "name": "ENVIRONMENTAL DEFENSE ACTION FUND PAC (EDAF PAC)",
    "connected_org": "ENVIRONMENTAL DEFENSE ACTION FUND",
@@ -302,6 +308,12 @@
    "name": "DEFEAT BAD LEADERS",
    "connected_org": null,
    "total": 750.0
+  },
+  {
+   "committee_id": "C00235853",
+   "name": "HUMAN RIGHTS CAMPAIGN PAC",
+   "connected_org": "HUMAN RIGHTS CAMPAIGN",
+   "total": 554.0
   },
   {
    "committee_id": "C00866483",
@@ -322,12 +334,6 @@
    "total": 150.0
   },
   {
-   "committee_id": "C00235853",
-   "name": "HUMAN RIGHTS CAMPAIGN PAC",
-   "connected_org": "HUMAN RIGHTS CAMPAIGN",
-   "total": 29.0
-  },
-  {
    "committee_id": "C00943662",
    "name": "DEMOCRATS FOR THE FUTURE",
    "connected_org": null,
@@ -337,7 +343,7 @@
  "pac_by_type": [
   {
    "type": "Leadership PACs (run by other politicians)",
-   "total": 96000.0
+   "total": 98500.0
   },
   {
    "type": "Labor union PACs",
@@ -345,7 +351,7 @@
   },
   {
    "type": "Other PACs",
-   "total": 38294.0
+   "total": 39819.0
   },
   {
    "type": "Corporate PACs",
@@ -366,7 +372,7 @@
  ],
  "outside_spending": {
   "support_total": 1048533.0,
-  "oppose_total": 80032363.0,
+  "oppose_total": 83577085.0,
   "spenders": [
    {
     "committee_id": "C00571703",
@@ -387,6 +393,12 @@
     "oppose": 5731065.0
    },
    {
+    "committee_id": "C00687103",
+    "name": "AMERICANS FOR PROSPERITY ACTION, INC. (AFP ACTION) DBA CVA ACTION AND DBA LIBRE ACTION",
+    "support": 0.0,
+    "oppose": 5087825.0
+   },
+   {
     "committee_id": "C00912865",
     "name": "OHIO FLYER PAC",
     "support": 0.0,
@@ -403,12 +415,6 @@
     "name": "BUCKEYES PAC",
     "support": 0.0,
     "oppose": 2000000.0
-   },
-   {
-    "committee_id": "C00687103",
-    "name": "AMERICANS FOR PROSPERITY ACTION, INC. (AFP ACTION) DBA CVA ACTION AND DBA LIBRE ACTION",
-    "support": 0.0,
-    "oppose": 1773372.0
    },
    {
     "committee_id": "C00911610",
@@ -439,6 +445,12 @@
     "name": "WORKERS VOTE",
     "support": 248728.0,
     "oppose": 0.0
+   },
+   {
+    "committee_id": "C00892471",
+    "name": "MAGA INC.",
+    "support": 0.0,
+    "oppose": 230269.0
    },
    {
     "committee_id": "C00544387",
@@ -511,12 +523,6 @@
     "name": "DEMOCRATIC MESSAGING PROJECT",
     "support": 10150.0,
     "oppose": 0.0
-   },
-   {
-    "committee_id": "C00747121",
-    "name": "RED SENATE",
-    "support": 0.0,
-    "oppose": 10002.0
    }
   ],
   "note": "Independent expenditures: money outside groups such as super PACs spent on ads and other efforts to support or oppose this candidate, without coordinating with a campaign."

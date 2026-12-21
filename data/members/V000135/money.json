@@ -58,12 +58,6 @@
    "total": 10000.0
   },
   {
-   "committee_id": "C00075820",
-   "name": "NRCC",
-   "connected_org": "COLE COMBINED COMMITTEE",
-   "total": 10000.0
-  },
-  {
    "committee_id": "C00001636",
    "name": "SMART TD PAC",
    "connected_org": "SMART TD",
@@ -91,6 +85,12 @@
    "committee_id": "C00526715",
    "name": "GREATER TOMORROW POLITICAL ACTION COMMITTEE",
    "connected_org": null,
+   "total": 10000.0
+  },
+  {
+   "committee_id": "C00075820",
+   "name": "NRCC",
+   "connected_org": "COLE COMBINED COMMITTEE",
    "total": 10000.0
   },
   {
@@ -328,6 +328,12 @@
    "total": 7000.0
   },
   {
+   "committee_id": "C00000901",
+   "name": "BUILD POLITICAL ACTION COMMITTEE OF THE NATIONAL ASSOCIATION OF HOME BUILDERS (BUILDPAC)",
+   "connected_org": "NATIONAL ASSOCIATION OF HOME BUILDERS",
+   "total": 7000.0
+  },
+  {
    "committee_id": "C00828426",
    "name": "BLUE RIDGE VICTORY FUND",
    "connected_org": "EDWARDS",
@@ -472,6 +478,12 @@
    "total": 5000.0
   },
   {
+   "committee_id": "C00149104",
+   "name": "CHS INC. POLITICAL ACTION COMMITTEE",
+   "connected_org": null,
+   "total": 5000.0
+  },
+  {
    "committee_id": "C00607721",
    "name": "LAND OF OPPORTUNITY PAC",
    "connected_org": "WESTERMAN VICTORY FUND",
@@ -493,6 +505,12 @@
    "committee_id": "C00629832",
    "name": "BUILDING OPPORTUNITIES FOR A STRONGER TOMORROW B.O.S.T. PAC",
    "connected_org": null,
+   "total": 5000.0
+  },
+  {
+   "committee_id": "C00101105",
+   "name": "NATIONAL FEDERATION OF INDEPENDENT BUSINESS FEDERAL POLITICAL ACTION COMMITTEE",
+   "connected_org": "NATIONAL FEDERATION OF INDEPENDENT BUSINESS",
    "total": 5000.0
   },
   {
@@ -610,6 +628,12 @@
    "total": 5000.0
   },
   {
+   "committee_id": "C00914028",
+   "name": "NORTH CAROLINA FIRST",
+   "connected_org": "WHATLEY VICTORY COMMITTEE",
+   "total": 5000.0
+  },
+  {
    "committee_id": "C00770297",
    "name": "BAKER PAC",
    "connected_org": "GARBARINO VICTORY FUND",
@@ -718,12 +742,6 @@
    "total": 4000.0
   },
   {
-   "committee_id": "C00394957",
-   "name": "SCALISE FOR CONGRESS",
-   "connected_org": "SCALISE LEADERSHIP FUND",
-   "total": 4000.0
-  },
-  {
    "committee_id": "C00577288",
    "name": "OLD NORTH LEADERSHIP PAC",
    "connected_org": "ROUZER CONGRESSIONAL TRUST",
@@ -772,6 +790,12 @@
    "total": 4000.0
   },
   {
+   "committee_id": "C00394957",
+   "name": "SCALISE FOR CONGRESS",
+   "connected_org": "SCALISE LEADERSHIP FUND",
+   "total": 4000.0
+  },
+  {
    "committee_id": "C00686402",
    "name": "NOOGA PAC",
    "connected_org": "FLEISCHMANN",
@@ -817,12 +841,6 @@
    "committee_id": "C00881268",
    "name": "GUARDING OUR LASTING DEMOCRACY (GOLD) PAC",
    "connected_org": null,
-   "total": 3500.0
-  },
-  {
-   "committee_id": "C00000901",
-   "name": "BUILD POLITICAL ACTION COMMITTEE OF THE NATIONAL ASSOCIATION OF HOME BUILDERS (BUILDPAC)",
-   "connected_org": "NATIONAL ASSOCIATION OF HOME BUILDERS",
    "total": 3500.0
   },
   {
@@ -916,12 +934,6 @@
    "total": 3000.0
   },
   {
-   "committee_id": "C00101105",
-   "name": "NATIONAL FEDERATION OF INDEPENDENT BUSINESS FEDERAL POLITICAL ACTION COMMITTEE",
-   "connected_org": "NATIONAL FEDERATION OF INDEPENDENT BUSINESS",
-   "total": 3000.0
-  },
-  {
    "committee_id": "C00502229",
    "name": "WEBER FOR CONGRESS",
    "connected_org": "WEBER VICTORY FUND",
@@ -988,15 +1000,15 @@
    "total": 2500.0
   },
   {
-   "committee_id": "C00762930",
-   "name": "BE VICTORIOUS OVER DEMOCRATS PAC",
-   "connected_org": "BETH VICTORY FUND",
-   "total": 2500.0
-  },
-  {
    "committee_id": "C00855288",
    "name": "TROY DOWNING FOR CONGRESS",
    "connected_org": "WAR VETERANS FUND 2024",
+   "total": 2500.0
+  },
+  {
+   "committee_id": "C00762930",
+   "name": "BE VICTORIOUS OVER DEMOCRATS PAC",
+   "connected_org": "BETH VICTORY FUND",
    "total": 2500.0
   },
   {
@@ -1021,12 +1033,6 @@
    "committee_id": "C00493361",
    "name": "RAZOR PAC",
    "connected_org": "WOMACK MAJORITY FUND",
-   "total": 2500.0
-  },
-  {
-   "committee_id": "C00149104",
-   "name": "CHS INC. POLITICAL ACTION COMMITTEE",
-   "connected_org": null,
    "total": 2500.0
   },
   {
@@ -1099,6 +1105,18 @@
    "committee_id": "C00746529",
    "name": "NORTH DAKOTA PETROLEUM COUNCIL, INC. FEDERAL PAC",
    "connected_org": null,
+   "total": 2500.0
+  },
+  {
+   "committee_id": "C00930016",
+   "name": "KENTUCKY FIRST FUND",
+   "connected_org": null,
+   "total": 2500.0
+  },
+  {
+   "committee_id": "C00126763",
+   "name": "NATIONAL ASSOCIATION OF CONVENIENCE STORES POLITICAL ACTION COMMITTEE",
+   "connected_org": "NATIONAL ASSOCIATION OF CONVENIENCE STORES",
    "total": 2500.0
   },
   {
@@ -1228,15 +1246,15 @@
    "total": 2000.0
   },
   {
-   "committee_id": "C00438697",
-   "name": "LATTA FOR CONGRESS",
-   "connected_org": "LATTA VICTORY FUND",
-   "total": 2000.0
-  },
-  {
    "committee_id": "C00770438",
    "name": "JAKE ELLZEY FOR CONGRESS",
    "connected_org": "JAKE ELLZEY VICTORY FUND",
+   "total": 2000.0
+  },
+  {
+   "committee_id": "C00438697",
+   "name": "LATTA FOR CONGRESS",
+   "connected_org": "LATTA VICTORY FUND",
    "total": 2000.0
   },
   {
@@ -1474,15 +1492,15 @@
    "total": 1000.0
   },
   {
-   "committee_id": "C00841361",
-   "name": "NEXT GENERATION PAC",
-   "connected_org": "RAHM",
-   "total": 1000.0
-  },
-  {
    "committee_id": "C00254847",
    "name": "WESTERN PEANUT GROWERS ASSOCIATION, INC. POLITICAL ACTION COMMITTEE",
    "connected_org": null,
+   "total": 1000.0
+  },
+  {
+   "committee_id": "C00841361",
+   "name": "NEXT GENERATION PAC",
+   "connected_org": "RAHM",
    "total": 1000.0
   },
   {
@@ -1576,6 +1594,12 @@
    "total": 1000.0
   },
   {
+   "committee_id": "C00831560",
+   "name": "ENDEAVOR PAC",
+   "connected_org": "SMILEY VICTORY FUND",
+   "total": 1000.0
+  },
+  {
    "committee_id": "C00099945",
    "name": "WEC ENERGY GROUP POLITICAL ACTION COMMITTEE",
    "connected_org": "WEC ENERGY GROUP, INC.",
@@ -1585,12 +1609,6 @@
    "committee_id": "C00683334",
    "name": "DOCUMENT STORAGE SYSTEMS, INC. (DSS PAC)",
    "connected_org": "DOCUMENT STORAGE SYSTEMS, INC.",
-   "total": 1000.0
-  },
-  {
-   "committee_id": "C00831560",
-   "name": "ENDEAVOR PAC",
-   "connected_org": "SMILEY VICTORY FUND",
    "total": 1000.0
   },
   {
@@ -1720,6 +1738,12 @@
    "total": 1000.0
   },
   {
+   "committee_id": "C00012468",
+   "name": "THE COCA-COLA COMPANY NONPARTISAN COMMITTEE FOR GOOD GOVERNMENT",
+   "connected_org": "THE COCA-COLA COMPANY",
+   "total": 1000.0
+  },
+  {
    "committee_id": "C00346353",
    "name": "CRH AMERICAS, INC. PAC",
    "connected_org": "CRH AMERICAS, INC.",
@@ -1837,15 +1861,15 @@
  "pac_by_type": [
   {
    "type": "Leadership PACs (run by other politicians)",
-   "total": 425500.0
+   "total": 430500.0
   },
   {
    "type": "Other PACs",
-   "total": 170250.0
+   "total": 172750.0
   },
   {
    "type": "Trade association PACs",
-   "total": 165000.0
+   "total": 171000.0
   },
   {
    "type": "Other candidates’ campaigns",
@@ -1853,11 +1877,11 @@
   },
   {
    "type": "Membership group PACs",
-   "total": 100566.0
+   "total": 102566.0
   },
   {
    "type": "Corporate PACs",
-   "total": 99500.0
+   "total": 100500.0
   },
   {
    "type": "Labor union PACs",
@@ -1865,7 +1889,7 @@
   },
   {
    "type": "Cooperative PACs",
-   "total": 18000.0
+   "total": 20500.0
   },
   {
    "type": "Party committees",
@@ -1874,7 +1898,7 @@
  ],
  "outside_spending": {
   "support_total": 745992.0,
-  "oppose_total": 2777545.0,
+  "oppose_total": 3077176.0,
   "spenders": [
    {
     "committee_id": "C00495028",
@@ -1887,6 +1911,12 @@
     "name": "EDF ACTION VOTES",
     "support": 0.0,
     "oppose": 737656.0
+   },
+   {
+    "committee_id": "C00863472",
+    "name": "EDW ACTION FUND",
+    "support": 0.0,
+    "oppose": 299631.0
    },
    {
     "committee_id": "C00906701",

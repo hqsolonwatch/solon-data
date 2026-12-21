@@ -160,6 +160,12 @@
    "total": 3000.0
   },
   {
+   "committee_id": "C00749481",
+   "name": "RAPTOR PAC",
+   "connected_org": "PFLUGER VICTORY FUND",
+   "total": 3000.0
+  },
+  {
    "committee_id": "C00164939",
    "name": "MINN-DAK FARMERS COOPERATIVE SUGAR PAC (MDSPAC)",
    "connected_org": "MINN-DAK FARMERS COOPERATIVE",
@@ -286,12 +292,6 @@
    "total": 1000.0
   },
   {
-   "committee_id": "C00278895",
-   "name": "NELSON MULLINS RILEY & SCARBOROUGH, LLP FEDERAL POLITICAL COMMITTEE",
-   "connected_org": "NONE",
-   "total": 1000.0
-  },
-  {
    "committee_id": "C00828475",
    "name": "MOONEY FOR SENATE, INC.",
    "connected_org": null,
@@ -320,12 +320,18 @@
    "name": "COME AND TAKE IT POLITICAL ACTION COMMITTEE",
    "connected_org": null,
    "total": 0.0
+  },
+  {
+   "committee_id": "C00278895",
+   "name": "NELSON MULLINS RILEY & SCARBOROUGH, LLP FEDERAL POLITICAL COMMITTEE",
+   "connected_org": "NONE",
+   "total": 0.0
   }
  ],
  "pac_by_type": [
   {
    "type": "Leadership PACs (run by other politicians)",
-   "total": 63750.0
+   "total": 66750.0
   },
   {
    "type": "Other candidates’ campaigns",
@@ -333,7 +339,7 @@
   },
   {
    "type": "Other PACs",
-   "total": 26110.0
+   "total": 25110.0
   },
   {
    "type": "Trade association PACs",

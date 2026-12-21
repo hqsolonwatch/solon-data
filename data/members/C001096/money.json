@@ -328,6 +328,12 @@
    "total": 2000.0
   },
   {
+   "committee_id": "C00165589",
+   "name": "HUNTINGTON BANCSHARES INC. POLITICAL ACTION COMMITTEE  (HBI-PAC)",
+   "connected_org": "HUNTINGTON BANCSHARES INC.",
+   "total": 2000.0
+  },
+  {
    "committee_id": "C00104299",
    "name": "JPMORGAN CHASE & CO. FEDERAL POLITICAL ACTION COMMITTEE",
    "connected_org": "JPMORGAN CHASE & CO.",
@@ -388,15 +394,15 @@
    "total": 1000.0
   },
   {
-   "committee_id": "C00064774",
-   "name": "NEXTERA ENERGY, INC. POLITICAL ACTION COMMITTEE",
-   "connected_org": "NEXTERA ENERGY, INC",
-   "total": 1000.0
-  },
-  {
    "committee_id": "C00369660",
    "name": "VENABLE PAC (VEN-PAC)",
    "connected_org": null,
+   "total": 1000.0
+  },
+  {
+   "committee_id": "C00064774",
+   "name": "NEXTERA ENERGY, INC. POLITICAL ACTION COMMITTEE",
+   "connected_org": "NEXTERA ENERGY, INC",
    "total": 1000.0
   },
   {
@@ -625,7 +631,7 @@
  "pac_by_type": [
   {
    "type": "Corporate PACs",
-   "total": 120500.0
+   "total": 122500.0
   },
   {
    "type": "Trade association PACs",

@@ -112,12 +112,6 @@
    "total": 2500.0
   },
   {
-   "committee_id": "C00000885",
-   "name": "INTERNATIONAL UNION OF PAINTERS AND ALLIED TRADES POLITICAL ACTION TOGETHER POLITICAL COMMITTEE",
-   "connected_org": "INTERNATIONAL UNION OF PAINTERS AND ALLIED TRADES",
-   "total": 2500.0
-  },
-  {
    "committee_id": "C00010322",
    "name": "AMERICAN POSTAL WORKERS UNION COMMITTEE ON POLITICAL ACTION",
    "connected_org": "AMERICAN POSTAL WORKERS UNION",
@@ -164,12 +158,18 @@
    "name": "MISSISSIPPI DEMOCRATIC PARTY",
    "connected_org": "DNC/STATE PARTY VICTORY FUND",
    "total": 100.0
+  },
+  {
+   "committee_id": "C00000885",
+   "name": "INTERNATIONAL UNION OF PAINTERS AND ALLIED TRADES POLITICAL ACTION TOGETHER POLITICAL COMMITTEE",
+   "connected_org": "INTERNATIONAL UNION OF PAINTERS AND ALLIED TRADES",
+   "total": 0.0
   }
  ],
  "pac_by_type": [
   {
    "type": "Labor union PACs",
-   "total": 60750.0
+   "total": 58250.0
   },
   {
    "type": "Leadership PACs (run by other politicians)",

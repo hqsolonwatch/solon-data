@@ -16,15 +16,15 @@
  },
  "pac_contributions": [
   {
-   "committee_id": "C00206136",
-   "name": "AMEREN CORPORATION FEDERAL POLITICAL ACTION COMMITTEE (AMEREN FEDPAC)",
-   "connected_org": "AMEREN CORPORATION",
-   "total": 10000.0
-  },
-  {
    "committee_id": "C00580068",
    "name": "PROGRESSIVE TURNOUT PROJECT",
    "connected_org": "STOP THESE OPPRESSIVE PEOPLE: TYRANTS RACISTS UNQUALIFIEDS MISOGYNISTS PROPAGANDISTS (STOP TRUMP)",
+   "total": 10000.0
+  },
+  {
+   "committee_id": "C00206136",
+   "name": "AMEREN CORPORATION FEDERAL POLITICAL ACTION COMMITTEE (AMEREN FEDPAC)",
+   "connected_org": "AMEREN CORPORATION",
    "total": 10000.0
   },
   {
@@ -76,21 +76,9 @@
    "total": 10000.0
   },
   {
-   "committee_id": "C00040279",
-   "name": "ABBOTT LABORATORIES EMPLOYEE POLITICAL ACTION COMMITTEE",
-   "connected_org": "ABBOTT LABORATORIES",
-   "total": 10000.0
-  },
-  {
    "committee_id": "C00396895",
    "name": "GILEAD SCIENCES INC HEALTHCARE POLICY PAC",
    "connected_org": "GILEAD SCIENCES, INC.",
-   "total": 10000.0
-  },
-  {
-   "committee_id": "C00035451",
-   "name": "AIR LINE PILOTS ASSOCIATION PAC",
-   "connected_org": "AIR LINE PILOTS ASSOCIATION",
    "total": 10000.0
   },
   {
@@ -100,9 +88,21 @@
    "total": 10000.0
   },
   {
+   "committee_id": "C00035451",
+   "name": "AIR LINE PILOTS ASSOCIATION PAC",
+   "connected_org": "AIR LINE PILOTS ASSOCIATION",
+   "total": 10000.0
+  },
+  {
    "committee_id": "C00082792",
    "name": "ELI LILLY AND COMPANY POLITICAL ACTION COMMITTEE",
    "connected_org": "ELI LILLY AND COMPANY",
+   "total": 10000.0
+  },
+  {
+   "committee_id": "C00040279",
+   "name": "ABBOTT LABORATORIES EMPLOYEE POLITICAL ACTION COMMITTEE",
+   "connected_org": "ABBOTT LABORATORIES",
    "total": 10000.0
   },
   {
@@ -126,6 +126,12 @@
   {
    "committee_id": "C00227744",
    "name": "ERNST & YOUNG POLITICAL ACTION COMMITTEE",
+   "connected_org": null,
+   "total": 10000.0
+  },
+  {
+   "committee_id": "C00034157",
+   "name": "AFLAC POLITICAL ACTION COMMITTEE (AFLAC PAC)",
    "connected_org": null,
    "total": 10000.0
   },
@@ -154,15 +160,15 @@
    "total": 10000.0
   },
   {
-   "committee_id": "C00003855",
-   "name": "NATIONAL CONFECTIONERS ASSOCIATION OF THE UNITED STATES, INC. POLITICAL ACTION COMMITTEE (CANDY PAC)",
-   "connected_org": "NATIONAL CONFECTIONERS ASSOCIATION",
-   "total": 10000.0
-  },
-  {
    "committee_id": "C00431361",
    "name": "TEACHERS INSURANCE ANNUITY ASSOCIATION OF AMERICA PAC (TIAA PAC)",
    "connected_org": null,
+   "total": 10000.0
+  },
+  {
+   "committee_id": "C00003855",
+   "name": "NATIONAL CONFECTIONERS ASSOCIATION OF THE UNITED STATES, INC. POLITICAL ACTION COMMITTEE (CANDY PAC)",
+   "connected_org": "NATIONAL CONFECTIONERS ASSOCIATION",
    "total": 10000.0
   },
   {
@@ -220,15 +226,15 @@
    "total": 10000.0
   },
   {
-   "committee_id": "C00007880",
-   "name": "AMERICA'S CREDIT UNIONS PAC",
-   "connected_org": "AMERICA'S CREDIT UNIONS",
-   "total": 10000.0
-  },
-  {
    "committee_id": "C00030718",
    "name": "NATIONAL ASSOCIATION OF REALTORS POLITICAL ACTION COMMITTEE",
    "connected_org": "NATIONAL ASSOCIATION OF REALTORS",
+   "total": 10000.0
+  },
+  {
+   "committee_id": "C00007880",
+   "name": "AMERICA'S CREDIT UNIONS PAC",
+   "connected_org": "AMERICA'S CREDIT UNIONS",
    "total": 10000.0
   },
   {
@@ -328,27 +334,27 @@
    "total": 7500.0
   },
   {
-   "committee_id": "C00034157",
-   "name": "AFLAC POLITICAL ACTION COMMITTEE (AFLAC PAC)",
-   "connected_org": null,
-   "total": 7500.0
-  },
-  {
    "committee_id": "C00431312",
    "name": "SECURITIES INDUSTRY AND FINANCIAL MARKETS ASSOCIATION POLITICAL ACTION COMMITTEE",
    "connected_org": "SECURITIES INDUSTRY AND FINANCIAL MARKETS ASSOCIATION",
    "total": 7500.0
   },
   {
-   "committee_id": "C00457234",
-   "name": "MARSH & MCLENNAN COMPANIES, INC. POLITICAL ACTION COMMITTEE (MARSH PAC)",
-   "connected_org": null,
+   "committee_id": "C00113811",
+   "name": "NATIONAL ELECTRICAL CONTRACTORS ASSOCIATION POLITICAL ACTION COMMITTEE",
+   "connected_org": "NATIONAL ELECTRICAL CONTRACTORS ASSOCIATION",
    "total": 7500.0
   },
   {
    "committee_id": "C00689091",
    "name": "THE CARLYLE GROUP INC. PAC (AKA 'CARLYLE PAC')",
    "connected_org": "THE CARLYLE GROUP INC.",
+   "total": 7500.0
+  },
+  {
+   "committee_id": "C00457234",
+   "name": "MARSH & MCLENNAN COMPANIES, INC. POLITICAL ACTION COMMITTEE (MARSH PAC)",
+   "connected_org": null,
    "total": 7500.0
   },
   {
@@ -586,15 +592,15 @@
    "total": 5000.0
   },
   {
-   "committee_id": "C00142786",
-   "name": "NIKE INC FEDERAL POLITICAL ACTION COMMITTEE (NIKE FEDERAL PAC)",
-   "connected_org": "NIKE, INC.",
-   "total": 5000.0
-  },
-  {
    "committee_id": "C00170258",
    "name": "NATIONAL ASSOCIATION OF MUTUAL INSURANCE COMPANIES PAC",
    "connected_org": "NATIONAL ASSOCIATION OF MUTUAL INSURANCE COMPANIES",
+   "total": 5000.0
+  },
+  {
+   "committee_id": "C00142786",
+   "name": "NIKE INC FEDERAL POLITICAL ACTION COMMITTEE (NIKE FEDERAL PAC)",
+   "connected_org": "NIKE, INC.",
    "total": 5000.0
   },
   {
@@ -610,21 +616,15 @@
    "total": 5000.0
   },
   {
-   "committee_id": "C00113811",
-   "name": "NATIONAL ELECTRICAL CONTRACTORS ASSOCIATION POLITICAL ACTION COMMITTEE",
-   "connected_org": "NATIONAL ELECTRICAL CONTRACTORS ASSOCIATION",
+   "committee_id": "C00444885",
+   "name": "ASTELLAS US LLC PAC (ASTELLAS PAC)",
+   "connected_org": "ASTELLAS US LLC",
    "total": 5000.0
   },
   {
    "committee_id": "C00740498",
    "name": "HANNOVER LIFE REASSURANCE COMPANY OF AMERICA PAC",
    "connected_org": "HANNOVER LIFE REASSURANCE COMPANY OF AMERICA",
-   "total": 5000.0
-  },
-  {
-   "committee_id": "C00444885",
-   "name": "ASTELLAS US LLC PAC (ASTELLAS PAC)",
-   "connected_org": "ASTELLAS US LLC",
    "total": 5000.0
   },
   {
@@ -640,14 +640,14 @@
    "total": 5000.0
   },
   {
-   "committee_id": "C00360354",
-   "name": "AMAZON.COM SERVICES LLC SEPARATE SEGREGATED FUND (AMAZON PAC)",
+   "committee_id": "C00431544",
+   "name": "DUNKIN' BRANDS, INC. POLITICAL ACTION COMMITTEE (DUNKIN' PAC)",
    "connected_org": null,
    "total": 5000.0
   },
   {
-   "committee_id": "C00431544",
-   "name": "DUNKIN' BRANDS, INC. POLITICAL ACTION COMMITTEE (DUNKIN' PAC)",
+   "committee_id": "C00360354",
+   "name": "AMAZON.COM SERVICES LLC SEPARATE SEGREGATED FUND (AMAZON PAC)",
    "connected_org": null,
    "total": 5000.0
   },
@@ -667,6 +667,12 @@
    "committee_id": "C00251876",
    "name": "AMGEN INC. POLITICAL ACTION COMMITTEE",
    "connected_org": "AMGEN INC.",
+   "total": 5000.0
+  },
+  {
+   "committee_id": "C00493551",
+   "name": "METLIFE INC. EMPLOYEES' POLITICAL PARTICIPATION FUND A - FEDERAL ONLY",
+   "connected_org": "METLIFE INC.",
    "total": 5000.0
   },
   {
@@ -913,6 +919,12 @@
    "committee_id": "C00144345",
    "name": "SANOFI US SERVICES INC. EMPLOYEES' POLITICAL ACTION COMMITTEE",
    "connected_org": null,
+   "total": 4500.0
+  },
+  {
+   "committee_id": "C00763664",
+   "name": "TRACTOR SUPPLY COMPANY POLITICAL ACTION COMMITTEE",
+   "connected_org": "TRACTOR SUPPLY COMPANY",
    "total": 4500.0
   },
   {
@@ -1306,15 +1318,15 @@
    "total": 2500.0
   },
   {
-   "committee_id": "C00108035",
-   "name": "MCKESSON CORPORATION EMPLOYEES POLITICAL FUND",
-   "connected_org": "MCKESSON CORPORATION",
-   "total": 2500.0
-  },
-  {
    "committee_id": "C00699140",
    "name": "LSTA, INC. PAC",
    "connected_org": "LSTA, INC.",
+   "total": 2500.0
+  },
+  {
+   "committee_id": "C00108035",
+   "name": "MCKESSON CORPORATION EMPLOYEES POLITICAL FUND",
+   "connected_org": "MCKESSON CORPORATION",
    "total": 2500.0
   },
   {
@@ -1408,6 +1420,12 @@
    "total": 2500.0
   },
   {
+   "committee_id": "C00581785",
+   "name": "SUSTAINABLE ENERGY AND ENVIRONMENT COALITION PAC (SEEC PAC)",
+   "connected_org": null,
+   "total": 2500.0
+  },
+  {
    "committee_id": "C00347658",
    "name": "AMERICAN PORTABLE DIAGNOSTIC ASSOCIATION  APDA-PAC",
    "connected_org": "AMERICAN PORTABLE DIAGNOSTIC ASSOCIATION",
@@ -1474,6 +1492,12 @@
    "total": 2500.0
   },
   {
+   "committee_id": "C00571125",
+   "name": "EMPOWER RETIREMENT LLC POLITICAL ACTION COMMITTEE ('EMPOWER PAC')",
+   "connected_org": null,
+   "total": 2500.0
+  },
+  {
    "committee_id": "C00023580",
    "name": "NATIONAL ASSOCIATION OF LETTER CARRIERS OF U.S.A. POLITICAL FUND (LETTER CARRIER POLITICAL FUND)",
    "connected_org": "BRANCH 193 NATIONAL ASSOCIATION OF LETTER CARRIERS POLITICAL ACTION COMMITTEE",
@@ -1513,6 +1537,12 @@
    "committee_id": "C00886796",
    "name": "VANTIVE US HEALTHCARE LLC POLITICAL ACTION COMMITTEE",
    "connected_org": null,
+   "total": 2500.0
+  },
+  {
+   "committee_id": "C00710848",
+   "name": "DMFI PAC",
+   "connected_org": "JEWISH DEMOCRACY PROJECT",
    "total": 2500.0
   },
   {
@@ -1618,12 +1648,6 @@
    "total": 2000.0
   },
   {
-   "committee_id": "C00493551",
-   "name": "METLIFE INC. EMPLOYEES' POLITICAL PARTICIPATION FUND A - FEDERAL ONLY",
-   "connected_org": "METLIFE INC.",
-   "total": 2000.0
-  },
-  {
    "committee_id": "C00002881",
    "name": "TRUCKING POLITICAL ACTION COMMITTEE OF THE AMERICAN TRUCKING ASSOCIATIONS INC.",
    "connected_org": "AMERICAN TRUCKING ASSOCIATIONS INC.",
@@ -1723,12 +1747,6 @@
    "committee_id": "C00475665",
    "name": "GROWTH ENERGY PAC",
    "connected_org": null,
-   "total": 2000.0
-  },
-  {
-   "committee_id": "C00763664",
-   "name": "TRACTOR SUPPLY COMPANY POLITICAL ACTION COMMITTEE",
-   "connected_org": "TRACTOR SUPPLY COMPANY",
    "total": 2000.0
   },
   {
@@ -1858,6 +1876,12 @@
    "total": 1500.0
   },
   {
+   "committee_id": "C00235036",
+   "name": "ZURICH HOLDING COMPANY OF AMERICA, INC. COMMITTEE FOR GOOD GOVERNMENT (Z-PAC, ZURICH PAC)",
+   "connected_org": null,
+   "total": 1500.0
+  },
+  {
    "committee_id": "C00332833",
    "name": "CARDINAL HEALTH INC. PAC",
    "connected_org": null,
@@ -1867,12 +1891,6 @@
    "committee_id": "C00502906",
    "name": "META PLATFORMS, INC. PAC",
    "connected_org": "META PLATFORMS, INC.",
-   "total": 1500.0
-  },
-  {
-   "committee_id": "C00235036",
-   "name": "ZURICH HOLDING COMPANY OF AMERICA, INC. COMMITTEE FOR GOOD GOVERNMENT (Z-PAC, ZURICH PAC)",
-   "connected_org": null,
    "total": 1500.0
   },
   {
@@ -1972,15 +1990,15 @@
    "total": 1000.0
   },
   {
-   "committee_id": "C00236414",
-   "name": "TRANSAMERICA CORPORATION PAC",
-   "connected_org": "TRANSAMERICA",
-   "total": 1000.0
-  },
-  {
    "committee_id": "C00435990",
    "name": "MESSER CONSTRUCTION CO PAC",
    "connected_org": null,
+   "total": 1000.0
+  },
+  {
+   "committee_id": "C00236414",
+   "name": "TRANSAMERICA CORPORATION PAC",
+   "connected_org": "TRANSAMERICA",
    "total": 1000.0
   },
   {
@@ -2008,14 +2026,14 @@
    "total": 1000.0
   },
   {
-   "committee_id": "C00477653",
-   "name": "COX ENTERPRISES PAC (COXPAC) INC.",
+   "committee_id": "C00410068",
+   "name": "FRATERNITY & SORORITY POLITICAL ACTION COMMITTEE",
    "connected_org": null,
    "total": 1000.0
   },
   {
-   "committee_id": "C00410068",
-   "name": "FRATERNITY & SORORITY POLITICAL ACTION COMMITTEE",
+   "committee_id": "C00477653",
+   "name": "COX ENTERPRISES PAC (COXPAC) INC.",
    "connected_org": null,
    "total": 1000.0
   },
@@ -2122,6 +2140,12 @@
    "total": 1000.0
   },
   {
+   "committee_id": "C00076810",
+   "name": "GENERAL MOTORS COMPANY POLITICAL ACTION COMMITTEE (GM PAC)",
+   "connected_org": "GENERAL MOTORS COMPANY",
+   "total": 1000.0
+  },
+  {
    "committee_id": "C00358663",
    "name": "AMERICAN RESORT DEVELOPMENT ASSOCIATION RESORT OWNERS COALITION PAC (ARDA-ROC PAC)",
    "connected_org": "AMERICAN RESORT DEVELOPMENT ASSOCIATION",
@@ -2134,21 +2158,15 @@
    "total": 1000.0
   },
   {
-   "committee_id": "C00251751",
-   "name": "LOWE'S COMPANIES, INC. POLITICAL ACTION COMMITTEE",
-   "connected_org": "LOWE'S COMPANIES, INC.",
-   "total": 1000.0
-  },
-  {
    "committee_id": "C00403881",
    "name": "AMERICAN COLLEGE OF PHYSICIAN SERVICES INC PAC; AKA ACP SERVICES PAC",
    "connected_org": "AMERICAN COLLEGE OF PHYSICIAN SERVICES, INC",
    "total": 1000.0
   },
   {
-   "committee_id": "C00076810",
-   "name": "GENERAL MOTORS COMPANY POLITICAL ACTION COMMITTEE (GM PAC)",
-   "connected_org": "GENERAL MOTORS COMPANY",
+   "committee_id": "C00251751",
+   "name": "LOWE'S COMPANIES, INC. POLITICAL ACTION COMMITTEE",
+   "connected_org": "LOWE'S COMPANIES, INC.",
    "total": 1000.0
   },
   {
@@ -2209,12 +2227,6 @@
    "committee_id": "C00884767",
    "name": "SYNOPSYS, INC. POLITICAL ACTION COMMITTEE (SYNOPSYS PAC)",
    "connected_org": "SYNOPSYS, INC.",
-   "total": 1000.0
-  },
-  {
-   "committee_id": "C00581785",
-   "name": "SUSTAINABLE ENERGY AND ENVIRONMENT COALITION PAC (SEEC PAC)",
-   "connected_org": null,
    "total": 1000.0
   },
   {
@@ -2296,9 +2308,21 @@
    "total": 1000.0
   },
   {
+   "committee_id": "C00034470",
+   "name": "DIAGEO NORTH AMERICA, INC. EMPLOYEES' POLITICAL PARTICIPATION COMMITTEE (DIAGEO PAC)",
+   "connected_org": "DIAGEO NORTH AMERICA, INC.",
+   "total": 1000.0
+  },
+  {
    "committee_id": "C00419036",
    "name": "INFORMATION TECHNOLOGY INDUSTRY COUNCIL POLITICAL ACTION COMMITTEE  (ITI PAC)",
    "connected_org": null,
+   "total": 1000.0
+  },
+  {
+   "committee_id": "C00163832",
+   "name": "CSX CORPORATION GOOD GOVERNMENT FUND",
+   "connected_org": "CSX CORPORATION",
    "total": 1000.0
   },
   {
@@ -2401,11 +2425,11 @@
  "pac_by_type": [
   {
    "type": "Corporate PACs",
-   "total": 954000.0
+   "total": 966500.0
   },
   {
    "type": "Trade association PACs",
-   "total": 334699.0
+   "total": 337199.0
   },
   {
    "type": "Membership group PACs",
@@ -2413,7 +2437,7 @@
   },
   {
    "type": "Other PACs",
-   "total": 82072.0
+   "total": 86072.0
   },
   {
    "type": "Labor union PACs",

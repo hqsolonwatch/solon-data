@@ -268,6 +268,12 @@
    "total": 4000.0
   },
   {
+   "committee_id": "C00104802",
+   "name": "DELTA AIR LINES PAC",
+   "connected_org": "DELTA AIRLINES",
+   "total": 4000.0
+  },
+  {
    "committee_id": "C00064766",
    "name": "UNITED PARCEL SERVICE, INC. PAC (UPSPAC)",
    "connected_org": "UNITED PARCEL SERVICE, INC.",
@@ -277,6 +283,12 @@
    "committee_id": "C00459800",
    "name": "PROFESSIONAL ENGINEERS IN CALIFORNIA GOVERNMENT FEDERAL PAC (PECG FED-PAC)",
    "connected_org": "PROFESSIONAL ENGINEERS IN CALIFORNIA GOVERNMENT",
+   "total": 3500.0
+  },
+  {
+   "committee_id": "C00151787",
+   "name": "CUBIC CORPORATION EMPLOYEES' POLITICAL ACTION COMMITTEE",
+   "connected_org": null,
    "total": 3500.0
   },
   {
@@ -331,12 +343,6 @@
    "committee_id": "C00000885",
    "name": "INTERNATIONAL UNION OF PAINTERS AND ALLIED TRADES POLITICAL ACTION TOGETHER POLITICAL COMMITTEE",
    "connected_org": "INTERNATIONAL UNION OF PAINTERS AND ALLIED TRADES",
-   "total": 2500.0
-  },
-  {
-   "committee_id": "C00104802",
-   "name": "DELTA AIR LINES PAC",
-   "connected_org": "DELTA AIRLINES",
    "total": 2500.0
   },
   {
@@ -466,15 +472,15 @@
    "total": 1000.0
   },
   {
-   "committee_id": "C00326389",
-   "name": "AMALGAMATED SUGAR COMPANY POLITICAL ACTION COMMITTEE",
-   "connected_org": "AMALGAMATED SUGAR COMPANY",
-   "total": 1000.0
-  },
-  {
    "committee_id": "C00245548",
    "name": "NATIONAL MARINE MANUFACTURERS ASSOCIATION AND MARINE RETAILERS ASSOCIATION BOAT PAC",
    "connected_org": "NATIONAL MARINE MANUFACTURERS ASSOCIATION",
+   "total": 1000.0
+  },
+  {
+   "committee_id": "C00326389",
+   "name": "AMALGAMATED SUGAR COMPANY POLITICAL ACTION COMMITTEE",
+   "connected_org": "AMALGAMATED SUGAR COMPANY",
    "total": 1000.0
   },
   {
@@ -610,12 +616,6 @@
    "total": 1000.0
   },
   {
-   "committee_id": "C00151787",
-   "name": "CUBIC CORPORATION EMPLOYEES' POLITICAL ACTION COMMITTEE",
-   "connected_org": null,
-   "total": 1000.0
-  },
-  {
    "committee_id": "C00093054",
    "name": "WALMART INC. PAC FOR RESPONSIBLE GOVERNMENT",
    "connected_org": "WALMART INC.",
@@ -659,7 +659,7 @@
   },
   {
    "type": "Corporate PACs",
-   "total": 122750.0
+   "total": 126750.0
   },
   {
    "type": "Trade association PACs",

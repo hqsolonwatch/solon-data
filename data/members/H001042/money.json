@@ -46,6 +46,12 @@
    "total": 3500.0
   },
   {
+   "committee_id": "C00144345",
+   "name": "SANOFI US SERVICES INC. EMPLOYEES' POLITICAL ACTION COMMITTEE",
+   "connected_org": null,
+   "total": 3500.0
+  },
+  {
    "committee_id": "C00238725",
    "name": "NATIONAL AIR TRAFFIC CONTROLLERS ASSOCIATION PAC",
    "connected_org": "NATIONAL AIR TRAFFIC CONTROLLERS ASSOCIATION",
@@ -55,12 +61,6 @@
    "committee_id": "C00396895",
    "name": "GILEAD SCIENCES INC HEALTHCARE POLICY PAC",
    "connected_org": "GILEAD SCIENCES, INC.",
-   "total": 2500.0
-  },
-  {
-   "committee_id": "C00144345",
-   "name": "SANOFI US SERVICES INC. EMPLOYEES' POLITICAL ACTION COMMITTEE",
-   "connected_org": null,
    "total": 2500.0
   },
   {
@@ -175,7 +175,7 @@
  "pac_by_type": [
   {
    "type": "Corporate PACs",
-   "total": 33500.0
+   "total": 34500.0
   },
   {
    "type": "Labor union PACs",

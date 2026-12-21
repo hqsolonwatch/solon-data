@@ -100,9 +100,21 @@
    "total": 7500.0
   },
   {
+   "committee_id": "C00000901",
+   "name": "BUILD POLITICAL ACTION COMMITTEE OF THE NATIONAL ASSOCIATION OF HOME BUILDERS (BUILDPAC)",
+   "connected_org": "NATIONAL ASSOCIATION OF HOME BUILDERS",
+   "total": 7000.0
+  },
+  {
    "committee_id": "C00379180",
    "name": "NATIONAL ASSOCIATION OF CHEMICAL DISTRIBUTORS RESPONSIBLE DISTRIBUTION POLITICAL ACTION COMMITTEE",
    "connected_org": "NATIONAL ASSOCIATION OF CHEMICAL DISTRIBUTORS",
+   "total": 6000.0
+  },
+  {
+   "committee_id": "C00749481",
+   "name": "RAPTOR PAC",
+   "connected_org": "PFLUGER VICTORY FUND",
    "total": 6000.0
   },
   {
@@ -202,6 +214,12 @@
    "total": 4000.0
   },
   {
+   "committee_id": "C00040998",
+   "name": "NATIONAL AUTOMOBILE DEALERS ASSOCIATION POLITICAL ACTION COMMITTEE",
+   "connected_org": "NATIONAL AUTOMOBILE DEALERS ASSOCIATION",
+   "total": 4000.0
+  },
+  {
    "committee_id": "C00002790",
    "name": "OLIN CORPORATION GOOD GOVERNMENT FUND (OLIN WINCHESTER GOOD GOVERNMENT FUND)",
    "connected_org": null,
@@ -211,12 +229,6 @@
    "committee_id": "C00007880",
    "name": "AMERICA'S CREDIT UNIONS PAC",
    "connected_org": "AMERICA'S CREDIT UNIONS",
-   "total": 3500.0
-  },
-  {
-   "committee_id": "C00000901",
-   "name": "BUILD POLITICAL ACTION COMMITTEE OF THE NATIONAL ASSOCIATION OF HOME BUILDERS (BUILDPAC)",
-   "connected_org": "NATIONAL ASSOCIATION OF HOME BUILDERS",
    "total": 3500.0
   },
   {
@@ -538,12 +550,6 @@
    "total": 1000.0
   },
   {
-   "committee_id": "C00749481",
-   "name": "RAPTOR PAC",
-   "connected_org": "PFLUGER VICTORY FUND",
-   "total": 1000.0
-  },
-  {
    "committee_id": "C00338020",
    "name": "ARGENTUM'S SILVER PAC",
    "connected_org": "ARGENTUM",
@@ -664,12 +670,6 @@
    "total": 1000.0
   },
   {
-   "committee_id": "C00040998",
-   "name": "NATIONAL AUTOMOBILE DEALERS ASSOCIATION POLITICAL ACTION COMMITTEE",
-   "connected_org": "NATIONAL AUTOMOBILE DEALERS ASSOCIATION",
-   "total": 1000.0
-  },
-  {
    "committee_id": "C00012880",
    "name": "AMERICAN PHYSICAL THERAPY ASSOCIATION PHYSICAL THERAPY POLITICAL ACTION COMMITTEE (PT-PAC)",
    "connected_org": "AMERICAN PHYSICAL THERAPY ASSOCIATION",
@@ -679,6 +679,12 @@
    "committee_id": "C00823351",
    "name": "REPUBLICANS UNITED TO DEFEND YOU PAC",
    "connected_org": "YAKYM",
+   "total": 1000.0
+  },
+  {
+   "committee_id": "C00089458",
+   "name": "NATIONAL STONE, SAND & GRAVEL ASSOCIATION ROCKPAC",
+   "connected_org": "NATIONAL STONE, SAND AND GRAVEL ASSOCIATION",
    "total": 1000.0
   },
   {
@@ -733,7 +739,7 @@
  "pac_by_type": [
   {
    "type": "Trade association PACs",
-   "total": 128000.0
+   "total": 135500.0
   },
   {
    "type": "Corporate PACs",
@@ -749,7 +755,7 @@
   },
   {
    "type": "Leadership PACs (run by other politicians)",
-   "total": 32500.0
+   "total": 37500.0
   },
   {
    "type": "Other candidates’ campaigns",

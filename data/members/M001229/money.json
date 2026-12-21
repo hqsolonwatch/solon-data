@@ -148,6 +148,12 @@
    "total": 6000.0
   },
   {
+   "committee_id": "C00383489",
+   "name": "PUBLIC SERVICE ENTERPRISE GROUP INC. POLITICAL ACTION COMMITTEE (PEGPAC)",
+   "connected_org": "PUBLIC SERVICE ENTERPRISE GROUP",
+   "total": 5500.0
+  },
+  {
    "committee_id": "C00399196",
    "name": "BUILDING RELATIONSHIPS IN DIVERSE GEOGRAPHIC ENVIRONMENTS PAC (BRIDGE PAC)",
    "connected_org": "CLYBURN",
@@ -274,15 +280,21 @@
    "total": 4500.0
   },
   {
+   "committee_id": "C00510461",
+   "name": "PETE AGUILAR FOR CONGRESS",
+   "connected_org": "AGUILAR LEADERSHIP FUND",
+   "total": 4000.0
+  },
+  {
    "committee_id": "C00213512",
    "name": "NANCY PELOSI FOR CONGRESS",
    "connected_org": "NONE",
    "total": 4000.0
   },
   {
-   "committee_id": "C00510461",
-   "name": "PETE AGUILAR FOR CONGRESS",
-   "connected_org": "AGUILAR LEADERSHIP FUND",
+   "committee_id": "C00000885",
+   "name": "INTERNATIONAL UNION OF PAINTERS AND ALLIED TRADES POLITICAL ACTION TOGETHER POLITICAL COMMITTEE",
+   "connected_org": "INTERNATIONAL UNION OF PAINTERS AND ALLIED TRADES",
    "total": 4000.0
   },
   {
@@ -313,12 +325,6 @@
    "committee_id": "C00008268",
    "name": "TRANSPORT WORKERS UNION OF AMERICA POLITICAL CONTRIBUTIONS COMMITTEE",
    "connected_org": "TRANSPORT WORKERS UNION OF AMERICA",
-   "total": 3500.0
-  },
-  {
-   "committee_id": "C00383489",
-   "name": "PUBLIC SERVICE ENTERPRISE GROUP INC. POLITICAL ACTION COMMITTEE (PEGPAC)",
-   "connected_org": "PUBLIC SERVICE ENTERPRISE GROUP",
    "total": 3500.0
   },
   {
@@ -448,12 +454,6 @@
    "total": 2500.0
   },
   {
-   "committee_id": "C00000885",
-   "name": "INTERNATIONAL UNION OF PAINTERS AND ALLIED TRADES POLITICAL ACTION TOGETHER POLITICAL COMMITTEE",
-   "connected_org": "INTERNATIONAL UNION OF PAINTERS AND ALLIED TRADES",
-   "total": 2500.0
-  },
-  {
    "committee_id": "C00004036",
    "name": "SEIU COPE (SERVICE EMPLOYEES INTERNATIONAL UNION COMMITTEE ON POLITICAL EDUCATION)",
    "connected_org": "SERVICE EMPLOYEES INTERNATIONAL UNION",
@@ -466,6 +466,12 @@
    "total": 2500.0
   },
   {
+   "committee_id": "C00194746",
+   "name": "BLUEPAC - BLUE CROSS BLUE SHIELD ASSOCIATION PAC",
+   "connected_org": "BLUE CROSS BLUE SHIELD ASSOCIATION",
+   "total": 2500.0
+  },
+  {
    "committee_id": "C00186288",
    "name": "VERIZON COMMUNICATIONS, INC. POLITICAL ACTION COMMITTEE (VERIZON PAC)",
    "connected_org": null,
@@ -475,12 +481,6 @@
    "committee_id": "C00880062",
    "name": "ELECT DEMS NOW PAC",
    "connected_org": null,
-   "total": 2500.0
-  },
-  {
-   "committee_id": "C00194746",
-   "name": "BLUEPAC - BLUE CROSS BLUE SHIELD ASSOCIATION PAC",
-   "connected_org": "BLUE CROSS BLUE SHIELD ASSOCIATION",
    "total": 2500.0
   },
   {
@@ -874,6 +874,12 @@
    "total": 1000.0
   },
   {
+   "committee_id": "C00271338",
+   "name": "AMERIPAC: THE FUND FOR A GREATER AMERICA",
+   "connected_org": "HOYER",
+   "total": 1000.0
+  },
+  {
    "committee_id": "C00569871",
    "name": "DOING RIGHT - RESULTS ACTION UNITY LEADERSHIP PAC",
    "connected_org": null,
@@ -883,12 +889,6 @@
    "committee_id": "C00708636",
    "name": "HOULAPAC",
    "connected_org": "HOULAHAN",
-   "total": 1000.0
-  },
-  {
-   "committee_id": "C00271338",
-   "name": "AMERIPAC: THE FUND FOR A GREATER AMERICA",
-   "connected_org": "HOYER",
    "total": 1000.0
   },
   {
@@ -1204,14 +1204,14 @@
    "total": 1000.0
   },
   {
-   "committee_id": "C00584805",
-   "name": "BFB PAC",
+   "committee_id": "C00919522",
+   "name": "PAC OF APPLES",
    "connected_org": null,
    "total": 1000.0
   },
   {
-   "committee_id": "C00919522",
-   "name": "PAC OF APPLES",
+   "committee_id": "C00584805",
+   "name": "BFB PAC",
    "connected_org": null,
    "total": 1000.0
   },
@@ -1231,6 +1231,12 @@
    "committee_id": "C00425470",
    "name": "DEMOCRATS WIN SEATS (DWS PAC)",
    "connected_org": null,
+   "total": 1000.0
+  },
+  {
+   "committee_id": "C00163832",
+   "name": "CSX CORPORATION GOOD GOVERNMENT FUND",
+   "connected_org": "CSX CORPORATION",
    "total": 1000.0
   },
   {
@@ -1343,7 +1349,7 @@
   },
   {
    "type": "Labor union PACs",
-   "total": 120000.0
+   "total": 121500.0
   },
   {
    "type": "Other PACs",
@@ -1355,7 +1361,7 @@
   },
   {
    "type": "Corporate PACs",
-   "total": 60500.0
+   "total": 63500.0
   },
   {
    "type": "Membership group PACs",

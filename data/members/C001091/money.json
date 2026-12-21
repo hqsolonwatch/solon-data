@@ -46,15 +46,15 @@
    "total": 10000.0
   },
   {
-   "committee_id": "C00024521",
-   "name": "AMERICAN ASSOCIATION FOR JUSTICE POLITICAL ACTION COMMITTEE (AAJ PAC)",
-   "connected_org": "AMERICAN ASSOCIATION FOR JUSTICE (AAJ)",
-   "total": 7500.0
-  },
-  {
    "committee_id": "C00238204",
    "name": "PAKISTANI AMERICAN PUBLIC AFFAIRS COMMITTEE PAK-PAC",
    "connected_org": "NONE",
+   "total": 7500.0
+  },
+  {
+   "committee_id": "C00024521",
+   "name": "AMERICAN ASSOCIATION FOR JUSTICE POLITICAL ACTION COMMITTEE (AAJ PAC)",
+   "connected_org": "AMERICAN ASSOCIATION FOR JUSTICE (AAJ)",
    "total": 7500.0
   },
   {
@@ -292,6 +292,12 @@
    "total": 1000.0
   },
   {
+   "committee_id": "C00104802",
+   "name": "DELTA AIR LINES PAC",
+   "connected_org": "DELTA AIRLINES",
+   "total": 1000.0
+  },
+  {
    "committee_id": "C00023580",
    "name": "NATIONAL ASSOCIATION OF LETTER CARRIERS OF U.S.A. POLITICAL FUND (LETTER CARRIER POLITICAL FUND)",
    "connected_org": "BRANCH 193 NATIONAL ASSOCIATION OF LETTER CARRIERS POLITICAL ACTION COMMITTEE",
@@ -341,7 +347,7 @@
   },
   {
    "type": "Corporate PACs",
-   "total": 38500.0
+   "total": 39500.0
   },
   {
    "type": "Membership group PACs",

@@ -184,6 +184,12 @@
    "total": 6000.0
   },
   {
+   "committee_id": "C00000901",
+   "name": "BUILD POLITICAL ACTION COMMITTEE OF THE NATIONAL ASSOCIATION OF HOME BUILDERS (BUILDPAC)",
+   "connected_org": "NATIONAL ASSOCIATION OF HOME BUILDERS",
+   "total": 6000.0
+  },
+  {
    "committee_id": "C00010470",
    "name": "UNION PACIFIC CORP. FUND FOR EFFECTIVE GOVERNMENT",
    "connected_org": "UNION PACIFIC CORP.",
@@ -376,15 +382,15 @@
    "total": 3000.0
   },
   {
-   "committee_id": "C00000901",
-   "name": "BUILD POLITICAL ACTION COMMITTEE OF THE NATIONAL ASSOCIATION OF HOME BUILDERS (BUILDPAC)",
-   "connected_org": "NATIONAL ASSOCIATION OF HOME BUILDERS",
-   "total": 3000.0
-  },
-  {
    "committee_id": "C00009936",
    "name": "AMERICAN FEDERATION OF GOVT. EMPL. POLITICAL ACTION COMMITTEE",
    "connected_org": "AMERICAN FEDERATION OF GOV'T EMPLOYEES",
+   "total": 2500.0
+  },
+  {
+   "committee_id": "C00104802",
+   "name": "DELTA AIR LINES PAC",
+   "connected_org": "DELTA AIRLINES",
    "total": 2500.0
   },
   {
@@ -466,15 +472,15 @@
    "total": 2000.0
   },
   {
-   "committee_id": "C00097568",
-   "name": "EMPLOYEES OF RTX CORPORATION POLITICAL ACTION COMMITTEE",
-   "connected_org": "RTX CORPORATION",
-   "total": 2000.0
-  },
-  {
    "committee_id": "C00280909",
    "name": "TRANSPORTATION TRADES DEPARTMENT AFL-CIO POLITICAL ACTION COMMITTEE (TTD/PAC)",
    "connected_org": "TRANSPORTATION TRADES DEPARTMENT AFL-CIO POLITICAL ACTION COMMITTEE (TTD/PAC)",
+   "total": 2000.0
+  },
+  {
+   "committee_id": "C00097568",
+   "name": "EMPLOYEES OF RTX CORPORATION POLITICAL ACTION COMMITTEE",
+   "connected_org": "RTX CORPORATION",
    "total": 2000.0
   },
   {
@@ -556,12 +562,6 @@
    "total": 1000.0
   },
   {
-   "committee_id": "C00104802",
-   "name": "DELTA AIR LINES PAC",
-   "connected_org": "DELTA AIRLINES",
-   "total": 1000.0
-  },
-  {
    "committee_id": "C00326389",
    "name": "AMALGAMATED SUGAR COMPANY POLITICAL ACTION COMMITTEE",
    "connected_org": "AMALGAMATED SUGAR COMPANY",
@@ -610,12 +610,6 @@
    "total": 1000.0
   },
   {
-   "committee_id": "C00913012",
-   "name": "DEMOCRATIC ACTION NETWORK",
-   "connected_org": "NONE",
-   "total": 1000.0
-  },
-  {
    "committee_id": "C00384354",
    "name": "MICHIGAN SUGAR COMPANY GROWERS POLITICAL ACTION COMMITTEE",
    "connected_org": "MICHIGAN SUGAR COMPANY GROWERS ASSOCIATION",
@@ -625,6 +619,12 @@
    "committee_id": "C00164939",
    "name": "MINN-DAK FARMERS COOPERATIVE SUGAR PAC (MDSPAC)",
    "connected_org": "MINN-DAK FARMERS COOPERATIVE",
+   "total": 1000.0
+  },
+  {
+   "committee_id": "C00913012",
+   "name": "DEMOCRATIC ACTION NETWORK",
+   "connected_org": "NONE",
    "total": 1000.0
   },
   {
@@ -749,11 +749,11 @@
   },
   {
    "type": "Corporate PACs",
-   "total": 155999.0
+   "total": 157499.0
   },
   {
    "type": "Trade association PACs",
-   "total": 55500.0
+   "total": 58500.0
   },
   {
    "type": "Membership group PACs",

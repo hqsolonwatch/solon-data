@@ -52,15 +52,15 @@
    "total": 10000.0
   },
   {
-   "committee_id": "C00011114",
-   "name": "AMERICAN FEDERATION OF STATE COUNTY & MUNICIPAL EMPLOYEES  P E O P L E",
-   "connected_org": "AMERICAN FEDERATION OF STATE, COUNTY AND MUNICIPAL EMPLOYEES, AFL-CIO",
-   "total": 10000.0
-  },
-  {
    "committee_id": "C00461418",
    "name": "NATIONAL UNION OF HEALTHCARE WORKERS FEDERAL COMMITTEE ON POLITICAL EDUCATION",
    "connected_org": "NATIONAL UNION OF HEALTHCARE WORKERS",
+   "total": 10000.0
+  },
+  {
+   "committee_id": "C00011114",
+   "name": "AMERICAN FEDERATION OF STATE COUNTY & MUNICIPAL EMPLOYEES  P E O P L E",
+   "connected_org": "AMERICAN FEDERATION OF STATE, COUNTY AND MUNICIPAL EMPLOYEES, AFL-CIO",
    "total": 10000.0
   },
   {
@@ -271,6 +271,12 @@
    "committee_id": "C00340364",
    "name": "BLUE SHIELD OF CALIFORNIA PAC (SHIELD PAC)",
    "connected_org": "BLUEPAC - BLUE CROSS BLUE SHIELD ASSOCIATION PAC",
+   "total": 2500.0
+  },
+  {
+   "committee_id": "C00581785",
+   "name": "SUSTAINABLE ENERGY AND ENVIRONMENT COALITION PAC (SEEC PAC)",
+   "connected_org": null,
    "total": 2500.0
   },
   {
@@ -496,12 +502,6 @@
    "total": 1000.0
   },
   {
-   "committee_id": "C00581785",
-   "name": "SUSTAINABLE ENERGY AND ENVIRONMENT COALITION PAC (SEEC PAC)",
-   "connected_org": null,
-   "total": 1000.0
-  },
-  {
    "committee_id": "C00441949",
    "name": "JSTREETPAC",
    "connected_org": "J STREET",
@@ -585,7 +585,7 @@
   },
   {
    "type": "Other PACs",
-   "total": 6500.0
+   "total": 8000.0
   },
   {
    "type": "Leadership PACs (run by other politicians)",

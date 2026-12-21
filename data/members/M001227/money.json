@@ -28,15 +28,15 @@
    "total": 10000.0
   },
   {
-   "committee_id": "C00096156",
-   "name": "HONEYWELL INTERNATIONAL INC. TECHNOLOGIES PUBLIC AFFAIRS COUNCIL (HONPAC)",
-   "connected_org": "HONEYWELL INTERNATIONAL INC.",
-   "total": 10000.0
-  },
-  {
    "committee_id": "C00089136",
    "name": "ALTRIA GROUP,  INC. POLITICAL ACTION COMMITTEE (ALTRIAPAC)",
    "connected_org": "ALTRIA GROUP, INC.",
+   "total": 10000.0
+  },
+  {
+   "committee_id": "C00096156",
+   "name": "HONEYWELL INTERNATIONAL INC. TECHNOLOGIES PUBLIC AFFAIRS COUNCIL (HONPAC)",
+   "connected_org": "HONEYWELL INTERNATIONAL INC.",
    "total": 10000.0
   },
   {
@@ -160,15 +160,15 @@
    "total": 7500.0
   },
   {
-   "committee_id": "C00284885",
-   "name": "THE HOME DEPOT INC. POLITICAL ACTION COMMITTEE",
-   "connected_org": "THE HOME DEPOT INC.",
-   "total": 7500.0
-  },
-  {
    "committee_id": "C00325092",
    "name": "HUNTINGTON INGALLS INDUSTRIES, INC. EMPLOYEES POLITICAL ACTION COMMITTEE (HIIPAC)",
    "connected_org": "HUNTINGTON INGALLS INDUSTRIES, INC.",
+   "total": 7500.0
+  },
+  {
+   "committee_id": "C00284885",
+   "name": "THE HOME DEPOT INC. POLITICAL ACTION COMMITTEE",
+   "connected_org": "THE HOME DEPOT INC.",
    "total": 7500.0
   },
   {
@@ -634,6 +634,12 @@
    "total": 2500.0
   },
   {
+   "committee_id": "C00194746",
+   "name": "BLUEPAC - BLUE CROSS BLUE SHIELD ASSOCIATION PAC",
+   "connected_org": "BLUE CROSS BLUE SHIELD ASSOCIATION",
+   "total": 2500.0
+  },
+  {
    "committee_id": "C00227546",
    "name": "MICROSOFT CORPORATION STAKEHOLDERS VOLUNTARY PAC - MSVPAC",
    "connected_org": "MICROSOFT CORPORATION",
@@ -643,12 +649,6 @@
    "committee_id": "C00589119",
    "name": "SYNCHRONY FINANCIAL EMPLOYEES POLITICAL ACTION COMMITTEE (SYNCPAC)",
    "connected_org": "SYNCHRONY FINANCIAL",
-   "total": 2500.0
-  },
-  {
-   "committee_id": "C00194746",
-   "name": "BLUEPAC - BLUE CROSS BLUE SHIELD ASSOCIATION PAC",
-   "connected_org": "BLUE CROSS BLUE SHIELD ASSOCIATION",
    "total": 2500.0
   },
   {
@@ -720,6 +720,18 @@
   {
    "committee_id": "C00379768",
    "name": "EXPERIAN NORTH AMERICA, INC POLITICAL ACTION COMMITTEE (EXPERIAN PAC)",
+   "connected_org": null,
+   "total": 2500.0
+  },
+  {
+   "committee_id": "C00214072",
+   "name": "UNIVERSAL LEAF TOBACCO COMPANY, INCORPORATED POLITICAL ACTION COMMITTEE (FEDERAL)",
+   "connected_org": "UNIVERSAL LEAF TOBACCO COMPANY, INCORPORATED",
+   "total": 2500.0
+  },
+  {
+   "committee_id": "C00450916",
+   "name": "ASURION LLC POLITICAL ACTION COMMITTEE (ASURION PAC)",
    "connected_org": null,
    "total": 2500.0
   },
@@ -826,6 +838,12 @@
    "total": 2000.0
   },
   {
+   "committee_id": "C00523936",
+   "name": "IRON MOUNTAIN INCORPORATED EMPLOYEES PAC (IMPAC)",
+   "connected_org": null,
+   "total": 2000.0
+  },
+  {
    "committee_id": "C00016683",
    "name": "PFIZER INC. PAC",
    "connected_org": "PFIZER INC.",
@@ -856,15 +874,15 @@
    "total": 2000.0
   },
   {
-   "committee_id": "C00383976",
-   "name": "FRIENDS OF COMMUNITY ONCOLOGY PAC",
-   "connected_org": "NONE",
-   "total": 2000.0
-  },
-  {
    "committee_id": "C00033969",
    "name": "NOVARTIS CORPORATION POLITICAL ACTION COMMITTEE",
    "connected_org": "NOVARTIS CORPORATION",
+   "total": 2000.0
+  },
+  {
+   "committee_id": "C00383976",
+   "name": "FRIENDS OF COMMUNITY ONCOLOGY PAC",
+   "connected_org": "NONE",
    "total": 2000.0
   },
   {
@@ -931,6 +949,18 @@
    "committee_id": "C00283135",
    "name": "NATIONAL ASSOCIATION OF BENEFITS AND INSURANCE PROFESSIONALS PAC (NABIP PAC)",
    "connected_org": "NATIONAL ASSOCIATION OF BENEFITS AND INSURANCE PROFESSIONALS",
+   "total": 2000.0
+  },
+  {
+   "committee_id": "C00888743",
+   "name": "TOMORROW PAC",
+   "connected_org": null,
+   "total": 2000.0
+  },
+  {
+   "committee_id": "C00000901",
+   "name": "BUILD POLITICAL ACTION COMMITTEE OF THE NATIONAL ASSOCIATION OF HOME BUILDERS (BUILDPAC)",
+   "connected_org": "NATIONAL ASSOCIATION OF HOME BUILDERS",
    "total": 2000.0
   },
   {
@@ -1048,15 +1078,15 @@
    "total": 1000.0
   },
   {
-   "committee_id": "C00399386",
-   "name": "ZIMMER BIOMET HOLDINGS, INC. POLITICAL ACTION COMMITTEE (A.K.A. 'ZIMMER BIOMET PAC')",
-   "connected_org": "ZIMMER BIOMET HOLDINGS, INC.",
-   "total": 1000.0
-  },
-  {
    "committee_id": "C00096842",
    "name": "THE AMERICAN ELECTRIC POWER COMMITTEE FOR RESPONSIBLE GOVERNMENT",
    "connected_org": "AMERICAN ELECTRIC POWER",
+   "total": 1000.0
+  },
+  {
+   "committee_id": "C00399386",
+   "name": "ZIMMER BIOMET HOLDINGS, INC. POLITICAL ACTION COMMITTEE (A.K.A. 'ZIMMER BIOMET PAC')",
+   "connected_org": "ZIMMER BIOMET HOLDINGS, INC.",
    "total": 1000.0
   },
   {
@@ -1105,12 +1135,6 @@
    "committee_id": "C00281212",
    "name": "BAE SYSTEMS INC. POLITICAL ACTION COMMITTEE (BAE SYSTEMS USA PAC)",
    "connected_org": "BAE SYSTEMS",
-   "total": 1000.0
-  },
-  {
-   "committee_id": "C00523936",
-   "name": "IRON MOUNTAIN INCORPORATED EMPLOYEES PAC (IMPAC)",
-   "connected_org": null,
    "total": 1000.0
   },
   {
@@ -1264,6 +1288,12 @@
    "total": 1000.0
   },
   {
+   "committee_id": "C00396895",
+   "name": "GILEAD SCIENCES INC HEALTHCARE POLICY PAC",
+   "connected_org": "GILEAD SCIENCES, INC.",
+   "total": 1000.0
+  },
+  {
    "committee_id": "C00466094",
    "name": "FGS GLOBAL (US) LLC POLITICAL ACTION COMMITTEE",
    "connected_org": null,
@@ -1273,6 +1303,24 @@
    "committee_id": "C00085910",
    "name": "FERT PAC (THE POLITICAL ACTION COMMITTEE OF THE FERTILIZER INSTITUTE)",
    "connected_org": "THE FERTILIZER INSTITUTE",
+   "total": 1000.0
+  },
+  {
+   "committee_id": "C00362707",
+   "name": "CISCO SYSTEMS, INC. FEDERAL PAC",
+   "connected_org": "CISCO SYSTEMS, INC.",
+   "total": 1000.0
+  },
+  {
+   "committee_id": "C00486928",
+   "name": "ALZHEIMERS IMPACT MOVEMENT POLITICAL ACTION COMMITTEE",
+   "connected_org": "ALZHEIMER'S IMPACT MOVEMENT",
+   "total": 1000.0
+  },
+  {
+   "committee_id": "C00163832",
+   "name": "CSX CORPORATION GOOD GOVERNMENT FUND",
+   "connected_org": "CSX CORPORATION",
    "total": 1000.0
   },
   {
@@ -1309,12 +1357,6 @@
    "committee_id": "C00648493",
    "name": "CASTEN FOR CONGRESS",
    "connected_org": null,
-   "total": 1000.0
-  },
-  {
-   "committee_id": "C00000901",
-   "name": "BUILD POLITICAL ACTION COMMITTEE OF THE NATIONAL ASSOCIATION OF HOME BUILDERS (BUILDPAC)",
-   "connected_org": "NATIONAL ASSOCIATION OF HOME BUILDERS",
    "total": 1000.0
   },
   {
@@ -1405,11 +1447,11 @@
  "pac_by_type": [
   {
    "type": "Corporate PACs",
-   "total": 417049.0
+   "total": 426049.0
   },
   {
    "type": "Trade association PACs",
-   "total": 120000.0
+   "total": 121000.0
   },
   {
    "type": "Labor union PACs",
@@ -1417,11 +1459,11 @@
   },
   {
    "type": "Membership group PACs",
-   "total": 65300.0
+   "total": 66300.0
   },
   {
    "type": "Other PACs",
-   "total": 53500.0
+   "total": 55500.0
   },
   {
    "type": "Leadership PACs (run by other politicians)",

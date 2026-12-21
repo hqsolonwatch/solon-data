@@ -40,6 +40,12 @@
    "total": 10000.0
   },
   {
+   "committee_id": "C00003251",
+   "name": "NEA FUND FOR CHILDREN AND PUBLIC EDUCATION",
+   "connected_org": "NATIONAL EDUCATION ASSOCIATION",
+   "total": 10000.0
+  },
+  {
    "committee_id": "C00035451",
    "name": "AIR LINE PILOTS ASSOCIATION PAC",
    "connected_org": "AIR LINE PILOTS ASSOCIATION",
@@ -142,14 +148,14 @@
    "total": 10000.0
   },
   {
-   "committee_id": "C00769109",
-   "name": "HEALTH JOBS JUSTICE",
+   "committee_id": "C00422774",
+   "name": "ADVANCING DEMOCRACY AND MOBILIZATION PAC",
    "connected_org": null,
    "total": 10000.0
   },
   {
-   "committee_id": "C00422774",
-   "name": "ADVANCING DEMOCRACY AND MOBILIZATION PAC",
+   "committee_id": "C00769109",
+   "name": "HEALTH JOBS JUSTICE",
    "connected_org": null,
    "total": 10000.0
   },
@@ -220,6 +226,12 @@
    "total": 10000.0
   },
   {
+   "committee_id": "C00002469",
+   "name": "MACHINISTS NON PARTISAN POLITICAL LEAGUE OF THE INTERNATIONAL ASSOCIATION OF MACHINISTS & AEROSPACE WORKERS",
+   "connected_org": "INTERNATIONAL ASSOCIATION OF MACHINISTS AND AEROSPACE WORKERS",
+   "total": 10000.0
+  },
+  {
    "committee_id": "C00027342",
    "name": "INTERNATIONAL BROTHERHOOD OF ELECTRICAL WORKERS POLITICAL ACTION COMMITTEE",
    "connected_org": "INTERNATIONAL BROTHERHOOD OF ELECTRICAL WORKERS",
@@ -271,12 +283,6 @@
    "committee_id": "C00001016",
    "name": "CARPENTERS LEGISLATIVE IMPROVEMENT COMMITTEE UNITED BROTHERHOOD OF CARPENTERS AND JOINERS",
    "connected_org": "UNITED BROTHERHOOD OF CARPENTERS AND JOINERS OF AMERICA",
-   "total": 5000.0
-  },
-  {
-   "committee_id": "C00003251",
-   "name": "NEA FUND FOR CHILDREN AND PUBLIC EDUCATION",
-   "connected_org": "NATIONAL EDUCATION ASSOCIATION",
    "total": 5000.0
   },
   {
@@ -373,12 +379,6 @@
    "committee_id": "C00787317",
    "name": "SPIKE PAC",
    "connected_org": null,
-   "total": 5000.0
-  },
-  {
-   "committee_id": "C00002469",
-   "name": "MACHINISTS NON PARTISAN POLITICAL LEAGUE OF THE INTERNATIONAL ASSOCIATION OF MACHINISTS & AEROSPACE WORKERS",
-   "connected_org": "INTERNATIONAL ASSOCIATION OF MACHINISTS AND AEROSPACE WORKERS",
    "total": 5000.0
   },
   {
@@ -532,15 +532,15 @@
    "total": 2500.0
   },
   {
-   "committee_id": "C00238725",
-   "name": "NATIONAL AIR TRAFFIC CONTROLLERS ASSOCIATION PAC",
-   "connected_org": "NATIONAL AIR TRAFFIC CONTROLLERS ASSOCIATION",
-   "total": 2500.0
-  },
-  {
    "committee_id": "C00001198",
    "name": "AMERICAN HOTEL AND LODGING ASSOCIATION POLITICAL ACTION COMMITTEE ('HOTELPAC')",
    "connected_org": null,
+   "total": 2500.0
+  },
+  {
+   "committee_id": "C00238725",
+   "name": "NATIONAL AIR TRAFFIC CONTROLLERS ASSOCIATION PAC",
+   "connected_org": "NATIONAL AIR TRAFFIC CONTROLLERS ASSOCIATION",
    "total": 2500.0
   },
   {
@@ -773,7 +773,7 @@
   },
   {
    "type": "Labor union PACs",
-   "total": 139000.0
+   "total": 149000.0
   },
   {
    "type": "Other PACs",

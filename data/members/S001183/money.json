@@ -118,12 +118,6 @@
    "total": 5000.0
   },
   {
-   "committee_id": "C00075820",
-   "name": "NRCC",
-   "connected_org": "COLE COMBINED COMMITTEE",
-   "total": 5000.0
-  },
-  {
    "committee_id": "C00001198",
    "name": "AMERICAN HOTEL AND LODGING ASSOCIATION POLITICAL ACTION COMMITTEE ('HOTELPAC')",
    "connected_org": null,
@@ -187,6 +181,12 @@
    "committee_id": "C00789164",
    "name": "FOOD SOLUTIONS ACTION PAC (FSA PAC)",
    "connected_org": null,
+   "total": 5000.0
+  },
+  {
+   "committee_id": "C00075820",
+   "name": "NRCC",
+   "connected_org": "COLE COMBINED COMMITTEE",
    "total": 5000.0
   },
   {
@@ -280,21 +280,15 @@
    "total": 4500.0
   },
   {
-   "committee_id": "C00541862",
-   "name": "JASON SMITH FOR CONGRESS",
-   "connected_org": "SMITH VICTORY",
-   "total": 4000.0
-  },
-  {
    "committee_id": "C00617662",
    "name": "CAPTAIN HIGGINS FOR CONGRESS",
    "connected_org": "BABIN HIGGINS VICTORY FUND",
    "total": 4000.0
   },
   {
-   "committee_id": "C00394957",
-   "name": "SCALISE FOR CONGRESS",
-   "connected_org": "SCALISE LEADERSHIP FUND",
+   "committee_id": "C00541862",
+   "name": "JASON SMITH FOR CONGRESS",
+   "connected_org": "SMITH VICTORY",
    "total": 4000.0
   },
   {
@@ -307,6 +301,12 @@
    "committee_id": "C00689208",
    "name": "RVFPAC",
    "connected_org": null,
+   "total": 4000.0
+  },
+  {
+   "committee_id": "C00394957",
+   "name": "SCALISE FOR CONGRESS",
+   "connected_org": "SCALISE LEADERSHIP FUND",
    "total": 4000.0
   },
   {
@@ -478,27 +478,27 @@
    "total": 2500.0
   },
   {
-   "committee_id": "C00004812",
-   "name": "MORTGAGE BANKERS ASSOCIATION POLITICAL ACTION COMMITTEE (MORPAC)",
-   "connected_org": "MORTGAGE BANKERS ASSOCIATION",
-   "total": 2500.0
-  },
-  {
    "committee_id": "C00825430",
    "name": "DOUBLE L PAC",
    "connected_org": "LEE",
    "total": 2500.0
   },
   {
-   "committee_id": "C00284885",
-   "name": "THE HOME DEPOT INC. POLITICAL ACTION COMMITTEE",
-   "connected_org": "THE HOME DEPOT INC.",
+   "committee_id": "C00004812",
+   "name": "MORTGAGE BANKERS ASSOCIATION POLITICAL ACTION COMMITTEE (MORPAC)",
+   "connected_org": "MORTGAGE BANKERS ASSOCIATION",
    "total": 2500.0
   },
   {
    "committee_id": "C00358663",
    "name": "AMERICAN RESORT DEVELOPMENT ASSOCIATION RESORT OWNERS COALITION PAC (ARDA-ROC PAC)",
    "connected_org": "AMERICAN RESORT DEVELOPMENT ASSOCIATION",
+   "total": 2500.0
+  },
+  {
+   "committee_id": "C00284885",
+   "name": "THE HOME DEPOT INC. POLITICAL ACTION COMMITTEE",
+   "connected_org": "THE HOME DEPOT INC.",
    "total": 2500.0
   },
   {
@@ -544,21 +544,15 @@
    "total": 2500.0
   },
   {
-   "committee_id": "C00808717",
-   "name": "KEEP TEXAS TEXAS PAC",
-   "connected_org": "DE LA CRUZ",
-   "total": 2500.0
-  },
-  {
    "committee_id": "C00503151",
    "name": "UPPER HAND FUND",
    "connected_org": null,
    "total": 2500.0
   },
   {
-   "committee_id": "C00085316",
-   "name": "THE CIGNA GROUP EMPLOYEE POLITICAL ACTION COMMITTEE",
-   "connected_org": "THE CIGNA GROUP",
+   "committee_id": "C00808717",
+   "name": "KEEP TEXAS TEXAS PAC",
+   "connected_org": "DE LA CRUZ",
    "total": 2500.0
   },
   {
@@ -571,6 +565,12 @@
    "committee_id": "C00541169",
    "name": "NATIONAL ASSOCIATION OF MANUFACTURERS PAC (NAM-PAC)",
    "connected_org": "NATIONAL ASSOCIATION OF MANUFACTURERS",
+   "total": 2500.0
+  },
+  {
+   "committee_id": "C00085316",
+   "name": "THE CIGNA GROUP EMPLOYEE POLITICAL ACTION COMMITTEE",
+   "connected_org": "THE CIGNA GROUP",
    "total": 2500.0
   },
   {
@@ -628,15 +628,15 @@
    "total": 2500.0
   },
   {
-   "committee_id": "C00039578",
-   "name": "THE COUNCIL OF INSURANCE AGENTS & BROKERS POLITICAL ACTION COMMITTEE",
-   "connected_org": "COUNCIL OF INSURANCE AGENTS & BROKERS",
-   "total": 2500.0
-  },
-  {
    "committee_id": "C00388819",
    "name": "PHARMACY BENEFITS ALLIANCE, INC. POLITICAL ACTION COMMITTEE (PBA PAC)",
    "connected_org": "PHARMACY BENEFITS ALLIANCE, INC.",
+   "total": 2500.0
+  },
+  {
+   "committee_id": "C00039578",
+   "name": "THE COUNCIL OF INSURANCE AGENTS & BROKERS POLITICAL ACTION COMMITTEE",
+   "connected_org": "COUNCIL OF INSURANCE AGENTS & BROKERS",
    "total": 2500.0
   },
   {
@@ -694,6 +694,12 @@
    "total": 2000.0
   },
   {
+   "committee_id": "C00545749",
+   "name": "EMMER FOR CONGRESS",
+   "connected_org": "EMMER VICTORY COMMITTEE",
+   "total": 2000.0
+  },
+  {
    "committee_id": "C00287912",
    "name": "LUCAS FOR CONGRESS",
    "connected_org": "NONE",
@@ -703,12 +709,6 @@
    "committee_id": "C00697649",
    "name": "FRIENDS TO ELECT DR. GREG MURPHY TO CONGRESS",
    "connected_org": "TEAM MURPHY",
-   "total": 2000.0
-  },
-  {
-   "committee_id": "C00545749",
-   "name": "EMMER FOR CONGRESS",
-   "connected_org": "EMMER VICTORY COMMITTEE",
    "total": 2000.0
   },
   {
@@ -730,15 +730,9 @@
    "total": 2000.0
   },
   {
-   "committee_id": "C00096156",
-   "name": "HONEYWELL INTERNATIONAL INC. TECHNOLOGIES PUBLIC AFFAIRS COUNCIL (HONPAC)",
-   "connected_org": "HONEYWELL INTERNATIONAL INC.",
-   "total": 2000.0
-  },
-  {
-   "committee_id": "C00778308",
-   "name": "WARHORSE PAC (FORMERLY SOUTHERN STATES PAC)",
-   "connected_org": "KELLY",
+   "committee_id": "C00501643",
+   "name": "DAVID ROUZER FOR CONGRESS",
+   "connected_org": "ROUZER CONGRESSIONAL TRUST",
    "total": 2000.0
   },
   {
@@ -754,9 +748,15 @@
    "total": 2000.0
   },
   {
-   "committee_id": "C00501643",
-   "name": "DAVID ROUZER FOR CONGRESS",
-   "connected_org": "ROUZER CONGRESSIONAL TRUST",
+   "committee_id": "C00778308",
+   "name": "WARHORSE PAC (FORMERLY SOUTHERN STATES PAC)",
+   "connected_org": "KELLY",
+   "total": 2000.0
+  },
+  {
+   "committee_id": "C00096156",
+   "name": "HONEYWELL INTERNATIONAL INC. TECHNOLOGIES PUBLIC AFFAIRS COUNCIL (HONPAC)",
+   "connected_org": "HONEYWELL INTERNATIONAL INC.",
    "total": 2000.0
   },
   {
@@ -874,6 +874,12 @@
    "total": 2000.0
   },
   {
+   "committee_id": "C00770438",
+   "name": "JAKE ELLZEY FOR CONGRESS",
+   "connected_org": "JAKE ELLZEY VICTORY FUND",
+   "total": 2000.0
+  },
+  {
    "committee_id": "C00438697",
    "name": "LATTA FOR CONGRESS",
    "connected_org": "LATTA VICTORY FUND",
@@ -883,12 +889,6 @@
    "committee_id": "C00851386",
    "name": "HAYSTACK PAC",
    "connected_org": "TEAM CELESTE",
-   "total": 2000.0
-  },
-  {
-   "committee_id": "C00770438",
-   "name": "JAKE ELLZEY FOR CONGRESS",
-   "connected_org": "JAKE ELLZEY VICTORY FUND",
    "total": 2000.0
   },
   {
@@ -994,12 +994,6 @@
    "total": 1000.0
   },
   {
-   "committee_id": "C00546499",
-   "name": "MIKE BOST FOR CONGRESS COMMITTEE",
-   "connected_org": "BOST VICTORY FUND",
-   "total": 1000.0
-  },
-  {
    "committee_id": "C00361758",
    "name": "T-MOBILE US, INC.  POLITICAL ACTION COMMITTEE (T-PAC)",
    "connected_org": "T-MOBILE US, INC.  POLITICAL ACTION COMMITTEE (T-PAC)",
@@ -1024,15 +1018,21 @@
    "total": 1000.0
   },
   {
-   "committee_id": "C00083535",
-   "name": "DUKE ENERGY CORPORATION EMPLOYEE POLITICAL ACTION COMMITTEE (DUKEPAC)",
-   "connected_org": "DUKE ENERGY CORPORATION",
+   "committee_id": "C00546499",
+   "name": "MIKE BOST FOR CONGRESS COMMITTEE",
+   "connected_org": "BOST VICTORY FUND",
    "total": 1000.0
   },
   {
    "committee_id": "C00068692",
    "name": "FEDEX CORPORATION POLITICAL ACTION COMMITTEE",
    "connected_org": "FEDEX CORPORATION",
+   "total": 1000.0
+  },
+  {
+   "committee_id": "C00083535",
+   "name": "DUKE ENERGY CORPORATION EMPLOYEE POLITICAL ACTION COMMITTEE (DUKEPAC)",
+   "connected_org": "DUKE ENERGY CORPORATION",
    "total": 1000.0
   },
   {
@@ -1102,15 +1102,15 @@
    "total": 1000.0
   },
   {
-   "committee_id": "C00283135",
-   "name": "NATIONAL ASSOCIATION OF BENEFITS AND INSURANCE PROFESSIONALS PAC (NABIP PAC)",
-   "connected_org": "NATIONAL ASSOCIATION OF BENEFITS AND INSURANCE PROFESSIONALS",
-   "total": 1000.0
-  },
-  {
    "committee_id": "C00188177",
    "name": "H&R BLOCK INC. POLITICAL ACTION COMMITTEE (BLOCKPAC)",
    "connected_org": "H&R BLOCK INC.",
+   "total": 1000.0
+  },
+  {
+   "committee_id": "C00283135",
+   "name": "NATIONAL ASSOCIATION OF BENEFITS AND INSURANCE PROFESSIONALS PAC (NABIP PAC)",
+   "connected_org": "NATIONAL ASSOCIATION OF BENEFITS AND INSURANCE PROFESSIONALS",
    "total": 1000.0
   },
   {
@@ -1246,15 +1246,15 @@
    "total": 1000.0
   },
   {
-   "committee_id": "C00360354",
-   "name": "AMAZON.COM SERVICES LLC SEPARATE SEGREGATED FUND (AMAZON PAC)",
-   "connected_org": null,
-   "total": 1000.0
-  },
-  {
    "committee_id": "C00097485",
    "name": "MERCK & CO., INC., EMPLOYEES POLITICAL ACTION COMMITTEE (MERCK PAC)",
    "connected_org": "MERCK & CO., INC.",
+   "total": 1000.0
+  },
+  {
+   "committee_id": "C00360354",
+   "name": "AMAZON.COM SERVICES LLC SEPARATE SEGREGATED FUND (AMAZON PAC)",
+   "connected_org": null,
    "total": 1000.0
   },
   {
@@ -1288,15 +1288,15 @@
    "total": 1000.0
   },
   {
-   "committee_id": "C00635201",
-   "name": "RWA FUND, INC.",
-   "connected_org": "RICHARD  W  ALLEN",
-   "total": 1000.0
-  },
-  {
    "committee_id": "C00207969",
    "name": "NATIONAL CUSTOMS BROKERS & FORWARDERS ASSOCIATION PAC",
    "connected_org": null,
+   "total": 1000.0
+  },
+  {
+   "committee_id": "C00635201",
+   "name": "RWA FUND, INC.",
+   "connected_org": "RICHARD  W  ALLEN",
    "total": 1000.0
   },
   {
@@ -1348,21 +1348,15 @@
    "total": 1000.0
   },
   {
-   "committee_id": "C00769810",
-   "name": "ACCENDRA HEALTH, INC. POLITICAL ACTION COMMITTEE (ACCENDRA HEALTH PAC)",
-   "connected_org": "ACCENDRA HEALTH, INC.",
-   "total": 1000.0
-  },
-  {
    "committee_id": "C00447565",
    "name": "FINSECA PAC",
    "connected_org": "FINSECA",
    "total": 1000.0
   },
   {
-   "committee_id": "C00165472",
-   "name": "NATIONAL CLUB ASSOCIATION POLITICAL ACTION COMMITTEE (CLUBPAC)",
-   "connected_org": "NATIONAL CLUB ASSOCIATION",
+   "committee_id": "C00769810",
+   "name": "ACCENDRA HEALTH, INC. POLITICAL ACTION COMMITTEE (ACCENDRA HEALTH PAC)",
+   "connected_org": "ACCENDRA HEALTH, INC.",
    "total": 1000.0
   },
   {
@@ -1372,21 +1366,27 @@
    "total": 1000.0
   },
   {
+   "committee_id": "C00165472",
+   "name": "NATIONAL CLUB ASSOCIATION POLITICAL ACTION COMMITTEE (CLUBPAC)",
+   "connected_org": "NATIONAL CLUB ASSOCIATION",
+   "total": 1000.0
+  },
+  {
    "committee_id": "C00698092",
    "name": "LET'S ALL KEEP ELECTING REPUBLICANS PAC",
    "connected_org": "STAUBER VICTORY FUND",
    "total": 1000.0
   },
   {
-   "committee_id": "C00462630",
-   "name": "COVINGTON AND BURLING LLP PAC",
-   "connected_org": null,
-   "total": 1000.0
-  },
-  {
    "committee_id": "C00893594",
    "name": "FRIENDS OF JIMMY PATRONIS, INC.",
    "connected_org": "THE GREAT GULF OF AMERICA FUND",
+   "total": 1000.0
+  },
+  {
+   "committee_id": "C00462630",
+   "name": "COVINGTON AND BURLING LLP PAC",
+   "connected_org": null,
    "total": 1000.0
   },
   {
@@ -1414,15 +1414,15 @@
    "total": 1000.0
   },
   {
-   "committee_id": "C00021972",
-   "name": "PHARMACEUTICAL RESEARCH & MANUFACTURERS OF AMERICA BETTER GOVERNMENT COMMITTEE",
-   "connected_org": "PHARMACEUTICAL RESEARCH & MANUFACTURERS OF AMERICA",
-   "total": 1000.0
-  },
-  {
    "committee_id": "C00035675",
    "name": "BRISTOL-MYERS SQUIBB COMPANY POLITICAL ACTION COMMITTEE",
    "connected_org": "BRISTOL-MYERS SQUIBB COMPANY",
+   "total": 1000.0
+  },
+  {
+   "committee_id": "C00021972",
+   "name": "PHARMACEUTICAL RESEARCH & MANUFACTURERS OF AMERICA BETTER GOVERNMENT COMMITTEE",
+   "connected_org": "PHARMACEUTICAL RESEARCH & MANUFACTURERS OF AMERICA",
    "total": 1000.0
   },
   {
@@ -1510,15 +1510,15 @@
    "total": 1000.0
   },
   {
-   "committee_id": "C00122499",
-   "name": "AMERICAN ACADEMY OF PHYSICIAN ASSOCIATES POLITICAL ACTION COMMITTEE (PA PAC)",
-   "connected_org": "AMERICAN ACADEMY OF PHYSICIAN ASSOCIATES",
-   "total": 1000.0
-  },
-  {
    "committee_id": "C00215384",
    "name": "ONEOK INC. EMPLOYEE POLITICAL ACTION COMMITTEE",
    "connected_org": null,
+   "total": 1000.0
+  },
+  {
+   "committee_id": "C00122499",
+   "name": "AMERICAN ACADEMY OF PHYSICIAN ASSOCIATES POLITICAL ACTION COMMITTEE (PA PAC)",
+   "connected_org": "AMERICAN ACADEMY OF PHYSICIAN ASSOCIATES",
    "total": 1000.0
   },
   {

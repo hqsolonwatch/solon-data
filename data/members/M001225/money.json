@@ -586,15 +586,15 @@
    "total": 2000.0
   },
   {
-   "committee_id": "C00491118",
-   "name": "LUNDBECK LLC EMPLOYEE POLITICAL ACTION COMMITTEE",
-   "connected_org": "LUNDBECK LLC",
-   "total": 2000.0
-  },
-  {
    "committee_id": "C00186288",
    "name": "VERIZON COMMUNICATIONS, INC. POLITICAL ACTION COMMITTEE (VERIZON PAC)",
    "connected_org": null,
+   "total": 2000.0
+  },
+  {
+   "committee_id": "C00491118",
+   "name": "LUNDBECK LLC EMPLOYEE POLITICAL ACTION COMMITTEE",
+   "connected_org": "LUNDBECK LLC",
    "total": 2000.0
   },
   {
@@ -754,15 +754,15 @@
    "total": 1000.0
   },
   {
-   "committee_id": "C00397851",
-   "name": "CENTENE CORPORATION POLITICAL ACTION COMMITTEE (CENTENE PAC)",
-   "connected_org": "CENTENE CORPORATION POLITICAL ACTION COMMITTEE (CENTENE PAC)",
-   "total": 1000.0
-  },
-  {
    "committee_id": "C00144774",
    "name": "SOUTHERN COMPANY EMPLOYEES PAC",
    "connected_org": null,
+   "total": 1000.0
+  },
+  {
+   "committee_id": "C00397851",
+   "name": "CENTENE CORPORATION POLITICAL ACTION COMMITTEE (CENTENE PAC)",
+   "connected_org": "CENTENE CORPORATION POLITICAL ACTION COMMITTEE (CENTENE PAC)",
    "total": 1000.0
   },
   {
@@ -784,6 +784,12 @@
    "total": 1000.0
   },
   {
+   "committee_id": "C00314997",
+   "name": "LABORATORY CORPORATION OF AMERICA HOLDINGS POLITICAL PARTICIPATION COMMITTEE",
+   "connected_org": null,
+   "total": 1000.0
+  },
+  {
    "committee_id": "C00332643",
    "name": "BRYAN CAVE LLP POLITICAL ACTION COMMITTEE",
    "connected_org": "NONE",
@@ -793,24 +799,6 @@
    "committee_id": "C00525063",
    "name": "ALKERMES, INC. POLITICAL ACTION COMMITTEE",
    "connected_org": "ALKERMES, INC.",
-   "total": 1000.0
-  },
-  {
-   "committee_id": "C00314997",
-   "name": "LABORATORY CORPORATION OF AMERICA HOLDINGS POLITICAL PARTICIPATION COMMITTEE",
-   "connected_org": null,
-   "total": 1000.0
-  },
-  {
-   "committee_id": "C00085316",
-   "name": "THE CIGNA GROUP EMPLOYEE POLITICAL ACTION COMMITTEE",
-   "connected_org": "THE CIGNA GROUP",
-   "total": 1000.0
-  },
-  {
-   "committee_id": "C00326389",
-   "name": "AMALGAMATED SUGAR COMPANY POLITICAL ACTION COMMITTEE",
-   "connected_org": "AMALGAMATED SUGAR COMPANY",
    "total": 1000.0
   },
   {
@@ -832,14 +820,26 @@
    "total": 1000.0
   },
   {
-   "committee_id": "C00569871",
-   "name": "DOING RIGHT - RESULTS ACTION UNITY LEADERSHIP PAC",
-   "connected_org": null,
+   "committee_id": "C00326389",
+   "name": "AMALGAMATED SUGAR COMPANY POLITICAL ACTION COMMITTEE",
+   "connected_org": "AMALGAMATED SUGAR COMPANY",
+   "total": 1000.0
+  },
+  {
+   "committee_id": "C00085316",
+   "name": "THE CIGNA GROUP EMPLOYEE POLITICAL ACTION COMMITTEE",
+   "connected_org": "THE CIGNA GROUP",
    "total": 1000.0
   },
   {
    "committee_id": "C00144345",
    "name": "SANOFI US SERVICES INC. EMPLOYEES' POLITICAL ACTION COMMITTEE",
+   "connected_org": null,
+   "total": 1000.0
+  },
+  {
+   "committee_id": "C00569871",
+   "name": "DOING RIGHT - RESULTS ACTION UNITY LEADERSHIP PAC",
    "connected_org": null,
    "total": 1000.0
   },
@@ -916,12 +916,6 @@
    "total": 1000.0
   },
   {
-   "committee_id": "C00913012",
-   "name": "DEMOCRATIC ACTION NETWORK",
-   "connected_org": "NONE",
-   "total": 1000.0
-  },
-  {
    "committee_id": "C00384354",
    "name": "MICHIGAN SUGAR COMPANY GROWERS POLITICAL ACTION COMMITTEE",
    "connected_org": "MICHIGAN SUGAR COMPANY GROWERS ASSOCIATION",
@@ -931,6 +925,12 @@
    "committee_id": "C00164939",
    "name": "MINN-DAK FARMERS COOPERATIVE SUGAR PAC (MDSPAC)",
    "connected_org": "MINN-DAK FARMERS COOPERATIVE",
+   "total": 1000.0
+  },
+  {
+   "committee_id": "C00913012",
+   "name": "DEMOCRATIC ACTION NETWORK",
+   "connected_org": "NONE",
    "total": 1000.0
   },
   {

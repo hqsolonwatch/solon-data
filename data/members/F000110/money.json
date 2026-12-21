@@ -46,15 +46,15 @@
    "total": 5000.0
   },
   {
-   "committee_id": "C00001016",
-   "name": "CARPENTERS LEGISLATIVE IMPROVEMENT COMMITTEE UNITED BROTHERHOOD OF CARPENTERS AND JOINERS",
-   "connected_org": "UNITED BROTHERHOOD OF CARPENTERS AND JOINERS OF AMERICA",
-   "total": 5000.0
-  },
-  {
    "committee_id": "C00378950",
    "name": "SMOKE BEND ASSOCIATES LLC FEDERAL POLITICAL ACTION COMMITTEE",
    "connected_org": "SMOKE BEND ASSOCIATES, LLC",
+   "total": 5000.0
+  },
+  {
+   "committee_id": "C00001016",
+   "name": "CARPENTERS LEGISLATIVE IMPROVEMENT COMMITTEE UNITED BROTHERHOOD OF CARPENTERS AND JOINERS",
+   "connected_org": "UNITED BROTHERHOOD OF CARPENTERS AND JOINERS OF AMERICA",
    "total": 5000.0
   },
   {
@@ -190,15 +190,15 @@
    "total": 2500.0
   },
   {
-   "committee_id": "C00093054",
-   "name": "WALMART INC. PAC FOR RESPONSIBLE GOVERNMENT",
-   "connected_org": "WALMART INC.",
-   "total": 2500.0
-  },
-  {
    "committee_id": "C00111534",
    "name": "JONES WALKER L.L.P. POLITICAL ACTION COMMITTEE",
    "connected_org": "NONE",
+   "total": 2500.0
+  },
+  {
+   "committee_id": "C00093054",
+   "name": "WALMART INC. PAC FOR RESPONSIBLE GOVERNMENT",
+   "connected_org": "WALMART INC.",
    "total": 2500.0
   },
   {
@@ -358,12 +358,6 @@
    "total": 1000.0
   },
   {
-   "committee_id": "C00170258",
-   "name": "NATIONAL ASSOCIATION OF MUTUAL INSURANCE COMPANIES PAC",
-   "connected_org": "NATIONAL ASSOCIATION OF MUTUAL INSURANCE COMPANIES",
-   "total": 1000.0
-  },
-  {
    "committee_id": "C00824425",
    "name": "TAFT STETTINIUS & HOLLISTER LLP POLITICAL ACTION COMMITTEE",
    "connected_org": null,
@@ -422,16 +416,22 @@
    "name": "SECURITIES INDUSTRY AND FINANCIAL MARKETS ASSOCIATION POLITICAL ACTION COMMITTEE",
    "connected_org": "SECURITIES INDUSTRY AND FINANCIAL MARKETS ASSOCIATION",
    "total": 0.0
+  },
+  {
+   "committee_id": "C00170258",
+   "name": "NATIONAL ASSOCIATION OF MUTUAL INSURANCE COMPANIES PAC",
+   "connected_org": "NATIONAL ASSOCIATION OF MUTUAL INSURANCE COMPANIES",
+   "total": 0.0
   }
  ],
  "pac_by_type": [
   {
-   "type": "Trade association PACs",
+   "type": "Corporate PACs",
    "total": 46000.0
   },
   {
-   "type": "Corporate PACs",
-   "total": 46000.0
+   "type": "Trade association PACs",
+   "total": 45000.0
   },
   {
    "type": "Labor union PACs",

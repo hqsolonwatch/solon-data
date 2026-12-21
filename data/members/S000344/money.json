@@ -64,15 +64,15 @@
    "total": 10000.0
   },
   {
-   "committee_id": "C00030718",
-   "name": "NATIONAL ASSOCIATION OF REALTORS POLITICAL ACTION COMMITTEE",
-   "connected_org": "NATIONAL ASSOCIATION OF REALTORS",
-   "total": 10000.0
-  },
-  {
    "committee_id": "C00364778",
    "name": "BANK OF AMERICA CORPORATION FEDERAL PAC",
    "connected_org": "BANK OF AMERICA CORPORATION",
+   "total": 10000.0
+  },
+  {
+   "committee_id": "C00030718",
+   "name": "NATIONAL ASSOCIATION OF REALTORS POLITICAL ACTION COMMITTEE",
+   "connected_org": "NATIONAL ASSOCIATION OF REALTORS",
    "total": 10000.0
   },
   {
@@ -187,6 +187,12 @@
    "committee_id": "C00409342",
    "name": "WESCOM CREDIT UNION FEDERAL PAC",
    "connected_org": "NONE",
+   "total": 10000.0
+  },
+  {
+   "committee_id": "C00000901",
+   "name": "BUILD POLITICAL ACTION COMMITTEE OF THE NATIONAL ASSOCIATION OF HOME BUILDERS (BUILDPAC)",
+   "connected_org": "NATIONAL ASSOCIATION OF HOME BUILDERS",
    "total": 10000.0
   },
   {
@@ -400,6 +406,12 @@
    "total": 5000.0
   },
   {
+   "committee_id": "C00681437",
+   "name": "HSBC TECHNOLOGY AND SERVICES USA INC. FEDERAL PAC (HSBC FEDERAL PAC)",
+   "connected_org": null,
+   "total": 5000.0
+  },
+  {
    "committee_id": "C00414474",
    "name": "AMERIPRISE FINANCIAL INC. POLITICAL ACTION COMMITTEE (AMERIPRISEPAC)",
    "connected_org": "AMERIPRISE FINANCIAL INC.",
@@ -421,12 +433,6 @@
    "committee_id": "C00076299",
    "name": "CME GROUP INC. PAC",
    "connected_org": null,
-   "total": 5000.0
-  },
-  {
-   "committee_id": "C00000901",
-   "name": "BUILD POLITICAL ACTION COMMITTEE OF THE NATIONAL ASSOCIATION OF HOME BUILDERS (BUILDPAC)",
-   "connected_org": "NATIONAL ASSOCIATION OF HOME BUILDERS",
    "total": 5000.0
   },
   {
@@ -664,12 +670,6 @@
    "total": 2500.0
   },
   {
-   "committee_id": "C00681437",
-   "name": "HSBC TECHNOLOGY AND SERVICES USA INC. FEDERAL PAC (HSBC FEDERAL PAC)",
-   "connected_org": null,
-   "total": 2500.0
-  },
-  {
    "committee_id": "C00010868",
    "name": "AMERICAN COUNCIL OF ENGINEERING COMPANIES (ACEC/PAC)",
    "connected_org": "AMERICAN COUNCIL OF ENGINEERING COMPANIES",
@@ -682,15 +682,15 @@
    "total": 2500.0
   },
   {
-   "committee_id": "C00488882",
-   "name": "U.S. BANCORP FEDERAL POLITICAL ACTION COMMITTEE",
-   "connected_org": "U.S. BANCORP",
-   "total": 2500.0
-  },
-  {
    "committee_id": "C00443168",
    "name": "INTERCONTINENTAL EXCHANGE INC PAC",
    "connected_org": "INTERCONTINENTALEXCHANGE INC.",
+   "total": 2500.0
+  },
+  {
+   "committee_id": "C00488882",
+   "name": "U.S. BANCORP FEDERAL POLITICAL ACTION COMMITTEE",
+   "connected_org": "U.S. BANCORP",
    "total": 2500.0
   },
   {
@@ -745,12 +745,6 @@
    "committee_id": "C00751214",
    "name": "CALIFORNIA CREDIT UNION EMPLOYEES FEDERAL PAC",
    "connected_org": "CALIFORNIA CREDIT UNION",
-   "total": 2500.0
-  },
-  {
-   "committee_id": "C00807214",
-   "name": "LOS ANGELES/ORANGE COUNTIES BUILDING AND CONSTRUCTION TRADES COUNCIL FEDERAL POLITICAL ACTION COMMITTEE (PAC)",
-   "connected_org": null,
    "total": 2500.0
   },
   {
@@ -829,6 +823,18 @@
    "committee_id": "C00251009",
    "name": "UNITED PILOTS PAC/UNITED AIRLINES MASTER EXECUTIVE COUNCIL",
    "connected_org": "UNITED AIRLINES MASTER EXECUTIVE COUNCIL (UALMEC)",
+   "total": 2500.0
+  },
+  {
+   "committee_id": "C00073056",
+   "name": "MASTERS, MATES AND PILOTS POLITICAL CONTRIBUTION FUND",
+   "connected_org": "MASTERS, MATES AND PILOTS POLITICAL CONTRIBUTION FUND",
+   "total": 2500.0
+  },
+  {
+   "committee_id": "C00807214",
+   "name": "LOS ANGELES/ORANGE COUNTIES BUILDING AND CONSTRUCTION TRADES COUNCIL FEDERAL POLITICAL ACTION COMMITTEE (PAC)",
+   "connected_org": null,
    "total": 2500.0
   },
   {
@@ -988,15 +994,15 @@
    "total": 1000.0
   },
   {
-   "committee_id": "C00312777",
-   "name": "COZEN O'CONNOR POLITICAL ACTION COMMITTEE",
-   "connected_org": "COZEN O'CONNOR",
-   "total": 1000.0
-  },
-  {
    "committee_id": "C00164939",
    "name": "MINN-DAK FARMERS COOPERATIVE SUGAR PAC (MDSPAC)",
    "connected_org": "MINN-DAK FARMERS COOPERATIVE",
+   "total": 1000.0
+  },
+  {
+   "committee_id": "C00312777",
+   "name": "COZEN O'CONNOR POLITICAL ACTION COMMITTEE",
+   "connected_org": "COZEN O'CONNOR",
    "total": 1000.0
   },
   {
@@ -1117,15 +1123,15 @@
  "pac_by_type": [
   {
    "type": "Corporate PACs",
-   "total": 347000.0
+   "total": 349500.0
   },
   {
    "type": "Trade association PACs",
-   "total": 170000.0
+   "total": 175000.0
   },
   {
    "type": "Labor union PACs",
-   "total": 117500.0
+   "total": 120000.0
   },
   {
    "type": "Membership group PACs",

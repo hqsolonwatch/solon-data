@@ -61,11 +61,11 @@ var MEMBERS = [
         ],
         [
           "Other PACs",
-          168433
+          168550
         ],
         [
           "Trade association PACs",
-          125000
+          127500
         ],
         [
           "Membership group PACs",
@@ -130,11 +130,11 @@ var MEMBERS = [
       "sectors": [
         [
           "Corporate PACs",
-          1169863
+          1207863
         ],
         [
           "Trade association PACs",
-          584000
+          590000
         ],
         [
           "Leadership PACs (run by other politicians)",
@@ -142,7 +142,7 @@ var MEMBERS = [
         ],
         [
           "Other PACs",
-          286400
+          289900
         ],
         [
           "Membership group PACs",
@@ -575,7 +575,7 @@ var ROLLCALLS = {
 };
 
 var SCHEDULE = {
-  "updated": "2026-12-20",
+  "updated": "2026-12-21",
   "house": {
     "week": "December 21",
     "rows": [
@@ -608,9 +608,9 @@ var SCHEDULE = {
         "url": "https://www.congress.gov/bill/119th-congress/senate-bill/277"
       }
     ],
-    "listed": 19,
+    "listed": 15,
     "source": "docs.house.gov floor schedule",
-    "upcoming": 19,
+    "upcoming": 14,
     "over": false
   },
   "senate": [],

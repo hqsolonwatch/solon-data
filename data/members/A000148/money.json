@@ -466,6 +466,12 @@
    "total": 5000.0
   },
   {
+   "committee_id": "C00000901",
+   "name": "BUILD POLITICAL ACTION COMMITTEE OF THE NATIONAL ASSOCIATION OF HOME BUILDERS (BUILDPAC)",
+   "connected_org": "NATIONAL ASSOCIATION OF HOME BUILDERS",
+   "total": 5000.0
+  },
+  {
    "committee_id": "C00410407",
    "name": "EDJ HOLDING COMPANY, INC. POLITICAL ACTION COMMITTEE (EDWARD JONES PAC)",
    "connected_org": "EDJ HOLDING COMPANY, INC.",
@@ -586,6 +592,12 @@
    "total": 3500.0
   },
   {
+   "committee_id": "C00486928",
+   "name": "ALZHEIMERS IMPACT MOVEMENT POLITICAL ACTION COMMITTEE",
+   "connected_org": "ALZHEIMER'S IMPACT MOVEMENT",
+   "total": 3500.0
+  },
+  {
    "committee_id": "C00403881",
    "name": "AMERICAN COLLEGE OF PHYSICIAN SERVICES INC PAC; AKA ACP SERVICES PAC",
    "connected_org": "AMERICAN COLLEGE OF PHYSICIAN SERVICES, INC",
@@ -652,6 +664,12 @@
    "total": 3000.0
   },
   {
+   "committee_id": "C00081414",
+   "name": "AMERICAN SUGAR CANE LEAGUE OF USA, INC PAC",
+   "connected_org": "AMERICAN SUGAR CANE LEAGUE OF USA, INC",
+   "total": 3000.0
+  },
+  {
    "committee_id": "C00401299",
    "name": "FRESENIUS MEDICAL CARE HOLDINGS, INC. POLITICAL ACTION COMMITTEE",
    "connected_org": "FRESENIUS MEDICAL CARE HOLDINGS, INC.",
@@ -664,26 +682,26 @@
    "total": 2500.0
   },
   {
-   "committee_id": "C00000422",
-   "name": "AMERICAN MEDICAL ASSOCIATION POLITICAL ACTION COMMITTEE",
-   "connected_org": "AMERICAN MEDICAL ASSOCIATION",
-   "total": 2500.0
-  },
-  {
    "committee_id": "C00267849",
    "name": "ALLIED PILOTS ASSOCIATION POLITICAL ACTION COMMITTEE",
    "connected_org": "ALLIED PILOTS ASSOCIATION",
    "total": 2500.0
   },
   {
-   "committee_id": "C00558452",
-   "name": "PROFESSIONAL COMPOUNDING CENTERS OF AMERICA POLITICAL ACTION COMMITTEE",
-   "connected_org": null,
+   "committee_id": "C00000422",
+   "name": "AMERICAN MEDICAL ASSOCIATION POLITICAL ACTION COMMITTEE",
+   "connected_org": "AMERICAN MEDICAL ASSOCIATION",
    "total": 2500.0
   },
   {
    "committee_id": "C00477653",
    "name": "COX ENTERPRISES PAC (COXPAC) INC.",
+   "connected_org": null,
+   "total": 2500.0
+  },
+  {
+   "committee_id": "C00558452",
+   "name": "PROFESSIONAL COMPOUNDING CENTERS OF AMERICA POLITICAL ACTION COMMITTEE",
    "connected_org": null,
    "total": 2500.0
   },
@@ -844,18 +862,6 @@
    "total": 2500.0
   },
   {
-   "committee_id": "C00000901",
-   "name": "BUILD POLITICAL ACTION COMMITTEE OF THE NATIONAL ASSOCIATION OF HOME BUILDERS (BUILDPAC)",
-   "connected_org": "NATIONAL ASSOCIATION OF HOME BUILDERS",
-   "total": 2500.0
-  },
-  {
-   "committee_id": "C00078451",
-   "name": "GENERAL DYNAMICS CORPORATION POLITICAL ACTION COMMITTEE (GENERAL DYNAMICS EMPLOYEE PAC)",
-   "connected_org": "GENERAL DYNAMICS CORPORATION",
-   "total": 2500.0
-  },
-  {
    "committee_id": "C00287003",
    "name": "WSP USA INC. PAC",
    "connected_org": "WSP USA INC.",
@@ -877,6 +883,12 @@
    "committee_id": "C00011114",
    "name": "AMERICAN FEDERATION OF STATE COUNTY & MUNICIPAL EMPLOYEES  P E O P L E",
    "connected_org": "AMERICAN FEDERATION OF STATE, COUNTY AND MUNICIPAL EMPLOYEES, AFL-CIO",
+   "total": 2500.0
+  },
+  {
+   "committee_id": "C00450916",
+   "name": "ASURION LLC POLITICAL ACTION COMMITTEE (ASURION PAC)",
+   "connected_org": null,
    "total": 2500.0
   },
   {
@@ -1156,15 +1168,15 @@
    "total": 1000.0
   },
   {
-   "committee_id": "C00365122",
-   "name": "VISA, INC. POLITICAL ACTION COMMITTEE",
-   "connected_org": "VISA INC",
-   "total": 1000.0
-  },
-  {
    "committee_id": "C00107300",
    "name": "AMERICAN AIRLINES INC. POLITICAL ACTION COMMITTEE (AAPAC)",
    "connected_org": "AMERICAN AIRLINES INC.",
+   "total": 1000.0
+  },
+  {
+   "committee_id": "C00365122",
+   "name": "VISA, INC. POLITICAL ACTION COMMITTEE",
+   "connected_org": "VISA INC",
    "total": 1000.0
   },
   {
@@ -1288,12 +1300,6 @@
    "total": 1000.0
   },
   {
-   "committee_id": "C00486928",
-   "name": "ALZHEIMERS IMPACT MOVEMENT POLITICAL ACTION COMMITTEE",
-   "connected_org": "ALZHEIMER'S IMPACT MOVEMENT",
-   "total": 1000.0
-  },
-  {
    "committee_id": "C00177436",
    "name": "UNUM GROUP POLITICAL ACTION COMMITTEE (UNUMPAC)",
    "connected_org": "UNUM GROUP",
@@ -1312,15 +1318,15 @@
    "total": 1000.0
   },
   {
-   "committee_id": "C00414474",
-   "name": "AMERIPRISE FINANCIAL INC. POLITICAL ACTION COMMITTEE (AMERIPRISEPAC)",
-   "connected_org": "AMERIPRISE FINANCIAL INC.",
-   "total": 1000.0
-  },
-  {
    "committee_id": "C00381459",
    "name": "SOCIETY FOR VASCULAR SURGERY POLITICAL ACTION COMMITTEE",
    "connected_org": "SOCIETY FOR VASCULAR SURGERY",
+   "total": 1000.0
+  },
+  {
+   "committee_id": "C00414474",
+   "name": "AMERIPRISE FINANCIAL INC. POLITICAL ACTION COMMITTEE (AMERIPRISEPAC)",
+   "connected_org": "AMERIPRISE FINANCIAL INC.",
    "total": 1000.0
   },
   {
@@ -1468,21 +1474,39 @@
    "total": 1000.0
   },
   {
-   "committee_id": "C00003855",
-   "name": "NATIONAL CONFECTIONERS ASSOCIATION OF THE UNITED STATES, INC. POLITICAL ACTION COMMITTEE (CANDY PAC)",
-   "connected_org": "NATIONAL CONFECTIONERS ASSOCIATION",
-   "total": 1000.0
-  },
-  {
    "committee_id": "C00084491",
    "name": "INTERNATIONAL FRANCHISE ASSOCIATION FRANCHISING POLITICAL ACTION COMMITTEE INC",
    "connected_org": null,
    "total": 1000.0
   },
   {
+   "committee_id": "C00003855",
+   "name": "NATIONAL CONFECTIONERS ASSOCIATION OF THE UNITED STATES, INC. POLITICAL ACTION COMMITTEE (CANDY PAC)",
+   "connected_org": "NATIONAL CONFECTIONERS ASSOCIATION",
+   "total": 1000.0
+  },
+  {
    "committee_id": "C00405076",
    "name": "BEST BUY CO., INC. EMPLOYEE POLITICAL FORUM",
    "connected_org": "BEST BUY CO., INC.",
+   "total": 1000.0
+  },
+  {
+   "committee_id": "C00581785",
+   "name": "SUSTAINABLE ENERGY AND ENVIRONMENT COALITION PAC (SEEC PAC)",
+   "connected_org": null,
+   "total": 1000.0
+  },
+  {
+   "committee_id": "C00400929",
+   "name": "CENCORA, INC. PAC",
+   "connected_org": "CENCORA, INC.",
+   "total": 1000.0
+  },
+  {
+   "committee_id": "C00163832",
+   "name": "CSX CORPORATION GOOD GOVERNMENT FUND",
+   "connected_org": "CSX CORPORATION",
    "total": 1000.0
   },
   {
@@ -1564,6 +1588,12 @@
    "total": 0.0
   },
   {
+   "committee_id": "C00078451",
+   "name": "GENERAL DYNAMICS CORPORATION POLITICAL ACTION COMMITTEE (GENERAL DYNAMICS EMPLOYEE PAC)",
+   "connected_org": "GENERAL DYNAMICS CORPORATION",
+   "total": 0.0
+  },
+  {
    "committee_id": "C00089136",
    "name": "ALTRIA GROUP,  INC. POLITICAL ACTION COMMITTEE (ALTRIAPAC)",
    "connected_org": "ALTRIA GROUP, INC.",
@@ -1573,19 +1603,19 @@
  "pac_by_type": [
   {
    "type": "Corporate PACs",
-   "total": 409750.0
+   "total": 411750.0
   },
   {
    "type": "Trade association PACs",
-   "total": 167000.0
+   "total": 169500.0
   },
   {
    "type": "Membership group PACs",
-   "total": 149994.0
+   "total": 155494.0
   },
   {
    "type": "Other PACs",
-   "total": 78500.0
+   "total": 79500.0
   },
   {
    "type": "Labor union PACs",

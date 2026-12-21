@@ -40,12 +40,6 @@
    "total": 10000.0
   },
   {
-   "committee_id": "C00271338",
-   "name": "AMERIPAC: THE FUND FOR A GREATER AMERICA",
-   "connected_org": "HOYER",
-   "total": 10000.0
-  },
-  {
    "committee_id": "C00029504",
    "name": "ENGINEERS POLITICAL EDUCATION COMMITTEE (EPEC)/INTERNATIONAL UNION OF OPERATING ENGINEERS",
    "connected_org": "INTERNATIONAL UNION OF OPERATING ENGINEERS LOCAL 965 PEF",
@@ -79,6 +73,12 @@
    "committee_id": "C00305318",
    "name": "BLUE DOG POLITICAL ACTION COMMITTEE",
    "connected_org": "NONE",
+   "total": 10000.0
+  },
+  {
+   "committee_id": "C00271338",
+   "name": "AMERIPAC: THE FUND FOR A GREATER AMERICA",
+   "connected_org": "HOYER",
    "total": 10000.0
   },
   {
@@ -158,6 +158,12 @@
    "name": "ACROSS THE AISLE PAC",
    "connected_org": null,
    "total": 9500.0
+  },
+  {
+   "committee_id": "C00000935",
+   "name": "DCCC",
+   "connected_org": "HOUSE SENATE VICTORY FUND",
+   "total": 8563.0
   },
   {
    "committee_id": "C00002972",
@@ -502,12 +508,6 @@
    "total": 5000.0
   },
   {
-   "committee_id": "C00000935",
-   "name": "DCCC",
-   "connected_org": "HOUSE SENATE VICTORY FUND",
-   "total": 4740.0
-  },
-  {
    "committee_id": "C00563601",
    "name": "SUPPORTING HOUSE PROBLEM SOLVERS - SHP PAC",
    "connected_org": null,
@@ -566,6 +566,12 @@
    "name": "SCHNEIDER FOR CONGRESS",
    "connected_org": "BUILDING AND REVITALIZING AMERICAN DEMOCRACY FUND",
    "total": 4000.0
+  },
+  {
+   "committee_id": "C00710848",
+   "name": "DMFI PAC",
+   "connected_org": "JEWISH DEMOCRACY PROJECT",
+   "total": 3500.0
   },
   {
    "committee_id": "C00488262",
@@ -661,6 +667,12 @@
    "committee_id": "C00426809",
    "name": "MADISON PAC; THE",
    "connected_org": null,
+   "total": 3000.0
+  },
+  {
+   "committee_id": "C00244863",
+   "name": "NATIONAL ROOFING CONTRACTORS ASSOCIATION ROOF PAC",
+   "connected_org": "NATIONAL ROOFING AND CONTRACTORS ASSOCIATION",
    "total": 3000.0
   },
   {
@@ -850,6 +862,24 @@
    "total": 2500.0
   },
   {
+   "committee_id": "C00172841",
+   "name": "UNITED EGG ASSOCIATION EGGPAC",
+   "connected_org": "UNITED EGG ASSOCIATION EGGPAC",
+   "total": 2500.0
+  },
+  {
+   "committee_id": "C00151787",
+   "name": "CUBIC CORPORATION EMPLOYEES' POLITICAL ACTION COMMITTEE",
+   "connected_org": null,
+   "total": 2500.0
+  },
+  {
+   "committee_id": "C00170258",
+   "name": "NATIONAL ASSOCIATION OF MUTUAL INSURANCE COMPANIES PAC",
+   "connected_org": "NATIONAL ASSOCIATION OF MUTUAL INSURANCE COMPANIES",
+   "total": 2500.0
+  },
+  {
    "committee_id": "C00426569",
    "name": "WESTERN ENERGY ALLIANCE PAC",
    "connected_org": "WESTERN ENERGY ALLIANCE PAC",
@@ -1027,6 +1057,12 @@
    "committee_id": "C00830398",
    "name": "JOBY AERO PAC",
    "connected_org": "JOBY AERO INC.",
+   "total": 2000.0
+  },
+  {
+   "committee_id": "C00405050",
+   "name": "BRINGING EVERYONE TOGETHER THROUGH ADVOCACY",
+   "connected_org": "MCCOLLUM",
    "total": 2000.0
   },
   {
@@ -1246,12 +1282,6 @@
    "total": 1000.0
   },
   {
-   "committee_id": "C00710848",
-   "name": "DMFI PAC",
-   "connected_org": "JEWISH DEMOCRACY PROJECT",
-   "total": 1000.0
-  },
-  {
    "committee_id": "C00473116",
    "name": "THREE RIVERS POLITICAL ACTION COMMITTEE",
    "connected_org": null,
@@ -1291,12 +1321,6 @@
    "committee_id": "C00574921",
    "name": "RYAN LLC POLITICAL ACTION COMMITTEE (RYANPAC)",
    "connected_org": null,
-   "total": 1000.0
-  },
-  {
-   "committee_id": "C00244863",
-   "name": "NATIONAL ROOFING CONTRACTORS ASSOCIATION ROOF PAC",
-   "connected_org": "NATIONAL ROOFING AND CONTRACTORS ASSOCIATION",
    "total": 1000.0
   },
   {
@@ -1438,9 +1462,21 @@
    "total": 1000.0
   },
   {
+   "committee_id": "C00251876",
+   "name": "AMGEN INC. POLITICAL ACTION COMMITTEE",
+   "connected_org": "AMGEN INC.",
+   "total": 1000.0
+  },
+  {
    "committee_id": "C00213348",
    "name": "AMRIZE NORTH AMERICA INC. EMPLOYEES PAC (AKA AMRIZE US EMPLOYEES PAC)",
    "connected_org": "AMRIZE NORTH AMERICA INC.",
+   "total": 1000.0
+  },
+  {
+   "committee_id": "C00014555",
+   "name": "FOOD MARKETPLACE INC. POLITICAL ACTION COMMITTEE FMI FOODPAC",
+   "connected_org": null,
    "total": 1000.0
   },
   {
@@ -1591,19 +1627,19 @@
  "pac_by_type": [
   {
    "type": "Trade association PACs",
-   "total": 222500.0
+   "total": 228000.0
   },
   {
    "type": "Corporate PACs",
-   "total": 217750.0
+   "total": 221250.0
   },
   {
    "type": "Other PACs",
-   "total": 119833.0
+   "total": 124833.0
   },
   {
    "type": "Leadership PACs (run by other politicians)",
-   "total": 108500.0
+   "total": 110500.0
   },
   {
    "type": "Membership group PACs",
@@ -1623,12 +1659,12 @@
   },
   {
    "type": "Party committees",
-   "total": 4740.0
+   "total": 8563.0
   }
  ],
  "outside_spending": {
   "support_total": 196826.0,
-  "oppose_total": 3087486.0,
+  "oppose_total": 3090532.0,
   "spenders": [
    {
     "committee_id": "C00504530",
@@ -1665,6 +1701,12 @@
     "name": "THOMAS PAINE SOCIETY L.L.C.",
     "support": 10290.0,
     "oppose": 0.0
+   },
+   {
+    "committee_id": "C00892471",
+    "name": "MAGA INC.",
+    "support": 0.0,
+    "oppose": 3046.0
    },
    {
     "committee_id": "C00959973",

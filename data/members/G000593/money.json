@@ -346,12 +346,6 @@
    "total": 2500.0
   },
   {
-   "committee_id": "C00040998",
-   "name": "NATIONAL AUTOMOBILE DEALERS ASSOCIATION POLITICAL ACTION COMMITTEE",
-   "connected_org": "NATIONAL AUTOMOBILE DEALERS ASSOCIATION",
-   "total": 2500.0
-  },
-  {
    "committee_id": "C00035006",
    "name": "CHEVRON EMPLOYEES POLITICAL ACTION COMMITTEE - CHEVRON CORPORATION",
    "connected_org": "CHEVRON CORPORATION",
@@ -568,6 +562,24 @@
    "total": 1000.0
   },
   {
+   "committee_id": "C00374447",
+   "name": "AECOM PAC",
+   "connected_org": "AECOM",
+   "total": 1000.0
+  },
+  {
+   "committee_id": "C00053553",
+   "name": "NATIONAL RIFLE ASSOCIATION OF AMERICA POLITICAL VICTORY FUND",
+   "connected_org": null,
+   "total": 1000.0
+  },
+  {
+   "committee_id": "C00362707",
+   "name": "CISCO SYSTEMS, INC. FEDERAL PAC",
+   "connected_org": "CISCO SYSTEMS, INC.",
+   "total": 1000.0
+  },
+  {
    "committee_id": "C00197749",
    "name": "TWDC ENTERPRISES 18 CORP. EMPLOYEES PAC AKA 'THE WALT DISNEY COMPANY EMPLOYEES PAC' OR 'DISNEY PAC'",
    "connected_org": "TWDC ENTERPRISES 18 CORP.",
@@ -577,12 +589,6 @@
    "committee_id": "C00009985",
    "name": "NATIONAL ASSOCIATION OF BROADCASTERS POLITICAL ACTION COMMITTEE (NABPAC)",
    "connected_org": "NATIONAL ASSOCIATION OF BROADCASTERS",
-   "total": 1000.0
-  },
-  {
-   "committee_id": "C00053553",
-   "name": "NATIONAL RIFLE ASSOCIATION OF AMERICA POLITICAL VICTORY FUND",
-   "connected_org": null,
    "total": 1000.0
   },
   {
@@ -652,6 +658,12 @@
    "total": 0.0
   },
   {
+   "committee_id": "C00040998",
+   "name": "NATIONAL AUTOMOBILE DEALERS ASSOCIATION POLITICAL ACTION COMMITTEE",
+   "connected_org": "NATIONAL AUTOMOBILE DEALERS ASSOCIATION",
+   "total": 0.0
+  },
+  {
    "committee_id": "C00435735",
    "name": "TELEVISAUNIVISION, INC. EMPLOYEE POLITICAL ACTION COMMITTEE",
    "connected_org": "TELEVISAUNIVISION, INC.",
@@ -667,11 +679,11 @@
  "pac_by_type": [
   {
    "type": "Corporate PACs",
-   "total": 160000.0
+   "total": 162000.0
   },
   {
    "type": "Trade association PACs",
-   "total": 67000.0
+   "total": 64500.0
   },
   {
    "type": "Other PACs",

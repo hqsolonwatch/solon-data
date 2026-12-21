@@ -298,6 +298,12 @@
    "total": 3000.0
   },
   {
+   "committee_id": "C00007070",
+   "name": "TEXAS INSTRUMENTS INCORPORATED POLITICAL ACTION COMMITTEE (TI PAC)",
+   "connected_org": "TEXAS INSTRUMENTS INCORPORATED",
+   "total": 3000.0
+  },
+  {
    "committee_id": "C00035204",
    "name": "ENERGY MARKETERS OF AMERICA SMALL BUSINESS COMMITTEE PAC (EMA SBC PAC)",
    "connected_org": "ENERGY MARKETERS OF AMERICA SMALL BUSINESS COMMITTEE PAC (EMA SBC PAC)",
@@ -610,6 +616,12 @@
    "total": 2000.0
   },
   {
+   "committee_id": "C00410407",
+   "name": "EDJ HOLDING COMPANY, INC. POLITICAL ACTION COMMITTEE (EDWARD JONES PAC)",
+   "connected_org": "EDJ HOLDING COMPANY, INC.",
+   "total": 2000.0
+  },
+  {
    "committee_id": "C00161414",
    "name": "PROTECTIVE LIFE CORPORATION FEDERAL POLITICAL ACTION COMMITTEE ('PROTECTIVEPAC')",
    "connected_org": "PROTECTIVE LIFE CORPORATION",
@@ -661,12 +673,6 @@
    "committee_id": "C00033589",
    "name": "CORNING INCORPORATED EMPLOYEES POLITICAL ACTION COMMITTEE (COREPAC)",
    "connected_org": "CORNING INCORPORATED",
-   "total": 1500.0
-  },
-  {
-   "committee_id": "C00007070",
-   "name": "TEXAS INSTRUMENTS INCORPORATED POLITICAL ACTION COMMITTEE (TI PAC)",
-   "connected_org": "TEXAS INSTRUMENTS INCORPORATED",
    "total": 1500.0
   },
   {
@@ -832,6 +838,18 @@
    "total": 1500.0
   },
   {
+   "committee_id": "C00374447",
+   "name": "AECOM PAC",
+   "connected_org": "AECOM",
+   "total": 1500.0
+  },
+  {
+   "committee_id": "C00244863",
+   "name": "NATIONAL ROOFING CONTRACTORS ASSOCIATION ROOF PAC",
+   "connected_org": "NATIONAL ROOFING AND CONTRACTORS ASSOCIATION",
+   "total": 1500.0
+  },
+  {
    "committee_id": "C00266585",
    "name": "GREENBERG TRAURIG, P.A. PAC",
    "connected_org": "GREENBERG TRAURIG P.A.",
@@ -922,15 +940,15 @@
    "total": 1000.0
   },
   {
-   "committee_id": "C00012328",
-   "name": "FLORIDA SUGAR CANE LEAGUE PAC",
-   "connected_org": "FLORIDA SUGAR CANE LEAGUE",
-   "total": 1000.0
-  },
-  {
    "committee_id": "C00362640",
    "name": "CALPINE LLC PAC",
    "connected_org": null,
+   "total": 1000.0
+  },
+  {
+   "committee_id": "C00012328",
+   "name": "FLORIDA SUGAR CANE LEAGUE PAC",
+   "connected_org": "FLORIDA SUGAR CANE LEAGUE",
    "total": 1000.0
   },
   {
@@ -1117,11 +1135,11 @@
  "pac_by_type": [
   {
    "type": "Corporate PACs",
-   "total": 266000.0
+   "total": 271000.0
   },
   {
    "type": "Trade association PACs",
-   "total": 89500.0
+   "total": 91000.0
   },
   {
    "type": "Membership group PACs",

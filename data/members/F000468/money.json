@@ -82,6 +82,12 @@
    "total": 10000.0
   },
   {
+   "committee_id": "C00431932",
+   "name": "OVINTIV USA INC. PAC",
+   "connected_org": "OVINTIV USA INC.",
+   "total": 10000.0
+  },
+  {
    "committee_id": "C00060103",
    "name": "BP CORPORATION NORTH AMERICA INC. POLITICAL ACTION COMMITTEE (BP NORTH AMERICA EMPLOYEE PAC)",
    "connected_org": "BP CORPORATION NORTH AMERICA INC.",
@@ -256,21 +262,15 @@
    "total": 5000.0
   },
   {
-   "committee_id": "C00364158",
-   "name": "AMERICAN COLLEGE OF OB-GYNS PAC (OB-GYN PAC)",
-   "connected_org": null,
-   "total": 5000.0
-  },
-  {
    "committee_id": "C00382424",
    "name": "AMERICAN COLLEGE OF SURGEONS PROFESSIONAL ASSOCIATION PAC",
    "connected_org": "AMERICAN COLLEGE OF SURGEONS PROFESSIONAL ASSOCIATION",
    "total": 5000.0
   },
   {
-   "committee_id": "C00140061",
-   "name": "NATIONAL EMERGENCY MEDICINE POLITICAL ACTION COMMITTEE / AMERICAN COLLEGE OF EMERGENCY PHYSICIANS",
-   "connected_org": "AMERICAN COLLEGE OF EMERGENCY PHYSICIANS",
+   "committee_id": "C00364158",
+   "name": "AMERICAN COLLEGE OF OB-GYNS PAC (OB-GYN PAC)",
+   "connected_org": null,
    "total": 5000.0
   },
   {
@@ -280,15 +280,15 @@
    "total": 5000.0
   },
   {
-   "committee_id": "C00197228",
-   "name": "ELEVANCE HEALTH, INC. POLITICAL ACTION COMMITTEE (ELEVANCE HEALTH PAC)",
-   "connected_org": "ELEVANCE HEALTH, INC.",
+   "committee_id": "C00140061",
+   "name": "NATIONAL EMERGENCY MEDICINE POLITICAL ACTION COMMITTEE / AMERICAN COLLEGE OF EMERGENCY PHYSICIANS",
+   "connected_org": "AMERICAN COLLEGE OF EMERGENCY PHYSICIANS",
    "total": 5000.0
   },
   {
-   "committee_id": "C00431932",
-   "name": "OVINTIV USA INC. PAC",
-   "connected_org": "OVINTIV USA INC.",
+   "committee_id": "C00197228",
+   "name": "ELEVANCE HEALTH, INC. POLITICAL ACTION COMMITTEE (ELEVANCE HEALTH PAC)",
+   "connected_org": "ELEVANCE HEALTH, INC.",
    "total": 5000.0
   },
   {
@@ -385,6 +385,12 @@
    "committee_id": "C00672576",
    "name": "BLACK ECONOMIC ALLIANCE PAC",
    "connected_org": null,
+   "total": 5000.0
+  },
+  {
+   "committee_id": "C00400929",
+   "name": "CENCORA, INC. PAC",
+   "connected_org": "CENCORA, INC.",
    "total": 5000.0
   },
   {
@@ -658,6 +664,12 @@
    "total": 2500.0
   },
   {
+   "committee_id": "C00493502",
+   "name": "VSP HOLDING COMPANY INC POLITICAL ACTION COMMITTEE",
+   "connected_org": "VSP HOLDING COMPANY, INC.",
+   "total": 2500.0
+  },
+  {
    "committee_id": "C00471565",
    "name": "THE CONTINUUM FUND, ZACHRY HOLDINGS, INC. POLITICAL ACTION COMMITTEE",
    "connected_org": "ZACHRY HOLDINGS INC.",
@@ -703,12 +715,6 @@
    "committee_id": "C00039578",
    "name": "THE COUNCIL OF INSURANCE AGENTS & BROKERS POLITICAL ACTION COMMITTEE",
    "connected_org": "COUNCIL OF INSURANCE AGENTS & BROKERS",
-   "total": 2500.0
-  },
-  {
-   "committee_id": "C00400929",
-   "name": "CENCORA, INC. PAC",
-   "connected_org": "CENCORA, INC.",
    "total": 2500.0
   },
   {
@@ -907,6 +913,12 @@
    "committee_id": "C00274944",
    "name": "COLLEGE OF AMERICAN PATHOLOGISTS POLITICAL ACTION COMMITTEE",
    "connected_org": "COLLEGE OF AMERICAN PATHOLOGISTS",
+   "total": 2000.0
+  },
+  {
+   "committee_id": "C00008474",
+   "name": "CITIGROUP INC. PAC - FEDERAL (CITI PAC - FEDERAL)",
+   "connected_org": "CITIGROUP INC.",
    "total": 2000.0
   },
   {
@@ -1114,12 +1126,6 @@
    "total": 1000.0
   },
   {
-   "committee_id": "C00493502",
-   "name": "VSP HOLDING COMPANY INC POLITICAL ACTION COMMITTEE",
-   "connected_org": "VSP HOLDING COMPANY, INC.",
-   "total": 1000.0
-  },
-  {
    "committee_id": "C00142299",
    "name": "JACOBS SOLUTIONS, INC. POLITICAL ACTION COMMITTEE (JACOBS PAC)",
    "connected_org": "JACOBS SOLUTIONS, INC.",
@@ -1153,12 +1159,6 @@
    "committee_id": "C00369660",
    "name": "VENABLE PAC (VEN-PAC)",
    "connected_org": null,
-   "total": 1000.0
-  },
-  {
-   "committee_id": "C00008474",
-   "name": "CITIGROUP INC. PAC - FEDERAL (CITI PAC - FEDERAL)",
-   "connected_org": "CITIGROUP INC.",
    "total": 1000.0
   },
   {
@@ -1258,12 +1258,6 @@
    "total": 1000.0
   },
   {
-   "committee_id": "C00114132",
-   "name": "AMERICAN VETERINARY MEDICAL ASSOCIATION POLITICAL ACTION COMMITTEE",
-   "connected_org": "AMERICAN VETERINARY MEDICAL ASSOCIATION",
-   "total": 1000.0
-  },
-  {
    "committee_id": "C00085910",
    "name": "FERT PAC (THE POLITICAL ACTION COMMITTEE OF THE FERTILIZER INSTITUTE)",
    "connected_org": "THE FERTILIZER INSTITUTE",
@@ -1312,6 +1306,12 @@
    "total": 1000.0
   },
   {
+   "committee_id": "C00114132",
+   "name": "AMERICAN VETERINARY MEDICAL ASSOCIATION POLITICAL ACTION COMMITTEE",
+   "connected_org": "AMERICAN VETERINARY MEDICAL ASSOCIATION",
+   "total": 1000.0
+  },
+  {
    "committee_id": "C00066472",
    "name": "AMERICAN PROPERTY CASUALTY INSURANCE ASSOCIATION POLITICAL ACTION COMMITTEE (INSURING AMERICA PAC)",
    "connected_org": "AMERICAN PROPERTY CASUALTY INSURANCE ASSOCIATION",
@@ -1357,7 +1357,7 @@
  "pac_by_type": [
   {
    "type": "Corporate PACs",
-   "total": 393000.0
+   "total": 403000.0
   },
   {
    "type": "Trade association PACs",

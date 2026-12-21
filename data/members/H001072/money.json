@@ -118,15 +118,15 @@
    "total": 10000.0
   },
   {
-   "committee_id": "C00012914",
-   "name": "AMERICAN LAND TITLE ASSOCIATION TITLE INDUSTRY PAC (TIPAC)",
-   "connected_org": "AMERICAN LAND TITLE ASSOCIATION",
-   "total": 10000.0
-  },
-  {
    "committee_id": "C00386524",
    "name": "TRUIST FINANCIAL CORPORATION FEDERAL PAC",
    "connected_org": "TRUIST FINANCIAL CORPORATION",
+   "total": 10000.0
+  },
+  {
+   "committee_id": "C00012914",
+   "name": "AMERICAN LAND TITLE ASSOCIATION TITLE INDUSTRY PAC (TIPAC)",
+   "connected_org": "AMERICAN LAND TITLE ASSOCIATION",
    "total": 10000.0
   },
   {
@@ -142,15 +142,21 @@
    "total": 10000.0
   },
   {
-   "committee_id": "C00096156",
-   "name": "HONEYWELL INTERNATIONAL INC. TECHNOLOGIES PUBLIC AFFAIRS COUNCIL (HONPAC)",
-   "connected_org": "HONEYWELL INTERNATIONAL INC.",
+   "committee_id": "C00253369",
+   "name": "INVESCO HOLDING COMPANY (US), INC. EMPLOYEE POLITICAL ACTION COMMITTEE",
+   "connected_org": "INVESCO HOLDING COMPANY (US), INC.",
    "total": 10000.0
   },
   {
    "committee_id": "C00118943",
    "name": "MASSACHUSETTS MUTUAL LIFE INSURANCE COMPANY POLITICAL ACTION COMMITTEE",
    "connected_org": "MASSACHUSETTS MUTUAL LIFE INSURANCE COMPANY",
+   "total": 10000.0
+  },
+  {
+   "committee_id": "C00874982",
+   "name": "FRANKLIN TEMPLETON INC. POLITICAL ACTION COMMITTEE (FRANKLIN TEMPLETON PAC",
+   "connected_org": "FRANKLIN TEMPLETON INC.",
    "total": 10000.0
   },
   {
@@ -172,12 +178,6 @@
    "total": 10000.0
   },
   {
-   "committee_id": "C00874982",
-   "name": "FRANKLIN TEMPLETON INC. POLITICAL ACTION COMMITTEE (FRANKLIN TEMPLETON PAC",
-   "connected_org": "FRANKLIN TEMPLETON INC.",
-   "total": 10000.0
-  },
-  {
    "committee_id": "C00350744",
    "name": "THE GOLDMAN SACHS GROUP, INC. POLITICAL ACTION COMMITTEE",
    "connected_org": "THE GOLDMAN SACHS GROUP INC",
@@ -196,12 +196,6 @@
    "total": 10000.0
   },
   {
-   "committee_id": "C00030718",
-   "name": "NATIONAL ASSOCIATION OF REALTORS POLITICAL ACTION COMMITTEE",
-   "connected_org": "NATIONAL ASSOCIATION OF REALTORS",
-   "total": 10000.0
-  },
-  {
    "committee_id": "C00033779",
    "name": "THE REAL ESTATE ROUNDTABLE POLITICAL ACTION COMMITTEE (REALPAC)",
    "connected_org": "THE REAL ESTATE ROUNDTABLE",
@@ -214,6 +208,12 @@
    "total": 10000.0
   },
   {
+   "committee_id": "C00030718",
+   "name": "NATIONAL ASSOCIATION OF REALTORS POLITICAL ACTION COMMITTEE",
+   "connected_org": "NATIONAL ASSOCIATION OF REALTORS",
+   "total": 10000.0
+  },
+  {
    "committee_id": "C00817585",
    "name": "WESTERN ALLIANCE BANCORPORATION POLITICAL ACTION COMMITTEE (WABPAC)",
    "connected_org": "WESTERN ALLIANCE BANCORPORATION",
@@ -223,6 +223,12 @@
    "committee_id": "C00005249",
    "name": "NATIONAL ASSOCIATION OF INSURANCE AND FINANCIAL ADVISORS POLITICAL ACTION COMM",
    "connected_org": "NATIONAL ASSOCIATION OF INSURANCE AND FINANCIAL ADVISORS",
+   "total": 10000.0
+  },
+  {
+   "committee_id": "C00096156",
+   "name": "HONEYWELL INTERNATIONAL INC. TECHNOLOGIES PUBLIC AFFAIRS COUNCIL (HONPAC)",
+   "connected_org": "HONEYWELL INTERNATIONAL INC.",
    "total": 10000.0
   },
   {
@@ -292,9 +298,21 @@
    "total": 10000.0
   },
   {
+   "committee_id": "C00165589",
+   "name": "HUNTINGTON BANCSHARES INC. POLITICAL ACTION COMMITTEE  (HBI-PAC)",
+   "connected_org": "HUNTINGTON BANCSHARES INC.",
+   "total": 10000.0
+  },
+  {
    "committee_id": "C00589119",
    "name": "SYNCHRONY FINANCIAL EMPLOYEES POLITICAL ACTION COMMITTEE (SYNCPAC)",
    "connected_org": "SYNCHRONY FINANCIAL",
+   "total": 10000.0
+  },
+  {
+   "committee_id": "C00431361",
+   "name": "TEACHERS INSURANCE ANNUITY ASSOCIATION OF AMERICA PAC (TIAA PAC)",
+   "connected_org": null,
    "total": 10000.0
   },
   {
@@ -307,12 +325,6 @@
    "committee_id": "C00100321",
    "name": "L3HARRIS TECHNOLOGIES, INC. PAC",
    "connected_org": "L3HARRIS TECHNOLOGIES, INC.",
-   "total": 10000.0
-  },
-  {
-   "committee_id": "C00431361",
-   "name": "TEACHERS INSURANCE ANNUITY ASSOCIATION OF AMERICA PAC (TIAA PAC)",
-   "connected_org": null,
    "total": 10000.0
   },
   {
@@ -337,6 +349,12 @@
    "committee_id": "C00066472",
    "name": "AMERICAN PROPERTY CASUALTY INSURANCE ASSOCIATION POLITICAL ACTION COMMITTEE (INSURING AMERICA PAC)",
    "connected_org": "AMERICAN PROPERTY CASUALTY INSURANCE ASSOCIATION",
+   "total": 10000.0
+  },
+  {
+   "committee_id": "C00000901",
+   "name": "BUILD POLITICAL ACTION COMMITTEE OF THE NATIONAL ASSOCIATION OF HOME BUILDERS (BUILDPAC)",
+   "connected_org": "NATIONAL ASSOCIATION OF HOME BUILDERS",
    "total": 10000.0
   },
   {
@@ -382,6 +400,12 @@
    "total": 10000.0
   },
   {
+   "committee_id": "C00380550",
+   "name": "FMR LLC POLITICAL ACTION COMMITTEE - FEDERAL (FIDELITY PAC)",
+   "connected_org": null,
+   "total": 10000.0
+  },
+  {
    "committee_id": "C00186064",
    "name": "FEDERAL BIPARTISAN VOLUNTARY PUBLIC AFFAIRS COMMITTEE OF THE PNC FINANCIAL SERVICES GROUP, INC. (PNC",
    "connected_org": "THE PNC FINANCIAL SERVICES GROUP, INC.",
@@ -391,12 +415,6 @@
    "committee_id": "C00284885",
    "name": "THE HOME DEPOT INC. POLITICAL ACTION COMMITTEE",
    "connected_org": "THE HOME DEPOT INC.",
-   "total": 10000.0
-  },
-  {
-   "committee_id": "C00611871",
-   "name": "BMO FINANCIAL CORP GOOD GOVERNANCE FUND: FEDERAL (BMO PAC)",
-   "connected_org": null,
    "total": 10000.0
   },
   {
@@ -412,6 +430,18 @@
    "total": 10000.0
   },
   {
+   "committee_id": "C00611871",
+   "name": "BMO FINANCIAL CORP GOOD GOVERNANCE FUND: FEDERAL (BMO PAC)",
+   "connected_org": null,
+   "total": 10000.0
+  },
+  {
+   "committee_id": "C00035006",
+   "name": "CHEVRON EMPLOYEES POLITICAL ACTION COMMITTEE - CHEVRON CORPORATION",
+   "connected_org": "CHEVRON CORPORATION",
+   "total": 10000.0
+  },
+  {
    "committee_id": "C00482125",
    "name": "HILLTOP HOLDINGS INC PAC",
    "connected_org": null,
@@ -424,21 +454,15 @@
    "total": 10000.0
   },
   {
-   "committee_id": "C00035006",
-   "name": "CHEVRON EMPLOYEES POLITICAL ACTION COMMITTEE - CHEVRON CORPORATION",
-   "connected_org": "CHEVRON CORPORATION",
+   "committee_id": "C00255877",
+   "name": "THE OPTIONS CLEARING CORPORATION PAC",
+   "connected_org": "THE OPTIONS CLEARING CORPORATION",
    "total": 10000.0
   },
   {
    "committee_id": "C00563726",
    "name": "MR. SOUTHERN MISSOURIAN IN THE HOUSE PAC",
    "connected_org": "SMITH VICTORY",
-   "total": 10000.0
-  },
-  {
-   "committee_id": "C00255877",
-   "name": "THE OPTIONS CLEARING CORPORATION PAC",
-   "connected_org": "THE OPTIONS CLEARING CORPORATION",
    "total": 10000.0
   },
   {
@@ -466,15 +490,15 @@
    "total": 10000.0
   },
   {
-   "committee_id": "C00077321",
-   "name": "AMERICAN INSTITUTE OF CERTIFIED PUBLIC ACCOUNTANTS POLITICAL ACTION COMMITTEE",
-   "connected_org": "AMERICAN INSTITUTE OF CERTIFIED PUBLIC ACCOUNTANTS",
-   "total": 10000.0
-  },
-  {
    "committee_id": "C00296640",
    "name": "REPUBLICAN MAJORITY FUND",
    "connected_org": null,
+   "total": 10000.0
+  },
+  {
+   "committee_id": "C00077321",
+   "name": "AMERICAN INSTITUTE OF CERTIFIED PUBLIC ACCOUNTANTS POLITICAL ACTION COMMITTEE",
+   "connected_org": "AMERICAN INSTITUTE OF CERTIFIED PUBLIC ACCOUNTANTS",
    "total": 10000.0
   },
   {
@@ -562,12 +586,6 @@
    "total": 7500.0
   },
   {
-   "committee_id": "C00253369",
-   "name": "INVESCO HOLDING COMPANY (US), INC. EMPLOYEE POLITICAL ACTION COMMITTEE",
-   "connected_org": "INVESCO HOLDING COMPANY (US), INC.",
-   "total": 7500.0
-  },
-  {
    "committee_id": "C00363879",
    "name": "ENTERGY CORPORATION EMPLOYEE POLITICAL ACTION COMMITTEE (ENPAC)",
    "connected_org": "ENTERGY CORPORATION",
@@ -586,15 +604,15 @@
    "total": 7500.0
   },
   {
-   "committee_id": "C00165589",
-   "name": "HUNTINGTON BANCSHARES INC. POLITICAL ACTION COMMITTEE  (HBI-PAC)",
-   "connected_org": "HUNTINGTON BANCSHARES INC.",
-   "total": 7500.0
-  },
-  {
    "committee_id": "C00088591",
    "name": "EMPLOYEES OF NORTHROP GRUMMAN CORPORATION PAC",
    "connected_org": "NORTHROP GRUMMAN CORPORATION",
+   "total": 7500.0
+  },
+  {
+   "committee_id": "C00821744",
+   "name": "ENACT HOLDINGS, INC. POLITICAL ACTION COMMITTEE (ENACT PAC)",
+   "connected_org": null,
    "total": 7500.0
   },
   {
@@ -778,15 +796,15 @@
    "total": 5000.0
   },
   {
-   "committee_id": "C00409714",
-   "name": "FINANCIAL SERVICES INSTITUTE PAC",
-   "connected_org": null,
-   "total": 5000.0
-  },
-  {
    "committee_id": "C00894055",
    "name": "CIRCLE INTERNET GROUP, INC. PAC",
    "connected_org": "CIRCLE INTERNET GROUP, INC.",
+   "total": 5000.0
+  },
+  {
+   "committee_id": "C00409714",
+   "name": "FINANCIAL SERVICES INSTITUTE PAC",
+   "connected_org": null,
    "total": 5000.0
   },
   {
@@ -850,12 +868,6 @@
    "total": 5000.0
   },
   {
-   "committee_id": "C00000901",
-   "name": "BUILD POLITICAL ACTION COMMITTEE OF THE NATIONAL ASSOCIATION OF HOME BUILDERS (BUILDPAC)",
-   "connected_org": "NATIONAL ASSOCIATION OF HOME BUILDERS",
-   "total": 5000.0
-  },
-  {
    "committee_id": "C00276592",
    "name": "INTERNATIONAL BANK OF COMMERCE COMMITTEE FOR IMPROVEMENT AND BETTERMENT OF THE COUNTRY",
    "connected_org": "INTERNATIONAL BANK OF COMMERCE",
@@ -886,12 +898,6 @@
    "total": 5000.0
   },
   {
-   "committee_id": "C00821744",
-   "name": "ENACT HOLDINGS, INC. POLITICAL ACTION COMMITTEE (ENACT PAC)",
-   "connected_org": null,
-   "total": 5000.0
-  },
-  {
    "committee_id": "C00717686",
    "name": "FINANCIAL SERVICES FORUM POLITICAL ACTION COMMITTEE",
    "connected_org": "FINANCIAL SERVICES FORUM",
@@ -904,15 +910,15 @@
    "total": 5000.0
   },
   {
-   "committee_id": "C00183962",
-   "name": "CADENCE BANK PAC",
-   "connected_org": null,
-   "total": 5000.0
-  },
-  {
    "committee_id": "C00682492",
    "name": "ONEMAIN HOLDINGS, INC. PAC",
    "connected_org": "ONEMAIN HOLDINGS, INC.",
+   "total": 5000.0
+  },
+  {
+   "committee_id": "C00183962",
+   "name": "CADENCE BANK PAC",
+   "connected_org": null,
    "total": 5000.0
   },
   {
@@ -934,12 +940,6 @@
    "total": 5000.0
   },
   {
-   "committee_id": "C00380550",
-   "name": "FMR LLC POLITICAL ACTION COMMITTEE - FEDERAL (FIDELITY PAC)",
-   "connected_org": null,
-   "total": 5000.0
-  },
-  {
    "committee_id": "C00414474",
    "name": "AMERIPRISE FINANCIAL INC. POLITICAL ACTION COMMITTEE (AMERIPRISEPAC)",
    "connected_org": "AMERIPRISE FINANCIAL INC.",
@@ -958,6 +958,12 @@
    "total": 5000.0
   },
   {
+   "committee_id": "C00245548",
+   "name": "NATIONAL MARINE MANUFACTURERS ASSOCIATION AND MARINE RETAILERS ASSOCIATION BOAT PAC",
+   "connected_org": "NATIONAL MARINE MANUFACTURERS ASSOCIATION",
+   "total": 5000.0
+  },
+  {
    "committee_id": "C00490474",
    "name": "INSURED RETIREMENT INSTITUTE POLITICAL ACTION COMMITTEE (IRI PAC)",
    "connected_org": "INSURED RETIREMENT INSTITUTE",
@@ -967,12 +973,6 @@
    "committee_id": "C00109017",
    "name": "AT&T INC. EMPLOYEE FEDERAL POLITICAL ACTION COMMITTEE (AT&T EMPLOYEE FEDERAL PAC)",
    "connected_org": "AT&T INC.",
-   "total": 5000.0
-  },
-  {
-   "committee_id": "C00245548",
-   "name": "NATIONAL MARINE MANUFACTURERS ASSOCIATION AND MARINE RETAILERS ASSOCIATION BOAT PAC",
-   "connected_org": "NATIONAL MARINE MANUFACTURERS ASSOCIATION",
    "total": 5000.0
   },
   {
@@ -1063,6 +1063,24 @@
    "committee_id": "C00428052",
    "name": "MAJORITY COMMITTEE PAC--MC PAC",
    "connected_org": null,
+   "total": 5000.0
+  },
+  {
+   "committee_id": "C00607721",
+   "name": "LAND OF OPPORTUNITY PAC",
+   "connected_org": "WESTERMAN VICTORY FUND",
+   "total": 5000.0
+  },
+  {
+   "committee_id": "C00639229",
+   "name": "AMERICAN REVIVAL PAC",
+   "connected_org": null,
+   "total": 5000.0
+  },
+  {
+   "committee_id": "C00093054",
+   "name": "WALMART INC. PAC FOR RESPONSIBLE GOVERNMENT",
+   "connected_org": "WALMART INC.",
    "total": 5000.0
   },
   {
@@ -1240,6 +1258,12 @@
    "total": 3500.0
   },
   {
+   "committee_id": "C00166553",
+   "name": "STEPHENS INC. FEDERAL POLITICAL ACTION COMMITTEE",
+   "connected_org": "STEPHENS INC",
+   "total": 3500.0
+  },
+  {
    "committee_id": "C00948943",
    "name": "SOFI TECHNOLOGIES INC. POLITICAL ACTION COMMITTEE",
    "connected_org": "SOFI TECHNOLOGIES, INC.",
@@ -1294,15 +1318,15 @@
    "total": 2500.0
   },
   {
-   "committee_id": "C00078287",
-   "name": "CNA FINANCIAL CORPORATION CITIZENS FOR GOOD GOVERNMENT",
-   "connected_org": null,
-   "total": 2500.0
-  },
-  {
    "committee_id": "C00412098",
    "name": "ASSOCIATION OF KENTUCKY FRIED CHICKEN FRANCHISEES INC PAC",
    "connected_org": "ASSOCIATION OF KENTUCKY FRIED CHICKEN FRANCHISEES INC.",
+   "total": 2500.0
+  },
+  {
+   "committee_id": "C00078287",
+   "name": "CNA FINANCIAL CORPORATION CITIZENS FOR GOOD GOVERNMENT",
+   "connected_org": null,
    "total": 2500.0
   },
   {
@@ -1378,15 +1402,15 @@
    "total": 2500.0
   },
   {
-   "committee_id": "C00204453",
-   "name": "KING & SPALDING NONPARTISAN COMMITTEE FOR GOOD GOVERNMENT",
-   "connected_org": "NONE",
-   "total": 2500.0
-  },
-  {
    "committee_id": "C00369751",
    "name": "DELL TECHNOLOGIES, INC. POLITICAL ACTION COMMITTEE",
    "connected_org": null,
+   "total": 2500.0
+  },
+  {
+   "committee_id": "C00204453",
+   "name": "KING & SPALDING NONPARTISAN COMMITTEE FOR GOOD GOVERNMENT",
+   "connected_org": "NONE",
    "total": 2500.0
   },
   {
@@ -1498,6 +1522,12 @@
    "total": 2500.0
   },
   {
+   "committee_id": "C00094581",
+   "name": "MUTUAL OF OMAHA COMPANIES PAC (IMPAC)",
+   "connected_org": "MUTUAL OF OMAHA",
+   "total": 2500.0
+  },
+  {
    "committee_id": "C00248716",
    "name": "COMCAST CORPORATION & NBCUNIVERSAL POLITICAL ACTION COMMITTEE - FEDERAL",
    "connected_org": "COMCAST CORPORATION",
@@ -1606,12 +1636,6 @@
    "total": 2000.0
   },
   {
-   "committee_id": "C00416594",
-   "name": "JIM JORDAN FOR CONGRESS",
-   "connected_org": "BUCKEYE VICTORY FUND",
-   "total": 2000.0
-  },
-  {
    "committee_id": "C00326439",
    "name": "HOUSE CONSERVATIVES FUND",
    "connected_org": null,
@@ -1633,6 +1657,12 @@
    "committee_id": "C00278754",
    "name": "RELYANCE BANK POLITICAL ACTION COMMITTEE - FEDERAL",
    "connected_org": "RELYANCE BANK",
+   "total": 2000.0
+  },
+  {
+   "committee_id": "C00416594",
+   "name": "JIM JORDAN FOR CONGRESS",
+   "connected_org": "BUCKEYE VICTORY FUND",
    "total": 2000.0
   },
   {
@@ -1705,12 +1735,6 @@
    "committee_id": "C00561647",
    "name": "FIDELITY NATIONAL INFORMATION SYSTEMS, INC. GOOD GOVERNMENT FUND (FIS GOOD GOVERNMENT FUND)",
    "connected_org": "FIDELITY NATIONAL INFORMATION SYSTEMS, INC.",
-   "total": 1500.0
-  },
-  {
-   "committee_id": "C00093054",
-   "name": "WALMART INC. PAC FOR RESPONSIBLE GOVERNMENT",
-   "connected_org": "WALMART INC.",
    "total": 1500.0
   },
   {
@@ -1912,6 +1936,12 @@
    "total": 1000.0
   },
   {
+   "committee_id": "C00125732",
+   "name": "BRIGHT HORIZON ENERGY CORPORATION PAC",
+   "connected_org": "BRIGHT HORIZON ENERGY CORPORATION",
+   "total": 1000.0
+  },
+  {
    "committee_id": "C00305805",
    "name": "FREEDOM PROJECT; THE",
    "connected_org": null,
@@ -1987,15 +2017,15 @@
  "pac_by_type": [
   {
    "type": "Corporate PACs",
-   "total": 1026750.0
+   "total": 1049750.0
   },
   {
    "type": "Trade association PACs",
-   "total": 382189.0
+   "total": 387189.0
   },
   {
    "type": "Other PACs",
-   "total": 114750.0
+   "total": 119750.0
   },
   {
    "type": "Membership group PACs",
@@ -2003,7 +2033,7 @@
   },
   {
    "type": "Leadership PACs (run by other politicians)",
-   "total": 81500.0
+   "total": 86500.0
   },
   {
    "type": "Other candidates’ campaigns",

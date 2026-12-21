@@ -106,15 +106,15 @@
    "total": 5000.0
   },
   {
-   "committee_id": "C00197228",
-   "name": "ELEVANCE HEALTH, INC. POLITICAL ACTION COMMITTEE (ELEVANCE HEALTH PAC)",
-   "connected_org": "ELEVANCE HEALTH, INC.",
-   "total": 5000.0
-  },
-  {
    "committee_id": "C00432252",
    "name": "REGIONS FINANCIAL CORPORATION POLITICAL ACTION COMMITTEE",
    "connected_org": "REGIONS FINANCIAL CORPORATION",
+   "total": 5000.0
+  },
+  {
+   "committee_id": "C00197228",
+   "name": "ELEVANCE HEALTH, INC. POLITICAL ACTION COMMITTEE (ELEVANCE HEALTH PAC)",
+   "connected_org": "ELEVANCE HEALTH, INC.",
    "total": 5000.0
   },
   {
@@ -544,15 +544,15 @@
    "total": 2500.0
   },
   {
-   "committee_id": "C00196246",
-   "name": "AMERICAN ACADEMY OF OPHTHALMOLOGY INC POLITICAL COMMITTEE (OPHTHPAC)",
-   "connected_org": "AMERICAN ACADEMY OF OPHTHALMOLOGY",
-   "total": 2500.0
-  },
-  {
    "committee_id": "C00686055",
    "name": "JACKSON HOLDINGS LLC AND JACKSON NATIONAL LIFE INSURANCE COMPANY FEDERAL SSF (JACKSON NATIONAL FEDER",
    "connected_org": null,
+   "total": 2500.0
+  },
+  {
+   "committee_id": "C00196246",
+   "name": "AMERICAN ACADEMY OF OPHTHALMOLOGY INC POLITICAL COMMITTEE (OPHTHPAC)",
+   "connected_org": "AMERICAN ACADEMY OF OPHTHALMOLOGY",
    "total": 2500.0
   },
   {
@@ -676,15 +676,15 @@
    "total": 2500.0
   },
   {
-   "committee_id": "C00414474",
-   "name": "AMERIPRISE FINANCIAL INC. POLITICAL ACTION COMMITTEE (AMERIPRISEPAC)",
-   "connected_org": "AMERIPRISE FINANCIAL INC.",
-   "total": 2500.0
-  },
-  {
    "committee_id": "C00381459",
    "name": "SOCIETY FOR VASCULAR SURGERY POLITICAL ACTION COMMITTEE",
    "connected_org": "SOCIETY FOR VASCULAR SURGERY",
+   "total": 2500.0
+  },
+  {
+   "committee_id": "C00414474",
+   "name": "AMERIPRISE FINANCIAL INC. POLITICAL ACTION COMMITTEE (AMERIPRISEPAC)",
+   "connected_org": "AMERIPRISE FINANCIAL INC.",
    "total": 2500.0
   },
   {
@@ -1024,6 +1024,12 @@
    "total": 1000.0
   },
   {
+   "committee_id": "C00040725",
+   "name": "INTERNATIONAL FRESH PRODUCE ASSOCIATION FRESH POLITICAL ACTION COMMITTEE (FRESH PAC)",
+   "connected_org": "INTERNATIONAL FRESH PRODUCE ASSOCIATION",
+   "total": 1000.0
+  },
+  {
    "committee_id": "C00544817",
    "name": "STATE FARM MUTUAL AUTOMOBILE INSURANCE COMPANY FEDERAL POLITICAL ACTION COMMITTEE (STATE FARM FEDERAL PAC)",
    "connected_org": "STATE FARM MUTUAL AUTOMOBILE INSURANCE COMPANY",
@@ -1067,7 +1073,7 @@
   },
   {
    "type": "Trade association PACs",
-   "total": 107300.0
+   "total": 108300.0
   },
   {
    "type": "Other PACs",

@@ -178,6 +178,24 @@
    "total": 1000.0
   },
   {
+   "committee_id": "C00590315",
+   "name": "SAMSUNG ELECTRONICS AMERICA INC POLITICAL ACTION COMMITTEE",
+   "connected_org": null,
+   "total": 1000.0
+  },
+  {
+   "committee_id": "C00035675",
+   "name": "BRISTOL-MYERS SQUIBB COMPANY POLITICAL ACTION COMMITTEE",
+   "connected_org": "BRISTOL-MYERS SQUIBB COMPANY",
+   "total": 1000.0
+  },
+  {
+   "committee_id": "C00040725",
+   "name": "INTERNATIONAL FRESH PRODUCE ASSOCIATION FRESH POLITICAL ACTION COMMITTEE (FRESH PAC)",
+   "connected_org": "INTERNATIONAL FRESH PRODUCE ASSOCIATION",
+   "total": 1000.0
+  },
+  {
    "committee_id": "C00441949",
    "name": "JSTREETPAC",
    "connected_org": "J STREET",
@@ -253,19 +271,19 @@
  "pac_by_type": [
   {
    "type": "Trade association PACs",
-   "total": 26500.0
+   "total": 27500.0
   },
   {
    "type": "Labor union PACs",
    "total": 8400.0
   },
   {
-   "type": "Membership group PACs",
-   "total": 6000.0
+   "type": "Corporate PACs",
+   "total": 7500.0
   },
   {
-   "type": "Corporate PACs",
-   "total": 5500.0
+   "type": "Membership group PACs",
+   "total": 6000.0
   },
   {
    "type": "Cooperative PACs",

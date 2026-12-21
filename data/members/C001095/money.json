@@ -70,15 +70,15 @@
    "total": 10000.0
   },
   {
-   "committee_id": "C00093054",
-   "name": "WALMART INC. PAC FOR RESPONSIBLE GOVERNMENT",
-   "connected_org": "WALMART INC.",
-   "total": 10000.0
-  },
-  {
    "committee_id": "C00536540",
    "name": "JOBS, FREEDOM, AND SECURITY PAC",
    "connected_org": "TED CRUZ VICTORY COMMITTEE",
+   "total": 10000.0
+  },
+  {
+   "committee_id": "C00093054",
+   "name": "WALMART INC. PAC FOR RESPONSIBLE GOVERNMENT",
+   "connected_org": "WALMART INC.",
    "total": 10000.0
   },
   {
@@ -100,15 +100,15 @@
    "total": 10000.0
   },
   {
-   "committee_id": "C00022343",
-   "name": "INDEPENDENT INSURANCE AGENTS & BROKERS OF AMERICA, INC. POLITICAL ACTION COMMITTEE (INSURPAC)",
-   "connected_org": "INDEPENDENT INSURANCE AGENTS & BROKERS OF AMERICA, INC.",
-   "total": 10000.0
-  },
-  {
    "committee_id": "C00493072",
    "name": "DAKOTA PAC",
    "connected_org": "HOEVEN",
+   "total": 10000.0
+  },
+  {
+   "committee_id": "C00022343",
+   "name": "INDEPENDENT INSURANCE AGENTS & BROKERS OF AMERICA, INC. POLITICAL ACTION COMMITTEE (INSURPAC)",
+   "connected_org": "INDEPENDENT INSURANCE AGENTS & BROKERS OF AMERICA, INC.",
    "total": 10000.0
   },
   {
@@ -148,9 +148,9 @@
    "total": 10000.0
   },
   {
-   "committee_id": "C00082792",
-   "name": "ELI LILLY AND COMPANY POLITICAL ACTION COMMITTEE",
-   "connected_org": "ELI LILLY AND COMPANY",
+   "committee_id": "C00024869",
+   "name": "GENERAL ELECTRIC COMPANY AEROSPACE EMPLOYEE POLITICAL ACTION COMMITTEE (GE AEROSPACE PAC)",
+   "connected_org": "GENERAL ELECTRIC COMPANY",
    "total": 10000.0
   },
   {
@@ -160,9 +160,9 @@
    "total": 10000.0
   },
   {
-   "committee_id": "C00024869",
-   "name": "GENERAL ELECTRIC COMPANY AEROSPACE EMPLOYEE POLITICAL ACTION COMMITTEE (GE AEROSPACE PAC)",
-   "connected_org": "GENERAL ELECTRIC COMPANY",
+   "committee_id": "C00082792",
+   "name": "ELI LILLY AND COMPANY POLITICAL ACTION COMMITTEE",
+   "connected_org": "ELI LILLY AND COMPANY",
    "total": 10000.0
   },
   {
@@ -184,8 +184,20 @@
    "total": 10000.0
   },
   {
+   "committee_id": "C00000901",
+   "name": "BUILD POLITICAL ACTION COMMITTEE OF THE NATIONAL ASSOCIATION OF HOME BUILDERS (BUILDPAC)",
+   "connected_org": "NATIONAL ASSOCIATION OF HOME BUILDERS",
+   "total": 10000.0
+  },
+  {
    "committee_id": "C00762682",
    "name": "STEER PAC",
+   "connected_org": null,
+   "total": 10000.0
+  },
+  {
+   "committee_id": "C00570226",
+   "name": "SEAL PAC SUPPORTING ELECTING AMERICAN LEADERS PAC",
    "connected_org": null,
    "total": 10000.0
   },
@@ -193,12 +205,6 @@
    "committee_id": "C00455717",
    "name": "FREE STATE PAC",
    "connected_org": "RED VICTORY 2022",
-   "total": 10000.0
-  },
-  {
-   "committee_id": "C00570226",
-   "name": "SEAL PAC SUPPORTING ELECTING AMERICAN LEADERS PAC",
-   "connected_org": null,
    "total": 10000.0
   },
   {
@@ -232,6 +238,12 @@
    "total": 10000.0
   },
   {
+   "committee_id": "C00142711",
+   "name": "THE BOEING COMPANY PAC",
+   "connected_org": "THE BOEING COMPANY",
+   "total": 10000.0
+  },
+  {
    "committee_id": "C00040535",
    "name": "AMERICAN EXPRESS COMPANY POLITICAL ACTION COMMITTEE (AXPPAC)",
    "connected_org": "AMERICAN EXPRESS COMPANY",
@@ -241,12 +253,6 @@
    "committee_id": "C00413948",
    "name": "ARKANSAS FOR LEADERSHIP POLITICAL ACTION COMMITTEE (ARKPAC)",
    "connected_org": "BOOZMAN",
-   "total": 10000.0
-  },
-  {
-   "committee_id": "C00142711",
-   "name": "THE BOEING COMPANY PAC",
-   "connected_org": "THE BOEING COMPANY",
    "total": 10000.0
   },
   {
@@ -289,6 +295,12 @@
    "committee_id": "C00368696",
    "name": "RESPONSIBILITY AND FREEDOM WORK PAC (RFWPAC)",
    "connected_org": "WICKER VICTORY COMMITTEE",
+   "total": 10000.0
+  },
+  {
+   "committee_id": "C00763664",
+   "name": "TRACTOR SUPPLY COMPANY POLITICAL ACTION COMMITTEE",
+   "connected_org": "TRACTOR SUPPLY COMPANY",
    "total": 10000.0
   },
   {
@@ -448,15 +460,15 @@
    "total": 7500.0
   },
   {
-   "committee_id": "C00361758",
-   "name": "T-MOBILE US, INC.  POLITICAL ACTION COMMITTEE (T-PAC)",
-   "connected_org": "T-MOBILE US, INC.  POLITICAL ACTION COMMITTEE (T-PAC)",
-   "total": 7500.0
-  },
-  {
    "committee_id": "C00424838",
    "name": "NOVO NORDISK INC. PAC (NOVO NORDISK PAC)",
    "connected_org": null,
+   "total": 7500.0
+  },
+  {
+   "committee_id": "C00361758",
+   "name": "T-MOBILE US, INC.  POLITICAL ACTION COMMITTEE (T-PAC)",
+   "connected_org": "T-MOBILE US, INC.  POLITICAL ACTION COMMITTEE (T-PAC)",
    "total": 7500.0
   },
   {
@@ -532,12 +544,6 @@
    "total": 5000.0
   },
   {
-   "committee_id": "C00007880",
-   "name": "AMERICA'S CREDIT UNIONS PAC",
-   "connected_org": "AMERICA'S CREDIT UNIONS",
-   "total": 5000.0
-  },
-  {
    "committee_id": "C00001198",
    "name": "AMERICAN HOTEL AND LODGING ASSOCIATION POLITICAL ACTION COMMITTEE ('HOTELPAC')",
    "connected_org": null,
@@ -547,6 +553,12 @@
    "committee_id": "C00200865",
    "name": "ROAD TO FREEDOM CAMPAIGN COMMITTEE",
    "connected_org": null,
+   "total": 5000.0
+  },
+  {
+   "committee_id": "C00007880",
+   "name": "AMERICA'S CREDIT UNIONS PAC",
+   "connected_org": "AMERICA'S CREDIT UNIONS",
    "total": 5000.0
   },
   {
@@ -604,12 +616,6 @@
    "total": 5000.0
   },
   {
-   "committee_id": "C00000901",
-   "name": "BUILD POLITICAL ACTION COMMITTEE OF THE NATIONAL ASSOCIATION OF HOME BUILDERS (BUILDPAC)",
-   "connected_org": "NATIONAL ASSOCIATION OF HOME BUILDERS",
-   "total": 5000.0
-  },
-  {
    "committee_id": "C00163832",
    "name": "CSX CORPORATION GOOD GOVERNMENT FUND",
    "connected_org": "CSX CORPORATION",
@@ -649,6 +655,12 @@
    "committee_id": "C00337626",
    "name": "MORGAN STANLEY POLITICAL ACTION COMMITTEE",
    "connected_org": null,
+   "total": 5000.0
+  },
+  {
+   "committee_id": "C00324483",
+   "name": "BERKSHIRE HATHAWAY ENERGY COMPANY PAC",
+   "connected_org": "BERKSHIRE HATHAWAY ENERGY COMPANY",
    "total": 5000.0
   },
   {
@@ -718,12 +730,6 @@
    "total": 5000.0
   },
   {
-   "committee_id": "C00763664",
-   "name": "TRACTOR SUPPLY COMPANY POLITICAL ACTION COMMITTEE",
-   "connected_org": "TRACTOR SUPPLY COMPANY",
-   "total": 5000.0
-  },
-  {
    "committee_id": "C00144170",
    "name": "LOUISIANIANS FOR AMERICAN SECURITY POLITICAL ACTION COMMITTEE",
    "connected_org": "NONE",
@@ -736,15 +742,15 @@
    "total": 5000.0
   },
   {
-   "committee_id": "C00053553",
-   "name": "NATIONAL RIFLE ASSOCIATION OF AMERICA POLITICAL VICTORY FUND",
-   "connected_org": null,
-   "total": 5000.0
-  },
-  {
    "committee_id": "C00326595",
    "name": "CAPITAL ONE FINANCIAL CORP. ASSOC. POLITICAL FUND",
    "connected_org": "CAPITAL ONE FINANCIAL CORP.",
+   "total": 5000.0
+  },
+  {
+   "committee_id": "C00053553",
+   "name": "NATIONAL RIFLE ASSOCIATION OF AMERICA POLITICAL VICTORY FUND",
+   "connected_org": null,
    "total": 5000.0
   },
   {
@@ -1024,6 +1030,12 @@
    "total": 3500.0
   },
   {
+   "committee_id": "C00166553",
+   "name": "STEPHENS INC. FEDERAL POLITICAL ACTION COMMITTEE",
+   "connected_org": "STEPHENS INC",
+   "total": 3500.0
+  },
+  {
    "committee_id": "C00947101",
    "name": "THE INFRASTUCTURE PAC",
    "connected_org": null,
@@ -1039,6 +1051,12 @@
    "committee_id": "C00193631",
    "name": "THE FARM CREDIT COUNCIL POLITICAL ACTION COMMITTEE",
    "connected_org": "THE FARM CREDIT COUNCIL",
+   "total": 3000.0
+  },
+  {
+   "committee_id": "C00281212",
+   "name": "BAE SYSTEMS INC. POLITICAL ACTION COMMITTEE (BAE SYSTEMS USA PAC)",
+   "connected_org": "BAE SYSTEMS",
    "total": 3000.0
   },
   {
@@ -1126,15 +1144,15 @@
    "total": 2500.0
   },
   {
-   "committee_id": "C00429662",
-   "name": "ENBRIDGE (U.S.) INC. POLITICAL ACTION COMMITTEE (ENBRIDGE PAC)",
-   "connected_org": "ENBRIDGE (U.S.) INC.",
-   "total": 2500.0
-  },
-  {
    "committee_id": "C00479246",
    "name": "BLACKROCK FUNDS SERVICES GROUP LLC POLITICAL ACTION COMMITTEE (BLACKROCK PAC)",
    "connected_org": "BLACKROCK FUNDS SERVICES GROUP LLC",
+   "total": 2500.0
+  },
+  {
+   "committee_id": "C00429662",
+   "name": "ENBRIDGE (U.S.) INC. POLITICAL ACTION COMMITTEE (ENBRIDGE PAC)",
+   "connected_org": "ENBRIDGE (U.S.) INC.",
    "total": 2500.0
   },
   {
@@ -1246,6 +1264,12 @@
    "total": 2500.0
   },
   {
+   "committee_id": "C00125732",
+   "name": "BRIGHT HORIZON ENERGY CORPORATION PAC",
+   "connected_org": "BRIGHT HORIZON ENERGY CORPORATION",
+   "total": 2500.0
+  },
+  {
    "committee_id": "C00946111",
    "name": "ANTHROPIC PBC POLITICAL ACTION COMMITTEE",
    "connected_org": null,
@@ -1330,12 +1354,6 @@
    "total": 2000.0
   },
   {
-   "committee_id": "C00281212",
-   "name": "BAE SYSTEMS INC. POLITICAL ACTION COMMITTEE (BAE SYSTEMS USA PAC)",
-   "connected_org": "BAE SYSTEMS",
-   "total": 2000.0
-  },
-  {
    "committee_id": "C00328369",
    "name": "TECHNOLOGY NETWORK (TECHNET) FEDERAL PAC",
    "connected_org": null,
@@ -1345,12 +1363,6 @@
    "committee_id": "C00378216",
    "name": "SUN POLITICAL ACTION COMMITTEE",
    "connected_org": "NONE",
-   "total": 2000.0
-  },
-  {
-   "committee_id": "C00324483",
-   "name": "BERKSHIRE HATHAWAY ENERGY COMPANY PAC",
-   "connected_org": "BERKSHIRE HATHAWAY ENERGY COMPANY",
    "total": 2000.0
   },
   {
@@ -1384,21 +1396,27 @@
    "total": 1500.0
   },
   {
-   "committee_id": "C00337808",
-   "name": "OGE ENERGY CORP EMPLOYEES POLITICAL ACTION COMMITTEE",
-   "connected_org": "OGE ENERGY CORP",
-   "total": 1500.0
-  },
-  {
    "committee_id": "C00039578",
    "name": "THE COUNCIL OF INSURANCE AGENTS & BROKERS POLITICAL ACTION COMMITTEE",
    "connected_org": "COUNCIL OF INSURANCE AGENTS & BROKERS",
    "total": 1500.0
   },
   {
+   "committee_id": "C00337808",
+   "name": "OGE ENERGY CORP EMPLOYEES POLITICAL ACTION COMMITTEE",
+   "connected_org": "OGE ENERGY CORP",
+   "total": 1500.0
+  },
+  {
    "committee_id": "C00076182",
    "name": "NATIONAL TURKEY FEDERATION POLITICAL ACTION COMMITEE/TURPAC",
    "connected_org": "NATIONAL TURKEY FEDERATION",
+   "total": 1500.0
+  },
+  {
+   "committee_id": "C00251876",
+   "name": "AMGEN INC. POLITICAL ACTION COMMITTEE",
+   "connected_org": "AMGEN INC.",
    "total": 1500.0
   },
   {
@@ -1510,12 +1528,6 @@
    "total": 1000.0
   },
   {
-   "committee_id": "C00251876",
-   "name": "AMGEN INC. POLITICAL ACTION COMMITTEE",
-   "connected_org": "AMGEN INC.",
-   "total": 1000.0
-  },
-  {
    "committee_id": "C00081547",
    "name": "DTE ENERGY COMPANY POLITICAL ACTION COMMITTEE",
    "connected_org": "DTE ENERGY CO.",
@@ -1540,15 +1552,15 @@
    "total": 1000.0
   },
   {
-   "committee_id": "C00251751",
-   "name": "LOWE'S COMPANIES, INC. POLITICAL ACTION COMMITTEE",
-   "connected_org": "LOWE'S COMPANIES, INC.",
-   "total": 1000.0
-  },
-  {
    "committee_id": "C00034488",
    "name": "ANHEUSER-BUSCH COMPANIES LLC POLITICAL ACTION COMMITTEE",
    "connected_org": null,
+   "total": 1000.0
+  },
+  {
+   "committee_id": "C00251751",
+   "name": "LOWE'S COMPANIES, INC. POLITICAL ACTION COMMITTEE",
+   "connected_org": "LOWE'S COMPANIES, INC.",
    "total": 1000.0
   },
   {
@@ -1642,8 +1654,8 @@
    "total": 1000.0
   },
   {
-   "committee_id": "C00767640",
-   "name": "RANGER PAC",
+   "committee_id": "C00151787",
+   "name": "CUBIC CORPORATION EMPLOYEES' POLITICAL ACTION COMMITTEE",
    "connected_org": null,
    "total": 1000.0
   },
@@ -1663,6 +1675,12 @@
    "committee_id": "C00737114",
    "name": "HAWKEYE 360 EMPLOYEE ACTION FUND",
    "connected_org": "HAWKEYE 360",
+   "total": 1000.0
+  },
+  {
+   "committee_id": "C00767640",
+   "name": "RANGER PAC",
+   "connected_org": null,
    "total": 1000.0
   },
   {
@@ -1717,7 +1735,7 @@
  "pac_by_type": [
   {
    "type": "Corporate PACs",
-   "total": 614500.0
+   "total": 631000.0
   },
   {
    "type": "Leadership PACs (run by other politicians)",
@@ -1725,7 +1743,7 @@
   },
   {
    "type": "Trade association PACs",
-   "total": 238000.0
+   "total": 243000.0
   },
   {
    "type": "Other PACs",

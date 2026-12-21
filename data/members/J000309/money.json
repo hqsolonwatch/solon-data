@@ -190,15 +190,15 @@
    "total": 2500.0
   },
   {
-   "committee_id": "C00284885",
-   "name": "THE HOME DEPOT INC. POLITICAL ACTION COMMITTEE",
-   "connected_org": "THE HOME DEPOT INC.",
-   "total": 2500.0
-  },
-  {
    "committee_id": "C00007880",
    "name": "AMERICA'S CREDIT UNIONS PAC",
    "connected_org": "AMERICA'S CREDIT UNIONS",
+   "total": 2500.0
+  },
+  {
+   "committee_id": "C00284885",
+   "name": "THE HOME DEPOT INC. POLITICAL ACTION COMMITTEE",
+   "connected_org": "THE HOME DEPOT INC.",
    "total": 2500.0
   },
   {
@@ -301,6 +301,12 @@
    "committee_id": "C00574970",
    "name": "FAIR SHOT PAC",
    "connected_org": "CLARK",
+   "total": 1500.0
+  },
+  {
+   "committee_id": "C00188177",
+   "name": "H&R BLOCK INC. POLITICAL ACTION COMMITTEE (BLOCKPAC)",
+   "connected_org": "H&R BLOCK INC.",
    "total": 1500.0
   },
   {
@@ -451,7 +457,7 @@
  "pac_by_type": [
   {
    "type": "Corporate PACs",
-   "total": 104000.0
+   "total": 105500.0
   },
   {
    "type": "Labor union PACs",

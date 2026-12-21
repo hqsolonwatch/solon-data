@@ -94,15 +94,15 @@
    "total": 5000.0
   },
   {
-   "committee_id": "C00896688",
-   "name": "JOBS OPPORTUNITY NOW POLITICAL ACTION COMMITTEE",
-   "connected_org": "HUSTED",
-   "total": 5000.0
-  },
-  {
    "committee_id": "C00194746",
    "name": "BLUEPAC - BLUE CROSS BLUE SHIELD ASSOCIATION PAC",
    "connected_org": "BLUE CROSS BLUE SHIELD ASSOCIATION",
+   "total": 5000.0
+  },
+  {
+   "committee_id": "C00896688",
+   "name": "JOBS OPPORTUNITY NOW POLITICAL ACTION COMMITTEE",
+   "connected_org": "HUSTED",
    "total": 5000.0
   },
   {
@@ -214,6 +214,12 @@
    "total": 3500.0
   },
   {
+   "committee_id": "C00149104",
+   "name": "CHS INC. POLITICAL ACTION COMMITTEE",
+   "connected_org": null,
+   "total": 3500.0
+  },
+  {
    "committee_id": "C00484451",
    "name": "KEURIG DR PEPPER INC. PAC",
    "connected_org": null,
@@ -313,12 +319,6 @@
    "committee_id": "C00488882",
    "name": "U.S. BANCORP FEDERAL POLITICAL ACTION COMMITTEE",
    "connected_org": "U.S. BANCORP",
-   "total": 2500.0
-  },
-  {
-   "committee_id": "C00149104",
-   "name": "CHS INC. POLITICAL ACTION COMMITTEE",
-   "connected_org": null,
    "total": 2500.0
   },
   {
@@ -595,7 +595,7 @@
   },
   {
    "type": "Cooperative PACs",
-   "total": 20400.0
+   "total": 21400.0
   },
   {
    "type": "Other PACs",

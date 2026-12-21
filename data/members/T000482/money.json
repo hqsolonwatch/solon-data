@@ -22,15 +22,15 @@
    "total": 10000.0
   },
   {
-   "committee_id": "C00426775",
-   "name": "CHARTER COMMUNICATIONS INC. POLITICAL ACTION COMMITTEE",
-   "connected_org": "CHARTER COMMUNICATIONS INC.",
-   "total": 10000.0
-  },
-  {
    "committee_id": "C00343459",
    "name": "AMERICAN COLLEGE OF RADIOLOGY ASSOCIATION PAC",
    "connected_org": "AMERICAN COLLEGE OF RADIOLOGY ASSOCIATION",
+   "total": 10000.0
+  },
+  {
+   "committee_id": "C00426775",
+   "name": "CHARTER COMMUNICATIONS INC. POLITICAL ACTION COMMITTEE",
+   "connected_org": "CHARTER COMMUNICATIONS INC.",
    "total": 10000.0
   },
   {
@@ -46,15 +46,15 @@
    "total": 10000.0
   },
   {
-   "committee_id": "C00258236",
-   "name": "EMD SERONO, INC. POLITICAL ACTION COMMITTEE",
-   "connected_org": "EMD SERONO, INC.",
-   "total": 10000.0
-  },
-  {
    "committee_id": "C00848697",
    "name": "LANTHEUS HOLDINGS INC POLITICAL ACTION COMMITTEE (LANTHEUS PAC)",
    "connected_org": "LANTHEUS HOLDINGS INC",
+   "total": 10000.0
+  },
+  {
+   "committee_id": "C00258236",
+   "name": "EMD SERONO, INC. POLITICAL ACTION COMMITTEE",
+   "connected_org": "EMD SERONO, INC.",
    "total": 10000.0
   },
   {
@@ -133,6 +133,12 @@
    "committee_id": "C00012476",
    "name": "UA UNION PLUMBERS & PIPEFITTERS VOTE! PAC (UNITED ASSOCIATION OF JOURNEYMEN AND APPRENTICES OF THE PLUMBING & PIPEFITTING INDUSTRY OF THE UNITED STATES AND CANADA)",
    "connected_org": "PLUMBERS & STEAMFITTERS LOCAL 22 PAC INC",
+   "total": 10000.0
+  },
+  {
+   "committee_id": "C00002469",
+   "name": "MACHINISTS NON PARTISAN POLITICAL LEAGUE OF THE INTERNATIONAL ASSOCIATION OF MACHINISTS & AEROSPACE WORKERS",
+   "connected_org": "INTERNATIONAL ASSOCIATION OF MACHINISTS AND AEROSPACE WORKERS",
    "total": 10000.0
   },
   {
@@ -394,6 +400,12 @@
    "total": 5000.0
   },
   {
+   "committee_id": "C00000901",
+   "name": "BUILD POLITICAL ACTION COMMITTEE OF THE NATIONAL ASSOCIATION OF HOME BUILDERS (BUILDPAC)",
+   "connected_org": "NATIONAL ASSOCIATION OF HOME BUILDERS",
+   "total": 5000.0
+  },
+  {
    "committee_id": "C00424838",
    "name": "NOVO NORDISK INC. PAC (NOVO NORDISK PAC)",
    "connected_org": null,
@@ -502,12 +514,6 @@
    "total": 5000.0
   },
   {
-   "committee_id": "C00002469",
-   "name": "MACHINISTS NON PARTISAN POLITICAL LEAGUE OF THE INTERNATIONAL ASSOCIATION OF MACHINISTS & AEROSPACE WORKERS",
-   "connected_org": "INTERNATIONAL ASSOCIATION OF MACHINISTS AND AEROSPACE WORKERS",
-   "total": 5000.0
-  },
-  {
    "committee_id": "C00540518",
    "name": "THE CAPITAL GROUP COMPANIES INC POLITICAL ACTION COMMITTEE",
    "connected_org": "THE CAPITAL GROUP COMPANIES, INC.",
@@ -532,6 +538,12 @@
    "total": 5000.0
   },
   {
+   "committee_id": "C00410407",
+   "name": "EDJ HOLDING COMPANY, INC. POLITICAL ACTION COMMITTEE (EDWARD JONES PAC)",
+   "connected_org": "EDJ HOLDING COMPANY, INC.",
+   "total": 5000.0
+  },
+  {
    "committee_id": "C00337626",
    "name": "MORGAN STANLEY POLITICAL ACTION COMMITTEE",
    "connected_org": null,
@@ -553,6 +565,12 @@
    "committee_id": "C00083535",
    "name": "DUKE ENERGY CORPORATION EMPLOYEE POLITICAL ACTION COMMITTEE (DUKEPAC)",
    "connected_org": "DUKE ENERGY CORPORATION",
+   "total": 5000.0
+  },
+  {
+   "committee_id": "C00493551",
+   "name": "METLIFE INC. EMPLOYEES' POLITICAL PARTICIPATION FUND A - FEDERAL ONLY",
+   "connected_org": "METLIFE INC.",
    "total": 5000.0
   },
   {
@@ -604,21 +622,27 @@
    "total": 4500.0
   },
   {
-   "committee_id": "C00403881",
-   "name": "AMERICAN COLLEGE OF PHYSICIAN SERVICES INC PAC; AKA ACP SERVICES PAC",
-   "connected_org": "AMERICAN COLLEGE OF PHYSICIAN SERVICES, INC",
-   "total": 4000.0
-  },
-  {
    "committee_id": "C00226548",
    "name": "VISTRA EMPLOYEE POLITICAL ACTION COMMITTEE OF VISTRA CORP.",
    "connected_org": "VISTRA CORP.",
    "total": 4000.0
   },
   {
+   "committee_id": "C00403881",
+   "name": "AMERICAN COLLEGE OF PHYSICIAN SERVICES INC PAC; AKA ACP SERVICES PAC",
+   "connected_org": "AMERICAN COLLEGE OF PHYSICIAN SERVICES, INC",
+   "total": 4000.0
+  },
+  {
    "committee_id": "C00262295",
    "name": "CTIA - THE WIRELESS ASSOCIATION POLITICAL ACTION COMMITTEE",
    "connected_org": "CTIA - THE WIRELESS ASSOCIATION",
+   "total": 4000.0
+  },
+  {
+   "committee_id": "C00493502",
+   "name": "VSP HOLDING COMPANY INC POLITICAL ACTION COMMITTEE",
+   "connected_org": "VSP HOLDING COMPANY, INC.",
    "total": 4000.0
   },
   {
@@ -772,6 +796,18 @@
    "total": 3000.0
   },
   {
+   "committee_id": "C00144345",
+   "name": "SANOFI US SERVICES INC. EMPLOYEES' POLITICAL ACTION COMMITTEE",
+   "connected_org": null,
+   "total": 3000.0
+  },
+  {
+   "committee_id": "C00081414",
+   "name": "AMERICAN SUGAR CANE LEAGUE OF USA, INC PAC",
+   "connected_org": "AMERICAN SUGAR CANE LEAGUE OF USA, INC",
+   "total": 3000.0
+  },
+  {
    "committee_id": "C00215285",
    "name": "GENERAL ATOMICS POLITICAL ACTION COMMITTEE",
    "connected_org": "GENERAL ATOMICS",
@@ -805,12 +841,6 @@
    "committee_id": "C00346353",
    "name": "CRH AMERICAS, INC. PAC",
    "connected_org": "CRH AMERICAS, INC.",
-   "total": 2500.0
-  },
-  {
-   "committee_id": "C00000901",
-   "name": "BUILD POLITICAL ACTION COMMITTEE OF THE NATIONAL ASSOCIATION OF HOME BUILDERS (BUILDPAC)",
-   "connected_org": "NATIONAL ASSOCIATION OF HOME BUILDERS",
    "total": 2500.0
   },
   {
@@ -952,15 +982,15 @@
    "total": 2500.0
   },
   {
-   "committee_id": "C00410407",
-   "name": "EDJ HOLDING COMPANY, INC. POLITICAL ACTION COMMITTEE (EDWARD JONES PAC)",
-   "connected_org": "EDJ HOLDING COMPANY, INC.",
-   "total": 2500.0
-  },
-  {
    "committee_id": "C00364778",
    "name": "BANK OF AMERICA CORPORATION FEDERAL PAC",
    "connected_org": "BANK OF AMERICA CORPORATION",
+   "total": 2500.0
+  },
+  {
+   "committee_id": "C00332395",
+   "name": "VIATRIS INC. POLITICAL ACTION COMMITTEE (VIAPAC)",
+   "connected_org": "VIATRIS INC.",
    "total": 2500.0
   },
   {
@@ -1054,6 +1084,12 @@
    "total": 2000.0
   },
   {
+   "committee_id": "C00396895",
+   "name": "GILEAD SCIENCES INC HEALTHCARE POLICY PAC",
+   "connected_org": "GILEAD SCIENCES, INC.",
+   "total": 2000.0
+  },
+  {
    "committee_id": "C00880617",
    "name": "FUSION POWER PAC",
    "connected_org": "NONE",
@@ -1123,6 +1159,12 @@
    "committee_id": "C00283135",
    "name": "NATIONAL ASSOCIATION OF BENEFITS AND INSURANCE PROFESSIONALS PAC (NABIP PAC)",
    "connected_org": "NATIONAL ASSOCIATION OF BENEFITS AND INSURANCE PROFESSIONALS",
+   "total": 2000.0
+  },
+  {
+   "committee_id": "C00300418",
+   "name": "SCIENCE APPLICATIONS INTERNATIONAL CORPORATION VOLUNTARY POLITICAL ACTION COMMITTEE",
+   "connected_org": "SCIENCE APPLICATIONS INTERNATIONAL CORPORATION",
    "total": 2000.0
   },
   {
@@ -1252,15 +1294,15 @@
    "total": 1000.0
   },
   {
-   "committee_id": "C00355677",
-   "name": "BIOTECHNOLOGY INNOVATION ORGANIZATION PAC (BIO PAC)",
-   "connected_org": "BIOTECHNOLOGY INNOVATION ORGANIZATION",
-   "total": 1000.0
-  },
-  {
    "committee_id": "C00550889",
    "name": "SELECTIVE INSURANCE COMPANY OF AMERICA POLITICAL ACTION COMMITTEE",
    "connected_org": null,
+   "total": 1000.0
+  },
+  {
+   "committee_id": "C00355677",
+   "name": "BIOTECHNOLOGY INNOVATION ORGANIZATION PAC (BIO PAC)",
+   "connected_org": "BIOTECHNOLOGY INNOVATION ORGANIZATION",
    "total": 1000.0
   },
   {
@@ -1279,12 +1321,6 @@
    "committee_id": "C00462861",
    "name": "KUSTER FOR CONGRESS, INC",
    "connected_org": "ANNIE KUSTER VICTORY FUND",
-   "total": 1000.0
-  },
-  {
-   "committee_id": "C00396895",
-   "name": "GILEAD SCIENCES INC HEALTHCARE POLICY PAC",
-   "connected_org": "GILEAD SCIENCES, INC.",
    "total": 1000.0
   },
   {
@@ -1372,12 +1408,6 @@
    "total": 1000.0
   },
   {
-   "committee_id": "C00300418",
-   "name": "SCIENCE APPLICATIONS INTERNATIONAL CORPORATION VOLUNTARY POLITICAL ACTION COMMITTEE",
-   "connected_org": "SCIENCE APPLICATIONS INTERNATIONAL CORPORATION",
-   "total": 1000.0
-  },
-  {
    "committee_id": "C00894881",
    "name": "DEMOCRATS WIN FUND",
    "connected_org": "DEMOCRATS WIN FUND ACTION",
@@ -1387,12 +1417,6 @@
    "committee_id": "C00088591",
    "name": "EMPLOYEES OF NORTHROP GRUMMAN CORPORATION PAC",
    "connected_org": "NORTHROP GRUMMAN CORPORATION",
-   "total": 1000.0
-  },
-  {
-   "committee_id": "C00493502",
-   "name": "VSP HOLDING COMPANY INC POLITICAL ACTION COMMITTEE",
-   "connected_org": "VSP HOLDING COMPANY, INC.",
    "total": 1000.0
   },
   {
@@ -1462,9 +1486,15 @@
    "total": 1000.0
   },
   {
-   "committee_id": "C00501429",
-   "name": "TD BANK US HOLDING COMPANY POLITICAL ACTION COMMITTEE (TD BANK PAC)",
-   "connected_org": null,
+   "committee_id": "C00362707",
+   "name": "CISCO SYSTEMS, INC. FEDERAL PAC",
+   "connected_org": "CISCO SYSTEMS, INC.",
+   "total": 1000.0
+  },
+  {
+   "committee_id": "C00163832",
+   "name": "CSX CORPORATION GOOD GOVERNMENT FUND",
+   "connected_org": "CSX CORPORATION",
    "total": 1000.0
   },
   {
@@ -1582,6 +1612,12 @@
    "total": 1000.0
   },
   {
+   "committee_id": "C00501429",
+   "name": "TD BANK US HOLDING COMPANY POLITICAL ACTION COMMITTEE (TD BANK PAC)",
+   "connected_org": null,
+   "total": 1000.0
+  },
+  {
    "committee_id": "C00171504",
    "name": "EYEPAC POLITICAL ACTION COMMITTEE FOR AMERICAN SOCIETY OF CATARACT AND REFRACTIVE SURGERY",
    "connected_org": "AMERICAN SOCIETY OF CATARACT & REFRACTIVE SURGERY",
@@ -1597,19 +1633,19 @@
  "pac_by_type": [
   {
    "type": "Corporate PACs",
-   "total": 469750.0
+   "total": 489750.0
   },
   {
    "type": "Trade association PACs",
-   "total": 171000.0
+   "total": 173500.0
   },
   {
    "type": "Labor union PACs",
-   "total": 164000.0
+   "total": 169000.0
   },
   {
    "type": "Membership group PACs",
-   "total": 106000.0
+   "total": 109000.0
   },
   {
    "type": "Other PACs",

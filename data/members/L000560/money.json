@@ -58,15 +58,21 @@
    "total": 10000.0
   },
   {
-   "committee_id": "C00096156",
-   "name": "HONEYWELL INTERNATIONAL INC. TECHNOLOGIES PUBLIC AFFAIRS COUNCIL (HONPAC)",
-   "connected_org": "HONEYWELL INTERNATIONAL INC.",
+   "committee_id": "C00374447",
+   "name": "AECOM PAC",
+   "connected_org": "AECOM",
    "total": 10000.0
   },
   {
    "committee_id": "C00034678",
    "name": "AMERICAN WATERWAYS OPERATORS-PAC",
    "connected_org": "THE AMERICAN WATERWAYS OPERATORS",
+   "total": 10000.0
+  },
+  {
+   "committee_id": "C00096156",
+   "name": "HONEYWELL INTERNATIONAL INC. TECHNOLOGIES PUBLIC AFFAIRS COUNCIL (HONPAC)",
+   "connected_org": "HONEYWELL INTERNATIONAL INC.",
    "total": 10000.0
   },
   {
@@ -112,21 +118,15 @@
    "total": 10000.0
   },
   {
-   "committee_id": "C00097568",
-   "name": "EMPLOYEES OF RTX CORPORATION POLITICAL ACTION COMMITTEE",
-   "connected_org": "RTX CORPORATION",
-   "total": 10000.0
-  },
-  {
    "committee_id": "C00024349",
    "name": "ALASKA AIR GROUP INC. POLITICAL ACTION COMMITTEE",
    "connected_org": "ALASKA AIR GROUP INC.",
    "total": 10000.0
   },
   {
-   "committee_id": "C00011114",
-   "name": "AMERICAN FEDERATION OF STATE COUNTY & MUNICIPAL EMPLOYEES  P E O P L E",
-   "connected_org": "AMERICAN FEDERATION OF STATE, COUNTY AND MUNICIPAL EMPLOYEES, AFL-CIO",
+   "committee_id": "C00097568",
+   "name": "EMPLOYEES OF RTX CORPORATION POLITICAL ACTION COMMITTEE",
+   "connected_org": "RTX CORPORATION",
    "total": 10000.0
   },
   {
@@ -139,6 +139,12 @@
    "committee_id": "C00024869",
    "name": "GENERAL ELECTRIC COMPANY AEROSPACE EMPLOYEE POLITICAL ACTION COMMITTEE (GE AEROSPACE PAC)",
    "connected_org": "GENERAL ELECTRIC COMPANY",
+   "total": 10000.0
+  },
+  {
+   "committee_id": "C00011114",
+   "name": "AMERICAN FEDERATION OF STATE COUNTY & MUNICIPAL EMPLOYEES  P E O P L E",
+   "connected_org": "AMERICAN FEDERATION OF STATE, COUNTY AND MUNICIPAL EMPLOYEES, AFL-CIO",
    "total": 10000.0
   },
   {
@@ -160,15 +166,15 @@
    "total": 10000.0
   },
   {
-   "committee_id": "C00360354",
-   "name": "AMAZON.COM SERVICES LLC SEPARATE SEGREGATED FUND (AMAZON PAC)",
-   "connected_org": null,
-   "total": 10000.0
-  },
-  {
    "committee_id": "C00346353",
    "name": "CRH AMERICAS, INC. PAC",
    "connected_org": "CRH AMERICAS, INC.",
+   "total": 10000.0
+  },
+  {
+   "committee_id": "C00360354",
+   "name": "AMAZON.COM SERVICES LLC SEPARATE SEGREGATED FUND (AMAZON PAC)",
+   "connected_org": null,
    "total": 10000.0
   },
   {
@@ -190,15 +196,15 @@
    "total": 10000.0
   },
   {
-   "committee_id": "C00035451",
-   "name": "AIR LINE PILOTS ASSOCIATION PAC",
-   "connected_org": "AIR LINE PILOTS ASSOCIATION",
-   "total": 10000.0
-  },
-  {
    "committee_id": "C00030718",
    "name": "NATIONAL ASSOCIATION OF REALTORS POLITICAL ACTION COMMITTEE",
    "connected_org": "NATIONAL ASSOCIATION OF REALTORS",
+   "total": 10000.0
+  },
+  {
+   "committee_id": "C00035451",
+   "name": "AIR LINE PILOTS ASSOCIATION PAC",
+   "connected_org": "AIR LINE PILOTS ASSOCIATION",
    "total": 10000.0
   },
   {
@@ -226,12 +232,6 @@
    "total": 10000.0
   },
   {
-   "committee_id": "C00360669",
-   "name": "SOUTHWEST AIRLINES PILOTS ASSOCIATION POLITICAL ACTION COMMITTEE (SWAPA PAC)",
-   "connected_org": null,
-   "total": 10000.0
-  },
-  {
    "committee_id": "C00204099",
    "name": "DEERE & COMPANY PAC (AKA JOHN DEERE PAC)",
    "connected_org": "DEERE & COMPANY",
@@ -253,6 +253,12 @@
    "committee_id": "C00060103",
    "name": "BP CORPORATION NORTH AMERICA INC. POLITICAL ACTION COMMITTEE (BP NORTH AMERICA EMPLOYEE PAC)",
    "connected_org": "BP CORPORATION NORTH AMERICA INC.",
+   "total": 10000.0
+  },
+  {
+   "committee_id": "C00360669",
+   "name": "SOUTHWEST AIRLINES PILOTS ASSOCIATION POLITICAL ACTION COMMITTEE (SWAPA PAC)",
+   "connected_org": null,
    "total": 10000.0
   },
   {
@@ -400,12 +406,6 @@
    "total": 7500.0
   },
   {
-   "committee_id": "C00374447",
-   "name": "AECOM PAC",
-   "connected_org": "AECOM",
-   "total": 7500.0
-  },
-  {
    "committee_id": "C00279380",
    "name": "DISTRICT NO. 1-PCD, MARINE ENGINEERS' BENEFICIAL ASSOC. - POLITICAL ACTION FUND (MEBA-PAF)",
    "connected_org": "DISTRICT NO.1-PCD, MEBA (MARINE ENGINEERS' BENEFICIAL ASSOCIATION)",
@@ -436,6 +436,12 @@
    "total": 7500.0
   },
   {
+   "committee_id": "C00104802",
+   "name": "DELTA AIR LINES PAC",
+   "connected_org": "DELTA AIRLINES",
+   "total": 7500.0
+  },
+  {
    "committee_id": "C00245548",
    "name": "NATIONAL MARINE MANUFACTURERS ASSOCIATION AND MARINE RETAILERS ASSOCIATION BOAT PAC",
    "connected_org": "NATIONAL MARINE MANUFACTURERS ASSOCIATION",
@@ -445,6 +451,12 @@
    "committee_id": "C00144766",
    "name": "NATIONAL BEER WHOLESALERS ASSOCIATION POLITICAL ACTION COMMITTEE",
    "connected_org": "NATIONAL BEER WHOLESALERS ASSOCIATION",
+   "total": 7500.0
+  },
+  {
+   "committee_id": "C00163832",
+   "name": "CSX CORPORATION GOOD GOVERNMENT FUND",
+   "connected_org": "CSX CORPORATION",
    "total": 7500.0
   },
   {
@@ -460,21 +472,27 @@
    "total": 7500.0
   },
   {
+   "committee_id": "C00126763",
+   "name": "NATIONAL ASSOCIATION OF CONVENIENCE STORES POLITICAL ACTION COMMITTEE",
+   "connected_org": "NATIONAL ASSOCIATION OF CONVENIENCE STORES",
+   "total": 7500.0
+  },
+  {
    "committee_id": "C00335091",
    "name": "TRANSPORTATION INTERMEDIARIES ASSOCIATION'S TIAPAC",
    "connected_org": "TRANSPORTATION INTERMEDIARIES ASSOCIATION",
    "total": 7500.0
   },
   {
-   "committee_id": "C00002089",
-   "name": "COMMUNICATIONS WORKERS OF AMERICA - COPE POLITICAL CONTRIBUTIONS COMMITTEE",
-   "connected_org": "COMMUNICATIONS WORKERS OF AMERICA",
-   "total": 7500.0
-  },
-  {
    "committee_id": "C00116020",
    "name": "VULCAN MATERIALS COMPANY POLITICAL ACTION COMMITTEE",
    "connected_org": "VULCAN MATERIALS COMPANY",
+   "total": 7500.0
+  },
+  {
+   "committee_id": "C00002089",
+   "name": "COMMUNICATIONS WORKERS OF AMERICA - COPE POLITICAL CONTRIBUTIONS COMMITTEE",
+   "connected_org": "COMMUNICATIONS WORKERS OF AMERICA",
    "total": 7500.0
   },
   {
@@ -658,27 +676,21 @@
    "total": 5000.0
   },
   {
-   "committee_id": "C00104802",
-   "name": "DELTA AIR LINES PAC",
-   "connected_org": "DELTA AIRLINES",
-   "total": 5000.0
-  },
-  {
    "committee_id": "C00007922",
    "name": "LABORERS' INTERNATIONAL UNION OF NORTH AMERICA (LIUNA) PAC",
    "connected_org": "LABORERS' INTERNATIONAL UNION OF NORTH AMERICA",
    "total": 5000.0
   },
   {
-   "committee_id": "C00002881",
-   "name": "TRUCKING POLITICAL ACTION COMMITTEE OF THE AMERICAN TRUCKING ASSOCIATIONS INC.",
-   "connected_org": "AMERICAN TRUCKING ASSOCIATIONS INC.",
-   "total": 5000.0
-  },
-  {
    "committee_id": "C00176214",
    "name": "INTERNATIONAL LONGSHORE AND WAREHOUSE UNION -- POLITICAL ACTION FUND",
    "connected_org": "INTERNATIONAL LONGSHORE AND WAREHOUSE UNION",
+   "total": 5000.0
+  },
+  {
+   "committee_id": "C00002881",
+   "name": "TRUCKING POLITICAL ACTION COMMITTEE OF THE AMERICAN TRUCKING ASSOCIATIONS INC.",
+   "connected_org": "AMERICAN TRUCKING ASSOCIATIONS INC.",
    "total": 5000.0
   },
   {
@@ -694,33 +706,21 @@
    "total": 5000.0
   },
   {
-   "committee_id": "C00580068",
-   "name": "PROGRESSIVE TURNOUT PROJECT",
-   "connected_org": "STOP THESE OPPRESSIVE PEOPLE: TYRANTS RACISTS UNQUALIFIEDS MISOGYNISTS PROPAGANDISTS (STOP TRUMP)",
-   "total": 5000.0
-  },
-  {
-   "committee_id": "C00163832",
-   "name": "CSX CORPORATION GOOD GOVERNMENT FUND",
-   "connected_org": "CSX CORPORATION",
-   "total": 5000.0
-  },
-  {
    "committee_id": "C00383992",
    "name": "PERATON CORP. POLITICAL ACTION COMMITTEE (A.K.A. 'PERATON PAC')",
    "connected_org": "PERATON CORP.",
    "total": 5000.0
   },
   {
-   "committee_id": "C00093054",
-   "name": "WALMART INC. PAC FOR RESPONSIBLE GOVERNMENT",
-   "connected_org": "WALMART INC.",
-   "total": 5000.0
-  },
-  {
    "committee_id": "C00068692",
    "name": "FEDEX CORPORATION POLITICAL ACTION COMMITTEE",
    "connected_org": "FEDEX CORPORATION",
+   "total": 5000.0
+  },
+  {
+   "committee_id": "C00093054",
+   "name": "WALMART INC. PAC FOR RESPONSIBLE GOVERNMENT",
+   "connected_org": "WALMART INC.",
    "total": 5000.0
   },
   {
@@ -769,6 +769,12 @@
    "committee_id": "C00652701",
    "name": "VNA HOLDING INC. POLITICAL ACTION COMMITTEE (VG PAC)",
    "connected_org": "VNA HOLDING INC.",
+   "total": 5000.0
+  },
+  {
+   "committee_id": "C00580068",
+   "name": "PROGRESSIVE TURNOUT PROJECT",
+   "connected_org": "STOP THESE OPPRESSIVE PEOPLE: TYRANTS RACISTS UNQUALIFIEDS MISOGYNISTS PROPAGANDISTS (STOP TRUMP)",
    "total": 5000.0
   },
   {
@@ -838,12 +844,6 @@
    "total": 5000.0
   },
   {
-   "committee_id": "C00932871",
-   "name": "HONEYWELL AEROSPACE US LLC PUBLIC AFFAIRS COUNCIL (HONA PAC)",
-   "connected_org": null,
-   "total": 5000.0
-  },
-  {
    "committee_id": "C00691618",
    "name": "THE SURETY & FIDELITY ASSOCIATION OF AMERICA POLITICAL ACTION COMMITTEE",
    "connected_org": "THE SURETY & FIDELITY ASSOCIATION OF AMERICA",
@@ -882,6 +882,12 @@
   {
    "committee_id": "C00908228",
    "name": "MCKINSEY & COMPANY, INC. UNITED STATES POLITICAL ACTION COMMITTEE (MCKINSEY PAC)",
+   "connected_org": null,
+   "total": 5000.0
+  },
+  {
+   "committee_id": "C00932871",
+   "name": "HONEYWELL AEROSPACE US LLC PUBLIC AFFAIRS COUNCIL (HONA PAC)",
    "connected_org": null,
    "total": 5000.0
   },
@@ -1066,6 +1072,12 @@
    "total": 3000.0
   },
   {
+   "committee_id": "C00300418",
+   "name": "SCIENCE APPLICATIONS INTERNATIONAL CORPORATION VOLUNTARY POLITICAL ACTION COMMITTEE",
+   "connected_org": "SCIENCE APPLICATIONS INTERNATIONAL CORPORATION",
+   "total": 3000.0
+  },
+  {
    "committee_id": "C00081414",
    "name": "AMERICAN SUGAR CANE LEAGUE OF USA, INC PAC",
    "connected_org": "AMERICAN SUGAR CANE LEAGUE OF USA, INC",
@@ -1153,12 +1165,6 @@
    "committee_id": "C00029447",
    "name": "INTERNATIONAL ASSOCIATION OF FIREFIGHTERS INTERESTED IN REGISTRATION AND EDUCATION PAC",
    "connected_org": "INTERNATIONAL ASSOCIATION OF FIRE FIGHTERS",
-   "total": 2500.0
-  },
-  {
-   "committee_id": "C00126763",
-   "name": "NATIONAL ASSOCIATION OF CONVENIENCE STORES POLITICAL ACTION COMMITTEE",
-   "connected_org": "NATIONAL ASSOCIATION OF CONVENIENCE STORES",
    "total": 2500.0
   },
   {
@@ -1600,12 +1606,6 @@
    "total": 1500.0
   },
   {
-   "committee_id": "C00300418",
-   "name": "SCIENCE APPLICATIONS INTERNATIONAL CORPORATION VOLUNTARY POLITICAL ACTION COMMITTEE",
-   "connected_org": "SCIENCE APPLICATIONS INTERNATIONAL CORPORATION",
-   "total": 1500.0
-  },
-  {
    "committee_id": "C00945071",
    "name": "PARALLEL SYSTEMS INC PAC",
    "connected_org": null,
@@ -1963,11 +1963,11 @@
  "pac_by_type": [
   {
    "type": "Corporate PACs",
-   "total": 738050.0
+   "total": 747050.0
   },
   {
    "type": "Trade association PACs",
-   "total": 335500.0
+   "total": 340500.0
   },
   {
    "type": "Labor union PACs",

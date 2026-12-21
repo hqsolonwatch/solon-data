@@ -40,6 +40,12 @@
    "total": 10000.0
   },
   {
+   "committee_id": "C00002469",
+   "name": "MACHINISTS NON PARTISAN POLITICAL LEAGUE OF THE INTERNATIONAL ASSOCIATION OF MACHINISTS & AEROSPACE WORKERS",
+   "connected_org": "INTERNATIONAL ASSOCIATION OF MACHINISTS AND AEROSPACE WORKERS",
+   "total": 10000.0
+  },
+  {
    "committee_id": "C00114702",
    "name": "OCEAN SPRAY CRANBERRIES INC. POLITICAL ACTION COMMITTEE",
    "connected_org": "OCEAN SPRAY CRANBERRIES, INC",
@@ -88,6 +94,12 @@
    "total": 5000.0
   },
   {
+   "committee_id": "C00000901",
+   "name": "BUILD POLITICAL ACTION COMMITTEE OF THE NATIONAL ASSOCIATION OF HOME BUILDERS (BUILDPAC)",
+   "connected_org": "NATIONAL ASSOCIATION OF HOME BUILDERS",
+   "total": 5000.0
+  },
+  {
    "committee_id": "C00030718",
    "name": "NATIONAL ASSOCIATION OF REALTORS POLITICAL ACTION COMMITTEE",
    "connected_org": "NATIONAL ASSOCIATION OF REALTORS",
@@ -112,12 +124,6 @@
    "total": 5000.0
   },
   {
-   "committee_id": "C00002469",
-   "name": "MACHINISTS NON PARTISAN POLITICAL LEAGUE OF THE INTERNATIONAL ASSOCIATION OF MACHINISTS & AEROSPACE WORKERS",
-   "connected_org": "INTERNATIONAL ASSOCIATION OF MACHINISTS AND AEROSPACE WORKERS",
-   "total": 5000.0
-  },
-  {
    "committee_id": "C00024521",
    "name": "AMERICAN ASSOCIATION FOR JUSTICE POLITICAL ACTION COMMITTEE (AAJ PAC)",
    "connected_org": "AMERICAN ASSOCIATION FOR JUSTICE (AAJ)",
@@ -133,6 +139,12 @@
    "committee_id": "C00003590",
    "name": "UNITED STEELWORKERS POLITICAL ACTION FUND",
    "connected_org": "UNITED STEELWORKERS",
+   "total": 5000.0
+  },
+  {
+   "committee_id": "C00126763",
+   "name": "NATIONAL ASSOCIATION OF CONVENIENCE STORES POLITICAL ACTION COMMITTEE",
+   "connected_org": "NATIONAL ASSOCIATION OF CONVENIENCE STORES",
    "total": 5000.0
   },
   {
@@ -172,15 +184,15 @@
    "total": 3000.0
   },
   {
+   "committee_id": "C00081414",
+   "name": "AMERICAN SUGAR CANE LEAGUE OF USA, INC PAC",
+   "connected_org": "AMERICAN SUGAR CANE LEAGUE OF USA, INC",
+   "total": 3000.0
+  },
+  {
    "committee_id": "C00003632",
    "name": "INT'L UNION OF BRICKLAYERS AND ALLIED CRAFTWORKERS",
    "connected_org": "INT'L UNION OF BRICKLAYERS AND ALLIED CRAFTWORKERS",
-   "total": 2500.0
-  },
-  {
-   "committee_id": "C00000901",
-   "name": "BUILD POLITICAL ACTION COMMITTEE OF THE NATIONAL ASSOCIATION OF HOME BUILDERS (BUILDPAC)",
-   "connected_org": "NATIONAL ASSOCIATION OF HOME BUILDERS",
    "total": 2500.0
   },
   {
@@ -340,15 +352,15 @@
    "total": 1000.0
   },
   {
-   "committee_id": "C00894881",
-   "name": "DEMOCRATS WIN FUND",
-   "connected_org": "DEMOCRATS WIN FUND ACTION",
-   "total": 1000.0
-  },
-  {
    "committee_id": "C00360354",
    "name": "AMAZON.COM SERVICES LLC SEPARATE SEGREGATED FUND (AMAZON PAC)",
    "connected_org": null,
+   "total": 1000.0
+  },
+  {
+   "committee_id": "C00894881",
+   "name": "DEMOCRATS WIN FUND",
+   "connected_org": "DEMOCRATS WIN FUND ACTION",
    "total": 1000.0
   },
   {
@@ -421,7 +433,7 @@
  "pac_by_type": [
   {
    "type": "Labor union PACs",
-   "total": 86500.0
+   "total": 91500.0
   },
   {
    "type": "Corporate PACs",
@@ -429,19 +441,19 @@
   },
   {
    "type": "Trade association PACs",
-   "total": 26500.0
+   "total": 34000.0
   },
   {
    "type": "Cooperative PACs",
    "total": 21000.0
   },
   {
-   "type": "Leadership PACs (run by other politicians)",
-   "total": 15000.0
+   "type": "Membership group PACs",
+   "total": 17494.0
   },
   {
-   "type": "Membership group PACs",
-   "total": 14494.0
+   "type": "Leadership PACs (run by other politicians)",
+   "total": 15000.0
   },
   {
    "type": "Other candidates’ campaigns",

@@ -184,6 +184,12 @@
    "total": 2500.0
   },
   {
+   "committee_id": "C00010421",
+   "name": "ASSOCIATED BUILDERS AND CONTRACTORS, INC. POLITICAL ACTION COMMITTEE (ABC PAC)",
+   "connected_org": null,
+   "total": 2500.0
+  },
+  {
    "committee_id": "C00079566",
    "name": "CALIFORNIA WESTSIDE FARMERS FED PAC",
    "connected_org": "CALIFORNIA WESTSIDE FARMERS STATE PAC",
@@ -214,27 +220,27 @@
    "total": 2000.0
   },
   {
-   "committee_id": "C00532887",
-   "name": "DELAWARE NORTH COMPANIES, INC. POLITICAL ACTION COMMITTEE",
-   "connected_org": null,
-   "total": 2000.0
-  },
-  {
    "committee_id": "C00030718",
    "name": "NATIONAL ASSOCIATION OF REALTORS POLITICAL ACTION COMMITTEE",
    "connected_org": "NATIONAL ASSOCIATION OF REALTORS",
    "total": 2000.0
   },
   {
-   "committee_id": "C00608695",
-   "name": "MIKE JOHNSON FOR LOUISIANA",
-   "connected_org": "JOHNSON LEADERSHIP FUND",
+   "committee_id": "C00532887",
+   "name": "DELAWARE NORTH COMPANIES, INC. POLITICAL ACTION COMMITTEE",
+   "connected_org": null,
    "total": 2000.0
   },
   {
    "committee_id": "C00588657",
    "name": "TEXANS FOR JODEY ARRINGTON",
    "connected_org": "ARRINGTON VICTORY COMMITTEE",
+   "total": 2000.0
+  },
+  {
+   "committee_id": "C00608695",
+   "name": "MIKE JOHNSON FOR LOUISIANA",
+   "connected_org": "JOHNSON LEADERSHIP FUND",
    "total": 2000.0
   },
   {
@@ -371,7 +377,7 @@
   },
   {
    "type": "Trade association PACs",
-   "total": 45376.0
+   "total": 47876.0
   },
   {
    "type": "Corporate PACs",

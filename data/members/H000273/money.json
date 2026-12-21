@@ -94,6 +94,12 @@
    "total": 10000.0
   },
   {
+   "committee_id": "C00010082",
+   "name": "NCTA - THE INTERNET & TELEVISION ASSOCIATION POLITICAL ACTION COMMITTEE (NCTAPAC)",
+   "connected_org": null,
+   "total": 10000.0
+  },
+  {
    "committee_id": "C00654475",
    "name": "SMART SOLUTIONS PAC",
    "connected_org": null,
@@ -103,12 +109,6 @@
    "committee_id": "C00004812",
    "name": "MORTGAGE BANKERS ASSOCIATION POLITICAL ACTION COMMITTEE (MORPAC)",
    "connected_org": "MORTGAGE BANKERS ASSOCIATION",
-   "total": 10000.0
-  },
-  {
-   "committee_id": "C00010082",
-   "name": "NCTA - THE INTERNET & TELEVISION ASSOCIATION POLITICAL ACTION COMMITTEE (NCTAPAC)",
-   "connected_org": null,
    "total": 10000.0
   },
   {
@@ -154,14 +154,14 @@
    "total": 10000.0
   },
   {
-   "committee_id": "C00517235",
-   "name": "TURQUOISE PAC",
+   "committee_id": "C00567693",
+   "name": "HAWAII PAC",
    "connected_org": null,
    "total": 10000.0
   },
   {
-   "committee_id": "C00567693",
-   "name": "HAWAII PAC",
+   "committee_id": "C00517235",
+   "name": "TURQUOISE PAC",
    "connected_org": null,
    "total": 10000.0
   },
@@ -184,6 +184,12 @@
    "total": 10000.0
   },
   {
+   "committee_id": "C00544254",
+   "name": "PERIMETER PAC",
+   "connected_org": "DUCKWORTH",
+   "total": 10000.0
+  },
+  {
    "committee_id": "C00491936",
    "name": "COMMON SENSE COLORADO",
    "connected_org": null,
@@ -196,14 +202,14 @@
    "total": 10000.0
   },
   {
-   "committee_id": "C00769109",
-   "name": "HEALTH JOBS JUSTICE",
+   "committee_id": "C00422774",
+   "name": "ADVANCING DEMOCRACY AND MOBILIZATION PAC",
    "connected_org": null,
    "total": 10000.0
   },
   {
-   "committee_id": "C00422774",
-   "name": "ADVANCING DEMOCRACY AND MOBILIZATION PAC",
+   "committee_id": "C00769109",
+   "name": "HEALTH JOBS JUSTICE",
    "connected_org": null,
    "total": 10000.0
   },
@@ -364,15 +370,15 @@
    "total": 7500.0
   },
   {
-   "committee_id": "C00767871",
-   "name": "REV UP PAC",
-   "connected_org": null,
-   "total": 7500.0
-  },
-  {
    "committee_id": "C00633248",
    "name": "314 ACTION FUND",
    "connected_org": "314 ACTION VICTORY FUND",
+   "total": 7500.0
+  },
+  {
+   "committee_id": "C00767871",
+   "name": "REV UP PAC",
+   "connected_org": null,
    "total": 7500.0
   },
   {
@@ -409,6 +415,12 @@
    "committee_id": "C00003251",
    "name": "NEA FUND FOR CHILDREN AND PUBLIC EDUCATION",
    "connected_org": "NATIONAL EDUCATION ASSOCIATION",
+   "total": 7000.0
+  },
+  {
+   "committee_id": "C00038604",
+   "name": "AMERICAN FINANCIAL SERVICES ASSOCIATION PAC",
+   "connected_org": "AMERICAN FINANCIAL SERVICES ASSOCIATION",
    "total": 7000.0
   },
   {
@@ -457,12 +469,6 @@
    "committee_id": "C00892752",
    "name": "JUNTOS PAC",
    "connected_org": "GALLEGO",
-   "total": 5000.0
-  },
-  {
-   "committee_id": "C00544254",
-   "name": "PERIMETER PAC",
-   "connected_org": "DUCKWORTH",
    "total": 5000.0
   },
   {
@@ -730,9 +736,9 @@
    "total": 3000.0
   },
   {
-   "committee_id": "C00038604",
-   "name": "AMERICAN FINANCIAL SERVICES ASSOCIATION PAC",
-   "connected_org": "AMERICAN FINANCIAL SERVICES ASSOCIATION",
+   "committee_id": "C00082040",
+   "name": "CHAMBER OF COMMERCE OF THE UNITED STATES OF AMERICA PAC (US CHAMBER PAC)",
+   "connected_org": "CHAMBER OF COMMERCE OF THE UNITED STATES OF AMERICA",
    "total": 3000.0
   },
   {
@@ -814,14 +820,14 @@
    "total": 2500.0
   },
   {
-   "committee_id": "C00540443",
-   "name": "GIFFORDS PAC",
+   "committee_id": "C00369090",
+   "name": "THE WENDYS COMPANY POLITICAL ACTION COMMITTEE",
    "connected_org": null,
    "total": 2500.0
   },
   {
-   "committee_id": "C00369090",
-   "name": "THE WENDYS COMPANY POLITICAL ACTION COMMITTEE",
+   "committee_id": "C00540443",
+   "name": "GIFFORDS PAC",
    "connected_org": null,
    "total": 2500.0
   },
@@ -961,12 +967,6 @@
    "committee_id": "C00343459",
    "name": "AMERICAN COLLEGE OF RADIOLOGY ASSOCIATION PAC",
    "connected_org": "AMERICAN COLLEGE OF RADIOLOGY ASSOCIATION",
-   "total": 2000.0
-  },
-  {
-   "committee_id": "C00082040",
-   "name": "CHAMBER OF COMMERCE OF THE UNITED STATES OF AMERICA PAC (US CHAMBER PAC)",
-   "connected_org": "CHAMBER OF COMMERCE OF THE UNITED STATES OF AMERICA",
    "total": 2000.0
   },
   {
@@ -1339,11 +1339,11 @@
  "pac_by_type": [
   {
    "type": "Leadership PACs (run by other politicians)",
-   "total": 358000.0
+   "total": 363000.0
   },
   {
    "type": "Trade association PACs",
-   "total": 288257.0
+   "total": 293257.0
   },
   {
    "type": "Labor union PACs",

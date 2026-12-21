@@ -100,15 +100,15 @@
    "total": 10000.0
   },
   {
-   "committee_id": "C00035451",
-   "name": "AIR LINE PILOTS ASSOCIATION PAC",
-   "connected_org": "AIR LINE PILOTS ASSOCIATION",
-   "total": 10000.0
-  },
-  {
    "committee_id": "C00004036",
    "name": "SEIU COPE (SERVICE EMPLOYEES INTERNATIONAL UNION COMMITTEE ON POLITICAL EDUCATION)",
    "connected_org": "SERVICE EMPLOYEES INTERNATIONAL UNION",
+   "total": 10000.0
+  },
+  {
+   "committee_id": "C00035451",
+   "name": "AIR LINE PILOTS ASSOCIATION PAC",
+   "connected_org": "AIR LINE PILOTS ASSOCIATION",
    "total": 10000.0
   },
   {
@@ -166,6 +166,12 @@
    "total": 10000.0
   },
   {
+   "committee_id": "C00235853",
+   "name": "HUMAN RIGHTS CAMPAIGN PAC",
+   "connected_org": "HUMAN RIGHTS CAMPAIGN",
+   "total": 7550.0
+  },
+  {
    "committee_id": "C00238725",
    "name": "NATIONAL AIR TRAFFIC CONTROLLERS ASSOCIATION PAC",
    "connected_org": "NATIONAL AIR TRAFFIC CONTROLLERS ASSOCIATION",
@@ -206,12 +212,6 @@
    "name": "POLITICAL ACTION COMMITTEE OF THE AMERICAN ASSOCIATION OF ORTHOPAEDIC SURGEONS--PAC OF AAOS",
    "connected_org": "AMERICAN ASSOCIATION OF ORTHOPAEDIC SURGEONS",
    "total": 7000.0
-  },
-  {
-   "committee_id": "C00235853",
-   "name": "HUMAN RIGHTS CAMPAIGN PAC",
-   "connected_org": "HUMAN RIGHTS CAMPAIGN",
-   "total": 6050.0
   },
   {
    "committee_id": "C00032995",
@@ -670,6 +670,12 @@
    "total": 1000.0
   },
   {
+   "committee_id": "C00581785",
+   "name": "SUSTAINABLE ENERGY AND ENVIRONMENT COALITION PAC (SEEC PAC)",
+   "connected_org": null,
+   "total": 1000.0
+  },
+  {
    "committee_id": "C00545202",
    "name": "THE CENTER FOR FREETHOUGHT EQUALITY PAC",
    "connected_org": "THE CENTER FOR FREETHOUGHT EQUALITY",
@@ -733,7 +739,7 @@
   },
   {
    "type": "Other PACs",
-   "total": 32070.0
+   "total": 34570.0
   },
   {
    "type": "Cooperative PACs",

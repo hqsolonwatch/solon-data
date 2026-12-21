@@ -166,15 +166,15 @@
    "total": 5000.0
   },
   {
-   "committee_id": "C00660894",
-   "name": "GARMIN INTERNATIONAL INC POLITICAL ACTION COMMITTEE",
-   "connected_org": "GARMIN INTERNATIONAL",
-   "total": 5000.0
-  },
-  {
    "committee_id": "C00271338",
    "name": "AMERIPAC: THE FUND FOR A GREATER AMERICA",
    "connected_org": "HOYER",
+   "total": 5000.0
+  },
+  {
+   "committee_id": "C00660894",
+   "name": "GARMIN INTERNATIONAL INC POLITICAL ACTION COMMITTEE",
+   "connected_org": "GARMIN INTERNATIONAL",
    "total": 5000.0
   },
   {
@@ -370,6 +370,12 @@
    "total": 3000.0
   },
   {
+   "committee_id": "C00163832",
+   "name": "CSX CORPORATION GOOD GOVERNMENT FUND",
+   "connected_org": "CSX CORPORATION",
+   "total": 3000.0
+  },
+  {
    "committee_id": "C00376582",
    "name": "BECTON DICKINSON AND COMPANY PAC",
    "connected_org": "BECTON DICKINSON AND COMPANY PAC",
@@ -559,12 +565,6 @@
    "committee_id": "C00279455",
    "name": "ZENECA INC. POLITICAL ACTION COMMITTEE (AZPAC)",
    "connected_org": "ZENECA INC.",
-   "total": 2000.0
-  },
-  {
-   "committee_id": "C00163832",
-   "name": "CSX CORPORATION GOOD GOVERNMENT FUND",
-   "connected_org": "CSX CORPORATION",
    "total": 2000.0
   },
   {
@@ -1165,7 +1165,7 @@
  "pac_by_type": [
   {
    "type": "Corporate PACs",
-   "total": 158500.0
+   "total": 159500.0
   },
   {
    "type": "Labor union PACs",

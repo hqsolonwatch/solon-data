@@ -148,6 +148,12 @@
    "total": 7500.0
   },
   {
+   "committee_id": "C00118943",
+   "name": "MASSACHUSETTS MUTUAL LIFE INSURANCE COMPANY POLITICAL ACTION COMMITTEE",
+   "connected_org": "MASSACHUSETTS MUTUAL LIFE INSURANCE COMPANY",
+   "total": 7500.0
+  },
+  {
    "committee_id": "C00144766",
    "name": "NATIONAL BEER WHOLESALERS ASSOCIATION POLITICAL ACTION COMMITTEE",
    "connected_org": "NATIONAL BEER WHOLESALERS ASSOCIATION",
@@ -406,12 +412,6 @@
    "total": 2500.0
   },
   {
-   "committee_id": "C00118943",
-   "name": "MASSACHUSETTS MUTUAL LIFE INSURANCE COMPANY POLITICAL ACTION COMMITTEE",
-   "connected_org": "MASSACHUSETTS MUTUAL LIFE INSURANCE COMPANY",
-   "total": 2500.0
-  },
-  {
    "committee_id": "C00461129",
    "name": "RGA REINSURANCE COMPANY FEDERAL PAC",
    "connected_org": "RGA",
@@ -454,6 +454,12 @@
    "total": 2500.0
   },
   {
+   "committee_id": "C00581785",
+   "name": "SUSTAINABLE ENERGY AND ENVIRONMENT COALITION PAC (SEEC PAC)",
+   "connected_org": null,
+   "total": 2500.0
+  },
+  {
    "committee_id": "C00602698",
    "name": "AMERICAN WOOD COUNCIL POLITICAL ACTION COMMITTEE (WOOD-PAC)",
    "connected_org": "AMERICAN WOOD COUNCIL",
@@ -463,6 +469,12 @@
    "committee_id": "C00000885",
    "name": "INTERNATIONAL UNION OF PAINTERS AND ALLIED TRADES POLITICAL ACTION TOGETHER POLITICAL COMMITTEE",
    "connected_org": "INTERNATIONAL UNION OF PAINTERS AND ALLIED TRADES",
+   "total": 2500.0
+  },
+  {
+   "committee_id": "C00235853",
+   "name": "HUMAN RIGHTS CAMPAIGN PAC",
+   "connected_org": "HUMAN RIGHTS CAMPAIGN",
    "total": 2500.0
   },
   {
@@ -676,15 +688,15 @@
    "total": 1000.0
   },
   {
-   "committee_id": "C00085316",
-   "name": "THE CIGNA GROUP EMPLOYEE POLITICAL ACTION COMMITTEE",
-   "connected_org": "THE CIGNA GROUP",
-   "total": 1000.0
-  },
-  {
    "committee_id": "C00002972",
    "name": "NATIONAL RURAL ELECTRIC COOPERATIVE ASSOCIATION AMERICA'S ELECTRIC COOPERATIVES PAC",
    "connected_org": "NATIONAL RURAL ELECTRIC COOPERATIVE ASSOCIATION (NRECA)",
+   "total": 1000.0
+  },
+  {
+   "committee_id": "C00085316",
+   "name": "THE CIGNA GROUP EMPLOYEE POLITICAL ACTION COMMITTEE",
+   "connected_org": "THE CIGNA GROUP",
    "total": 1000.0
   },
   {
@@ -754,12 +766,6 @@
    "total": 1000.0
   },
   {
-   "committee_id": "C00581785",
-   "name": "SUSTAINABLE ENERGY AND ENVIRONMENT COALITION PAC (SEEC PAC)",
-   "connected_org": null,
-   "total": 1000.0
-  },
-  {
    "committee_id": "C00199257",
    "name": "GENENTECH INC. POLITICAL ACTION COMMITTEE (GENENPAC)",
    "connected_org": "GENENTECH INC.",
@@ -805,6 +811,12 @@
    "committee_id": "C00016386",
    "name": "AMERICAN BAKERS ASSOCIATION AMERICAN BAKERS POLITICAL ACTION COMMITTEE",
    "connected_org": "AMERICAN BAKERS ASSOCIATION",
+   "total": 1000.0
+  },
+  {
+   "committee_id": "C00244863",
+   "name": "NATIONAL ROOFING CONTRACTORS ASSOCIATION ROOF PAC",
+   "connected_org": "NATIONAL ROOFING AND CONTRACTORS ASSOCIATION",
    "total": 1000.0
   },
   {
@@ -907,7 +919,7 @@
  "pac_by_type": [
   {
    "type": "Corporate PACs",
-   "total": 135600.0
+   "total": 140600.0
   },
   {
    "type": "Labor union PACs",
@@ -919,11 +931,11 @@
   },
   {
    "type": "Trade association PACs",
-   "total": 88500.0
+   "total": 89500.0
   },
   {
    "type": "Other PACs",
-   "total": 34500.0
+   "total": 38500.0
   },
   {
    "type": "Cooperative PACs",

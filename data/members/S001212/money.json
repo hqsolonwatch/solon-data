@@ -22,15 +22,15 @@
    "total": 10000.0
   },
   {
-   "committee_id": "C00144774",
-   "name": "SOUTHERN COMPANY EMPLOYEES PAC",
-   "connected_org": null,
-   "total": 10000.0
-  },
-  {
    "committee_id": "C00030676",
    "name": "UNITED STATES STEEL CORPORATION POLITICAL ACTION COMMITTEE",
    "connected_org": "UNITED STATES STEEL CORPORATION",
+   "total": 10000.0
+  },
+  {
+   "committee_id": "C00144774",
+   "name": "SOUTHERN COMPANY EMPLOYEES PAC",
+   "connected_org": null,
    "total": 10000.0
   },
   {
@@ -52,15 +52,15 @@
    "total": 10000.0
   },
   {
-   "committee_id": "C00238725",
-   "name": "NATIONAL AIR TRAFFIC CONTROLLERS ASSOCIATION PAC",
-   "connected_org": "NATIONAL AIR TRAFFIC CONTROLLERS ASSOCIATION",
-   "total": 10000.0
-  },
-  {
    "committee_id": "C00193631",
    "name": "THE FARM CREDIT COUNCIL POLITICAL ACTION COMMITTEE",
    "connected_org": "THE FARM CREDIT COUNCIL",
+   "total": 10000.0
+  },
+  {
+   "committee_id": "C00238725",
+   "name": "NATIONAL AIR TRAFFIC CONTROLLERS ASSOCIATION PAC",
+   "connected_org": "NATIONAL AIR TRAFFIC CONTROLLERS ASSOCIATION",
    "total": 10000.0
   },
   {
@@ -94,12 +94,6 @@
    "total": 10000.0
   },
   {
-   "committee_id": "C00284885",
-   "name": "THE HOME DEPOT INC. POLITICAL ACTION COMMITTEE",
-   "connected_org": "THE HOME DEPOT INC.",
-   "total": 10000.0
-  },
-  {
    "committee_id": "C00164939",
    "name": "MINN-DAK FARMERS COOPERATIVE SUGAR PAC (MDSPAC)",
    "connected_org": "MINN-DAK FARMERS COOPERATIVE",
@@ -109,6 +103,12 @@
    "committee_id": "C00512673",
    "name": "C.H. ROBINSON WORLDWIDE INC. PAC",
    "connected_org": null,
+   "total": 10000.0
+  },
+  {
+   "committee_id": "C00284885",
+   "name": "THE HOME DEPOT INC. POLITICAL ACTION COMMITTEE",
+   "connected_org": "THE HOME DEPOT INC.",
    "total": 10000.0
   },
   {
@@ -280,6 +280,12 @@
    "total": 7500.0
   },
   {
+   "committee_id": "C00035691",
+   "name": "HALLIBURTON COMPANY PAC",
+   "connected_org": "HALLIBURTON COMPANY",
+   "total": 7500.0
+  },
+  {
    "committee_id": "C00878694",
    "name": "NIRON MAGNETICS PAC",
    "connected_org": null,
@@ -313,6 +319,12 @@
    "committee_id": "C00029447",
    "name": "INTERNATIONAL ASSOCIATION OF FIREFIGHTERS INTERESTED IN REGISTRATION AND EDUCATION PAC",
    "connected_org": "INTERNATIONAL ASSOCIATION OF FIRE FIGHTERS",
+   "total": 7000.0
+  },
+  {
+   "committee_id": "C00000901",
+   "name": "BUILD POLITICAL ACTION COMMITTEE OF THE NATIONAL ASSOCIATION OF HOME BUILDERS (BUILDPAC)",
+   "connected_org": "NATIONAL ASSOCIATION OF HOME BUILDERS",
    "total": 7000.0
   },
   {
@@ -412,15 +424,15 @@
    "total": 5000.0
   },
   {
-   "committee_id": "C00755454",
-   "name": "US ENERGY PAC (THE PAC OF AMERICAN EXPLORATION & PRODUCTION COUNCIL, INC.)",
-   "connected_org": null,
-   "total": 5000.0
-  },
-  {
    "committee_id": "C00770297",
    "name": "BAKER PAC",
    "connected_org": "GARBARINO VICTORY FUND",
+   "total": 5000.0
+  },
+  {
+   "committee_id": "C00755454",
+   "name": "US ENERGY PAC (THE PAC OF AMERICAN EXPLORATION & PRODUCTION COUNCIL, INC.)",
+   "connected_org": null,
    "total": 5000.0
   },
   {
@@ -778,12 +790,6 @@
    "total": 3500.0
   },
   {
-   "committee_id": "C00000901",
-   "name": "BUILD POLITICAL ACTION COMMITTEE OF THE NATIONAL ASSOCIATION OF HOME BUILDERS (BUILDPAC)",
-   "connected_org": "NATIONAL ASSOCIATION OF HOME BUILDERS",
-   "total": 3500.0
-  },
-  {
    "committee_id": "C00352674",
    "name": "GREAT RIVER ENERGY ACTION TEAM (GREAT)",
    "connected_org": null,
@@ -904,12 +910,6 @@
    "total": 2500.0
   },
   {
-   "committee_id": "C00035691",
-   "name": "HALLIBURTON COMPANY PAC",
-   "connected_org": "HALLIBURTON COMPANY",
-   "total": 2500.0
-  },
-  {
    "committee_id": "C00888842",
    "name": "PERMIAN RESOURCES CORP POLITICAL ACTION COMMITTEE (PERMIAN RESOURCES CORP PAC) (PERMIAN RE",
    "connected_org": "PERMIAN RESOURCES CORP.",
@@ -949,12 +949,6 @@
    "committee_id": "C00418400",
    "name": "INTERNATIONAL UNION OF OPERATING ENGINEERS LOCAL 49 PAC",
    "connected_org": "ENGINEERS POLITICAL EDUCATION COMMITTEE (EPEC)/INTERNATIONAL UNION OF OPERATING ENGINEERS",
-   "total": 2500.0
-  },
-  {
-   "committee_id": "C00000885",
-   "name": "INTERNATIONAL UNION OF PAINTERS AND ALLIED TRADES POLITICAL ACTION TOGETHER POLITICAL COMMITTEE",
-   "connected_org": "INTERNATIONAL UNION OF PAINTERS AND ALLIED TRADES",
    "total": 2500.0
   },
   {
@@ -1021,6 +1015,30 @@
    "committee_id": "C00684506",
    "name": "YUKON KUSKO POLITICAL ACTION COMMITTEE INC",
    "connected_org": "NONE",
+   "total": 2500.0
+  },
+  {
+   "committee_id": "C00705996",
+   "name": "DIVERSIFIED GAS & OIL CORPORATION PAC",
+   "connected_org": "DIVERSIFIED GAS AND OIL CORPORATION",
+   "total": 2500.0
+  },
+  {
+   "committee_id": "C00893578",
+   "name": "PERIMETER SOLUTIONS INC. POLITICAL ACTION COMMITTEE",
+   "connected_org": null,
+   "total": 2500.0
+  },
+  {
+   "committee_id": "C00034157",
+   "name": "AFLAC POLITICAL ACTION COMMITTEE (AFLAC PAC)",
+   "connected_org": null,
+   "total": 2500.0
+  },
+  {
+   "committee_id": "C00126763",
+   "name": "NATIONAL ASSOCIATION OF CONVENIENCE STORES POLITICAL ACTION COMMITTEE",
+   "connected_org": "NATIONAL ASSOCIATION OF CONVENIENCE STORES",
    "total": 2500.0
   },
   {
@@ -1264,6 +1282,12 @@
    "total": 2000.0
   },
   {
+   "committee_id": "C00374447",
+   "name": "AECOM PAC",
+   "connected_org": "AECOM",
+   "total": 2000.0
+  },
+  {
    "committee_id": "C00388462",
    "name": "ITC HOLDINGS CORP. PAC (ITC PAC)",
    "connected_org": null,
@@ -1312,6 +1336,12 @@
    "total": 2000.0
   },
   {
+   "committee_id": "C00907683",
+   "name": "UBER TECHNOLOGIES, INC. SEPARATE SEGREGATED FUND",
+   "connected_org": null,
+   "total": 2000.0
+  },
+  {
    "committee_id": "C00394957",
    "name": "SCALISE FOR CONGRESS",
    "connected_org": "SCALISE LEADERSHIP FUND",
@@ -1333,6 +1363,12 @@
    "committee_id": "C00836692",
    "name": "IHG SIX CONTINENTS HOTELS INC. POLITICAL ACTION COMMITTEE (IHG PAC)",
    "connected_org": null,
+   "total": 2000.0
+  },
+  {
+   "committee_id": "C00874362",
+   "name": "AMERICAN DREAM DELIVERED",
+   "connected_org": "MCDOWELL",
    "total": 2000.0
   },
   {
@@ -1378,9 +1414,9 @@
    "total": 1500.0
   },
   {
-   "committee_id": "C00034157",
-   "name": "AFLAC POLITICAL ACTION COMMITTEE (AFLAC PAC)",
-   "connected_org": null,
+   "committee_id": "C00340943",
+   "name": "DAVITA INC. POLITICAL ACTION COMMITTEE (DAPAC)",
+   "connected_org": "DAVITA INC.",
    "total": 1500.0
   },
   {
@@ -1504,12 +1540,6 @@
    "total": 1000.0
   },
   {
-   "committee_id": "C00374447",
-   "name": "AECOM PAC",
-   "connected_org": "AECOM",
-   "total": 1000.0
-  },
-  {
    "committee_id": "C00349373",
    "name": "GULF STATES TOYOTA INC FEDERAL POLITICAL ACTION COMMITTEE",
    "connected_org": "GULF STATES TOYOTA, INC.",
@@ -1582,12 +1612,6 @@
    "total": 1000.0
   },
   {
-   "committee_id": "C00907683",
-   "name": "UBER TECHNOLOGIES, INC. SEPARATE SEGREGATED FUND",
-   "connected_org": null,
-   "total": 1000.0
-  },
-  {
    "committee_id": "C00295097",
    "name": "AMERICAN IRON AND STEEL INSTITUTE POLITICAL ACTION COMMITTEE (STEEL PAC)",
    "connected_org": null,
@@ -1648,9 +1672,9 @@
    "total": 1000.0
   },
   {
-   "committee_id": "C00088591",
-   "name": "EMPLOYEES OF NORTHROP GRUMMAN CORPORATION PAC",
-   "connected_org": "NORTHROP GRUMMAN CORPORATION",
+   "committee_id": "C00428052",
+   "name": "MAJORITY COMMITTEE PAC--MC PAC",
+   "connected_org": null,
    "total": 1000.0
   },
   {
@@ -1714,6 +1738,12 @@
    "total": 1000.0
   },
   {
+   "committee_id": "C00088591",
+   "name": "EMPLOYEES OF NORTHROP GRUMMAN CORPORATION PAC",
+   "connected_org": "NORTHROP GRUMMAN CORPORATION",
+   "total": 1000.0
+  },
+  {
    "committee_id": "C00335091",
    "name": "TRANSPORTATION INTERMEDIARIES ASSOCIATION'S TIAPAC",
    "connected_org": "TRANSPORTATION INTERMEDIARIES ASSOCIATION",
@@ -1750,6 +1780,12 @@
    "total": 0.0
   },
   {
+   "committee_id": "C00000885",
+   "name": "INTERNATIONAL UNION OF PAINTERS AND ALLIED TRADES POLITICAL ACTION TOGETHER POLITICAL COMMITTEE",
+   "connected_org": "INTERNATIONAL UNION OF PAINTERS AND ALLIED TRADES",
+   "total": 0.0
+  },
+  {
    "committee_id": "C00060103",
    "name": "BP CORPORATION NORTH AMERICA INC. POLITICAL ACTION COMMITTEE (BP NORTH AMERICA EMPLOYEE PAC)",
    "connected_org": "BP CORPORATION NORTH AMERICA INC.",
@@ -1765,19 +1801,19 @@
  "pac_by_type": [
   {
    "type": "Corporate PACs",
-   "total": 395709.0
+   "total": 410209.0
   },
   {
    "type": "Trade association PACs",
-   "total": 290000.0
+   "total": 296000.0
   },
   {
    "type": "Labor union PACs",
-   "total": 143499.0
+   "total": 140999.0
   },
   {
    "type": "Leadership PACs (run by other politicians)",
-   "total": 100500.0
+   "total": 103500.0
   },
   {
    "type": "Other PACs",

@@ -172,6 +172,12 @@
    "total": 3500.0
   },
   {
+   "committee_id": "C00165589",
+   "name": "HUNTINGTON BANCSHARES INC. POLITICAL ACTION COMMITTEE  (HBI-PAC)",
+   "connected_org": "HUNTINGTON BANCSHARES INC.",
+   "total": 3500.0
+  },
+  {
    "committee_id": "C00824425",
    "name": "TAFT STETTINIUS & HOLLISTER LLP POLITICAL ACTION COMMITTEE",
    "connected_org": null,
@@ -208,9 +214,9 @@
    "total": 2500.0
   },
   {
-   "committee_id": "C00410266",
-   "name": "THE VANGUARD GROUP COMMITTEE FOR RESPONSIBLE GOVERNMENT",
-   "connected_org": "THE VANGUARD GROUP",
+   "committee_id": "C00391979",
+   "name": "HERZOG PAC",
+   "connected_org": "HERZOG",
    "total": 2500.0
   },
   {
@@ -220,15 +226,15 @@
    "total": 2500.0
   },
   {
-   "committee_id": "C00337626",
-   "name": "MORGAN STANLEY POLITICAL ACTION COMMITTEE",
-   "connected_org": null,
+   "committee_id": "C00410266",
+   "name": "THE VANGUARD GROUP COMMITTEE FOR RESPONSIBLE GOVERNMENT",
+   "connected_org": "THE VANGUARD GROUP",
    "total": 2500.0
   },
   {
-   "committee_id": "C00391979",
-   "name": "HERZOG PAC",
-   "connected_org": "HERZOG",
+   "committee_id": "C00337626",
+   "name": "MORGAN STANLEY POLITICAL ACTION COMMITTEE",
+   "connected_org": null,
    "total": 2500.0
   },
   {
@@ -265,12 +271,6 @@
    "committee_id": "C00128918",
    "name": "PRINCIPAL LIFE INSURANCE COMPANY POLITICAL ACTION COMMITTEE",
    "connected_org": "PRINCIPAL LIFE INSURANCE COMPANY",
-   "total": 2500.0
-  },
-  {
-   "committee_id": "C00165589",
-   "name": "HUNTINGTON BANCSHARES INC. POLITICAL ACTION COMMITTEE  (HBI-PAC)",
-   "connected_org": "HUNTINGTON BANCSHARES INC.",
    "total": 2500.0
   },
   {
@@ -406,15 +406,15 @@
    "total": 2000.0
   },
   {
-   "committee_id": "C00544817",
-   "name": "STATE FARM MUTUAL AUTOMOBILE INSURANCE COMPANY FEDERAL POLITICAL ACTION COMMITTEE (STATE FARM FEDERAL PAC)",
-   "connected_org": "STATE FARM MUTUAL AUTOMOBILE INSURANCE COMPANY",
-   "total": 2000.0
-  },
-  {
    "committee_id": "C00377952",
    "name": "CUMMINS INC. POLITICAL ACTION COMMITTEE (CIPAC)",
    "connected_org": "CUMMINS INC.",
+   "total": 2000.0
+  },
+  {
+   "committee_id": "C00544817",
+   "name": "STATE FARM MUTUAL AUTOMOBILE INSURANCE COMPANY FEDERAL POLITICAL ACTION COMMITTEE (STATE FARM FEDERAL PAC)",
+   "connected_org": "STATE FARM MUTUAL AUTOMOBILE INSURANCE COMPANY",
    "total": 2000.0
   },
   {
@@ -511,7 +511,7 @@
  "pac_by_type": [
   {
    "type": "Corporate PACs",
-   "total": 137800.0
+   "total": 138800.0
   },
   {
    "type": "Trade association PACs",

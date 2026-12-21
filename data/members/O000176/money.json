@@ -328,6 +328,12 @@
    "total": 3000.0
   },
   {
+   "committee_id": "C00068528",
+   "name": "PACIFIC LIFE INSURANCE COMPANY POLITICAL ACTION COMMITTEE",
+   "connected_org": "PACIFIC LIFE INSURANCE COMPANY",
+   "total": 3000.0
+  },
+  {
    "committee_id": "C00001198",
    "name": "AMERICAN HOTEL AND LODGING ASSOCIATION POLITICAL ACTION COMMITTEE ('HOTELPAC')",
    "connected_org": null,
@@ -418,6 +424,12 @@
    "total": 2500.0
   },
   {
+   "committee_id": "C00581785",
+   "name": "SUSTAINABLE ENERGY AND ENVIRONMENT COALITION PAC (SEEC PAC)",
+   "connected_org": null,
+   "total": 2500.0
+  },
+  {
    "committee_id": "C00764233",
    "name": "DEFEND THE VOTE",
    "connected_org": "DEFEND THE VOTE LEADERSHIP FUND",
@@ -427,6 +439,18 @@
    "committee_id": "C00771238",
    "name": "DEFEND THE DREAM",
    "connected_org": "PADILLA",
+   "total": 2500.0
+  },
+  {
+   "committee_id": "C00141218",
+   "name": "EXELON CORPORATION POLITICAL ACTION COMMITTEE",
+   "connected_org": "EXELON CORPORATION",
+   "total": 2500.0
+  },
+  {
+   "committee_id": "C00410407",
+   "name": "EDJ HOLDING COMPANY, INC. POLITICAL ACTION COMMITTEE (EDWARD JONES PAC)",
+   "connected_org": "EDJ HOLDING COMPANY, INC.",
    "total": 2500.0
   },
   {
@@ -451,6 +475,12 @@
    "committee_id": "C00493270",
    "name": "HEIDELBERG MATERIALS US, INC. POLITICAL ACTION COMMITTEE",
    "connected_org": "HEIDELBERG MATERIALS US, INC.",
+   "total": 2500.0
+  },
+  {
+   "committee_id": "C00073056",
+   "name": "MASTERS, MATES AND PILOTS POLITICAL CONTRIBUTION FUND",
+   "connected_org": "MASTERS, MATES AND PILOTS POLITICAL CONTRIBUTION FUND",
    "total": 2500.0
   },
   {
@@ -526,6 +556,12 @@
    "total": 2000.0
   },
   {
+   "committee_id": "C00888743",
+   "name": "TOMORROW PAC",
+   "connected_org": null,
+   "total": 2000.0
+  },
+  {
    "committee_id": "C00409623",
    "name": "SYNERGY PAC",
    "connected_org": null,
@@ -548,6 +584,12 @@
    "name": "INTERNATIONAL FRANCHISE ASSOCIATION FRANCHISING POLITICAL ACTION COMMITTEE INC",
    "connected_org": null,
    "total": 1248.0
+  },
+  {
+   "committee_id": "C00639138",
+   "name": "SAZERAC COMPANY, INC. PAC (SAZERACPAC)",
+   "connected_org": "SAZERAC COMPANY, INC.",
+   "total": 1214.0
   },
   {
    "committee_id": "C00139659",
@@ -778,12 +820,6 @@
    "total": 1000.0
   },
   {
-   "committee_id": "C00581785",
-   "name": "SUSTAINABLE ENERGY AND ENVIRONMENT COALITION PAC (SEEC PAC)",
-   "connected_org": null,
-   "total": 1000.0
-  },
-  {
    "committee_id": "C00235036",
    "name": "ZURICH HOLDING COMPANY OF AMERICA, INC. COMMITTEE FOR GOOD GOVERNMENT (Z-PAC, ZURICH PAC)",
    "connected_org": null,
@@ -802,6 +838,18 @@
    "total": 1000.0
   },
   {
+   "committee_id": "C00380550",
+   "name": "FMR LLC POLITICAL ACTION COMMITTEE - FEDERAL (FIDELITY PAC)",
+   "connected_org": null,
+   "total": 1000.0
+  },
+  {
+   "committee_id": "C00163832",
+   "name": "CSX CORPORATION GOOD GOVERNMENT FUND",
+   "connected_org": "CSX CORPORATION",
+   "total": 1000.0
+  },
+  {
    "committee_id": "C00763623",
    "name": "ANDURIL INDUSTRIES, INC. POLITICAL ACTION COMMITTEE (ANDURIL PAC)",
    "connected_org": "ANDURIL INDUSTRIES, INC.",
@@ -817,12 +865,6 @@
    "committee_id": "C00648493",
    "name": "CASTEN FOR CONGRESS",
    "connected_org": null,
-   "total": 1000.0
-  },
-  {
-   "committee_id": "C00639138",
-   "name": "SAZERAC COMPANY, INC. PAC (SAZERACPAC)",
-   "connected_org": "SAZERAC COMPANY, INC.",
    "total": 1000.0
   },
   {
@@ -865,15 +907,15 @@
  "pac_by_type": [
   {
    "type": "Corporate PACs",
-   "total": 133750.0
+   "total": 143964.0
   },
   {
    "type": "Labor union PACs",
-   "total": 115000.0
+   "total": 117500.0
   },
   {
    "type": "Other PACs",
-   "total": 51650.0
+   "total": 55150.0
   },
   {
    "type": "Membership group PACs",

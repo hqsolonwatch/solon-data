@@ -52,15 +52,15 @@
    "total": 10000.0
   },
   {
-   "committee_id": "C00024521",
-   "name": "AMERICAN ASSOCIATION FOR JUSTICE POLITICAL ACTION COMMITTEE (AAJ PAC)",
-   "connected_org": "AMERICAN ASSOCIATION FOR JUSTICE (AAJ)",
-   "total": 10000.0
-  },
-  {
    "committee_id": "C00007880",
    "name": "AMERICA'S CREDIT UNIONS PAC",
    "connected_org": "AMERICA'S CREDIT UNIONS",
+   "total": 10000.0
+  },
+  {
+   "committee_id": "C00024521",
+   "name": "AMERICAN ASSOCIATION FOR JUSTICE POLITICAL ACTION COMMITTEE (AAJ PAC)",
+   "connected_org": "AMERICAN ASSOCIATION FOR JUSTICE (AAJ)",
    "total": 10000.0
   },
   {
@@ -154,12 +154,6 @@
    "total": 10000.0
   },
   {
-   "committee_id": "C00030718",
-   "name": "NATIONAL ASSOCIATION OF REALTORS POLITICAL ACTION COMMITTEE",
-   "connected_org": "NATIONAL ASSOCIATION OF REALTORS",
-   "total": 10000.0
-  },
-  {
    "committee_id": "C00130773",
    "name": "NATIONAL MULTIFAMILY HOUSING COUNCIL AND REAL ESTATE TECHNOLOGY AND TRANSFORMATION CENTER POLITICAL ACTION COMMITTEE (NMHC PAC)",
    "connected_org": "NATIONAL MULTIFAMILY HOUSING COUNCIL",
@@ -169,6 +163,12 @@
    "committee_id": "C00077321",
    "name": "AMERICAN INSTITUTE OF CERTIFIED PUBLIC ACCOUNTANTS POLITICAL ACTION COMMITTEE",
    "connected_org": "AMERICAN INSTITUTE OF CERTIFIED PUBLIC ACCOUNTANTS",
+   "total": 10000.0
+  },
+  {
+   "committee_id": "C00030718",
+   "name": "NATIONAL ASSOCIATION OF REALTORS POLITICAL ACTION COMMITTEE",
+   "connected_org": "NATIONAL ASSOCIATION OF REALTORS",
    "total": 10000.0
   },
   {
@@ -385,6 +385,12 @@
    "committee_id": "C00573261",
    "name": "END CITIZENS UNITED",
    "connected_org": "LET AMERICA VOTE PAC",
+   "total": 6000.0
+  },
+  {
+   "committee_id": "C00340943",
+   "name": "DAVITA INC. POLITICAL ACTION COMMITTEE (DAPAC)",
+   "connected_org": "DAVITA INC.",
    "total": 6000.0
   },
   {
@@ -718,6 +724,12 @@
    "total": 4000.0
   },
   {
+   "committee_id": "C00008474",
+   "name": "CITIGROUP INC. PAC - FEDERAL (CITI PAC - FEDERAL)",
+   "connected_org": "CITIGROUP INC.",
+   "total": 4000.0
+  },
+  {
    "committee_id": "C00235036",
    "name": "ZURICH HOLDING COMPANY OF AMERICA, INC. COMMITTEE FOR GOOD GOVERNMENT (Z-PAC, ZURICH PAC)",
    "connected_org": null,
@@ -760,12 +772,6 @@
    "total": 4000.0
   },
   {
-   "committee_id": "C00340943",
-   "name": "DAVITA INC. POLITICAL ACTION COMMITTEE (DAPAC)",
-   "connected_org": "DAVITA INC.",
-   "total": 3500.0
-  },
-  {
    "committee_id": "C00359539",
    "name": "AMERICAN ACADEMY OF DERMATOLOGY ASSOCIATION POLITICAL ACTION COMMITTEE (SKINPAC)",
    "connected_org": "AMERICAN ACADEMY OF DERMATOLOGY ASSOCIATION",
@@ -790,15 +796,15 @@
    "total": 3500.0
   },
   {
-   "committee_id": "C00238725",
-   "name": "NATIONAL AIR TRAFFIC CONTROLLERS ASSOCIATION PAC",
-   "connected_org": "NATIONAL AIR TRAFFIC CONTROLLERS ASSOCIATION",
-   "total": 3500.0
-  },
-  {
    "committee_id": "C00010082",
    "name": "NCTA - THE INTERNET & TELEVISION ASSOCIATION POLITICAL ACTION COMMITTEE (NCTAPAC)",
    "connected_org": null,
+   "total": 3500.0
+  },
+  {
+   "committee_id": "C00238725",
+   "name": "NATIONAL AIR TRAFFIC CONTROLLERS ASSOCIATION PAC",
+   "connected_org": "NATIONAL AIR TRAFFIC CONTROLLERS ASSOCIATION",
    "total": 3500.0
   },
   {
@@ -1030,12 +1036,6 @@
    "total": 2500.0
   },
   {
-   "committee_id": "C00085316",
-   "name": "THE CIGNA GROUP EMPLOYEE POLITICAL ACTION COMMITTEE",
-   "connected_org": "THE CIGNA GROUP",
-   "total": 2500.0
-  },
-  {
    "committee_id": "C00812701",
    "name": "KNIGHT HEALTH HOLDINGS, LLC SCIONHEALTH PAC",
    "connected_org": "KNIGHT HEALTH HOLDINGS, LLC",
@@ -1045,6 +1045,12 @@
    "committee_id": "C00451153",
    "name": "GRIDIRON-PAC",
    "connected_org": "NONE",
+   "total": 2500.0
+  },
+  {
+   "committee_id": "C00085316",
+   "name": "THE CIGNA GROUP EMPLOYEE POLITICAL ACTION COMMITTEE",
+   "connected_org": "THE CIGNA GROUP",
    "total": 2500.0
   },
   {
@@ -1132,9 +1138,21 @@
    "total": 2500.0
   },
   {
+   "committee_id": "C00235853",
+   "name": "HUMAN RIGHTS CAMPAIGN PAC",
+   "connected_org": "HUMAN RIGHTS CAMPAIGN",
+   "total": 2500.0
+  },
+  {
    "committee_id": "C00022343",
    "name": "INDEPENDENT INSURANCE AGENTS & BROKERS OF AMERICA, INC. POLITICAL ACTION COMMITTEE (INSURPAC)",
    "connected_org": "INDEPENDENT INSURANCE AGENTS & BROKERS OF AMERICA, INC.",
+   "total": 2500.0
+  },
+  {
+   "committee_id": "C00571125",
+   "name": "EMPOWER RETIREMENT LLC POLITICAL ACTION COMMITTEE ('EMPOWER PAC')",
+   "connected_org": null,
    "total": 2500.0
   },
   {
@@ -1156,15 +1174,15 @@
    "total": 2500.0
   },
   {
-   "committee_id": "C00067884",
-   "name": "CARGILL, INCORPORATED POLITICAL ACTION COMMITTEE",
-   "connected_org": "CARGILL, INCORPORATED",
-   "total": 2500.0
-  },
-  {
    "committee_id": "C00680504",
    "name": "BROADCOM INC. POLITICAL ACTION COMMITTEE (BROADCOM PAC)",
    "connected_org": "BROADCOM INC.",
+   "total": 2500.0
+  },
+  {
+   "committee_id": "C00067884",
+   "name": "CARGILL, INCORPORATED POLITICAL ACTION COMMITTEE",
+   "connected_org": "CARGILL, INCORPORATED",
    "total": 2500.0
   },
   {
@@ -1189,12 +1207,6 @@
    "committee_id": "C00467837",
    "name": "EDPAC",
    "connected_org": null,
-   "total": 2000.0
-  },
-  {
-   "committee_id": "C00008474",
-   "name": "CITIGROUP INC. PAC - FEDERAL (CITI PAC - FEDERAL)",
-   "connected_org": "CITIGROUP INC.",
    "total": 2000.0
   },
   {
@@ -1276,12 +1288,6 @@
    "total": 2000.0
   },
   {
-   "committee_id": "C00227546",
-   "name": "MICROSOFT CORPORATION STAKEHOLDERS VOLUNTARY PAC - MSVPAC",
-   "connected_org": "MICROSOFT CORPORATION",
-   "total": 2000.0
-  },
-  {
    "committee_id": "C00078451",
    "name": "GENERAL DYNAMICS CORPORATION POLITICAL ACTION COMMITTEE (GENERAL DYNAMICS EMPLOYEE PAC)",
    "connected_org": "GENERAL DYNAMICS CORPORATION",
@@ -1291,6 +1297,12 @@
    "committee_id": "C00611871",
    "name": "BMO FINANCIAL CORP GOOD GOVERNANCE FUND: FEDERAL (BMO PAC)",
    "connected_org": null,
+   "total": 2000.0
+  },
+  {
+   "committee_id": "C00227546",
+   "name": "MICROSOFT CORPORATION STAKEHOLDERS VOLUNTARY PAC - MSVPAC",
+   "connected_org": "MICROSOFT CORPORATION",
    "total": 2000.0
   },
   {
@@ -1381,6 +1393,12 @@
    "committee_id": "C00930727",
    "name": "Y COMBINATOR MANAGEMENT, LLC POLITICAL COMMITTEE (LITTLE TECH PAC)",
    "connected_org": "Y COMBINATOR MANAGEMENT, LLC",
+   "total": 2000.0
+  },
+  {
+   "committee_id": "C00493551",
+   "name": "METLIFE INC. EMPLOYEES' POLITICAL PARTICIPATION FUND A - FEDERAL ONLY",
+   "connected_org": "METLIFE INC.",
    "total": 2000.0
   },
   {
@@ -1588,12 +1606,6 @@
    "total": 1000.0
   },
   {
-   "committee_id": "C00367375",
-   "name": "SAP AMERICA INC PAC",
-   "connected_org": null,
-   "total": 1000.0
-  },
-  {
    "committee_id": "C00397851",
    "name": "CENTENE CORPORATION POLITICAL ACTION COMMITTEE (CENTENE PAC)",
    "connected_org": "CENTENE CORPORATION POLITICAL ACTION COMMITTEE (CENTENE PAC)",
@@ -1603,6 +1615,12 @@
    "committee_id": "C00106740",
    "name": "AMERICA'S HEALTH INSURANCE PLANS, INC. PAC (AHIP PAC)",
    "connected_org": "AMERICA'S HEALTH INSURANCE PLANS, INC.",
+   "total": 1000.0
+  },
+  {
+   "committee_id": "C00367375",
+   "name": "SAP AMERICA INC PAC",
+   "connected_org": null,
    "total": 1000.0
   },
   {
@@ -1636,15 +1654,15 @@
    "total": 1000.0
   },
   {
-   "committee_id": "C00306449",
-   "name": "AMERICAN ACADEMY OF OTOLARYNGOLOGY-HEAD AND NECK SURGERY ENT PAC",
-   "connected_org": "AMERICAN ACADEMY OF OTOLARYNGOLOGY - HEAD AND NECK SURGERY ENT PAC",
-   "total": 1000.0
-  },
-  {
    "committee_id": "C00000729",
    "name": "AMERICAN DENTAL ASSOCIATION POLITICAL ACTION COMMITTEE",
    "connected_org": "INDIANA DENTAL PAC",
+   "total": 1000.0
+  },
+  {
+   "committee_id": "C00306449",
+   "name": "AMERICAN ACADEMY OF OTOLARYNGOLOGY-HEAD AND NECK SURGERY ENT PAC",
+   "connected_org": "AMERICAN ACADEMY OF OTOLARYNGOLOGY - HEAD AND NECK SURGERY ENT PAC",
    "total": 1000.0
   },
   {
@@ -1828,6 +1846,18 @@
    "total": 1000.0
   },
   {
+   "committee_id": "C00380550",
+   "name": "FMR LLC POLITICAL ACTION COMMITTEE - FEDERAL (FIDELITY PAC)",
+   "connected_org": null,
+   "total": 1000.0
+  },
+  {
+   "committee_id": "C00104802",
+   "name": "DELTA AIR LINES PAC",
+   "connected_org": "DELTA AIRLINES",
+   "total": 1000.0
+  },
+  {
    "committee_id": "C00040725",
    "name": "INTERNATIONAL FRESH PRODUCE ASSOCIATION FRESH POLITICAL ACTION COMMITTEE (FRESH PAC)",
    "connected_org": "INTERNATIONAL FRESH PRODUCE ASSOCIATION",
@@ -1993,7 +2023,7 @@
  "pac_by_type": [
   {
    "type": "Corporate PACs",
-   "total": 580500.0
+   "total": 591500.0
   },
   {
    "type": "Trade association PACs",
@@ -2009,7 +2039,7 @@
   },
   {
    "type": "Other PACs",
-   "total": 91475.0
+   "total": 93975.0
   },
   {
    "type": "Leadership PACs (run by other politicians)",

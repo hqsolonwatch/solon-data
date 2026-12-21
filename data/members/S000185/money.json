@@ -124,15 +124,15 @@
    "total": 7500.0
   },
   {
-   "committee_id": "C00197228",
-   "name": "ELEVANCE HEALTH, INC. POLITICAL ACTION COMMITTEE (ELEVANCE HEALTH PAC)",
-   "connected_org": "ELEVANCE HEALTH, INC.",
-   "total": 7500.0
-  },
-  {
    "committee_id": "C00024521",
    "name": "AMERICAN ASSOCIATION FOR JUSTICE POLITICAL ACTION COMMITTEE (AAJ PAC)",
    "connected_org": "AMERICAN ASSOCIATION FOR JUSTICE (AAJ)",
+   "total": 7500.0
+  },
+  {
+   "committee_id": "C00197228",
+   "name": "ELEVANCE HEALTH, INC. POLITICAL ACTION COMMITTEE (ELEVANCE HEALTH PAC)",
+   "connected_org": "ELEVANCE HEALTH, INC.",
    "total": 7500.0
   },
   {
@@ -442,6 +442,12 @@
    "total": 2000.0
   },
   {
+   "committee_id": "C00163832",
+   "name": "CSX CORPORATION GOOD GOVERNMENT FUND",
+   "connected_org": "CSX CORPORATION",
+   "total": 2000.0
+  },
+  {
    "committee_id": "C00101766",
    "name": "UNITED AIRLINES, INC. POLITICAL ACTION COMMITTEE (UAPAC)",
    "connected_org": "UNITED AIRLINES, INC.",
@@ -653,7 +659,7 @@
   },
   {
    "type": "Corporate PACs",
-   "total": 130500.0
+   "total": 132500.0
   },
   {
    "type": "Trade association PACs",

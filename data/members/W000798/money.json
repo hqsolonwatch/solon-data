@@ -58,6 +58,12 @@
    "total": 10000.0
   },
   {
+   "committee_id": "C00084491",
+   "name": "INTERNATIONAL FRANCHISE ASSOCIATION FRANCHISING POLITICAL ACTION COMMITTEE INC",
+   "connected_org": null,
+   "total": 10000.0
+  },
+  {
    "committee_id": "C00004275",
    "name": "AMERICAN BANKERS ASSOCIATION PAC (BANKPAC)",
    "connected_org": "AMERICAN BANKERS ASSOCIATION (ABA)",
@@ -67,12 +73,6 @@
    "committee_id": "C00030718",
    "name": "NATIONAL ASSOCIATION OF REALTORS POLITICAL ACTION COMMITTEE",
    "connected_org": "NATIONAL ASSOCIATION OF REALTORS",
-   "total": 10000.0
-  },
-  {
-   "committee_id": "C00084491",
-   "name": "INTERNATIONAL FRANCHISE ASSOCIATION FRANCHISING POLITICAL ACTION COMMITTEE INC",
-   "connected_org": null,
    "total": 10000.0
   },
   {
@@ -94,12 +94,6 @@
    "total": 10000.0
   },
   {
-   "committee_id": "C00085316",
-   "name": "THE CIGNA GROUP EMPLOYEE POLITICAL ACTION COMMITTEE",
-   "connected_org": "THE CIGNA GROUP",
-   "total": 10000.0
-  },
-  {
    "committee_id": "C00075473",
    "name": "CMS ENERGY CORPORATION EMPLOYEES FOR BETTER GOVERNMENT- FEDERAL",
    "connected_org": "CMS ENERGY CORPORATION",
@@ -112,9 +106,21 @@
    "total": 10000.0
   },
   {
+   "committee_id": "C00085316",
+   "name": "THE CIGNA GROUP EMPLOYEE POLITICAL ACTION COMMITTEE",
+   "connected_org": "THE CIGNA GROUP",
+   "total": 10000.0
+  },
+  {
    "committee_id": "C00161901",
    "name": "EQUITABLE HOLDINGS, INC. POLITICAL ACTION COMMITTEE (EQUITABLE PAC)",
    "connected_org": "EQUITABLE HOLDINGS, INC.",
+   "total": 10000.0
+  },
+  {
+   "committee_id": "C00000901",
+   "name": "BUILD POLITICAL ACTION COMMITTEE OF THE NATIONAL ASSOCIATION OF HOME BUILDERS (BUILDPAC)",
+   "connected_org": "NATIONAL ASSOCIATION OF HOME BUILDERS",
    "total": 10000.0
   },
   {
@@ -136,9 +142,21 @@
    "total": 10000.0
   },
   {
+   "committee_id": "C00498360",
+   "name": "TRUTH IS MARKETS WORK FUND",
+   "connected_org": null,
+   "total": 10000.0
+  },
+  {
    "committee_id": "C00693796",
    "name": "BUCKEYE LIBERTY POLITICAL ACTION COMMITTEE",
    "connected_org": "BUCKEYE VICTORY FUND",
+   "total": 10000.0
+  },
+  {
+   "committee_id": "C00040998",
+   "name": "NATIONAL AUTOMOBILE DEALERS ASSOCIATION POLITICAL ACTION COMMITTEE",
+   "connected_org": "NATIONAL AUTOMOBILE DEALERS ASSOCIATION",
    "total": 10000.0
   },
   {
@@ -460,6 +478,12 @@
    "total": 5000.0
   },
   {
+   "committee_id": "C00493551",
+   "name": "METLIFE INC. EMPLOYEES' POLITICAL PARTICIPATION FUND A - FEDERAL ONLY",
+   "connected_org": "METLIFE INC.",
+   "total": 5000.0
+  },
+  {
    "committee_id": "C00197228",
    "name": "ELEVANCE HEALTH, INC. POLITICAL ACTION COMMITTEE (ELEVANCE HEALTH PAC)",
    "connected_org": "ELEVANCE HEALTH, INC.",
@@ -469,12 +493,6 @@
    "committee_id": "C00010868",
    "name": "AMERICAN COUNCIL OF ENGINEERING COMPANIES (ACEC/PAC)",
    "connected_org": "AMERICAN COUNCIL OF ENGINEERING COMPANIES",
-   "total": 5000.0
-  },
-  {
-   "committee_id": "C00000901",
-   "name": "BUILD POLITICAL ACTION COMMITTEE OF THE NATIONAL ASSOCIATION OF HOME BUILDERS (BUILDPAC)",
-   "connected_org": "NATIONAL ASSOCIATION OF HOME BUILDERS",
    "total": 5000.0
   },
   {
@@ -556,15 +574,15 @@
    "total": 5000.0
   },
   {
-   "committee_id": "C00498360",
-   "name": "TRUTH IS MARKETS WORK FUND",
-   "connected_org": null,
-   "total": 5000.0
-  },
-  {
    "committee_id": "C00283135",
    "name": "NATIONAL ASSOCIATION OF BENEFITS AND INSURANCE PROFESSIONALS PAC (NABIP PAC)",
    "connected_org": "NATIONAL ASSOCIATION OF BENEFITS AND INSURANCE PROFESSIONALS",
+   "total": 5000.0
+  },
+  {
+   "committee_id": "C00639229",
+   "name": "AMERICAN REVIVAL PAC",
+   "connected_org": null,
    "total": 5000.0
   },
   {
@@ -589,12 +607,6 @@
    "committee_id": "C00563726",
    "name": "MR. SOUTHERN MISSOURIAN IN THE HOUSE PAC",
    "connected_org": "SMITH VICTORY",
-   "total": 5000.0
-  },
-  {
-   "committee_id": "C00040998",
-   "name": "NATIONAL AUTOMOBILE DEALERS ASSOCIATION POLITICAL ACTION COMMITTEE",
-   "connected_org": "NATIONAL AUTOMOBILE DEALERS ASSOCIATION",
    "total": 5000.0
   },
   {
@@ -802,15 +814,15 @@
    "total": 2500.0
   },
   {
-   "committee_id": "C00122499",
-   "name": "AMERICAN ACADEMY OF PHYSICIAN ASSOCIATES POLITICAL ACTION COMMITTEE (PA PAC)",
-   "connected_org": "AMERICAN ACADEMY OF PHYSICIAN ASSOCIATES",
-   "total": 2500.0
-  },
-  {
    "committee_id": "C00000729",
    "name": "AMERICAN DENTAL ASSOCIATION POLITICAL ACTION COMMITTEE",
    "connected_org": "INDIANA DENTAL PAC",
+   "total": 2500.0
+  },
+  {
+   "committee_id": "C00122499",
+   "name": "AMERICAN ACADEMY OF PHYSICIAN ASSOCIATES POLITICAL ACTION COMMITTEE (PA PAC)",
+   "connected_org": "AMERICAN ACADEMY OF PHYSICIAN ASSOCIATES",
    "total": 2500.0
   },
   {
@@ -916,6 +928,12 @@
    "total": 2500.0
   },
   {
+   "committee_id": "C00188177",
+   "name": "H&R BLOCK INC. POLITICAL ACTION COMMITTEE (BLOCKPAC)",
+   "connected_org": "H&R BLOCK INC.",
+   "total": 2500.0
+  },
+  {
    "committee_id": "C00172833",
    "name": "AMERICAN ASSOCIATION OF CROP INSURERS PAC",
    "connected_org": "AMERICAN ASSOCIATION OF CROP INSURERS",
@@ -973,6 +991,12 @@
    "committee_id": "C00186288",
    "name": "VERIZON COMMUNICATIONS, INC. POLITICAL ACTION COMMITTEE (VERIZON PAC)",
    "connected_org": null,
+   "total": 2000.0
+  },
+  {
+   "committee_id": "C00396895",
+   "name": "GILEAD SCIENCES INC HEALTHCARE POLICY PAC",
+   "connected_org": "GILEAD SCIENCES, INC.",
    "total": 2000.0
   },
   {
@@ -1156,12 +1180,6 @@
    "total": 1000.0
   },
   {
-   "committee_id": "C00493551",
-   "name": "METLIFE INC. EMPLOYEES' POLITICAL PARTICIPATION FUND A - FEDERAL ONLY",
-   "connected_org": "METLIFE INC.",
-   "total": 1000.0
-  },
-  {
    "committee_id": "C00391508",
    "name": "TREE CARE INDUSTRY ASSOCIATION, INC PAC (THE VOICE FOR TREES PAC)",
    "connected_org": "TREE CARE INDUSTRY ASSOCIATION, INC.",
@@ -1174,21 +1192,15 @@
    "total": 1000.0
   },
   {
-   "committee_id": "C00396895",
-   "name": "GILEAD SCIENCES INC HEALTHCARE POLICY PAC",
-   "connected_org": "GILEAD SCIENCES, INC.",
+   "committee_id": "C00375915",
+   "name": "BUTZEL LONG FEDERAL POLITICAL ACTION COMMITTEE",
+   "connected_org": null,
    "total": 1000.0
   },
   {
    "committee_id": "C00199257",
    "name": "GENENTECH INC. POLITICAL ACTION COMMITTEE (GENENPAC)",
    "connected_org": "GENENTECH INC.",
-   "total": 1000.0
-  },
-  {
-   "committee_id": "C00375915",
-   "name": "BUTZEL LONG FEDERAL POLITICAL ACTION COMMITTEE",
-   "connected_org": null,
    "total": 1000.0
   },
   {
@@ -1288,6 +1300,18 @@
    "total": 1000.0
   },
   {
+   "committee_id": "C00251876",
+   "name": "AMGEN INC. POLITICAL ACTION COMMITTEE",
+   "connected_org": "AMGEN INC.",
+   "total": 1000.0
+  },
+  {
+   "committee_id": "C00082040",
+   "name": "CHAMBER OF COMMERCE OF THE UNITED STATES OF AMERICA PAC (US CHAMBER PAC)",
+   "connected_org": "CHAMBER OF COMMERCE OF THE UNITED STATES OF AMERICA",
+   "total": 1000.0
+  },
+  {
    "committee_id": "C00430256",
    "name": "MOLINA HEALTHCARE, INC. PAC",
    "connected_org": "MOLINA HEALTHCARE INC",
@@ -1297,12 +1321,6 @@
    "committee_id": "C00490235",
    "name": "AMERICA'S FUTURE, TOGETHER",
    "connected_org": null,
-   "total": 1000.0
-  },
-  {
-   "committee_id": "C00082040",
-   "name": "CHAMBER OF COMMERCE OF THE UNITED STATES OF AMERICA PAC (US CHAMBER PAC)",
-   "connected_org": "CHAMBER OF COMMERCE OF THE UNITED STATES OF AMERICA",
    "total": 1000.0
   },
   {
@@ -1357,11 +1375,11 @@
  "pac_by_type": [
   {
    "type": "Corporate PACs",
-   "total": 433848.0
+   "total": 442348.0
   },
   {
    "type": "Trade association PACs",
-   "total": 260100.0
+   "total": 270100.0
   },
   {
    "type": "Membership group PACs",
@@ -1369,11 +1387,11 @@
   },
   {
    "type": "Other PACs",
-   "total": 71750.0
+   "total": 76750.0
   },
   {
    "type": "Leadership PACs (run by other politicians)",
-   "total": 46000.0
+   "total": 51000.0
   },
   {
    "type": "Other candidates’ campaigns",

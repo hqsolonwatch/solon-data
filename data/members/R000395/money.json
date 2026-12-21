@@ -280,6 +280,12 @@
    "total": 3000.0
   },
   {
+   "committee_id": "C00151787",
+   "name": "CUBIC CORPORATION EMPLOYEES' POLITICAL ACTION COMMITTEE",
+   "connected_org": null,
+   "total": 3000.0
+  },
+  {
    "committee_id": "C00081414",
    "name": "AMERICAN SUGAR CANE LEAGUE OF USA, INC PAC",
    "connected_org": "AMERICAN SUGAR CANE LEAGUE OF USA, INC",
@@ -312,6 +318,12 @@
   {
    "committee_id": "C00431072",
    "name": "BAKER DONELSON BEARMAN CALDWELL & BERKOWITZ PC PAC",
+   "connected_org": null,
+   "total": 2500.0
+  },
+  {
+   "committee_id": "C00010421",
+   "name": "ASSOCIATED BUILDERS AND CONTRACTORS, INC. POLITICAL ACTION COMMITTEE (ABC PAC)",
    "connected_org": null,
    "total": 2500.0
   },
@@ -355,6 +367,12 @@
    "committee_id": "C00028787",
    "name": "NATIONAL CATTLEMEN'S BEEF ASSOCIATION POLITICAL ACTION COMMITTEE (NCBA-PAC)",
    "connected_org": "NATIONAL CATTLEMEN'S BEEF ASSOCIATION",
+   "total": 2500.0
+  },
+  {
+   "committee_id": "C00104802",
+   "name": "DELTA AIR LINES PAC",
+   "connected_org": "DELTA AIRLINES",
    "total": 2500.0
   },
   {
@@ -436,15 +454,15 @@
    "total": 2000.0
   },
   {
-   "committee_id": "C00416594",
-   "name": "JIM JORDAN FOR CONGRESS",
-   "connected_org": "BUCKEYE VICTORY FUND",
-   "total": 2000.0
-  },
-  {
    "committee_id": "C00857359",
    "name": "BRANDON GILL FOR TEXAS",
    "connected_org": "BRANDON GILL VICTORY FUND",
+   "total": 2000.0
+  },
+  {
+   "committee_id": "C00416594",
+   "name": "JIM JORDAN FOR CONGRESS",
+   "connected_org": "BUCKEYE VICTORY FUND",
    "total": 2000.0
   },
   {
@@ -511,12 +529,6 @@
    "committee_id": "C00281212",
    "name": "BAE SYSTEMS INC. POLITICAL ACTION COMMITTEE (BAE SYSTEMS USA PAC)",
    "connected_org": "BAE SYSTEMS",
-   "total": 1000.0
-  },
-  {
-   "committee_id": "C00151787",
-   "name": "CUBIC CORPORATION EMPLOYEES' POLITICAL ACTION COMMITTEE",
-   "connected_org": null,
    "total": 1000.0
   },
   {
@@ -664,6 +676,12 @@
    "total": 500.0
   },
   {
+   "committee_id": "C00930016",
+   "name": "KENTUCKY FIRST FUND",
+   "connected_org": null,
+   "total": 25.0
+  },
+  {
    "committee_id": "C00345132",
    "name": "REPUBLICAN JEWISH COALITION POLITICAL ACTION COMMITTEE (RJC-PAC)",
    "connected_org": "REPUBLICAN JEWISH COALITION",
@@ -676,12 +694,6 @@
    "total": 0.0
   },
   {
-   "committee_id": "C00010421",
-   "name": "ASSOCIATED BUILDERS AND CONTRACTORS, INC. POLITICAL ACTION COMMITTEE (ABC PAC)",
-   "connected_org": null,
-   "total": 0.0
-  },
-  {
    "committee_id": "C00039578",
    "name": "THE COUNCIL OF INSURANCE AGENTS & BROKERS POLITICAL ACTION COMMITTEE",
    "connected_org": "COUNCIL OF INSURANCE AGENTS & BROKERS",
@@ -691,11 +703,11 @@
  "pac_by_type": [
   {
    "type": "Corporate PACs",
-   "total": 185750.0
+   "total": 190250.0
   },
   {
    "type": "Trade association PACs",
-   "total": 67500.0
+   "total": 70000.0
   },
   {
    "type": "Leadership PACs (run by other politicians)",
@@ -711,7 +723,7 @@
   },
   {
    "type": "Other PACs",
-   "total": 12500.0
+   "total": 12525.0
   },
   {
    "type": "Other candidates’ campaigns",

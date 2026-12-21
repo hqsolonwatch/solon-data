@@ -40,6 +40,12 @@
    "total": 6250.0
   },
   {
+   "committee_id": "C00354241",
+   "name": "CGI TECHNOLOGIES AND SOLUTIONS INC. PAC",
+   "connected_org": "CGI TECHNOLOGIES AND SOLUTIONS INC.",
+   "total": 5500.0
+  },
+  {
    "committee_id": "C00409227",
    "name": "PREMERA BLUE CROSS POLITICAL ACTION COMMITTEE/PREMERA PAC",
    "connected_org": "PREMERA BLUE CROSS",
@@ -188,12 +194,6 @@
    "name": "WSP USA INC. PAC",
    "connected_org": "WSP USA INC.",
    "total": 3500.0
-  },
-  {
-   "committee_id": "C00354241",
-   "name": "CGI TECHNOLOGIES AND SOLUTIONS INC. PAC",
-   "connected_org": "CGI TECHNOLOGIES AND SOLUTIONS INC.",
-   "total": 3000.0
   },
   {
    "committee_id": "C00074096",
@@ -409,6 +409,12 @@
    "committee_id": "C00012880",
    "name": "AMERICAN PHYSICAL THERAPY ASSOCIATION PHYSICAL THERAPY POLITICAL ACTION COMMITTEE (PT-PAC)",
    "connected_org": "AMERICAN PHYSICAL THERAPY ASSOCIATION",
+   "total": 2500.0
+  },
+  {
+   "committee_id": "C00367375",
+   "name": "SAP AMERICA INC PAC",
+   "connected_org": null,
    "total": 2500.0
   },
   {
@@ -841,7 +847,7 @@
  "pac_by_type": [
   {
    "type": "Corporate PACs",
-   "total": 205450.0
+   "total": 210450.0
   },
   {
    "type": "Trade association PACs",

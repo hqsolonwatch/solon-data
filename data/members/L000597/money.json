@@ -34,12 +34,6 @@
    "total": 10000.0
   },
   {
-   "committee_id": "C00426775",
-   "name": "CHARTER COMMUNICATIONS INC. POLITICAL ACTION COMMITTEE",
-   "connected_org": "CHARTER COMMUNICATIONS INC.",
-   "total": 10000.0
-  },
-  {
    "committee_id": "C00785014",
    "name": "CONQUERING CANCER PAC",
    "connected_org": "NONE",
@@ -49,6 +43,12 @@
    "committee_id": "C00197228",
    "name": "ELEVANCE HEALTH, INC. POLITICAL ACTION COMMITTEE (ELEVANCE HEALTH PAC)",
    "connected_org": "ELEVANCE HEALTH, INC.",
+   "total": 10000.0
+  },
+  {
+   "committee_id": "C00426775",
+   "name": "CHARTER COMMUNICATIONS INC. POLITICAL ACTION COMMITTEE",
+   "connected_org": "CHARTER COMMUNICATIONS INC.",
    "total": 10000.0
   },
   {
@@ -520,6 +520,12 @@
    "total": 4500.0
   },
   {
+   "committee_id": "C00493551",
+   "name": "METLIFE INC. EMPLOYEES' POLITICAL PARTICIPATION FUND A - FEDERAL ONLY",
+   "connected_org": "METLIFE INC.",
+   "total": 4500.0
+  },
+  {
    "committee_id": "C00109017",
    "name": "AT&T INC. EMPLOYEE FEDERAL POLITICAL ACTION COMMITTEE (AT&T EMPLOYEE FEDERAL PAC)",
    "connected_org": "AT&T INC.",
@@ -562,12 +568,6 @@
    "total": 4000.0
   },
   {
-   "committee_id": "C00394957",
-   "name": "SCALISE FOR CONGRESS",
-   "connected_org": "SCALISE LEADERSHIP FUND",
-   "total": 4000.0
-  },
-  {
    "committee_id": "C00416594",
    "name": "JIM JORDAN FOR CONGRESS",
    "connected_org": "BUCKEYE VICTORY FUND",
@@ -580,6 +580,18 @@
    "total": 4000.0
   },
   {
+   "committee_id": "C00394957",
+   "name": "SCALISE FOR CONGRESS",
+   "connected_org": "SCALISE LEADERSHIP FUND",
+   "total": 4000.0
+  },
+  {
+   "committee_id": "C00000729",
+   "name": "AMERICAN DENTAL ASSOCIATION POLITICAL ACTION COMMITTEE",
+   "connected_org": "INDIANA DENTAL PAC",
+   "total": 4000.0
+  },
+  {
    "committee_id": "C00348243",
    "name": "INTERNATIONAL TRADEMARK ASSOCIATION POLITICAL ACTION COMMITTEE (INTA PAC)",
    "connected_org": "INTERNATIONAL TRADEMARK ASSOCIATION",
@@ -589,12 +601,6 @@
    "committee_id": "C00232967",
    "name": "FLORIDA FRUIT & VEGETABLE ASSOCIATION POLITICAL ACTION COMMITTEE",
    "connected_org": "FLORIDA FRUIT & VEGETABLE ASSOCIATION",
-   "total": 4000.0
-  },
-  {
-   "committee_id": "C00000729",
-   "name": "AMERICAN DENTAL ASSOCIATION POLITICAL ACTION COMMITTEE",
-   "connected_org": "INDIANA DENTAL PAC",
    "total": 4000.0
   },
   {
@@ -622,15 +628,15 @@
    "total": 3500.0
   },
   {
-   "committee_id": "C00365122",
-   "name": "VISA, INC. POLITICAL ACTION COMMITTEE",
-   "connected_org": "VISA INC",
-   "total": 3500.0
-  },
-  {
    "committee_id": "C00089136",
    "name": "ALTRIA GROUP,  INC. POLITICAL ACTION COMMITTEE (ALTRIAPAC)",
    "connected_org": "ALTRIA GROUP, INC.",
+   "total": 3500.0
+  },
+  {
+   "committee_id": "C00365122",
+   "name": "VISA, INC. POLITICAL ACTION COMMITTEE",
+   "connected_org": "VISA INC",
    "total": 3500.0
   },
   {
@@ -724,15 +730,15 @@
    "total": 3000.0
   },
   {
-   "committee_id": "C00169821",
-   "name": "TYSON FOODS INC POLITICAL ACTION COMMITTEE (TYPAC)",
-   "connected_org": "TYSON FOODS INC.",
-   "total": 3000.0
-  },
-  {
    "committee_id": "C00734012",
    "name": "ASCO ASSOCIATION POLITICAL ACTION COMMITTEE (ASCO ASSOCIATION PAC)",
    "connected_org": "ASCO ASSOCIATION",
+   "total": 3000.0
+  },
+  {
+   "committee_id": "C00169821",
+   "name": "TYSON FOODS INC POLITICAL ACTION COMMITTEE (TYPAC)",
+   "connected_org": "TYSON FOODS INC.",
    "total": 3000.0
   },
   {
@@ -808,15 +814,15 @@
    "total": 2500.0
   },
   {
-   "committee_id": "C00513549",
-   "name": "PHILLIPS 66 PAC",
-   "connected_org": "PHILLIPS 66",
-   "total": 2500.0
-  },
-  {
    "committee_id": "C00038604",
    "name": "AMERICAN FINANCIAL SERVICES ASSOCIATION PAC",
    "connected_org": "AMERICAN FINANCIAL SERVICES ASSOCIATION",
+   "total": 2500.0
+  },
+  {
+   "committee_id": "C00513549",
+   "name": "PHILLIPS 66 PAC",
+   "connected_org": "PHILLIPS 66",
    "total": 2500.0
   },
   {
@@ -946,12 +952,6 @@
    "total": 2500.0
   },
   {
-   "committee_id": "C00035451",
-   "name": "AIR LINE PILOTS ASSOCIATION PAC",
-   "connected_org": "AIR LINE PILOTS ASSOCIATION",
-   "total": 2500.0
-  },
-  {
    "committee_id": "C00035691",
    "name": "HALLIBURTON COMPANY PAC",
    "connected_org": "HALLIBURTON COMPANY",
@@ -979,6 +979,12 @@
    "committee_id": "C00351197",
    "name": "AMERICAN SOCIETY OF INTERVENTIONAL PAIN PHYSICIAN PAC",
    "connected_org": null,
+   "total": 2500.0
+  },
+  {
+   "committee_id": "C00035451",
+   "name": "AIR LINE PILOTS ASSOCIATION PAC",
+   "connected_org": "AIR LINE PILOTS ASSOCIATION",
    "total": 2500.0
   },
   {
@@ -1024,15 +1030,15 @@
    "total": 2000.0
   },
   {
-   "committee_id": "C00419036",
-   "name": "INFORMATION TECHNOLOGY INDUSTRY COUNCIL POLITICAL ACTION COMMITTEE  (ITI PAC)",
-   "connected_org": null,
-   "total": 2000.0
-  },
-  {
    "committee_id": "C00562546",
    "name": "NOVOCURE INC. PAC (A.K.A. NOVOCURE PAC)",
    "connected_org": "NOVOCURE INC.",
+   "total": 2000.0
+  },
+  {
+   "committee_id": "C00419036",
+   "name": "INFORMATION TECHNOLOGY INDUSTRY COUNCIL POLITICAL ACTION COMMITTEE  (ITI PAC)",
+   "connected_org": null,
    "total": 2000.0
   },
   {
@@ -1042,15 +1048,15 @@
    "total": 2000.0
   },
   {
-   "committee_id": "C00525063",
-   "name": "ALKERMES, INC. POLITICAL ACTION COMMITTEE",
-   "connected_org": "ALKERMES, INC.",
-   "total": 2000.0
-  },
-  {
    "committee_id": "C00089458",
    "name": "NATIONAL STONE, SAND & GRAVEL ASSOCIATION ROCKPAC",
    "connected_org": "NATIONAL STONE, SAND AND GRAVEL ASSOCIATION",
+   "total": 2000.0
+  },
+  {
+   "committee_id": "C00525063",
+   "name": "ALKERMES, INC. POLITICAL ACTION COMMITTEE",
+   "connected_org": "ALKERMES, INC.",
    "total": 2000.0
   },
   {
@@ -1132,9 +1138,9 @@
    "total": 2000.0
   },
   {
-   "committee_id": "C00163832",
-   "name": "CSX CORPORATION GOOD GOVERNMENT FUND",
-   "connected_org": "CSX CORPORATION",
+   "committee_id": "C00016683",
+   "name": "PFIZER INC. PAC",
+   "connected_org": "PFIZER INC.",
    "total": 2000.0
   },
   {
@@ -1144,15 +1150,15 @@
    "total": 2000.0
   },
   {
-   "committee_id": "C00546101",
-   "name": "NEWS CORPORATION POLITICAL ACTION COMMITTEE (NEWS CORP PAC)",
-   "connected_org": null,
+   "committee_id": "C00163832",
+   "name": "CSX CORPORATION GOOD GOVERNMENT FUND",
+   "connected_org": "CSX CORPORATION",
    "total": 2000.0
   },
   {
-   "committee_id": "C00016683",
-   "name": "PFIZER INC. PAC",
-   "connected_org": "PFIZER INC.",
+   "committee_id": "C00546101",
+   "name": "NEWS CORPORATION POLITICAL ACTION COMMITTEE (NEWS CORP PAC)",
+   "connected_org": null,
    "total": 2000.0
   },
   {
@@ -1162,15 +1168,15 @@
    "total": 2000.0
   },
   {
-   "committee_id": "C00419911",
-   "name": "LUMEN TECHNOLOGIES, INC. POLITICAL ACTION COMMITTEE",
-   "connected_org": "LUMEN TECHNOLOGIES, INC.",
-   "total": 2000.0
-  },
-  {
    "committee_id": "C00693002",
    "name": "FOX CORPORATION POLITICAL ACTION COMMITTEE (FOX PAC)",
    "connected_org": null,
+   "total": 2000.0
+  },
+  {
+   "committee_id": "C00419911",
+   "name": "LUMEN TECHNOLOGIES, INC. POLITICAL ACTION COMMITTEE",
+   "connected_org": "LUMEN TECHNOLOGIES, INC.",
    "total": 2000.0
   },
   {
@@ -1336,15 +1342,15 @@
    "total": 1000.0
   },
   {
-   "committee_id": "C00170258",
-   "name": "NATIONAL ASSOCIATION OF MUTUAL INSURANCE COMPANIES PAC",
-   "connected_org": "NATIONAL ASSOCIATION OF MUTUAL INSURANCE COMPANIES",
-   "total": 1000.0
-  },
-  {
    "committee_id": "C00309146",
    "name": "AMERICAN GAMING ASSOCIATION POLITICAL ACTION COMMITTEE",
    "connected_org": "AMERICAN GAMING ASSOCIATION",
+   "total": 1000.0
+  },
+  {
+   "committee_id": "C00170258",
+   "name": "NATIONAL ASSOCIATION OF MUTUAL INSURANCE COMPANIES PAC",
+   "connected_org": "NATIONAL ASSOCIATION OF MUTUAL INSURANCE COMPANIES",
    "total": 1000.0
   },
   {
@@ -1468,12 +1474,6 @@
    "total": 1000.0
   },
   {
-   "committee_id": "C00493551",
-   "name": "METLIFE INC. EMPLOYEES' POLITICAL PARTICIPATION FUND A - FEDERAL ONLY",
-   "connected_org": "METLIFE INC.",
-   "total": 1000.0
-  },
-  {
    "committee_id": "C00012328",
    "name": "FLORIDA SUGAR CANE LEAGUE PAC",
    "connected_org": "FLORIDA SUGAR CANE LEAGUE",
@@ -1570,15 +1570,15 @@
    "total": 1000.0
   },
   {
-   "committee_id": "C00379768",
-   "name": "EXPERIAN NORTH AMERICA, INC POLITICAL ACTION COMMITTEE (EXPERIAN PAC)",
-   "connected_org": null,
-   "total": 1000.0
-  },
-  {
    "committee_id": "C00245548",
    "name": "NATIONAL MARINE MANUFACTURERS ASSOCIATION AND MARINE RETAILERS ASSOCIATION BOAT PAC",
    "connected_org": "NATIONAL MARINE MANUFACTURERS ASSOCIATION",
+   "total": 1000.0
+  },
+  {
+   "committee_id": "C00379768",
+   "name": "EXPERIAN NORTH AMERICA, INC POLITICAL ACTION COMMITTEE (EXPERIAN PAC)",
+   "connected_org": null,
    "total": 1000.0
   },
   {
@@ -1804,6 +1804,12 @@
    "total": 1000.0
   },
   {
+   "committee_id": "C00410407",
+   "name": "EDJ HOLDING COMPANY, INC. POLITICAL ACTION COMMITTEE (EDWARD JONES PAC)",
+   "connected_org": "EDJ HOLDING COMPANY, INC.",
+   "total": 1000.0
+  },
+  {
    "committee_id": "C00367375",
    "name": "SAP AMERICA INC PAC",
    "connected_org": null,
@@ -1813,12 +1819,6 @@
    "committee_id": "C00101204",
    "name": "NATION SEAFOOD ASSOCIATION (FISHPAC)",
    "connected_org": "NATIONAL SEAFOOD ASSOCIATION",
-   "total": 1000.0
-  },
-  {
-   "committee_id": "C00410407",
-   "name": "EDJ HOLDING COMPANY, INC. POLITICAL ACTION COMMITTEE (EDWARD JONES PAC)",
-   "connected_org": "EDJ HOLDING COMPANY, INC.",
    "total": 1000.0
   },
   {
@@ -1987,7 +1987,7 @@
  "pac_by_type": [
   {
    "type": "Corporate PACs",
-   "total": 443500.0
+   "total": 447000.0
   },
   {
    "type": "Trade association PACs",

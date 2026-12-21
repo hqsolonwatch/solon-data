@@ -34,15 +34,15 @@
    "total": 10000.0
   },
   {
-   "committee_id": "C00030718",
-   "name": "NATIONAL ASSOCIATION OF REALTORS POLITICAL ACTION COMMITTEE",
-   "connected_org": "NATIONAL ASSOCIATION OF REALTORS",
-   "total": 10000.0
-  },
-  {
    "committee_id": "C00064766",
    "name": "UNITED PARCEL SERVICE, INC. PAC (UPSPAC)",
    "connected_org": "UNITED PARCEL SERVICE, INC.",
+   "total": 10000.0
+  },
+  {
+   "committee_id": "C00030718",
+   "name": "NATIONAL ASSOCIATION OF REALTORS POLITICAL ACTION COMMITTEE",
+   "connected_org": "NATIONAL ASSOCIATION OF REALTORS",
    "total": 10000.0
   },
   {
@@ -88,15 +88,15 @@
    "total": 10000.0
   },
   {
-   "committee_id": "C00563726",
-   "name": "MR. SOUTHERN MISSOURIAN IN THE HOUSE PAC",
-   "connected_org": "SMITH VICTORY",
-   "total": 10000.0
-  },
-  {
    "committee_id": "C00158881",
    "name": "NEW YORK LIFE INSURANCE COMPANY POLITICAL ACTION COMMITTEE",
    "connected_org": "NEW YORK LIFE INSURANCE COMPANY",
+   "total": 10000.0
+  },
+  {
+   "committee_id": "C00563726",
+   "name": "MR. SOUTHERN MISSOURIAN IN THE HOUSE PAC",
+   "connected_org": "SMITH VICTORY",
    "total": 10000.0
   },
   {
@@ -496,14 +496,14 @@
    "total": 5000.0
   },
   {
-   "committee_id": "C00362624",
-   "name": "CALIFORNIA RICE INDUSTRY ASSOCIATION FUND (CALIFORNIA RICE FUND)",
+   "committee_id": "C00572271",
+   "name": "BUILDING AMERICA'S REPUBLICAN REPRESENTATION PAC",
    "connected_org": null,
    "total": 5000.0
   },
   {
-   "committee_id": "C00572271",
-   "name": "BUILDING AMERICA'S REPUBLICAN REPRESENTATION PAC",
+   "committee_id": "C00362624",
+   "name": "CALIFORNIA RICE INDUSTRY ASSOCIATION FUND (CALIFORNIA RICE FUND)",
    "connected_org": null,
    "total": 5000.0
   },
@@ -580,15 +580,15 @@
    "total": 4500.0
   },
   {
-   "committee_id": "C00255752",
-   "name": "AMERICAN SOCIETY OF ANESTHESIOLOGISTS POLITICAL ACTION COMMITTEE (ASA PAC)",
-   "connected_org": "AMERICAN SOCIETY OF ANESTHESIOLOGISTS",
-   "total": 4500.0
-  },
-  {
    "committee_id": "C00199257",
    "name": "GENENTECH INC. POLITICAL ACTION COMMITTEE (GENENPAC)",
    "connected_org": "GENENTECH INC.",
+   "total": 4500.0
+  },
+  {
+   "committee_id": "C00255752",
+   "name": "AMERICAN SOCIETY OF ANESTHESIOLOGISTS POLITICAL ACTION COMMITTEE (ASA PAC)",
+   "connected_org": "AMERICAN SOCIETY OF ANESTHESIOLOGISTS",
    "total": 4500.0
   },
   {
@@ -697,6 +697,12 @@
    "committee_id": "C00416594",
    "name": "JIM JORDAN FOR CONGRESS",
    "connected_org": "BUCKEYE VICTORY FUND",
+   "total": 4000.0
+  },
+  {
+   "committee_id": "C00188177",
+   "name": "H&R BLOCK INC. POLITICAL ACTION COMMITTEE (BLOCKPAC)",
+   "connected_org": "H&R BLOCK INC.",
    "total": 4000.0
   },
   {
@@ -856,6 +862,12 @@
    "total": 3000.0
   },
   {
+   "committee_id": "C00396895",
+   "name": "GILEAD SCIENCES INC HEALTHCARE POLICY PAC",
+   "connected_org": "GILEAD SCIENCES, INC.",
+   "total": 3000.0
+  },
+  {
    "committee_id": "C00852913",
    "name": "VARDA SPACE INDUSTRIES INC. POLITICAL ACTION COMMITTEE (VARDA PAC)",
    "connected_org": null,
@@ -991,6 +1003,12 @@
    "committee_id": "C00502906",
    "name": "META PLATFORMS, INC. PAC",
    "connected_org": "META PLATFORMS, INC.",
+   "total": 2500.0
+  },
+  {
+   "committee_id": "C00907683",
+   "name": "UBER TECHNOLOGIES, INC. SEPARATE SEGREGATED FUND",
+   "connected_org": null,
    "total": 2500.0
   },
   {
@@ -1216,12 +1234,6 @@
    "total": 2000.0
   },
   {
-   "committee_id": "C00608695",
-   "name": "MIKE JOHNSON FOR LOUISIANA",
-   "connected_org": "JOHNSON LEADERSHIP FUND",
-   "total": 2000.0
-  },
-  {
    "committee_id": "C00473652",
    "name": "NOSSAMAN LLP POLITICAL ACTION COMMITTEE (NOSSAMAN PAC)",
    "connected_org": null,
@@ -1231,12 +1243,6 @@
    "committee_id": "C00216184",
    "name": "ANESTHESIA SERVICE MEDICAL GROUP ADVOCACY FUND",
    "connected_org": "NONE",
-   "total": 2000.0
-  },
-  {
-   "committee_id": "C00396895",
-   "name": "GILEAD SCIENCES INC HEALTHCARE POLICY PAC",
-   "connected_org": "GILEAD SCIENCES, INC.",
    "total": 2000.0
   },
   {
@@ -1273,6 +1279,12 @@
    "committee_id": "C00389403",
    "name": "SPECIALTY EQUIPMENT MARKET ASSOCIATION & PERFORMANCE RACING, INC. PAC (SEMA & PRI PAC)",
    "connected_org": "SPECIALTY EQUIPMENT MARKET ASSOCIATION & PERFORMANCE RACING, INC.",
+   "total": 2000.0
+  },
+  {
+   "committee_id": "C00608695",
+   "name": "MIKE JOHNSON FOR LOUISIANA",
+   "connected_org": "JOHNSON LEADERSHIP FUND",
    "total": 2000.0
   },
   {
@@ -1354,6 +1366,12 @@
    "total": 2000.0
   },
   {
+   "committee_id": "C00689208",
+   "name": "RVFPAC",
+   "connected_org": null,
+   "total": 2000.0
+  },
+  {
    "committee_id": "C00922062",
    "name": "CHRIS GOBER FOR TEXAS",
    "connected_org": "GOBER BOLD FRONTIERS FUND",
@@ -1390,14 +1408,14 @@
    "total": 1500.0
   },
   {
-   "committee_id": "C00188177",
-   "name": "H&R BLOCK INC. POLITICAL ACTION COMMITTEE (BLOCKPAC)",
-   "connected_org": "H&R BLOCK INC.",
+   "committee_id": "C00847764",
+   "name": "CLEARWAY ENERGY INC PAC",
+   "connected_org": null,
    "total": 1500.0
   },
   {
-   "committee_id": "C00847764",
-   "name": "CLEARWAY ENERGY INC PAC",
+   "committee_id": "C00065219",
+   "name": "WINE INSTITUTE PAC",
    "connected_org": null,
    "total": 1500.0
   },
@@ -1594,15 +1612,15 @@
    "total": 1000.0
   },
   {
-   "committee_id": "C00199497",
-   "name": "VIZIENT, INC., POLITICAL ACTION COMMITTEE",
-   "connected_org": "VIZIENT, INC.",
-   "total": 1000.0
-  },
-  {
    "committee_id": "C00431312",
    "name": "SECURITIES INDUSTRY AND FINANCIAL MARKETS ASSOCIATION POLITICAL ACTION COMMITTEE",
    "connected_org": "SECURITIES INDUSTRY AND FINANCIAL MARKETS ASSOCIATION",
+   "total": 1000.0
+  },
+  {
+   "committee_id": "C00199497",
+   "name": "VIZIENT, INC., POLITICAL ACTION COMMITTEE",
+   "connected_org": "VIZIENT, INC.",
    "total": 1000.0
   },
   {
@@ -1614,6 +1632,18 @@
   {
    "committee_id": "C00039206",
    "name": "WILLIAMS AND JENSEN, PLLC POLITICAL ACTION COMMITTEE",
+   "connected_org": null,
+   "total": 1000.0
+  },
+  {
+   "committee_id": "C00882001",
+   "name": "MOSS & ASSOCIATES LLC POLITICAL ACTION COMMITTEE (MOSS FEDERAL PAC)",
+   "connected_org": null,
+   "total": 1000.0
+  },
+  {
+   "committee_id": "C00111880",
+   "name": "CEMEX INC. EMPLOYEES PAC",
    "connected_org": null,
    "total": 1000.0
   },
@@ -1630,8 +1660,8 @@
    "total": 1000.0
   },
   {
-   "committee_id": "C00882001",
-   "name": "MOSS & ASSOCIATES LLC POLITICAL ACTION COMMITTEE (MOSS FEDERAL PAC)",
+   "committee_id": "C00686709",
+   "name": "KRATOS DEFENSE & SECURITY SOLUTIONS, INC. POLITICAL ACTION COMMITTEE (KRATOS PAC)",
    "connected_org": null,
    "total": 1000.0
   },
@@ -1642,21 +1672,15 @@
    "total": 1000.0
   },
   {
-   "committee_id": "C00686709",
-   "name": "KRATOS DEFENSE & SECURITY SOLUTIONS, INC. POLITICAL ACTION COMMITTEE (KRATOS PAC)",
-   "connected_org": null,
-   "total": 1000.0
-  },
-  {
-   "committee_id": "C00111880",
-   "name": "CEMEX INC. EMPLOYEES PAC",
-   "connected_org": null,
-   "total": 1000.0
-  },
-  {
    "committee_id": "C00122101",
    "name": "SAFARI CLUB INTERNATIONAL PAC (SCI-PAC)",
    "connected_org": "SAFARI CLUB INTERNATIONAL",
+   "total": 1000.0
+  },
+  {
+   "committee_id": "C00380550",
+   "name": "FMR LLC POLITICAL ACTION COMMITTEE - FEDERAL (FIDELITY PAC)",
+   "connected_org": null,
    "total": 1000.0
   },
   {
@@ -1669,12 +1693,6 @@
    "committee_id": "C00243675",
    "name": "RIO TINTO AMERICA INC. PAC",
    "connected_org": "RIO TINTO AMERICA INC.",
-   "total": 1000.0
-  },
-  {
-   "committee_id": "C00380550",
-   "name": "FMR LLC POLITICAL ACTION COMMITTEE - FEDERAL (FIDELITY PAC)",
-   "connected_org": null,
    "total": 1000.0
   },
   {
@@ -1777,12 +1795,6 @@
    "committee_id": "C00107300",
    "name": "AMERICAN AIRLINES INC. POLITICAL ACTION COMMITTEE (AAPAC)",
    "connected_org": "AMERICAN AIRLINES INC.",
-   "total": 1000.0
-  },
-  {
-   "committee_id": "C00907683",
-   "name": "UBER TECHNOLOGIES, INC. SEPARATE SEGREGATED FUND",
-   "connected_org": null,
    "total": 1000.0
   },
   {
@@ -1930,6 +1942,18 @@
    "total": 1000.0
   },
   {
+   "committee_id": "C00362707",
+   "name": "CISCO SYSTEMS, INC. FEDERAL PAC",
+   "connected_org": "CISCO SYSTEMS, INC.",
+   "total": 1000.0
+  },
+  {
+   "committee_id": "C00326595",
+   "name": "CAPITAL ONE FINANCIAL CORP. ASSOC. POLITICAL FUND",
+   "connected_org": "CAPITAL ONE FINANCIAL CORP.",
+   "total": 1000.0
+  },
+  {
    "committee_id": "C00699157",
    "name": "CLEAR CHANNEL OUTDOOR, LLC. PAC",
    "connected_org": "CLEAR CHANNEL OUTDOOR, LLC.",
@@ -2065,15 +2089,15 @@
  "pac_by_type": [
   {
    "type": "Corporate PACs",
-   "total": 518250.0
+   "total": 525250.0
   },
   {
    "type": "Trade association PACs",
-   "total": 308250.0
+   "total": 309750.0
   },
   {
    "type": "Leadership PACs (run by other politicians)",
-   "total": 84000.0
+   "total": 86000.0
   },
   {
    "type": "Membership group PACs",

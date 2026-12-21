@@ -178,6 +178,12 @@
    "total": 10000.0
   },
   {
+   "committee_id": "C00151787",
+   "name": "CUBIC CORPORATION EMPLOYEES' POLITICAL ACTION COMMITTEE",
+   "connected_org": null,
+   "total": 10000.0
+  },
+  {
    "committee_id": "C00426775",
    "name": "CHARTER COMMUNICATIONS INC. POLITICAL ACTION COMMITTEE",
    "connected_org": "CHARTER COMMUNICATIONS INC.",
@@ -388,12 +394,6 @@
    "total": 5000.0
   },
   {
-   "committee_id": "C00151787",
-   "name": "CUBIC CORPORATION EMPLOYEES' POLITICAL ACTION COMMITTEE",
-   "connected_org": null,
-   "total": 5000.0
-  },
-  {
    "committee_id": "C00388827",
    "name": "ROCKET LIMITED PARTNERSHIP PAC (ROCKET PAC)",
    "connected_org": "ROCKET LIMITED PARTNERSHIP",
@@ -490,12 +490,6 @@
    "total": 5000.0
   },
   {
-   "committee_id": "C00685115",
-   "name": "GROWING OUR OWN DYNAMIC ECONOMY NOW",
-   "connected_org": null,
-   "total": 5000.0
-  },
-  {
    "committee_id": "C00411116",
    "name": "SPACE EXPLORATION TECHNOLOGIES CORP. PAC",
    "connected_org": "SPACE EXPLORATION TECHNOLOGIES CORP.",
@@ -523,6 +517,12 @@
    "committee_id": "C00279380",
    "name": "DISTRICT NO. 1-PCD, MARINE ENGINEERS' BENEFICIAL ASSOC. - POLITICAL ACTION FUND (MEBA-PAF)",
    "connected_org": "DISTRICT NO.1-PCD, MEBA (MARINE ENGINEERS' BENEFICIAL ASSOCIATION)",
+   "total": 5000.0
+  },
+  {
+   "committee_id": "C00685115",
+   "name": "GROWING OUR OWN DYNAMIC ECONOMY NOW",
+   "connected_org": null,
    "total": 5000.0
   },
   {
@@ -892,6 +892,18 @@
    "total": 2500.0
   },
   {
+   "committee_id": "C00040998",
+   "name": "NATIONAL AUTOMOBILE DEALERS ASSOCIATION POLITICAL ACTION COMMITTEE",
+   "connected_org": "NATIONAL AUTOMOBILE DEALERS ASSOCIATION",
+   "total": 2500.0
+  },
+  {
+   "committee_id": "C00410407",
+   "name": "EDJ HOLDING COMPANY, INC. POLITICAL ACTION COMMITTEE (EDWARD JONES PAC)",
+   "connected_org": "EDJ HOLDING COMPANY, INC.",
+   "total": 2500.0
+  },
+  {
    "committee_id": "C00932871",
    "name": "HONEYWELL AEROSPACE US LLC PUBLIC AFFAIRS COUNCIL (HONA PAC)",
    "connected_org": null,
@@ -925,6 +937,12 @@
    "committee_id": "C00429662",
    "name": "ENBRIDGE (U.S.) INC. POLITICAL ACTION COMMITTEE (ENBRIDGE PAC)",
    "connected_org": "ENBRIDGE (U.S.) INC.",
+   "total": 2000.0
+  },
+  {
+   "committee_id": "C00342113",
+   "name": "DYKEMA GOSSETT FEDERAL PAC",
+   "connected_org": "DYKEMA GOSSETT PLLC",
    "total": 2000.0
   },
   {
@@ -1048,12 +1066,6 @@
    "total": 1500.0
   },
   {
-   "committee_id": "C00410407",
-   "name": "EDJ HOLDING COMPANY, INC. POLITICAL ACTION COMMITTEE (EDWARD JONES PAC)",
-   "connected_org": "EDJ HOLDING COMPANY, INC.",
-   "total": 1500.0
-  },
-  {
    "committee_id": "C00390724",
    "name": "WALBERG FOR CONGRESS",
    "connected_org": "GREAT EIGHT COMMITTEE",
@@ -1141,12 +1153,6 @@
    "committee_id": "C00731414",
    "name": "AMENTUM HOLDINGS, INC. PAC (AMENTUM PAC)",
    "connected_org": "AMENTUM HOLDINGS, INC.",
-   "total": 1000.0
-  },
-  {
-   "committee_id": "C00342113",
-   "name": "DYKEMA GOSSETT FEDERAL PAC",
-   "connected_org": "DYKEMA GOSSETT PLLC",
    "total": 1000.0
   },
   {
@@ -1300,6 +1306,12 @@
    "total": 1000.0
   },
   {
+   "committee_id": "C00367375",
+   "name": "SAP AMERICA INC PAC",
+   "connected_org": null,
+   "total": 1000.0
+  },
+  {
    "committee_id": "C00274431",
    "name": "UNITEDHEALTH GROUP INCORPORATED PAC (UNITEDHEALTH GROUP PAC)",
    "connected_org": "UNITEDHEALTH GROUP INCORPORATED",
@@ -1381,11 +1393,11 @@
  "pac_by_type": [
   {
    "type": "Corporate PACs",
-   "total": 402500.0
+   "total": 409500.0
   },
   {
    "type": "Trade association PACs",
-   "total": 155000.0
+   "total": 157500.0
   },
   {
    "type": "Leadership PACs (run by other politicians)",
@@ -1401,7 +1413,7 @@
   },
   {
    "type": "Other PACs",
-   "total": 65600.0
+   "total": 66600.0
   },
   {
    "type": "Other candidates’ campaigns",

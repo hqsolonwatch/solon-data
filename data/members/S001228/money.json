@@ -64,6 +64,12 @@
    "total": 10000.0
   },
   {
+   "committee_id": "C00040998",
+   "name": "NATIONAL AUTOMOBILE DEALERS ASSOCIATION POLITICAL ACTION COMMITTEE",
+   "connected_org": "NATIONAL AUTOMOBILE DEALERS ASSOCIATION",
+   "total": 10000.0
+  },
+  {
    "committee_id": "C00475665",
    "name": "GROWTH ENERGY PAC",
    "connected_org": null,
@@ -106,6 +112,12 @@
    "total": 9994.0
   },
   {
+   "committee_id": "C00000901",
+   "name": "BUILD POLITICAL ACTION COMMITTEE OF THE NATIONAL ASSOCIATION OF HOME BUILDERS (BUILDPAC)",
+   "connected_org": "NATIONAL ASSOCIATION OF HOME BUILDERS",
+   "total": 8500.0
+  },
+  {
    "committee_id": "C00410720",
    "name": "FEDERAL HOME LOAN BANK OF TOPEKA PAC",
    "connected_org": "FEDERAL HOME LOAN BANK OF TOPEKA",
@@ -116,12 +128,6 @@
    "name": "DAIRY FARMERS OF AMERICA, INC. POLITICAL ACTION COMMITTEE; AKA DFA-PAC",
    "connected_org": "DAIRY FARMERS OF AMERICA, INC.",
    "total": 8000.0
-  },
-  {
-   "committee_id": "C00040998",
-   "name": "NATIONAL AUTOMOBILE DEALERS ASSOCIATION POLITICAL ACTION COMMITTEE",
-   "connected_org": "NATIONAL AUTOMOBILE DEALERS ASSOCIATION",
-   "total": 7500.0
   },
   {
    "committee_id": "C00088591",
@@ -241,12 +247,6 @@
    "committee_id": "C00193631",
    "name": "THE FARM CREDIT COUNCIL POLITICAL ACTION COMMITTEE",
    "connected_org": "THE FARM CREDIT COUNCIL",
-   "total": 5000.0
-  },
-  {
-   "committee_id": "C00000901",
-   "name": "BUILD POLITICAL ACTION COMMITTEE OF THE NATIONAL ASSOCIATION OF HOME BUILDERS (BUILDPAC)",
-   "connected_org": "NATIONAL ASSOCIATION OF HOME BUILDERS",
    "total": 5000.0
   },
   {
@@ -484,6 +484,12 @@
    "total": 2500.0
   },
   {
+   "committee_id": "C00010421",
+   "name": "ASSOCIATED BUILDERS AND CONTRACTORS, INC. POLITICAL ACTION COMMITTEE (ABC PAC)",
+   "connected_org": null,
+   "total": 2500.0
+  },
+  {
    "committee_id": "C00082917",
    "name": "ASSOCIATED GENERAL CONTRACTORS OF AMERICA POLITICAL ACTION COMMITTEE",
    "connected_org": "ASSOCIATED GENERAL CONTRACTORS OF AMERICA",
@@ -508,15 +514,15 @@
    "total": 2500.0
   },
   {
-   "committee_id": "C00148031",
-   "name": "CATERPILLAR INC. POLITICAL ACTION COMMITTEE (CATPAC)",
-   "connected_org": "CATERPILLAR INC.",
-   "total": 2500.0
-  },
-  {
    "committee_id": "C00076810",
    "name": "GENERAL MOTORS COMPANY POLITICAL ACTION COMMITTEE (GM PAC)",
    "connected_org": "GENERAL MOTORS COMPANY",
+   "total": 2500.0
+  },
+  {
+   "committee_id": "C00148031",
+   "name": "CATERPILLAR INC. POLITICAL ACTION COMMITTEE (CATPAC)",
+   "connected_org": "CATERPILLAR INC.",
    "total": 2500.0
   },
   {
@@ -526,15 +532,15 @@
    "total": 2500.0
   },
   {
-   "committee_id": "C00366468",
-   "name": "CORECIVIC, INC. POLITICAL ACTION COMMITTEE (CORECIVIC PAC)",
-   "connected_org": "CORECIVIC, INC.",
-   "total": 2500.0
-  },
-  {
    "committee_id": "C00204099",
    "name": "DEERE & COMPANY PAC (AKA JOHN DEERE PAC)",
    "connected_org": "DEERE & COMPANY",
+   "total": 2500.0
+  },
+  {
+   "committee_id": "C00366468",
+   "name": "CORECIVIC, INC. POLITICAL ACTION COMMITTEE (CORECIVIC PAC)",
+   "connected_org": "CORECIVIC, INC.",
    "total": 2500.0
   },
   {
@@ -637,6 +643,12 @@
    "committee_id": "C00004473",
    "name": "NATIONAL TELECOMMUNICATIONS COOPERATIVE ASSOCIATION RURAL BROADBAND PAC",
    "connected_org": "NATIONAL TELECOMMUNICATIONS COOPERATIVE ASSOCIATION",
+   "total": 2000.0
+  },
+  {
+   "committee_id": "C00034157",
+   "name": "AFLAC POLITICAL ACTION COMMITTEE (AFLAC PAC)",
+   "connected_org": null,
    "total": 2000.0
   },
   {
@@ -856,12 +868,6 @@
    "total": 1000.0
   },
   {
-   "committee_id": "C00034157",
-   "name": "AFLAC POLITICAL ACTION COMMITTEE (AFLAC PAC)",
-   "connected_org": null,
-   "total": 1000.0
-  },
-  {
    "committee_id": "C00166348",
    "name": "SOUTHERN MINNESOTA BEET SUGAR COOPERATIVE POLITICAL ACTION COMMITTEE",
    "connected_org": "SOUTHERN MINNESOTA BEET SUGAR COOPERATIVE",
@@ -880,15 +886,15 @@
    "total": 1000.0
   },
   {
-   "committee_id": "C00217471",
-   "name": "MAERSK AGENCY U.S.A., INC. POLITICAL ACTION COMMITTEE (MAERSK PAC)",
-   "connected_org": null,
-   "total": 1000.0
-  },
-  {
    "committee_id": "C00002238",
    "name": "NATIONAL COUNCIL OF FARMER COOPERATIVES CO-OP/PAC",
    "connected_org": "NATIONAL COUNCIL OF FARMER COOPERATIVES",
+   "total": 1000.0
+  },
+  {
+   "committee_id": "C00217471",
+   "name": "MAERSK AGENCY U.S.A., INC. POLITICAL ACTION COMMITTEE (MAERSK PAC)",
+   "connected_org": null,
    "total": 1000.0
   },
   {
@@ -1054,6 +1060,12 @@
    "total": 1000.0
   },
   {
+   "committee_id": "C00125732",
+   "name": "BRIGHT HORIZON ENERGY CORPORATION PAC",
+   "connected_org": "BRIGHT HORIZON ENERGY CORPORATION",
+   "total": 1000.0
+  },
+  {
    "committee_id": "C00257329",
    "name": "THE PROCTER & GAMBLE COMPANY GOOD GOVERNMENT FUND",
    "connected_org": "THE PROCTER & GAMBLE COMPANY",
@@ -1130,22 +1142,16 @@
    "name": "MCGUIRE FOR VIRGINIA",
    "connected_org": "MCGUIRE VICTORY FUND",
    "total": 500.0
-  },
-  {
-   "committee_id": "C00010421",
-   "name": "ASSOCIATED BUILDERS AND CONTRACTORS, INC. POLITICAL ACTION COMMITTEE (ABC PAC)",
-   "connected_org": null,
-   "total": 0.0
   }
  ],
  "pac_by_type": [
   {
    "type": "Corporate PACs",
-   "total": 199000.0
+   "total": 201000.0
   },
   {
    "type": "Trade association PACs",
-   "total": 149000.0
+   "total": 157500.0
   },
   {
    "type": "Leadership PACs (run by other politicians)",

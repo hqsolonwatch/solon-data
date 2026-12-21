@@ -136,15 +136,15 @@
    "total": 10000.0
   },
   {
-   "committee_id": "C00030718",
-   "name": "NATIONAL ASSOCIATION OF REALTORS POLITICAL ACTION COMMITTEE",
-   "connected_org": "NATIONAL ASSOCIATION OF REALTORS",
-   "total": 10000.0
-  },
-  {
    "committee_id": "C00214148",
    "name": "AMERICAN PEANUT SHELLERS ASSOCIATION POLITICAL ACTION COMMITTEE",
    "connected_org": "AMERICAN PEANUT SHELLERS ASSOCIATION",
+   "total": 10000.0
+  },
+  {
+   "committee_id": "C00030718",
+   "name": "NATIONAL ASSOCIATION OF REALTORS POLITICAL ACTION COMMITTEE",
+   "connected_org": "NATIONAL ASSOCIATION OF REALTORS",
    "total": 10000.0
   },
   {
@@ -166,15 +166,15 @@
    "total": 10000.0
   },
   {
-   "committee_id": "C00023580",
-   "name": "NATIONAL ASSOCIATION OF LETTER CARRIERS OF U.S.A. POLITICAL FUND (LETTER CARRIER POLITICAL FUND)",
-   "connected_org": "BRANCH 193 NATIONAL ASSOCIATION OF LETTER CARRIERS POLITICAL ACTION COMMITTEE",
-   "total": 10000.0
-  },
-  {
    "committee_id": "C00023028",
    "name": "NATIONAL COTTON COUNCIL OF AMERICA COMMITTEE FOR THE ADVANCEMENT OF COTTON",
    "connected_org": "NATIONAL COTTON COUNCIL OF AMERICA",
+   "total": 10000.0
+  },
+  {
+   "committee_id": "C00023580",
+   "name": "NATIONAL ASSOCIATION OF LETTER CARRIERS OF U.S.A. POLITICAL FUND (LETTER CARRIER POLITICAL FUND)",
+   "connected_org": "BRANCH 193 NATIONAL ASSOCIATION OF LETTER CARRIERS POLITICAL ACTION COMMITTEE",
    "total": 10000.0
   },
   {
@@ -295,6 +295,12 @@
    "committee_id": "C00451757",
    "name": "RAYONIER, INC. GOOD GOVERNMENT COMMITTEE",
    "connected_org": null,
+   "total": 6500.0
+  },
+  {
+   "committee_id": "C00000901",
+   "name": "BUILD POLITICAL ACTION COMMITTEE OF THE NATIONAL ASSOCIATION OF HOME BUILDERS (BUILDPAC)",
+   "connected_org": "NATIONAL ASSOCIATION OF HOME BUILDERS",
    "total": 6500.0
   },
   {
@@ -520,15 +526,15 @@
    "total": 5000.0
   },
   {
-   "committee_id": "C00312785",
-   "name": "SWISHER INTERNATIONAL INC PAC FUND",
-   "connected_org": "SWISHER INTERNATIONAL INC",
-   "total": 5000.0
-  },
-  {
    "committee_id": "C00012476",
    "name": "UA UNION PLUMBERS & PIPEFITTERS VOTE! PAC (UNITED ASSOCIATION OF JOURNEYMEN AND APPRENTICES OF THE PLUMBING & PIPEFITTING INDUSTRY OF THE UNITED STATES AND CANADA)",
    "connected_org": "PLUMBERS & STEAMFITTERS LOCAL 22 PAC INC",
+   "total": 5000.0
+  },
+  {
+   "committee_id": "C00312785",
+   "name": "SWISHER INTERNATIONAL INC PAC FUND",
+   "connected_org": "SWISHER INTERNATIONAL INC",
    "total": 5000.0
   },
   {
@@ -628,12 +634,6 @@
    "total": 3000.0
   },
   {
-   "committee_id": "C00000901",
-   "name": "BUILD POLITICAL ACTION COMMITTEE OF THE NATIONAL ASSOCIATION OF HOME BUILDERS (BUILDPAC)",
-   "connected_org": "NATIONAL ASSOCIATION OF HOME BUILDERS",
-   "total": 3000.0
-  },
-  {
    "committee_id": "C00247981",
    "name": "CORTEVA, INC. EMPLOYEES PAC (CORTEVA AGRISCIENCE PAC)",
    "connected_org": "CORTEVA, INC.",
@@ -682,12 +682,6 @@
    "total": 2500.0
   },
   {
-   "committee_id": "C00513549",
-   "name": "PHILLIPS 66 PAC",
-   "connected_org": "PHILLIPS 66",
-   "total": 2500.0
-  },
-  {
    "committee_id": "C00104299",
    "name": "JPMORGAN CHASE & CO. FEDERAL POLITICAL ACTION COMMITTEE",
    "connected_org": "JPMORGAN CHASE & CO.",
@@ -697,6 +691,12 @@
    "committee_id": "C00186288",
    "name": "VERIZON COMMUNICATIONS, INC. POLITICAL ACTION COMMITTEE (VERIZON PAC)",
    "connected_org": null,
+   "total": 2500.0
+  },
+  {
+   "committee_id": "C00513549",
+   "name": "PHILLIPS 66 PAC",
+   "connected_org": "PHILLIPS 66",
    "total": 2500.0
   },
   {
@@ -892,15 +892,15 @@
    "total": 1500.0
   },
   {
-   "committee_id": "C00171330",
-   "name": "HOLLAND & KNIGHT COMMITTEE FOR EFFECTIVE GOVERNMENT",
-   "connected_org": "NONE",
-   "total": 1500.0
-  },
-  {
    "committee_id": "C00067884",
    "name": "CARGILL, INCORPORATED POLITICAL ACTION COMMITTEE",
    "connected_org": "CARGILL, INCORPORATED",
+   "total": 1500.0
+  },
+  {
+   "committee_id": "C00171330",
+   "name": "HOLLAND & KNIGHT COMMITTEE FOR EFFECTIVE GOVERNMENT",
+   "connected_org": "NONE",
    "total": 1500.0
   },
   {
@@ -1210,6 +1210,12 @@
    "total": 1000.0
   },
   {
+   "committee_id": "C00163832",
+   "name": "CSX CORPORATION GOOD GOVERNMENT FUND",
+   "connected_org": "CSX CORPORATION",
+   "total": 1000.0
+  },
+  {
    "committee_id": "C00004812",
    "name": "MORTGAGE BANKERS ASSOCIATION POLITICAL ACTION COMMITTEE (MORPAC)",
    "connected_org": "MORTGAGE BANKERS ASSOCIATION",
@@ -1285,11 +1291,11 @@
  "pac_by_type": [
   {
    "type": "Corporate PACs",
-   "total": 318500.0
+   "total": 319500.0
   },
   {
    "type": "Trade association PACs",
-   "total": 253500.0
+   "total": 257000.0
   },
   {
    "type": "Labor union PACs",

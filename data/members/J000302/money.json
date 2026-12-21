@@ -22,15 +22,15 @@
    "total": 10000.0
   },
   {
-   "committee_id": "C00403881",
-   "name": "AMERICAN COLLEGE OF PHYSICIAN SERVICES INC PAC; AKA ACP SERVICES PAC",
-   "connected_org": "AMERICAN COLLEGE OF PHYSICIAN SERVICES, INC",
-   "total": 10000.0
-  },
-  {
    "committee_id": "C00196246",
    "name": "AMERICAN ACADEMY OF OPHTHALMOLOGY INC POLITICAL COMMITTEE (OPHTHPAC)",
    "connected_org": "AMERICAN ACADEMY OF OPHTHALMOLOGY",
+   "total": 10000.0
+  },
+  {
+   "committee_id": "C00403881",
+   "name": "AMERICAN COLLEGE OF PHYSICIAN SERVICES INC PAC; AKA ACP SERVICES PAC",
+   "connected_org": "AMERICAN COLLEGE OF PHYSICIAN SERVICES, INC",
    "total": 10000.0
   },
   {
@@ -40,15 +40,15 @@
    "total": 10000.0
   },
   {
-   "committee_id": "C00226548",
-   "name": "VISTRA EMPLOYEE POLITICAL ACTION COMMITTEE OF VISTRA CORP.",
-   "connected_org": "VISTRA CORP.",
-   "total": 10000.0
-  },
-  {
    "committee_id": "C00040998",
    "name": "NATIONAL AUTOMOBILE DEALERS ASSOCIATION POLITICAL ACTION COMMITTEE",
    "connected_org": "NATIONAL AUTOMOBILE DEALERS ASSOCIATION",
+   "total": 10000.0
+  },
+  {
+   "committee_id": "C00226548",
+   "name": "VISTRA EMPLOYEE POLITICAL ACTION COMMITTEE OF VISTRA CORP.",
+   "connected_org": "VISTRA CORP.",
    "total": 10000.0
   },
   {
@@ -94,18 +94,6 @@
    "total": 10000.0
   },
   {
-   "committee_id": "C00426775",
-   "name": "CHARTER COMMUNICATIONS INC. POLITICAL ACTION COMMITTEE",
-   "connected_org": "CHARTER COMMUNICATIONS INC.",
-   "total": 10000.0
-  },
-  {
-   "committee_id": "C00109546",
-   "name": "VALERO ENERGY CORPORATION POLITICAL ACTION COMMITTEE",
-   "connected_org": "VALERO ENERGY CORPORATION",
-   "total": 10000.0
-  },
-  {
    "committee_id": "C00248716",
    "name": "COMCAST CORPORATION & NBCUNIVERSAL POLITICAL ACTION COMMITTEE - FEDERAL",
    "connected_org": "COMCAST CORPORATION",
@@ -115,6 +103,18 @@
    "committee_id": "C00375360",
    "name": "AMERICAN COLLEGE OF CARDIOLOGY PAC (HEARTPAC)",
    "connected_org": "AMERICAN COLLEGE OF CARDIOLOGY",
+   "total": 10000.0
+  },
+  {
+   "committee_id": "C00426775",
+   "name": "CHARTER COMMUNICATIONS INC. POLITICAL ACTION COMMITTEE",
+   "connected_org": "CHARTER COMMUNICATIONS INC.",
+   "total": 10000.0
+  },
+  {
+   "committee_id": "C00109546",
+   "name": "VALERO ENERGY CORPORATION POLITICAL ACTION COMMITTEE",
+   "connected_org": "VALERO ENERGY CORPORATION",
    "total": 10000.0
   },
   {
@@ -190,12 +190,6 @@
    "total": 10000.0
   },
   {
-   "committee_id": "C00542365",
-   "name": "TOYOTA MOTOR NORTH AMERICA, INC POLITICAL ACTION COMMITTEE (TOYOTA/LEXUS PAC)",
-   "connected_org": "TOYOTA MOTOR NORTH AMERICA, INC",
-   "total": 10000.0
-  },
-  {
    "committee_id": "C00411116",
    "name": "SPACE EXPLORATION TECHNOLOGIES CORP. PAC",
    "connected_org": "SPACE EXPLORATION TECHNOLOGIES CORP.",
@@ -214,15 +208,15 @@
    "total": 10000.0
   },
   {
-   "committee_id": "C00140061",
-   "name": "NATIONAL EMERGENCY MEDICINE POLITICAL ACTION COMMITTEE / AMERICAN COLLEGE OF EMERGENCY PHYSICIANS",
-   "connected_org": "AMERICAN COLLEGE OF EMERGENCY PHYSICIANS",
+   "committee_id": "C00144345",
+   "name": "SANOFI US SERVICES INC. EMPLOYEES' POLITICAL ACTION COMMITTEE",
+   "connected_org": null,
    "total": 10000.0
   },
   {
-   "committee_id": "C00236489",
-   "name": "KOCH, INC. POLITICAL ACTION COMMITTEE (KOCHPAC)",
-   "connected_org": "KOCH, INC.",
+   "committee_id": "C00140061",
+   "name": "NATIONAL EMERGENCY MEDICINE POLITICAL ACTION COMMITTEE / AMERICAN COLLEGE OF EMERGENCY PHYSICIANS",
+   "connected_org": "AMERICAN COLLEGE OF EMERGENCY PHYSICIANS",
    "total": 10000.0
   },
   {
@@ -232,21 +226,27 @@
    "total": 10000.0
   },
   {
+   "committee_id": "C00236489",
+   "name": "KOCH, INC. POLITICAL ACTION COMMITTEE (KOCHPAC)",
+   "connected_org": "KOCH, INC.",
+   "total": 10000.0
+  },
+  {
    "committee_id": "C00008839",
    "name": "AMERICAN PODIATRIC MEDICAL ASSOCIATION POLITICAL ACTION COMMITTEE",
    "connected_org": "AMERICAN PODIATRIC MEDICAL ASSOCIATION, INC.",
    "total": 10000.0
   },
   {
-   "committee_id": "C00284885",
-   "name": "THE HOME DEPOT INC. POLITICAL ACTION COMMITTEE",
-   "connected_org": "THE HOME DEPOT INC.",
-   "total": 10000.0
-  },
-  {
    "committee_id": "C00030718",
    "name": "NATIONAL ASSOCIATION OF REALTORS POLITICAL ACTION COMMITTEE",
    "connected_org": "NATIONAL ASSOCIATION OF REALTORS",
+   "total": 10000.0
+  },
+  {
+   "committee_id": "C00284885",
+   "name": "THE HOME DEPOT INC. POLITICAL ACTION COMMITTEE",
+   "connected_org": "THE HOME DEPOT INC.",
    "total": 10000.0
   },
   {
@@ -358,6 +358,12 @@
    "total": 9000.0
   },
   {
+   "committee_id": "C00542365",
+   "name": "TOYOTA MOTOR NORTH AMERICA, INC POLITICAL ACTION COMMITTEE (TOYOTA/LEXUS PAC)",
+   "connected_org": "TOYOTA MOTOR NORTH AMERICA, INC",
+   "total": 9000.0
+  },
+  {
    "committee_id": "C00228106",
    "name": "PPL CORPORATION PEOPLE FOR GOOD GOVERNMENT",
    "connected_org": "LG&E - KU POLITICAL ACTION COMMITTEE",
@@ -400,6 +406,12 @@
    "total": 7650.0
   },
   {
+   "committee_id": "C00400929",
+   "name": "CENCORA, INC. PAC",
+   "connected_org": "CENCORA, INC.",
+   "total": 7500.0
+  },
+  {
    "committee_id": "C00329185",
    "name": "QUEST DIAGNOSTICS INCORPORATED POLITICAL ACTION COMMITTEE",
    "connected_org": "QUEST DIAGNOSTICS INCORPORATED",
@@ -439,6 +451,18 @@
    "committee_id": "C00484162",
    "name": "MEDICAL DEVICE MANUFACTURERS ASSOCIATION PAC",
    "connected_org": "MEDICAL DEVICE MANUFACTURERS ASSOCIATION",
+   "total": 7500.0
+  },
+  {
+   "committee_id": "C00089458",
+   "name": "NATIONAL STONE, SAND & GRAVEL ASSOCIATION ROCKPAC",
+   "connected_org": "NATIONAL STONE, SAND AND GRAVEL ASSOCIATION",
+   "total": 7500.0
+  },
+  {
+   "committee_id": "C00126763",
+   "name": "NATIONAL ASSOCIATION OF CONVENIENCE STORES POLITICAL ACTION COMMITTEE",
+   "connected_org": "NATIONAL ASSOCIATION OF CONVENIENCE STORES",
    "total": 7500.0
   },
   {
@@ -622,12 +646,6 @@
    "total": 5295.0
   },
   {
-   "committee_id": "C00400929",
-   "name": "CENCORA, INC. PAC",
-   "connected_org": "CENCORA, INC.",
-   "total": 5000.0
-  },
-  {
    "committee_id": "C00247569",
    "name": "HEALTHCARE DISTRIBUTION ALLIANCE POLITICAL ACTION COMMITTEE",
    "connected_org": "HEALTHCARE DISTRIBUTION ALLIANCE",
@@ -688,18 +706,6 @@
    "total": 5000.0
   },
   {
-   "committee_id": "C00089458",
-   "name": "NATIONAL STONE, SAND & GRAVEL ASSOCIATION ROCKPAC",
-   "connected_org": "NATIONAL STONE, SAND AND GRAVEL ASSOCIATION",
-   "total": 5000.0
-  },
-  {
-   "committee_id": "C00126763",
-   "name": "NATIONAL ASSOCIATION OF CONVENIENCE STORES POLITICAL ACTION COMMITTEE",
-   "connected_org": "NATIONAL ASSOCIATION OF CONVENIENCE STORES",
-   "total": 5000.0
-  },
-  {
    "committee_id": "C00785014",
    "name": "CONQUERING CANCER PAC",
    "connected_org": "NONE",
@@ -709,12 +715,6 @@
    "committee_id": "C00130773",
    "name": "NATIONAL MULTIFAMILY HOUSING COUNCIL AND REAL ESTATE TECHNOLOGY AND TRANSFORMATION CENTER POLITICAL ACTION COMMITTEE (NMHC PAC)",
    "connected_org": "NATIONAL MULTIFAMILY HOUSING COUNCIL",
-   "total": 5000.0
-  },
-  {
-   "committee_id": "C00144345",
-   "name": "SANOFI US SERVICES INC. EMPLOYEES' POLITICAL ACTION COMMITTEE",
-   "connected_org": null,
    "total": 5000.0
   },
   {
@@ -958,6 +958,12 @@
    "total": 4500.0
   },
   {
+   "committee_id": "C00147173",
+   "name": "WINE AND SPIRITS WHOLESALERS OF AMERICA, INC. POLITICAL ACTION COMMITTEE",
+   "connected_org": "WINE & SPIRITS WHOLESALERS OF AMERICA",
+   "total": 4500.0
+  },
+  {
    "committee_id": "C00376582",
    "name": "BECTON DICKINSON AND COMPANY PAC",
    "connected_org": "BECTON DICKINSON AND COMPANY PAC",
@@ -1054,12 +1060,6 @@
    "total": 3500.0
   },
   {
-   "committee_id": "C00147173",
-   "name": "WINE AND SPIRITS WHOLESALERS OF AMERICA, INC. POLITICAL ACTION COMMITTEE",
-   "connected_org": "WINE & SPIRITS WHOLESALERS OF AMERICA",
-   "total": 3500.0
-  },
-  {
    "committee_id": "C00868885",
    "name": "ARDELYX, INC. POLITICAL ACTION COMMITTEE (ARDX PAC)",
    "connected_org": null,
@@ -1123,6 +1123,12 @@
    "committee_id": "C00529909",
    "name": "AIR METHODS, LLC POLITICAL ACTION COMMITTEE (AMPAC)",
    "connected_org": "AIR METHODS, LLC",
+   "total": 3500.0
+  },
+  {
+   "committee_id": "C00000901",
+   "name": "BUILD POLITICAL ACTION COMMITTEE OF THE NATIONAL ASSOCIATION OF HOME BUILDERS (BUILDPAC)",
+   "connected_org": "NATIONAL ASSOCIATION OF HOME BUILDERS",
    "total": 3500.0
   },
   {
@@ -1276,15 +1282,15 @@
    "total": 2500.0
   },
   {
-   "committee_id": "C00008748",
-   "name": "SEMPRA ENERGY EMPLOYEES POLITICAL ACTION COMMITTEE- FEDERAL",
-   "connected_org": null,
-   "total": 2500.0
-  },
-  {
    "committee_id": "C00140855",
    "name": "FIRSTENERGY CORP POLITICAL ACTION COMMITTEE",
    "connected_org": "FIRSTENERGY CORP.",
+   "total": 2500.0
+  },
+  {
+   "committee_id": "C00008748",
+   "name": "SEMPRA ENERGY EMPLOYEES POLITICAL ACTION COMMITTEE- FEDERAL",
+   "connected_org": null,
    "total": 2500.0
   },
   {
@@ -1456,6 +1462,12 @@
    "total": 2500.0
   },
   {
+   "committee_id": "C00010421",
+   "name": "ASSOCIATED BUILDERS AND CONTRACTORS, INC. POLITICAL ACTION COMMITTEE (ABC PAC)",
+   "connected_org": null,
+   "total": 2500.0
+  },
+  {
    "committee_id": "C00120030",
    "name": "SOCIETY OF INDEPENDENT GASOLINE MARKETERS OF AMERICA PAC (SIGMA: AMERICA'S LEADING FUEL MARKETERS PAC)",
    "connected_org": "SOCIETY OF INDEPENDENT GASOLINE MARKETERS OF AMERICA",
@@ -1585,6 +1597,12 @@
    "committee_id": "C00299701",
    "name": "MCDERMOTT PAC",
    "connected_org": "NONE",
+   "total": 2000.0
+  },
+  {
+   "committee_id": "C00693002",
+   "name": "FOX CORPORATION POLITICAL ACTION COMMITTEE (FOX PAC)",
+   "connected_org": null,
    "total": 2000.0
   },
   {
@@ -1720,12 +1738,6 @@
    "total": 2000.0
   },
   {
-   "committee_id": "C00416594",
-   "name": "JIM JORDAN FOR CONGRESS",
-   "connected_org": "BUCKEYE VICTORY FUND",
-   "total": 2000.0
-  },
-  {
    "committee_id": "C00326439",
    "name": "HOUSE CONSERVATIVES FUND",
    "connected_org": null,
@@ -1747,6 +1759,12 @@
    "committee_id": "C00333427",
    "name": "GW PAC",
    "connected_org": null,
+   "total": 2000.0
+  },
+  {
+   "committee_id": "C00416594",
+   "name": "JIM JORDAN FOR CONGRESS",
+   "connected_org": "BUCKEYE VICTORY FUND",
    "total": 2000.0
   },
   {
@@ -1984,12 +2002,6 @@
    "total": 1000.0
   },
   {
-   "committee_id": "C00693002",
-   "name": "FOX CORPORATION POLITICAL ACTION COMMITTEE (FOX PAC)",
-   "connected_org": null,
-   "total": 1000.0
-  },
-  {
    "committee_id": "C00379768",
    "name": "EXPERIAN NORTH AMERICA, INC POLITICAL ACTION COMMITTEE (EXPERIAN PAC)",
    "connected_org": null,
@@ -2002,15 +2014,15 @@
    "total": 1000.0
   },
   {
-   "committee_id": "C00085316",
-   "name": "THE CIGNA GROUP EMPLOYEE POLITICAL ACTION COMMITTEE",
-   "connected_org": "THE CIGNA GROUP",
-   "total": 1000.0
-  },
-  {
    "committee_id": "C00083535",
    "name": "DUKE ENERGY CORPORATION EMPLOYEE POLITICAL ACTION COMMITTEE (DUKEPAC)",
    "connected_org": "DUKE ENERGY CORPORATION",
+   "total": 1000.0
+  },
+  {
+   "committee_id": "C00085316",
+   "name": "THE CIGNA GROUP EMPLOYEE POLITICAL ACTION COMMITTEE",
+   "connected_org": "THE CIGNA GROUP",
    "total": 1000.0
   },
   {
@@ -2318,22 +2330,16 @@
    "name": "NATIONAL ASSOCIATION OF MUTUAL INSURANCE COMPANIES PAC",
    "connected_org": "NATIONAL ASSOCIATION OF MUTUAL INSURANCE COMPANIES",
    "total": 0.0
-  },
-  {
-   "committee_id": "C00000901",
-   "name": "BUILD POLITICAL ACTION COMMITTEE OF THE NATIONAL ASSOCIATION OF HOME BUILDERS (BUILDPAC)",
-   "connected_org": "NATIONAL ASSOCIATION OF HOME BUILDERS",
-   "total": 0.0
   }
  ],
  "pac_by_type": [
   {
    "type": "Corporate PACs",
-   "total": 810871.0
+   "total": 818371.0
   },
   {
    "type": "Trade association PACs",
-   "total": 340080.0
+   "total": 352080.0
   },
   {
    "type": "Membership group PACs",

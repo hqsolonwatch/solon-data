@@ -88,15 +88,15 @@
    "total": 7500.0
   },
   {
-   "committee_id": "C00426775",
-   "name": "CHARTER COMMUNICATIONS INC. POLITICAL ACTION COMMITTEE",
-   "connected_org": "CHARTER COMMUNICATIONS INC.",
-   "total": 7500.0
-  },
-  {
    "committee_id": "C00088591",
    "name": "EMPLOYEES OF NORTHROP GRUMMAN CORPORATION PAC",
    "connected_org": "NORTHROP GRUMMAN CORPORATION",
+   "total": 7500.0
+  },
+  {
+   "committee_id": "C00426775",
+   "name": "CHARTER COMMUNICATIONS INC. POLITICAL ACTION COMMITTEE",
+   "connected_org": "CHARTER COMMUNICATIONS INC.",
    "total": 7500.0
   },
   {
@@ -265,6 +265,12 @@
    "committee_id": "C00281212",
    "name": "BAE SYSTEMS INC. POLITICAL ACTION COMMITTEE (BAE SYSTEMS USA PAC)",
    "connected_org": "BAE SYSTEMS",
+   "total": 4000.0
+  },
+  {
+   "committee_id": "C00367375",
+   "name": "SAP AMERICA INC PAC",
+   "connected_org": null,
    "total": 4000.0
   },
   {
@@ -478,15 +484,15 @@
    "total": 2000.0
   },
   {
-   "committee_id": "C00007070",
-   "name": "TEXAS INSTRUMENTS INCORPORATED POLITICAL ACTION COMMITTEE (TI PAC)",
-   "connected_org": "TEXAS INSTRUMENTS INCORPORATED",
-   "total": 2000.0
-  },
-  {
    "committee_id": "C00763623",
    "name": "ANDURIL INDUSTRIES, INC. POLITICAL ACTION COMMITTEE (ANDURIL PAC)",
    "connected_org": "ANDURIL INDUSTRIES, INC.",
+   "total": 2000.0
+  },
+  {
+   "committee_id": "C00007070",
+   "name": "TEXAS INSTRUMENTS INCORPORATED POLITICAL ACTION COMMITTEE (TI PAC)",
+   "connected_org": "TEXAS INSTRUMENTS INCORPORATED",
    "total": 2000.0
   },
   {
@@ -628,12 +634,6 @@
    "total": 1000.0
   },
   {
-   "committee_id": "C00367375",
-   "name": "SAP AMERICA INC PAC",
-   "connected_org": null,
-   "total": 1000.0
-  },
-  {
    "committee_id": "C00366070",
    "name": "FAA MANAGERS ASSOCIATION INC. PAC",
    "connected_org": "FAA MANAGERS ASSOCIATION",
@@ -769,7 +769,7 @@
  "pac_by_type": [
   {
    "type": "Corporate PACs",
-   "total": 226500.0
+   "total": 229500.0
   },
   {
    "type": "Membership group PACs",

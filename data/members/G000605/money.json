@@ -40,9 +40,9 @@
    "total": 10000.0
   },
   {
-   "committee_id": "C00197228",
-   "name": "ELEVANCE HEALTH, INC. POLITICAL ACTION COMMITTEE (ELEVANCE HEALTH PAC)",
-   "connected_org": "ELEVANCE HEALTH, INC.",
+   "committee_id": "C00563601",
+   "name": "SUPPORTING HOUSE PROBLEM SOLVERS - SHP PAC",
+   "connected_org": null,
    "total": 10000.0
   },
   {
@@ -52,9 +52,9 @@
    "total": 10000.0
   },
   {
-   "committee_id": "C00563601",
-   "name": "SUPPORTING HOUSE PROBLEM SOLVERS - SHP PAC",
-   "connected_org": null,
+   "committee_id": "C00197228",
+   "name": "ELEVANCE HEALTH, INC. POLITICAL ACTION COMMITTEE (ELEVANCE HEALTH PAC)",
+   "connected_org": "ELEVANCE HEALTH, INC.",
    "total": 10000.0
   },
   {
@@ -73,12 +73,6 @@
    "committee_id": "C00023028",
    "name": "NATIONAL COTTON COUNCIL OF AMERICA COMMITTEE FOR THE ADVANCEMENT OF COTTON",
    "connected_org": "NATIONAL COTTON COUNCIL OF AMERICA",
-   "total": 10000.0
-  },
-  {
-   "committee_id": "C00271338",
-   "name": "AMERIPAC: THE FUND FOR A GREATER AMERICA",
-   "connected_org": "HOYER",
    "total": 10000.0
   },
   {
@@ -118,6 +112,12 @@
    "total": 10000.0
   },
   {
+   "committee_id": "C00000901",
+   "name": "BUILD POLITICAL ACTION COMMITTEE OF THE NATIONAL ASSOCIATION OF HOME BUILDERS (BUILDPAC)",
+   "connected_org": "NATIONAL ASSOCIATION OF HOME BUILDERS",
+   "total": 10000.0
+  },
+  {
    "committee_id": "C00227744",
    "name": "ERNST & YOUNG POLITICAL ACTION COMMITTEE",
    "connected_org": null,
@@ -136,15 +136,15 @@
    "total": 10000.0
   },
   {
-   "committee_id": "C00844720",
-   "name": "DEMOCRATIC MAJORITY FUND",
-   "connected_org": "DELBENE",
-   "total": 10000.0
-  },
-  {
    "committee_id": "C00089458",
    "name": "NATIONAL STONE, SAND & GRAVEL ASSOCIATION ROCKPAC",
    "connected_org": "NATIONAL STONE, SAND AND GRAVEL ASSOCIATION",
+   "total": 10000.0
+  },
+  {
+   "committee_id": "C00344234",
+   "name": "PAC TO THE FUTURE",
+   "connected_org": "PELOSI",
    "total": 10000.0
   },
   {
@@ -154,9 +154,15 @@
    "total": 10000.0
   },
   {
-   "committee_id": "C00344234",
-   "name": "PAC TO THE FUTURE",
-   "connected_org": "PELOSI",
+   "committee_id": "C00844720",
+   "name": "DEMOCRATIC MAJORITY FUND",
+   "connected_org": "DELBENE",
+   "total": 10000.0
+  },
+  {
+   "committee_id": "C00271338",
+   "name": "AMERIPAC: THE FUND FOR A GREATER AMERICA",
+   "connected_org": "HOYER",
    "total": 10000.0
   },
   {
@@ -280,6 +286,12 @@
    "total": 8500.0
   },
   {
+   "committee_id": "C00172841",
+   "name": "UNITED EGG ASSOCIATION EGGPAC",
+   "connected_org": "UNITED EGG ASSOCIATION EGGPAC",
+   "total": 8000.0
+  },
+  {
    "committee_id": "C00008748",
    "name": "SEMPRA ENERGY EMPLOYEES POLITICAL ACTION COMMITTEE- FEDERAL",
    "connected_org": null,
@@ -388,12 +400,6 @@
    "total": 7000.0
   },
   {
-   "committee_id": "C00172841",
-   "name": "UNITED EGG ASSOCIATION EGGPAC",
-   "connected_org": "UNITED EGG ASSOCIATION EGGPAC",
-   "total": 7000.0
-  },
-  {
    "committee_id": "C00378695",
    "name": "VICTORY IN NOVEMBER ELECTION PAC",
    "connected_org": null,
@@ -416,6 +422,12 @@
    "name": "AMERICAN FINANCIAL SERVICES ASSOCIATION PAC",
    "connected_org": "AMERICAN FINANCIAL SERVICES ASSOCIATION",
    "total": 6500.0
+  },
+  {
+   "committee_id": "C00000935",
+   "name": "DCCC",
+   "connected_org": "HOUSE SENATE VICTORY FUND",
+   "total": 6287.0
   },
   {
    "committee_id": "C00655423",
@@ -526,12 +538,6 @@
    "total": 5000.0
   },
   {
-   "committee_id": "C00000901",
-   "name": "BUILD POLITICAL ACTION COMMITTEE OF THE NATIONAL ASSOCIATION OF HOME BUILDERS (BUILDPAC)",
-   "connected_org": "NATIONAL ASSOCIATION OF HOME BUILDERS",
-   "total": 5000.0
-  },
-  {
    "committee_id": "C00805275",
    "name": "WINTHECENTER PAC",
    "connected_org": null,
@@ -580,12 +586,6 @@
    "total": 5000.0
   },
   {
-   "committee_id": "C00580068",
-   "name": "PROGRESSIVE TURNOUT PROJECT",
-   "connected_org": "STOP THESE OPPRESSIVE PEOPLE: TYRANTS RACISTS UNQUALIFIEDS MISOGYNISTS PROPAGANDISTS (STOP TRUMP)",
-   "total": 5000.0
-  },
-  {
    "committee_id": "C00004275",
    "name": "AMERICAN BANKERS ASSOCIATION PAC (BANKPAC)",
    "connected_org": "AMERICAN BANKERS ASSOCIATION (ABA)",
@@ -610,6 +610,12 @@
    "total": 5000.0
   },
   {
+   "committee_id": "C00580068",
+   "name": "PROGRESSIVE TURNOUT PROJECT",
+   "connected_org": "STOP THESE OPPRESSIVE PEOPLE: TYRANTS RACISTS UNQUALIFIEDS MISOGYNISTS PROPAGANDISTS (STOP TRUMP)",
+   "total": 5000.0
+  },
+  {
    "committee_id": "C00040394",
    "name": "THE WILLIAMS COMPANIES, INC. POLITICAL ACTION COMMITTEE",
    "connected_org": "THE WILLIAMS COMPANIES, INC.",
@@ -622,21 +628,15 @@
    "total": 5000.0
   },
   {
-   "committee_id": "C00248716",
-   "name": "COMCAST CORPORATION & NBCUNIVERSAL POLITICAL ACTION COMMITTEE - FEDERAL",
-   "connected_org": "COMCAST CORPORATION",
-   "total": 5000.0
-  },
-  {
    "committee_id": "C00705368",
    "name": "BLUE DISTRICT PROJECT",
    "connected_org": null,
    "total": 5000.0
   },
   {
-   "committee_id": "C00625772",
-   "name": "DEMOCRATIC WOMEN OF THE SOUTH ORANGE COUNTY",
-   "connected_org": null,
+   "committee_id": "C00248716",
+   "name": "COMCAST CORPORATION & NBCUNIVERSAL POLITICAL ACTION COMMITTEE - FEDERAL",
+   "connected_org": "COMCAST CORPORATION",
    "total": 5000.0
   },
   {
@@ -649,6 +649,12 @@
    "committee_id": "C00495028",
    "name": "HMP",
    "connected_org": "MINNESOTA SECOND DISTRICT VICTORY COMMITTEE",
+   "total": 5000.0
+  },
+  {
+   "committee_id": "C00625772",
+   "name": "DEMOCRATIC WOMEN OF THE SOUTH ORANGE COUNTY",
+   "connected_org": null,
    "total": 5000.0
   },
   {
@@ -844,6 +850,12 @@
    "total": 4500.0
   },
   {
+   "committee_id": "C00082040",
+   "name": "CHAMBER OF COMMERCE OF THE UNITED STATES OF AMERICA PAC (US CHAMBER PAC)",
+   "connected_org": "CHAMBER OF COMMERCE OF THE UNITED STATES OF AMERICA",
+   "total": 4500.0
+  },
+  {
    "committee_id": "C00679860",
    "name": "ANIMAL WELLNESS ACTION PAC",
    "connected_org": "NONE",
@@ -874,12 +886,6 @@
    "total": 4000.0
   },
   {
-   "committee_id": "C00213512",
-   "name": "NANCY PELOSI FOR CONGRESS",
-   "connected_org": "NONE",
-   "total": 4000.0
-  },
-  {
    "committee_id": "C00510461",
    "name": "PETE AGUILAR FOR CONGRESS",
    "connected_org": "AGUILAR LEADERSHIP FUND",
@@ -895,6 +901,12 @@
    "committee_id": "C00541888",
    "name": "KATHERINE CLARK FOR CONGRESS",
    "connected_org": null,
+   "total": 4000.0
+  },
+  {
+   "committee_id": "C00213512",
+   "name": "NANCY PELOSI FOR CONGRESS",
+   "connected_org": "NONE",
    "total": 4000.0
   },
   {
@@ -1072,12 +1084,6 @@
    "total": 3500.0
   },
   {
-   "committee_id": "C00000935",
-   "name": "DCCC",
-   "connected_org": "HOUSE SENATE VICTORY FUND",
-   "total": 3012.0
-  },
-  {
    "committee_id": "C00033969",
    "name": "NOVARTIS CORPORATION POLITICAL ACTION COMMITTEE",
    "connected_org": "NOVARTIS CORPORATION",
@@ -1150,6 +1156,12 @@
    "total": 3000.0
   },
   {
+   "committee_id": "C00880062",
+   "name": "ELECT DEMS NOW PAC",
+   "connected_org": null,
+   "total": 3000.0
+  },
+  {
    "committee_id": "C00089136",
    "name": "ALTRIA GROUP,  INC. POLITICAL ACTION COMMITTEE (ALTRIAPAC)",
    "connected_org": "ALTRIA GROUP, INC.",
@@ -1168,27 +1180,27 @@
    "total": 3000.0
   },
   {
-   "committee_id": "C00880062",
-   "name": "ELECT DEMS NOW PAC",
-   "connected_org": null,
-   "total": 3000.0
-  },
-  {
    "committee_id": "C00004812",
    "name": "MORTGAGE BANKERS ASSOCIATION POLITICAL ACTION COMMITTEE (MORPAC)",
    "connected_org": "MORTGAGE BANKERS ASSOCIATION",
    "total": 3000.0
   },
   {
-   "committee_id": "C00894881",
-   "name": "DEMOCRATS WIN FUND",
-   "connected_org": "DEMOCRATS WIN FUND ACTION",
+   "committee_id": "C00040725",
+   "name": "INTERNATIONAL FRESH PRODUCE ASSOCIATION FRESH POLITICAL ACTION COMMITTEE (FRESH PAC)",
+   "connected_org": "INTERNATIONAL FRESH PRODUCE ASSOCIATION",
    "total": 3000.0
   },
   {
    "committee_id": "C00107128",
    "name": "NATIONAL TREASURY EMPLOYEES UNION POLITICAL ACTION COMMITTEE",
    "connected_org": null,
+   "total": 3000.0
+  },
+  {
+   "committee_id": "C00894881",
+   "name": "DEMOCRATS WIN FUND",
+   "connected_org": "DEMOCRATS WIN FUND ACTION",
    "total": 3000.0
   },
   {
@@ -1270,14 +1282,14 @@
    "total": 2500.0
   },
   {
-   "committee_id": "C00562330",
-   "name": "MAKING A REAL CHANGE PAC",
+   "committee_id": "C00235036",
+   "name": "ZURICH HOLDING COMPANY OF AMERICA, INC. COMMITTEE FOR GOOD GOVERNMENT (Z-PAC, ZURICH PAC)",
    "connected_org": null,
    "total": 2500.0
   },
   {
-   "committee_id": "C00235036",
-   "name": "ZURICH HOLDING COMPANY OF AMERICA, INC. COMMITTEE FOR GOOD GOVERNMENT (Z-PAC, ZURICH PAC)",
+   "committee_id": "C00562330",
+   "name": "MAKING A REAL CHANGE PAC",
    "connected_org": null,
    "total": 2500.0
   },
@@ -1357,6 +1369,12 @@
    "committee_id": "C00508127",
    "name": "NOVOLEX HOLDINGS, LLC RESPONSIBLE GOVERNMENT FUND (NOVOLEX PAC)",
    "connected_org": "NOVOLEX HOLDINGS, LLC",
+   "total": 2500.0
+  },
+  {
+   "committee_id": "C00077701",
+   "name": "THE KRAFT HEINZ COMPANY POLITICAL ACTION COMMITTEE (KRAFTHEINZPAC)",
+   "connected_org": null,
    "total": 2500.0
   },
   {
@@ -1504,15 +1522,15 @@
    "total": 2000.0
   },
   {
-   "committee_id": "C00708636",
-   "name": "HOULAPAC",
-   "connected_org": "HOULAHAN",
-   "total": 2000.0
-  },
-  {
    "committee_id": "C00274431",
    "name": "UNITEDHEALTH GROUP INCORPORATED PAC (UNITEDHEALTH GROUP PAC)",
    "connected_org": "UNITEDHEALTH GROUP INCORPORATED",
+   "total": 2000.0
+  },
+  {
+   "committee_id": "C00708636",
+   "name": "HOULAPAC",
+   "connected_org": "HOULAHAN",
    "total": 2000.0
   },
   {
@@ -1570,15 +1588,15 @@
    "total": 2000.0
   },
   {
-   "committee_id": "C00008474",
-   "name": "CITIGROUP INC. PAC - FEDERAL (CITI PAC - FEDERAL)",
-   "connected_org": "CITIGROUP INC.",
-   "total": 2000.0
-  },
-  {
    "committee_id": "C00010470",
    "name": "UNION PACIFIC CORP. FUND FOR EFFECTIVE GOVERNMENT",
    "connected_org": "UNION PACIFIC CORP.",
+   "total": 2000.0
+  },
+  {
+   "committee_id": "C00008474",
+   "name": "CITIGROUP INC. PAC - FEDERAL (CITI PAC - FEDERAL)",
+   "connected_org": "CITIGROUP INC.",
    "total": 2000.0
   },
   {
@@ -1642,12 +1660,6 @@
    "total": 2000.0
   },
   {
-   "committee_id": "C00040725",
-   "name": "INTERNATIONAL FRESH PRODUCE ASSOCIATION FRESH POLITICAL ACTION COMMITTEE (FRESH PAC)",
-   "connected_org": "INTERNATIONAL FRESH PRODUCE ASSOCIATION",
-   "total": 2000.0
-  },
-  {
    "committee_id": "C00166348",
    "name": "SOUTHERN MINNESOTA BEET SUGAR COOPERATIVE POLITICAL ACTION COMMITTEE",
    "connected_org": "SOUTHERN MINNESOTA BEET SUGAR COOPERATIVE",
@@ -1678,12 +1690,6 @@
    "total": 2000.0
   },
   {
-   "committee_id": "C00082040",
-   "name": "CHAMBER OF COMMERCE OF THE UNITED STATES OF AMERICA PAC (US CHAMBER PAC)",
-   "connected_org": "CHAMBER OF COMMERCE OF THE UNITED STATES OF AMERICA",
-   "total": 2000.0
-  },
-  {
    "committee_id": "C00118208",
    "name": "AMERICAN ROAD & TRANSPORTATION BUILDERS ASSOCIATION PAC",
    "connected_org": "AMERICAN ROAD AND TRANSPORTATION BUILDERS ASSOC. (ARTBA)",
@@ -1693,6 +1699,12 @@
    "committee_id": "C00667360",
    "name": "TOGETHER WE RISE",
    "connected_org": null,
+   "total": 2000.0
+  },
+  {
+   "committee_id": "C00400929",
+   "name": "CENCORA, INC. PAC",
+   "connected_org": "CENCORA, INC.",
    "total": 2000.0
   },
   {
@@ -1822,15 +1834,15 @@
    "total": 1000.0
   },
   {
-   "committee_id": "C00786822",
-   "name": "MAXWELL ALEJANDRO FROST FOR CONGRESS",
-   "connected_org": "MADSOUL VICTORY FUND",
-   "total": 1000.0
-  },
-  {
    "committee_id": "C00503680",
    "name": "CROP INSURANCE PROFESSIONALS ASSOCIATION PAC-CIPA PAC",
    "connected_org": null,
+   "total": 1000.0
+  },
+  {
+   "committee_id": "C00139964",
+   "name": "NATIONAL ASSOCIATION OF WHEAT GROWERS POLITICAL ACTION COMMITTEE (WHEATPAC)",
+   "connected_org": "NONE",
    "total": 1000.0
   },
   {
@@ -1846,9 +1858,9 @@
    "total": 1000.0
   },
   {
-   "committee_id": "C00139964",
-   "name": "NATIONAL ASSOCIATION OF WHEAT GROWERS POLITICAL ACTION COMMITTEE (WHEATPAC)",
-   "connected_org": "NONE",
+   "committee_id": "C00786822",
+   "name": "MAXWELL ALEJANDRO FROST FOR CONGRESS",
+   "connected_org": "MADSOUL VICTORY FUND",
    "total": 1000.0
   },
   {
@@ -2020,15 +2032,15 @@
    "total": 1000.0
   },
   {
-   "committee_id": "C00787945",
-   "name": "BLUEWAVEAMERICA",
-   "connected_org": null,
-   "total": 1000.0
-  },
-  {
    "committee_id": "C00199711",
    "name": "HEALTH CARE SERVICE CORPORATION EMPLOYEES' POLITICAL ACTION COMMITTEE",
    "connected_org": "HEALTH CARE SERVICE CORPORATION",
+   "total": 1000.0
+  },
+  {
+   "committee_id": "C00787945",
+   "name": "BLUEWAVEAMERICA",
+   "connected_org": null,
    "total": 1000.0
   },
   {
@@ -2080,21 +2092,9 @@
    "total": 1000.0
   },
   {
-   "committee_id": "C00913012",
-   "name": "DEMOCRATIC ACTION NETWORK",
-   "connected_org": "NONE",
-   "total": 1000.0
-  },
-  {
    "committee_id": "C00384354",
    "name": "MICHIGAN SUGAR COMPANY GROWERS POLITICAL ACTION COMMITTEE",
    "connected_org": "MICHIGAN SUGAR COMPANY GROWERS ASSOCIATION",
-   "total": 1000.0
-  },
-  {
-   "committee_id": "C00085316",
-   "name": "THE CIGNA GROUP EMPLOYEE POLITICAL ACTION COMMITTEE",
-   "connected_org": "THE CIGNA GROUP",
    "total": 1000.0
   },
   {
@@ -2125,6 +2125,18 @@
    "committee_id": "C00710848",
    "name": "DMFI PAC",
    "connected_org": "JEWISH DEMOCRACY PROJECT",
+   "total": 1000.0
+  },
+  {
+   "committee_id": "C00913012",
+   "name": "DEMOCRATIC ACTION NETWORK",
+   "connected_org": "NONE",
+   "total": 1000.0
+  },
+  {
+   "committee_id": "C00085316",
+   "name": "THE CIGNA GROUP EMPLOYEE POLITICAL ACTION COMMITTEE",
+   "connected_org": "THE CIGNA GROUP",
    "total": 1000.0
   },
   {
@@ -2434,6 +2446,12 @@
    "total": 1000.0
   },
   {
+   "committee_id": "C00431932",
+   "name": "OVINTIV USA INC. PAC",
+   "connected_org": "OVINTIV USA INC.",
+   "total": 1000.0
+  },
+  {
    "committee_id": "C00415026",
    "name": "AMERICAN FUELS AND PETROCHEMICAL MANUFACTURERS ASSOCIATION POLITICAL ACTION COMMITTEE (AFPMPAC)",
    "connected_org": "AMERICAN FUELS AND PETROCHEMICAL MANUFACTURERS ASSOCIATION",
@@ -2455,12 +2473,6 @@
    "committee_id": "C00717900",
    "name": "PTC THERAPEUTICS, INC. POLITICAL ACTION COMMITTEE (PTC-PAC)",
    "connected_org": "PTC THERAPEUTICS, INC.",
-   "total": 1000.0
-  },
-  {
-   "committee_id": "C00400929",
-   "name": "CENCORA, INC. PAC",
-   "connected_org": "CENCORA, INC.",
    "total": 1000.0
   },
   {
@@ -2548,12 +2560,6 @@
    "total": 1000.0
   },
   {
-   "committee_id": "C00500421",
-   "name": "BONAMICI FOR CONGRESS",
-   "connected_org": "NONE",
-   "total": 1000.0
-  },
-  {
    "committee_id": "C00823773",
    "name": "JUSTICE LEAGUE PAC",
    "connected_org": null,
@@ -2593,6 +2599,12 @@
    "committee_id": "C00652859",
    "name": "NEW DEMOCRACY FUND",
    "connected_org": null,
+   "total": 1000.0
+  },
+  {
+   "committee_id": "C00500421",
+   "name": "BONAMICI FOR CONGRESS",
+   "connected_org": "NONE",
    "total": 1000.0
   },
   {
@@ -2671,11 +2683,11 @@
  "pac_by_type": [
   {
    "type": "Corporate PACs",
-   "total": 396629.0
+   "total": 401129.0
   },
   {
    "type": "Trade association PACs",
-   "total": 297000.0
+   "total": 305500.0
   },
   {
    "type": "Leadership PACs (run by other politicians)",
@@ -2683,7 +2695,7 @@
   },
   {
    "type": "Other PACs",
-   "total": 214934.0
+   "total": 215934.0
   },
   {
    "type": "Labor union PACs",
@@ -2703,12 +2715,12 @@
   },
   {
    "type": "Party committees",
-   "total": 3012.0
+   "total": 6287.0
   }
  ],
  "outside_spending": {
-  "support_total": 28063.0,
-  "oppose_total": 2917506.0,
+  "support_total": 27037.0,
+  "oppose_total": 2927969.0,
   "spenders": [
    {
     "committee_id": "C00504530",
@@ -2725,14 +2737,20 @@
    {
     "committee_id": "C90018904",
     "name": "THE CONSERVATIVE CAUCUS DBA AMERICANS FOR CONSTITUTIONAL LIBERTY",
-    "support": 1026.0,
-    "oppose": 29465.0
+    "support": 0.0,
+    "oppose": 24032.0
    },
    {
     "committee_id": "C00800995",
     "name": "DEMOCRATIC MESSAGING PROJECT",
     "support": 20300.0,
     "oppose": 0.0
+   },
+   {
+    "committee_id": "C00892471",
+    "name": "MAGA INC.",
+    "support": 0.0,
+    "oppose": 15896.0
    },
    {
     "committee_id": "C00909465",

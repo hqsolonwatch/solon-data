@@ -160,6 +160,12 @@
    "total": 6000.0
   },
   {
+   "committee_id": "C00073056",
+   "name": "MASTERS, MATES AND PILOTS POLITICAL CONTRIBUTION FUND",
+   "connected_org": "MASTERS, MATES AND PILOTS POLITICAL CONTRIBUTION FUND",
+   "total": 5841.0
+  },
+  {
    "committee_id": "C00142711",
    "name": "THE BOEING COMPANY PAC",
    "connected_org": "THE BOEING COMPANY",
@@ -358,15 +364,15 @@
    "total": 4000.0
   },
   {
-   "committee_id": "C00035451",
-   "name": "AIR LINE PILOTS ASSOCIATION PAC",
-   "connected_org": "AIR LINE PILOTS ASSOCIATION",
-   "total": 3500.0
-  },
-  {
    "committee_id": "C00279380",
    "name": "DISTRICT NO. 1-PCD, MARINE ENGINEERS' BENEFICIAL ASSOC. - POLITICAL ACTION FUND (MEBA-PAF)",
    "connected_org": "DISTRICT NO.1-PCD, MEBA (MARINE ENGINEERS' BENEFICIAL ASSOCIATION)",
+   "total": 3500.0
+  },
+  {
+   "committee_id": "C00035451",
+   "name": "AIR LINE PILOTS ASSOCIATION PAC",
+   "connected_org": "AIR LINE PILOTS ASSOCIATION",
    "total": 3500.0
   },
   {
@@ -400,12 +406,6 @@
    "total": 3500.0
   },
   {
-   "committee_id": "C00073056",
-   "name": "MASTERS, MATES AND PILOTS POLITICAL CONTRIBUTION FUND",
-   "connected_org": "MASTERS, MATES AND PILOTS POLITICAL CONTRIBUTION FUND",
-   "total": 3341.0
-  },
-  {
    "committee_id": "C00252940",
    "name": "LEAGUE OF CONSERVATION VOTERS ACTION FUND",
    "connected_org": "LEAGUE OF CONSERVATION VOTERS, INC",
@@ -427,6 +427,12 @@
    "committee_id": "C00008268",
    "name": "TRANSPORT WORKERS UNION OF AMERICA POLITICAL CONTRIBUTIONS COMMITTEE",
    "connected_org": "TRANSPORT WORKERS UNION OF AMERICA",
+   "total": 3000.0
+  },
+  {
+   "committee_id": "C00163832",
+   "name": "CSX CORPORATION GOOD GOVERNMENT FUND",
+   "connected_org": "CSX CORPORATION",
    "total": 3000.0
   },
   {
@@ -562,6 +568,12 @@
    "total": 2500.0
   },
   {
+   "committee_id": "C00410407",
+   "name": "EDJ HOLDING COMPANY, INC. POLITICAL ACTION COMMITTEE (EDWARD JONES PAC)",
+   "connected_org": "EDJ HOLDING COMPANY, INC.",
+   "total": 2500.0
+  },
+  {
    "committee_id": "C00488262",
    "name": "NETJETS ASSOCIATION OF SHARED AIRCRAFT PILOTS PAC; NJASAP PAC",
    "connected_org": null,
@@ -643,6 +655,12 @@
    "committee_id": "C00763623",
    "name": "ANDURIL INDUSTRIES, INC. POLITICAL ACTION COMMITTEE (ANDURIL PAC)",
    "connected_org": "ANDURIL INDUSTRIES, INC.",
+   "total": 2000.0
+  },
+  {
+   "committee_id": "C00888743",
+   "name": "TOMORROW PAC",
+   "connected_org": null,
    "total": 2000.0
   },
   {
@@ -730,12 +748,6 @@
    "total": 1000.0
   },
   {
-   "committee_id": "C00163832",
-   "name": "CSX CORPORATION GOOD GOVERNMENT FUND",
-   "connected_org": "CSX CORPORATION",
-   "total": 1000.0
-  },
-  {
    "committee_id": "C00664318",
    "name": "DEMOCRACY SUMMER LEADERSHIP PAC",
    "connected_org": "RASKIN",
@@ -814,15 +826,15 @@
    "total": 1000.0
   },
   {
-   "committee_id": "C00913012",
-   "name": "DEMOCRATIC ACTION NETWORK",
-   "connected_org": "NONE",
-   "total": 1000.0
-  },
-  {
    "committee_id": "C00286922",
    "name": "CAREFIRST BLUECROSS BLUESHIELD ASSOCIATES FEDERAL PAC",
    "connected_org": "CAREFIRST BLUECROSS BLUESHIELD ASSOCIATES",
+   "total": 1000.0
+  },
+  {
+   "committee_id": "C00913012",
+   "name": "DEMOCRATIC ACTION NETWORK",
+   "connected_org": "NONE",
    "total": 1000.0
   },
   {
@@ -922,9 +934,27 @@
    "total": 1000.0
   },
   {
+   "committee_id": "C00008474",
+   "name": "CITIGROUP INC. PAC - FEDERAL (CITI PAC - FEDERAL)",
+   "connected_org": "CITIGROUP INC.",
+   "total": 1000.0
+  },
+  {
    "committee_id": "C00147066",
    "name": "AMERICAN COUNCIL OF LIFE INSURERS POLITICAL ACTION COMMITTEE",
    "connected_org": "AMERICAN COUNCIL OF LIFE INSURERS",
+   "total": 1000.0
+  },
+  {
+   "committee_id": "C00300418",
+   "name": "SCIENCE APPLICATIONS INTERNATIONAL CORPORATION VOLUNTARY POLITICAL ACTION COMMITTEE",
+   "connected_org": "SCIENCE APPLICATIONS INTERNATIONAL CORPORATION",
+   "total": 1000.0
+  },
+  {
+   "committee_id": "C00081414",
+   "name": "AMERICAN SUGAR CANE LEAGUE OF USA, INC PAC",
+   "connected_org": "AMERICAN SUGAR CANE LEAGUE OF USA, INC",
    "total": 1000.0
   },
   {
@@ -1039,19 +1069,19 @@
  "pac_by_type": [
   {
    "type": "Corporate PACs",
-   "total": 231000.0
+   "total": 237500.0
   },
   {
    "type": "Labor union PACs",
-   "total": 141341.0
+   "total": 143841.0
   },
   {
    "type": "Other PACs",
-   "total": 51500.0
+   "total": 53500.0
   },
   {
    "type": "Membership group PACs",
-   "total": 50621.0
+   "total": 51621.0
   },
   {
    "type": "Trade association PACs",

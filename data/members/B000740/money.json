@@ -46,15 +46,21 @@
    "total": 10000.0
   },
   {
-   "committee_id": "C00109546",
-   "name": "VALERO ENERGY CORPORATION POLITICAL ACTION COMMITTEE",
-   "connected_org": "VALERO ENERGY CORPORATION",
-   "total": 10000.0
-  },
-  {
    "committee_id": "C00346353",
    "name": "CRH AMERICAS, INC. PAC",
    "connected_org": "CRH AMERICAS, INC.",
+   "total": 10000.0
+  },
+  {
+   "committee_id": "C00639229",
+   "name": "AMERICAN REVIVAL PAC",
+   "connected_org": null,
+   "total": 10000.0
+  },
+  {
+   "committee_id": "C00147173",
+   "name": "WINE AND SPIRITS WHOLESALERS OF AMERICA, INC. POLITICAL ACTION COMMITTEE",
+   "connected_org": "WINE & SPIRITS WHOLESALERS OF AMERICA",
    "total": 10000.0
   },
   {
@@ -70,9 +76,9 @@
    "total": 10000.0
   },
   {
-   "committee_id": "C00147173",
-   "name": "WINE AND SPIRITS WHOLESALERS OF AMERICA, INC. POLITICAL ACTION COMMITTEE",
-   "connected_org": "WINE & SPIRITS WHOLESALERS OF AMERICA",
+   "committee_id": "C00109546",
+   "name": "VALERO ENERGY CORPORATION POLITICAL ACTION COMMITTEE",
+   "connected_org": "VALERO ENERGY CORPORATION",
    "total": 10000.0
   },
   {
@@ -94,15 +100,15 @@
    "total": 10000.0
   },
   {
-   "committee_id": "C00030718",
-   "name": "NATIONAL ASSOCIATION OF REALTORS POLITICAL ACTION COMMITTEE",
-   "connected_org": "NATIONAL ASSOCIATION OF REALTORS",
-   "total": 10000.0
-  },
-  {
    "committee_id": "C00004275",
    "name": "AMERICAN BANKERS ASSOCIATION PAC (BANKPAC)",
    "connected_org": "AMERICAN BANKERS ASSOCIATION (ABA)",
+   "total": 10000.0
+  },
+  {
+   "committee_id": "C00030718",
+   "name": "NATIONAL ASSOCIATION OF REALTORS POLITICAL ACTION COMMITTEE",
+   "connected_org": "NATIONAL ASSOCIATION OF REALTORS",
    "total": 10000.0
   },
   {
@@ -184,15 +190,15 @@
    "total": 10000.0
   },
   {
-   "committee_id": "C00007880",
-   "name": "AMERICA'S CREDIT UNIONS PAC",
-   "connected_org": "AMERICA'S CREDIT UNIONS",
-   "total": 10000.0
-  },
-  {
    "committee_id": "C00369751",
    "name": "DELL TECHNOLOGIES, INC. POLITICAL ACTION COMMITTEE",
    "connected_org": null,
+   "total": 10000.0
+  },
+  {
+   "committee_id": "C00007880",
+   "name": "AMERICA'S CREDIT UNIONS PAC",
+   "connected_org": "AMERICA'S CREDIT UNIONS",
    "total": 10000.0
   },
   {
@@ -217,6 +223,12 @@
    "committee_id": "C00404392",
    "name": "CONSERVATIVE OPPORTUNITY LEADERSHIP AND ENTERPRISE PAC",
    "connected_org": "COLE COMBINED COMMITTEE",
+   "total": 10000.0
+  },
+  {
+   "committee_id": "C00623512",
+   "name": "IN THE ARENA PAC",
+   "connected_org": "TEAM HILL",
    "total": 10000.0
   },
   {
@@ -313,12 +325,6 @@
    "committee_id": "C00388827",
    "name": "ROCKET LIMITED PARTNERSHIP PAC (ROCKET PAC)",
    "connected_org": "ROCKET LIMITED PARTNERSHIP",
-   "total": 7500.0
-  },
-  {
-   "committee_id": "C00623512",
-   "name": "IN THE ARENA PAC",
-   "connected_org": "TEAM HILL",
    "total": 7500.0
   },
   {
@@ -433,12 +439,6 @@
    "committee_id": "C00336743",
    "name": "ASIAN AMERICAN HOTEL OWNERS ASSOCIATION PAC (AAHOA PAC)",
    "connected_org": "ASIAN AMERICAN HOTEL OWNERS ASSOCIATION",
-   "total": 5000.0
-  },
-  {
-   "committee_id": "C00639229",
-   "name": "AMERICAN REVIVAL PAC",
-   "connected_org": null,
    "total": 5000.0
   },
   {
@@ -802,6 +802,12 @@
    "total": 3500.0
   },
   {
+   "committee_id": "C00749481",
+   "name": "RAPTOR PAC",
+   "connected_org": "PFLUGER VICTORY FUND",
+   "total": 3500.0
+  },
+  {
    "committee_id": "C00410720",
    "name": "FEDERAL HOME LOAN BANK OF TOPEKA PAC",
    "connected_org": "FEDERAL HOME LOAN BANK OF TOPEKA",
@@ -1096,6 +1102,12 @@
    "total": 2500.0
   },
   {
+   "committee_id": "C00012468",
+   "name": "THE COCA-COLA COMPANY NONPARTISAN COMMITTEE FOR GOOD GOVERNMENT",
+   "connected_org": "THE COCA-COLA COMPANY",
+   "total": 2500.0
+  },
+  {
    "committee_id": "C00429662",
    "name": "ENBRIDGE (U.S.) INC. POLITICAL ACTION COMMITTEE (ENBRIDGE PAC)",
    "connected_org": "ENBRIDGE (U.S.) INC.",
@@ -1156,15 +1168,15 @@
    "total": 2000.0
   },
   {
-   "committee_id": "C00431858",
-   "name": "STEPTOE LLP POLITICAL ACTION COMMITTEE",
-   "connected_org": "NONE",
-   "total": 2000.0
-  },
-  {
    "committee_id": "C00608695",
    "name": "MIKE JOHNSON FOR LOUISIANA",
    "connected_org": "JOHNSON LEADERSHIP FUND",
+   "total": 2000.0
+  },
+  {
+   "committee_id": "C00431858",
+   "name": "STEPTOE LLP POLITICAL ACTION COMMITTEE",
+   "connected_org": "NONE",
    "total": 2000.0
   },
   {
@@ -1384,12 +1396,6 @@
    "total": 2000.0
   },
   {
-   "committee_id": "C00416594",
-   "name": "JIM JORDAN FOR CONGRESS",
-   "connected_org": "BUCKEYE VICTORY FUND",
-   "total": 2000.0
-  },
-  {
    "committee_id": "C00346726",
    "name": "FIRST AMERICAN FINANCIAL CORPORATION PAC",
    "connected_org": null,
@@ -1399,6 +1405,12 @@
    "committee_id": "C00351924",
    "name": "BOK FINANCIAL CORPORATION POLITICAL ACTION COMMITTEE",
    "connected_org": "BOK FINANCIAL CORP.",
+   "total": 2000.0
+  },
+  {
+   "committee_id": "C00416594",
+   "name": "JIM JORDAN FOR CONGRESS",
+   "connected_org": "BUCKEYE VICTORY FUND",
    "total": 2000.0
   },
   {
@@ -1486,14 +1498,14 @@
    "total": 1000.0
   },
   {
-   "committee_id": "C00682617",
-   "name": "NATIONAL PECAN FEDERATION INC. POLITICAL ACTION COMMITTEE (PECAN PAC)",
+   "committee_id": "C00254847",
+   "name": "WESTERN PEANUT GROWERS ASSOCIATION, INC. POLITICAL ACTION COMMITTEE",
    "connected_org": null,
    "total": 1000.0
   },
   {
-   "committee_id": "C00254847",
-   "name": "WESTERN PEANUT GROWERS ASSOCIATION, INC. POLITICAL ACTION COMMITTEE",
+   "committee_id": "C00682617",
+   "name": "NATIONAL PECAN FEDERATION INC. POLITICAL ACTION COMMITTEE (PECAN PAC)",
    "connected_org": null,
    "total": 1000.0
   },
@@ -1531,12 +1543,6 @@
    "committee_id": "C00421230",
    "name": "AIRBUS AMERICAS, INC. POLITICAL ACTION COMMITTEE",
    "connected_org": "AIRBUS AMERICAS, INC.",
-   "total": 1000.0
-  },
-  {
-   "committee_id": "C00749481",
-   "name": "RAPTOR PAC",
-   "connected_org": "PFLUGER VICTORY FUND",
    "total": 1000.0
   },
   {
@@ -1786,6 +1792,12 @@
    "total": 1000.0
   },
   {
+   "committee_id": "C00165589",
+   "name": "HUNTINGTON BANCSHARES INC. POLITICAL ACTION COMMITTEE  (HBI-PAC)",
+   "connected_org": "HUNTINGTON BANCSHARES INC.",
+   "total": 1000.0
+  },
+  {
    "committee_id": "C00902783",
    "name": "FLIGHTSAFETY INTERNATIONAL INC. PAC",
    "connected_org": "BNSF RAILWAY COMPANY RAILPAC (BNSF RAILPAC)",
@@ -1885,7 +1897,7 @@
  "pac_by_type": [
   {
    "type": "Corporate PACs",
-   "total": 605000.0
+   "total": 608500.0
   },
   {
    "type": "Trade association PACs",
@@ -1897,11 +1909,11 @@
   },
   {
    "type": "Other PACs",
-   "total": 73250.0
+   "total": 78250.0
   },
   {
    "type": "Leadership PACs (run by other politicians)",
-   "total": 70000.0
+   "total": 75000.0
   },
   {
    "type": "Labor union PACs",

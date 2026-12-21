@@ -124,6 +124,12 @@
    "total": 2500.0
   },
   {
+   "committee_id": "C00396895",
+   "name": "GILEAD SCIENCES INC HEALTHCARE POLICY PAC",
+   "connected_org": "GILEAD SCIENCES, INC.",
+   "total": 2500.0
+  },
+  {
    "committee_id": "C00284885",
    "name": "THE HOME DEPOT INC. POLITICAL ACTION COMMITTEE",
    "connected_org": "THE HOME DEPOT INC.",
@@ -160,6 +166,18 @@
    "total": 2500.0
   },
   {
+   "committee_id": "C00078451",
+   "name": "GENERAL DYNAMICS CORPORATION POLITICAL ACTION COMMITTEE (GENERAL DYNAMICS EMPLOYEE PAC)",
+   "connected_org": "GENERAL DYNAMICS CORPORATION",
+   "total": 2000.0
+  },
+  {
+   "committee_id": "C00281212",
+   "name": "BAE SYSTEMS INC. POLITICAL ACTION COMMITTEE (BAE SYSTEMS USA PAC)",
+   "connected_org": "BAE SYSTEMS",
+   "total": 2000.0
+  },
+  {
    "committee_id": "C00002972",
    "name": "NATIONAL RURAL ELECTRIC COOPERATIVE ASSOCIATION AMERICA'S ELECTRIC COOPERATIVES PAC",
    "connected_org": "NATIONAL RURAL ELECTRIC COOPERATIVE ASSOCIATION (NRECA)",
@@ -169,6 +187,12 @@
    "committee_id": "C00093054",
    "name": "WALMART INC. PAC FOR RESPONSIBLE GOVERNMENT",
    "connected_org": "WALMART INC.",
+   "total": 2000.0
+  },
+  {
+   "committee_id": "C00888743",
+   "name": "TOMORROW PAC",
+   "connected_org": null,
    "total": 2000.0
   },
   {
@@ -188,18 +212,6 @@
    "name": "AMERICANS FOR RESPONSIBLE INNOVATION LTD. POLITICAL ACTION COMMITTEE (ARI PAC)",
    "connected_org": null,
    "total": 1500.0
-  },
-  {
-   "committee_id": "C00078451",
-   "name": "GENERAL DYNAMICS CORPORATION POLITICAL ACTION COMMITTEE (GENERAL DYNAMICS EMPLOYEE PAC)",
-   "connected_org": "GENERAL DYNAMICS CORPORATION",
-   "total": 1000.0
-  },
-  {
-   "committee_id": "C00281212",
-   "name": "BAE SYSTEMS INC. POLITICAL ACTION COMMITTEE (BAE SYSTEMS USA PAC)",
-   "connected_org": "BAE SYSTEMS",
-   "total": 1000.0
   },
   {
    "committee_id": "C00286922",
@@ -247,12 +259,6 @@
    "committee_id": "C00466094",
    "name": "FGS GLOBAL (US) LLC POLITICAL ACTION COMMITTEE",
    "connected_org": null,
-   "total": 1000.0
-  },
-  {
-   "committee_id": "C00114132",
-   "name": "AMERICAN VETERINARY MEDICAL ASSOCIATION POLITICAL ACTION COMMITTEE",
-   "connected_org": "AMERICAN VETERINARY MEDICAL ASSOCIATION",
    "total": 1000.0
   },
   {
@@ -304,6 +310,12 @@
    "total": 1000.0
   },
   {
+   "committee_id": "C00114132",
+   "name": "AMERICAN VETERINARY MEDICAL ASSOCIATION POLITICAL ACTION COMMITTEE",
+   "connected_org": "AMERICAN VETERINARY MEDICAL ASSOCIATION",
+   "total": 1000.0
+  },
+  {
    "committee_id": "C00113241",
    "name": "NATIONAL APARTMENT ASSOCIATION POLITICAL ACTION COMMITTEE",
    "connected_org": "NATIONAL APARTMENT ASSOCIATION",
@@ -337,7 +349,7 @@
  "pac_by_type": [
   {
    "type": "Corporate PACs",
-   "total": 56000.0
+   "total": 60500.0
   },
   {
    "type": "Labor union PACs",
@@ -345,7 +357,7 @@
   },
   {
    "type": "Other PACs",
-   "total": 15750.0
+   "total": 17750.0
   },
   {
    "type": "Membership group PACs",

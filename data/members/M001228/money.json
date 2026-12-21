@@ -118,6 +118,12 @@
    "total": 10000.0
   },
   {
+   "committee_id": "C00104802",
+   "name": "DELTA AIR LINES PAC",
+   "connected_org": "DELTA AIRLINES",
+   "total": 10000.0
+  },
+  {
    "committee_id": "C00404392",
    "name": "CONSERVATIVE OPPORTUNITY LEADERSHIP AND ENTERPRISE PAC",
    "connected_org": "COLE COMBINED COMMITTEE",
@@ -268,6 +274,12 @@
    "total": 5000.0
   },
   {
+   "committee_id": "C00300418",
+   "name": "SCIENCE APPLICATIONS INTERNATIONAL CORPORATION VOLUNTARY POLITICAL ACTION COMMITTEE",
+   "connected_org": "SCIENCE APPLICATIONS INTERNATIONAL CORPORATION",
+   "total": 5000.0
+  },
+  {
    "committee_id": "C00142711",
    "name": "THE BOEING COMPANY PAC",
    "connected_org": "THE BOEING COMPANY",
@@ -313,12 +325,6 @@
    "committee_id": "C00607721",
    "name": "LAND OF OPPORTUNITY PAC",
    "connected_org": "WESTERMAN VICTORY FUND",
-   "total": 5000.0
-  },
-  {
-   "committee_id": "C00104802",
-   "name": "DELTA AIR LINES PAC",
-   "connected_org": "DELTA AIRLINES",
    "total": 5000.0
   },
   {
@@ -550,12 +556,6 @@
    "total": 3000.0
   },
   {
-   "committee_id": "C00300418",
-   "name": "SCIENCE APPLICATIONS INTERNATIONAL CORPORATION VOLUNTARY POLITICAL ACTION COMMITTEE",
-   "connected_org": "SCIENCE APPLICATIONS INTERNATIONAL CORPORATION",
-   "total": 2500.0
-  },
-  {
    "committee_id": "C00004275",
    "name": "AMERICAN BANKERS ASSOCIATION PAC (BANKPAC)",
    "connected_org": "AMERICAN BANKERS ASSOCIATION (ABA)",
@@ -577,6 +577,12 @@
    "committee_id": "C00336743",
    "name": "ASIAN AMERICAN HOTEL OWNERS ASSOCIATION PAC (AAHOA PAC)",
    "connected_org": "ASIAN AMERICAN HOTEL OWNERS ASSOCIATION",
+   "total": 2500.0
+  },
+  {
+   "committee_id": "C00010421",
+   "name": "ASSOCIATED BUILDERS AND CONTRACTORS, INC. POLITICAL ACTION COMMITTEE (ABC PAC)",
+   "connected_org": null,
    "total": 2500.0
   },
   {
@@ -820,12 +826,6 @@
    "total": 2000.0
   },
   {
-   "committee_id": "C00848333",
-   "name": "JEFF HURD FOR CONGRESS",
-   "connected_org": "COLORADO RED WAVE VICTORY FUND",
-   "total": 2000.0
-  },
-  {
    "committee_id": "C00827881",
    "name": "CIRCLE THE WAGONS PAC",
    "connected_org": "LANGWORTHY",
@@ -865,6 +865,12 @@
    "committee_id": "C00864488",
    "name": "MIKE KENNEDY FOR UTAH",
    "connected_org": "MIKE KENNEDY VICTORY FUND",
+   "total": 2000.0
+  },
+  {
+   "committee_id": "C00848333",
+   "name": "JEFF HURD FOR CONGRESS",
+   "connected_org": "COLORADO RED WAVE VICTORY FUND",
    "total": 2000.0
   },
   {
@@ -1234,12 +1240,6 @@
    "total": 500.0
   },
   {
-   "committee_id": "C00010421",
-   "name": "ASSOCIATED BUILDERS AND CONTRACTORS, INC. POLITICAL ACTION COMMITTEE (ABC PAC)",
-   "connected_org": null,
-   "total": 0.0
-  },
-  {
    "committee_id": "C00563072",
    "name": "COEUR MINING, INC. PAC",
    "connected_org": "COEUR MINING, INC.",
@@ -1255,7 +1255,7 @@
  "pac_by_type": [
   {
    "type": "Corporate PACs",
-   "total": 251000.0
+   "total": 258500.0
   },
   {
    "type": "Leadership PACs (run by other politicians)",
@@ -1263,7 +1263,7 @@
   },
   {
    "type": "Trade association PACs",
-   "total": 140075.0
+   "total": 142575.0
   },
   {
    "type": "Membership group PACs",

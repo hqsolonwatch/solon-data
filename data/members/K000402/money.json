@@ -118,15 +118,15 @@
    "total": 10000.0
   },
   {
-   "committee_id": "C00001016",
-   "name": "CARPENTERS LEGISLATIVE IMPROVEMENT COMMITTEE UNITED BROTHERHOOD OF CARPENTERS AND JOINERS",
-   "connected_org": "UNITED BROTHERHOOD OF CARPENTERS AND JOINERS OF AMERICA",
-   "total": 10000.0
-  },
-  {
    "committee_id": "C00383950",
    "name": "NATIONAL ELEVATOR CONSTRUCTORS PAC/ INTN'L  UNION OF ELEVATOR CONSTRUCTORS (NEC PAC)",
    "connected_org": "INT'L UNION OF ELEVATOR CONSTRUCTORS",
+   "total": 10000.0
+  },
+  {
+   "committee_id": "C00001016",
+   "name": "CARPENTERS LEGISLATIVE IMPROVEMENT COMMITTEE UNITED BROTHERHOOD OF CARPENTERS AND JOINERS",
+   "connected_org": "UNITED BROTHERHOOD OF CARPENTERS AND JOINERS OF AMERICA",
    "total": 10000.0
   },
   {
@@ -174,6 +174,12 @@
   {
    "committee_id": "C00235036",
    "name": "ZURICH HOLDING COMPANY OF AMERICA, INC. COMMITTEE FOR GOOD GOVERNMENT (Z-PAC, ZURICH PAC)",
+   "connected_org": null,
+   "total": 7500.0
+  },
+  {
+   "committee_id": "C00089086",
+   "name": "THE AMERICAN OCCUPATIONAL THERAPY ASSOCIATION, INC. POLITICAL ACTION COMMITTEE (AOTPAC)",
    "connected_org": null,
    "total": 7500.0
   },
@@ -406,6 +412,12 @@
    "total": 4500.0
   },
   {
+   "committee_id": "C00008474",
+   "name": "CITIGROUP INC. PAC - FEDERAL (CITI PAC - FEDERAL)",
+   "connected_org": "CITIGROUP INC.",
+   "total": 4000.0
+  },
+  {
    "committee_id": "C00083758",
    "name": "NATIONAL FUEL GAS COMPANY FEDERAL POLITICAL ACTION COMMITTEE",
    "connected_org": "NATIONAL FUEL GAS COMPANY",
@@ -448,27 +460,21 @@
    "total": 3500.0
   },
   {
-   "committee_id": "C00008474",
-   "name": "CITIGROUP INC. PAC - FEDERAL (CITI PAC - FEDERAL)",
-   "connected_org": "CITIGROUP INC.",
-   "total": 3000.0
-  },
-  {
    "committee_id": "C00137273",
    "name": "M&T BANK AND WILMINGTON TRUST POLITICAL ACTION COMMITTEE",
    "connected_org": "M&T BANK",
    "total": 3000.0
   },
   {
-   "committee_id": "C00097568",
-   "name": "EMPLOYEES OF RTX CORPORATION POLITICAL ACTION COMMITTEE",
-   "connected_org": "RTX CORPORATION",
-   "total": 3000.0
-  },
-  {
    "committee_id": "C00252338",
    "name": "AMERICAN CHEMISTRY COUNCIL PAC",
    "connected_org": "AMERICAN CHEMISTRY COUNCIL",
+   "total": 3000.0
+  },
+  {
+   "committee_id": "C00097568",
+   "name": "EMPLOYEES OF RTX CORPORATION POLITICAL ACTION COMMITTEE",
+   "connected_org": "RTX CORPORATION",
    "total": 3000.0
   },
   {
@@ -505,12 +511,6 @@
    "committee_id": "C00004275",
    "name": "AMERICAN BANKERS ASSOCIATION PAC (BANKPAC)",
    "connected_org": "AMERICAN BANKERS ASSOCIATION (ABA)",
-   "total": 2500.0
-  },
-  {
-   "committee_id": "C00089086",
-   "name": "THE AMERICAN OCCUPATIONAL THERAPY ASSOCIATION, INC. POLITICAL ACTION COMMITTEE (AOTPAC)",
-   "connected_org": null,
    "total": 2500.0
   },
   {
@@ -622,9 +622,21 @@
    "total": 2500.0
   },
   {
+   "committee_id": "C00340943",
+   "name": "DAVITA INC. POLITICAL ACTION COMMITTEE (DAPAC)",
+   "connected_org": "DAVITA INC.",
+   "total": 2500.0
+  },
+  {
    "committee_id": "C00771238",
    "name": "DEFEND THE DREAM",
    "connected_org": "PADILLA",
+   "total": 2500.0
+  },
+  {
+   "committee_id": "C00107235",
+   "name": "PRICEWATERHOUSECOOPERS POLITICAL ACTION COMMITTEE I",
+   "connected_org": "NONE",
    "total": 2500.0
   },
   {
@@ -640,6 +652,12 @@
    "total": 2500.0
   },
   {
+   "committee_id": "C00710848",
+   "name": "DMFI PAC",
+   "connected_org": "JEWISH DEMOCRACY PROJECT",
+   "total": 2500.0
+  },
+  {
    "committee_id": "C00252940",
    "name": "LEAGUE OF CONSERVATION VOTERS ACTION FUND",
    "connected_org": "LEAGUE OF CONSERVATION VOTERS, INC",
@@ -649,6 +667,12 @@
    "committee_id": "C00341602",
    "name": "SOUTHWEST AIRLINES CO. POLITICAL ACTION COMMITTEE (SWAPAC)",
    "connected_org": "SOUTHWEST AIRLINES CO",
+   "total": 2000.0
+  },
+  {
+   "committee_id": "C00163832",
+   "name": "CSX CORPORATION GOOD GOVERNMENT FUND",
+   "connected_org": "CSX CORPORATION",
    "total": 2000.0
   },
   {
@@ -682,21 +706,33 @@
    "total": 2000.0
   },
   {
+   "committee_id": "C00493551",
+   "name": "METLIFE INC. EMPLOYEES' POLITICAL PARTICIPATION FUND A - FEDERAL ONLY",
+   "connected_org": "METLIFE INC.",
+   "total": 2000.0
+  },
+  {
    "committee_id": "C00303024",
    "name": "LOCKHEED MARTIN CORPORATION EMPLOYEES' POLITICAL ACTION COMMITTEE",
    "connected_org": "LOCKHEED MARTIN CORPORATION",
    "total": 2000.0
   },
   {
-   "committee_id": "C00033969",
-   "name": "NOVARTIS CORPORATION POLITICAL ACTION COMMITTEE",
-   "connected_org": "NOVARTIS CORPORATION",
+   "committee_id": "C00396895",
+   "name": "GILEAD SCIENCES INC HEALTHCARE POLICY PAC",
+   "connected_org": "GILEAD SCIENCES, INC.",
    "total": 2000.0
   },
   {
    "committee_id": "C00894881",
    "name": "DEMOCRATS WIN FUND",
    "connected_org": "DEMOCRATS WIN FUND ACTION",
+   "total": 2000.0
+  },
+  {
+   "committee_id": "C00033969",
+   "name": "NOVARTIS CORPORATION POLITICAL ACTION COMMITTEE",
+   "connected_org": "NOVARTIS CORPORATION",
    "total": 2000.0
   },
   {
@@ -726,6 +762,12 @@
   {
    "committee_id": "C00144774",
    "name": "SOUTHERN COMPANY EMPLOYEES PAC",
+   "connected_org": null,
+   "total": 2000.0
+  },
+  {
+   "committee_id": "C00380550",
+   "name": "FMR LLC POLITICAL ACTION COMMITTEE - FEDERAL (FIDELITY PAC)",
    "connected_org": null,
    "total": 2000.0
   },
@@ -829,12 +871,6 @@
    "committee_id": "C00309146",
    "name": "AMERICAN GAMING ASSOCIATION POLITICAL ACTION COMMITTEE",
    "connected_org": "AMERICAN GAMING ASSOCIATION",
-   "total": 1000.0
-  },
-  {
-   "committee_id": "C00163832",
-   "name": "CSX CORPORATION GOOD GOVERNMENT FUND",
-   "connected_org": "CSX CORPORATION",
    "total": 1000.0
   },
   {
@@ -952,15 +988,15 @@
    "total": 1000.0
   },
   {
-   "committee_id": "C00027359",
-   "name": "INT'L ASSOCIATION OF BRIDGE, STRUCTURAL, ORNAMENTAL AND REINFORCING IRON WORKERS (IPAL)",
-   "connected_org": "INT'L ASSOCIATION OF BRIDGE, STRUCTURAL, ORNAMENTAL AND REINFORCING IRON WORKERS",
-   "total": 1000.0
-  },
-  {
    "committee_id": "C00006080",
    "name": "AMERICAN HEALTH CARE ASSOCIATION POLITICAL ACTION COMMITTEE",
    "connected_org": "AMERICAN HEALTH CARE ASSOCIATION",
+   "total": 1000.0
+  },
+  {
+   "committee_id": "C00027359",
+   "name": "INT'L ASSOCIATION OF BRIDGE, STRUCTURAL, ORNAMENTAL AND REINFORCING IRON WORKERS (IPAL)",
+   "connected_org": "INT'L ASSOCIATION OF BRIDGE, STRUCTURAL, ORNAMENTAL AND REINFORCING IRON WORKERS",
    "total": 1000.0
   },
   {
@@ -976,9 +1012,9 @@
    "total": 1000.0
   },
   {
-   "committee_id": "C00493551",
-   "name": "METLIFE INC. EMPLOYEES' POLITICAL PARTICIPATION FUND A - FEDERAL ONLY",
-   "connected_org": "METLIFE INC.",
+   "committee_id": "C00255752",
+   "name": "AMERICAN SOCIETY OF ANESTHESIOLOGISTS POLITICAL ACTION COMMITTEE (ASA PAC)",
+   "connected_org": "AMERICAN SOCIETY OF ANESTHESIOLOGISTS",
    "total": 1000.0
   },
   {
@@ -988,9 +1024,9 @@
    "total": 1000.0
   },
   {
-   "committee_id": "C00255752",
-   "name": "AMERICAN SOCIETY OF ANESTHESIOLOGISTS POLITICAL ACTION COMMITTEE (ASA PAC)",
-   "connected_org": "AMERICAN SOCIETY OF ANESTHESIOLOGISTS",
+   "committee_id": "C00064774",
+   "name": "NEXTERA ENERGY, INC. POLITICAL ACTION COMMITTEE",
+   "connected_org": "NEXTERA ENERGY, INC",
    "total": 1000.0
   },
   {
@@ -1000,33 +1036,21 @@
    "total": 1000.0
   },
   {
-   "committee_id": "C00064774",
-   "name": "NEXTERA ENERGY, INC. POLITICAL ACTION COMMITTEE",
-   "connected_org": "NEXTERA ENERGY, INC",
-   "total": 1000.0
-  },
-  {
-   "committee_id": "C00396895",
-   "name": "GILEAD SCIENCES INC HEALTHCARE POLICY PAC",
-   "connected_org": "GILEAD SCIENCES, INC.",
-   "total": 1000.0
-  },
-  {
    "committee_id": "C00236414",
    "name": "TRANSAMERICA CORPORATION PAC",
    "connected_org": "TRANSAMERICA",
    "total": 1000.0
   },
   {
-   "committee_id": "C00085316",
-   "name": "THE CIGNA GROUP EMPLOYEE POLITICAL ACTION COMMITTEE",
-   "connected_org": "THE CIGNA GROUP",
-   "total": 1000.0
-  },
-  {
    "committee_id": "C00532887",
    "name": "DELAWARE NORTH COMPANIES, INC. POLITICAL ACTION COMMITTEE",
    "connected_org": null,
+   "total": 1000.0
+  },
+  {
+   "committee_id": "C00085316",
+   "name": "THE CIGNA GROUP EMPLOYEE POLITICAL ACTION COMMITTEE",
+   "connected_org": "THE CIGNA GROUP",
    "total": 1000.0
   },
   {
@@ -1084,12 +1108,6 @@
    "total": 1000.0
   },
   {
-   "committee_id": "C00380550",
-   "name": "FMR LLC POLITICAL ACTION COMMITTEE - FEDERAL (FIDELITY PAC)",
-   "connected_org": null,
-   "total": 1000.0
-  },
-  {
    "committee_id": "C00409730",
    "name": "NEW DEMOCRAT COALITION ACTION FUND",
    "connected_org": "DEFEND DEMOCRACY NOW PAC",
@@ -1132,9 +1150,39 @@
    "total": 1000.0
   },
   {
+   "committee_id": "C00339085",
+   "name": "QUALCOMM INCORPORATED POLITICAL ACTION COMMITTEE (QPAC)",
+   "connected_org": "QUALCOMM INCORPORATED",
+   "total": 1000.0
+  },
+  {
+   "committee_id": "C00035675",
+   "name": "BRISTOL-MYERS SQUIBB COMPANY POLITICAL ACTION COMMITTEE",
+   "connected_org": "BRISTOL-MYERS SQUIBB COMPANY",
+   "total": 1000.0
+  },
+  {
    "committee_id": "C00021972",
    "name": "PHARMACEUTICAL RESEARCH & MANUFACTURERS OF AMERICA BETTER GOVERNMENT COMMITTEE",
    "connected_org": "PHARMACEUTICAL RESEARCH & MANUFACTURERS OF AMERICA",
+   "total": 1000.0
+  },
+  {
+   "committee_id": "C00104802",
+   "name": "DELTA AIR LINES PAC",
+   "connected_org": "DELTA AIRLINES",
+   "total": 1000.0
+  },
+  {
+   "committee_id": "C00040741",
+   "name": "UTILITY WORKERS UNION OF AMERICA COPE",
+   "connected_org": "UTILITY WORKERS UNION OF AMERICA (THE UNION)",
+   "total": 1000.0
+  },
+  {
+   "committee_id": "C00081414",
+   "name": "AMERICAN SUGAR CANE LEAGUE OF USA, INC PAC",
+   "connected_org": "AMERICAN SUGAR CANE LEAGUE OF USA, INC",
    "total": 1000.0
   },
   {
@@ -1207,23 +1255,23 @@
  "pac_by_type": [
   {
    "type": "Corporate PACs",
-   "total": 236000.0
+   "total": 249000.0
   },
   {
    "type": "Labor union PACs",
-   "total": 194500.0
+   "total": 195500.0
+  },
+  {
+   "type": "Membership group PACs",
+   "total": 98044.0
   },
   {
    "type": "Trade association PACs",
    "total": 95500.0
   },
   {
-   "type": "Membership group PACs",
-   "total": 92044.0
-  },
-  {
    "type": "Other PACs",
-   "total": 60250.0
+   "total": 62750.0
   },
   {
    "type": "Leadership PACs (run by other politicians)",

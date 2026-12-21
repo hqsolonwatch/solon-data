@@ -52,12 +52,6 @@
    "total": 10000.0
   },
   {
-   "committee_id": "C00651042",
-   "name": "MOMS FED UP",
-   "connected_org": "DEMOCRATIC MOMS PAC",
-   "total": 10000.0
-  },
-  {
    "committee_id": "C00346353",
    "name": "CRH AMERICAS, INC. PAC",
    "connected_org": "CRH AMERICAS, INC.",
@@ -70,15 +64,21 @@
    "total": 10000.0
   },
   {
-   "committee_id": "C00344234",
-   "name": "PAC TO THE FUTURE",
-   "connected_org": "PELOSI",
+   "committee_id": "C00651042",
+   "name": "MOMS FED UP",
+   "connected_org": "DEMOCRATIC MOMS PAC",
    "total": 10000.0
   },
   {
-   "committee_id": "C00003251",
-   "name": "NEA FUND FOR CHILDREN AND PUBLIC EDUCATION",
-   "connected_org": "NATIONAL EDUCATION ASSOCIATION",
+   "committee_id": "C00104802",
+   "name": "DELTA AIR LINES PAC",
+   "connected_org": "DELTA AIRLINES",
+   "total": 10000.0
+  },
+  {
+   "committee_id": "C00344234",
+   "name": "PAC TO THE FUTURE",
+   "connected_org": "PELOSI",
    "total": 10000.0
   },
   {
@@ -88,15 +88,21 @@
    "total": 10000.0
   },
   {
+   "committee_id": "C00003251",
+   "name": "NEA FUND FOR CHILDREN AND PUBLIC EDUCATION",
+   "connected_org": "NATIONAL EDUCATION ASSOCIATION",
+   "total": 10000.0
+  },
+  {
    "committee_id": "C00388827",
    "name": "ROCKET LIMITED PARTNERSHIP PAC (ROCKET PAC)",
    "connected_org": "ROCKET LIMITED PARTNERSHIP",
    "total": 10000.0
   },
   {
-   "committee_id": "C00035451",
-   "name": "AIR LINE PILOTS ASSOCIATION PAC",
-   "connected_org": "AIR LINE PILOTS ASSOCIATION",
+   "committee_id": "C00617803",
+   "name": "JOBS, EDUCATION, & FAMILIES FIRST  JEFF PAC",
+   "connected_org": "JEFFRIES",
    "total": 10000.0
   },
   {
@@ -106,9 +112,15 @@
    "total": 10000.0
   },
   {
-   "committee_id": "C00617803",
-   "name": "JOBS, EDUCATION, & FAMILIES FIRST  JEFF PAC",
-   "connected_org": "JEFFRIES",
+   "committee_id": "C00035451",
+   "name": "AIR LINE PILOTS ASSOCIATION PAC",
+   "connected_org": "AIR LINE PILOTS ASSOCIATION",
+   "total": 10000.0
+  },
+  {
+   "committee_id": "C00032995",
+   "name": "AMALGAMATED TRANSIT UNION - COPE",
+   "connected_org": "AMALGAMATED TRANSIT UNION",
    "total": 10000.0
   },
   {
@@ -124,27 +136,15 @@
    "total": 10000.0
   },
   {
-   "committee_id": "C00032995",
-   "name": "AMALGAMATED TRANSIT UNION - COPE",
-   "connected_org": "AMALGAMATED TRANSIT UNION",
-   "total": 10000.0
-  },
-  {
-   "committee_id": "C00271338",
-   "name": "AMERIPAC: THE FUND FOR A GREATER AMERICA",
-   "connected_org": "HOYER",
+   "committee_id": "C00384354",
+   "name": "MICHIGAN SUGAR COMPANY GROWERS POLITICAL ACTION COMMITTEE",
+   "connected_org": "MICHIGAN SUGAR COMPANY GROWERS ASSOCIATION",
    "total": 10000.0
   },
   {
    "committee_id": "C00024521",
    "name": "AMERICAN ASSOCIATION FOR JUSTICE POLITICAL ACTION COMMITTEE (AAJ PAC)",
    "connected_org": "AMERICAN ASSOCIATION FOR JUSTICE (AAJ)",
-   "total": 10000.0
-  },
-  {
-   "committee_id": "C00384354",
-   "name": "MICHIGAN SUGAR COMPANY GROWERS POLITICAL ACTION COMMITTEE",
-   "connected_org": "MICHIGAN SUGAR COMPANY GROWERS ASSOCIATION",
    "total": 10000.0
   },
   {
@@ -166,14 +166,14 @@
    "total": 10000.0
   },
   {
-   "committee_id": "C00892901",
-   "name": "INNOVATION FOR GOOD PAC",
+   "committee_id": "C00686055",
+   "name": "JACKSON HOLDINGS LLC AND JACKSON NATIONAL LIFE INSURANCE COMPANY FEDERAL SSF (JACKSON NATIONAL FEDER",
    "connected_org": null,
    "total": 10000.0
   },
   {
-   "committee_id": "C00686055",
-   "name": "JACKSON HOLDINGS LLC AND JACKSON NATIONAL LIFE INSURANCE COMPANY FEDERAL SSF (JACKSON NATIONAL FEDER",
+   "committee_id": "C00892901",
+   "name": "INNOVATION FOR GOOD PAC",
    "connected_org": null,
    "total": 10000.0
   },
@@ -208,12 +208,6 @@
    "total": 10000.0
   },
   {
-   "committee_id": "C00844720",
-   "name": "DEMOCRATIC MAJORITY FUND",
-   "connected_org": "DELBENE",
-   "total": 10000.0
-  },
-  {
    "committee_id": "C00011114",
    "name": "AMERICAN FEDERATION OF STATE COUNTY & MUNICIPAL EMPLOYEES  P E O P L E",
    "connected_org": "AMERICAN FEDERATION OF STATE, COUNTY AND MUNICIPAL EMPLOYEES, AFL-CIO",
@@ -238,6 +232,12 @@
    "total": 10000.0
   },
   {
+   "committee_id": "C00844720",
+   "name": "DEMOCRATIC MAJORITY FUND",
+   "connected_org": "DELBENE",
+   "total": 10000.0
+  },
+  {
    "committee_id": "C00001388",
    "name": "DAIRY FARMERS OF AMERICA, INC. POLITICAL ACTION COMMITTEE; AKA DFA-PAC",
    "connected_org": "DAIRY FARMERS OF AMERICA, INC.",
@@ -247,6 +247,12 @@
    "committee_id": "C00001016",
    "name": "CARPENTERS LEGISLATIVE IMPROVEMENT COMMITTEE UNITED BROTHERHOOD OF CARPENTERS AND JOINERS",
    "connected_org": "UNITED BROTHERHOOD OF CARPENTERS AND JOINERS OF AMERICA",
+   "total": 10000.0
+  },
+  {
+   "committee_id": "C00271338",
+   "name": "AMERIPAC: THE FUND FOR A GREATER AMERICA",
+   "connected_org": "HOYER",
    "total": 10000.0
   },
   {
@@ -280,15 +286,15 @@
    "total": 10000.0
   },
   {
-   "committee_id": "C00757419",
-   "name": "SD PAC",
-   "connected_org": "CRUSH MAGA PAC",
-   "total": 10000.0
-  },
-  {
    "committee_id": "C00375584",
    "name": "GREAT LAKES PAC",
    "connected_org": null,
+   "total": 10000.0
+  },
+  {
+   "committee_id": "C00040998",
+   "name": "NATIONAL AUTOMOBILE DEALERS ASSOCIATION POLITICAL ACTION COMMITTEE",
+   "connected_org": "NATIONAL AUTOMOBILE DEALERS ASSOCIATION",
    "total": 10000.0
   },
   {
@@ -301,6 +307,12 @@
    "committee_id": "C00227744",
    "name": "ERNST & YOUNG POLITICAL ACTION COMMITTEE",
    "connected_org": null,
+   "total": 10000.0
+  },
+  {
+   "committee_id": "C00757419",
+   "name": "SD PAC",
+   "connected_org": "CRUSH MAGA PAC",
    "total": 10000.0
   },
   {
@@ -418,10 +430,22 @@
    "total": 10000.0
   },
   {
+   "committee_id": "C00000901",
+   "name": "BUILD POLITICAL ACTION COMMITTEE OF THE NATIONAL ASSOCIATION OF HOME BUILDERS (BUILDPAC)",
+   "connected_org": "NATIONAL ASSOCIATION OF HOME BUILDERS",
+   "total": 10000.0
+  },
+  {
    "committee_id": "C00685297",
    "name": "ELECT DEMOCRATIC WOMEN",
    "connected_org": "PRO-CHOICE WOMEN",
    "total": 9500.0
+  },
+  {
+   "committee_id": "C00235853",
+   "name": "HUMAN RIGHTS CAMPAIGN PAC",
+   "connected_org": "HUMAN RIGHTS CAMPAIGN",
+   "total": 9050.0
   },
   {
    "committee_id": "C00024968",
@@ -436,9 +460,9 @@
    "total": 9000.0
   },
   {
-   "committee_id": "C00104802",
-   "name": "DELTA AIR LINES PAC",
-   "connected_org": "DELTA AIRLINES",
+   "committee_id": "C00410407",
+   "name": "EDJ HOLDING COMPANY, INC. POLITICAL ACTION COMMITTEE (EDWARD JONES PAC)",
+   "connected_org": "EDJ HOLDING COMPANY, INC.",
    "total": 8500.0
   },
   {
@@ -640,6 +664,12 @@
    "total": 5500.0
   },
   {
+   "committee_id": "C00093054",
+   "name": "WALMART INC. PAC FOR RESPONSIBLE GOVERNMENT",
+   "connected_org": "WALMART INC.",
+   "total": 5500.0
+  },
+  {
    "committee_id": "C00314617",
    "name": "PLANNED PARENTHOOD ACTION FUND INC PAC, DBA PLANNED PARENTHOOD FEDERAL PAC",
    "connected_org": "PLANNED PARENTHOOD ACTION FUND INC.",
@@ -655,12 +685,6 @@
    "committee_id": "C00007880",
    "name": "AMERICA'S CREDIT UNIONS PAC",
    "connected_org": "AMERICA'S CREDIT UNIONS",
-   "total": 5000.0
-  },
-  {
-   "committee_id": "C00096156",
-   "name": "HONEYWELL INTERNATIONAL INC. TECHNOLOGIES PUBLIC AFFAIRS COUNCIL (HONPAC)",
-   "connected_org": "HONEYWELL INTERNATIONAL INC.",
    "total": 5000.0
   },
   {
@@ -685,6 +709,12 @@
    "committee_id": "C00029504",
    "name": "ENGINEERS POLITICAL EDUCATION COMMITTEE (EPEC)/INTERNATIONAL UNION OF OPERATING ENGINEERS",
    "connected_org": "INTERNATIONAL UNION OF OPERATING ENGINEERS LOCAL 965 PEF",
+   "total": 5000.0
+  },
+  {
+   "committee_id": "C00096156",
+   "name": "HONEYWELL INTERNATIONAL INC. TECHNOLOGIES PUBLIC AFFAIRS COUNCIL (HONPAC)",
+   "connected_org": "HONEYWELL INTERNATIONAL INC.",
    "total": 5000.0
   },
   {
@@ -751,12 +781,6 @@
    "committee_id": "C00211318",
    "name": "DELOITTE POLITICAL ACTION COMMITTEE",
    "connected_org": "NONE",
-   "total": 5000.0
-  },
-  {
-   "committee_id": "C00040998",
-   "name": "NATIONAL AUTOMOBILE DEALERS ASSOCIATION POLITICAL ACTION COMMITTEE",
-   "connected_org": "NATIONAL AUTOMOBILE DEALERS ASSOCIATION",
    "total": 5000.0
   },
   {
@@ -922,12 +946,6 @@
    "total": 5000.0
   },
   {
-   "committee_id": "C00000901",
-   "name": "BUILD POLITICAL ACTION COMMITTEE OF THE NATIONAL ASSOCIATION OF HOME BUILDERS (BUILDPAC)",
-   "connected_org": "NATIONAL ASSOCIATION OF HOME BUILDERS",
-   "total": 5000.0
-  },
-  {
    "committee_id": "C00119354",
    "name": "TENET HEALTHCARE CORPORATION POLITICAL ACTION COMMITTEE",
    "connected_org": "TENET HEALTHCARE CORPORATION",
@@ -940,12 +958,6 @@
    "total": 5000.0
   },
   {
-   "committee_id": "C00235853",
-   "name": "HUMAN RIGHTS CAMPAIGN PAC",
-   "connected_org": "HUMAN RIGHTS CAMPAIGN",
-   "total": 4550.0
-  },
-  {
    "committee_id": "C00447565",
    "name": "FINSECA PAC",
    "connected_org": "FINSECA",
@@ -955,12 +967,6 @@
    "committee_id": "C00503680",
    "name": "CROP INSURANCE PROFESSIONALS ASSOCIATION PAC-CIPA PAC",
    "connected_org": null,
-   "total": 4500.0
-  },
-  {
-   "committee_id": "C00093054",
-   "name": "WALMART INC. PAC FOR RESPONSIBLE GOVERNMENT",
-   "connected_org": "WALMART INC.",
    "total": 4500.0
   },
   {
@@ -1156,6 +1162,12 @@
    "total": 4000.0
   },
   {
+   "committee_id": "C00252338",
+   "name": "AMERICAN CHEMISTRY COUNCIL PAC",
+   "connected_org": "AMERICAN CHEMISTRY COUNCIL",
+   "total": 4000.0
+  },
+  {
    "committee_id": "C00400432",
    "name": "PROGRESSIVE WOMEN'S ALLIANCE OF WEST MICHIGAN",
    "connected_org": "NONE",
@@ -1171,6 +1183,12 @@
    "committee_id": "C00079541",
    "name": "REPRODUCTIVE FREEDOM FOR ALL PAC",
    "connected_org": null,
+   "total": 3500.0
+  },
+  {
+   "committee_id": "C00147066",
+   "name": "AMERICAN COUNCIL OF LIFE INSURERS POLITICAL ACTION COMMITTEE",
+   "connected_org": "AMERICAN COUNCIL OF LIFE INSURERS",
    "total": 3500.0
   },
   {
@@ -1204,27 +1222,21 @@
    "total": 3500.0
   },
   {
-   "committee_id": "C00251751",
-   "name": "LOWE'S COMPANIES, INC. POLITICAL ACTION COMMITTEE",
-   "connected_org": "LOWE'S COMPANIES, INC.",
-   "total": 3500.0
-  },
-  {
    "committee_id": "C00911321",
    "name": "MD PAC",
    "connected_org": null,
    "total": 3500.0
   },
   {
-   "committee_id": "C00072025",
-   "name": "NATIONAL RURAL LETTER CARRIERS' ASSOCIATION POLITICAL ACTION COMMITTEE",
-   "connected_org": "NATIONAL RURAL LETTER CARRIERS' ASSOCIATION",
+   "committee_id": "C00251751",
+   "name": "LOWE'S COMPANIES, INC. POLITICAL ACTION COMMITTEE",
+   "connected_org": "LOWE'S COMPANIES, INC.",
    "total": 3500.0
   },
   {
-   "committee_id": "C00410407",
-   "name": "EDJ HOLDING COMPANY, INC. POLITICAL ACTION COMMITTEE (EDWARD JONES PAC)",
-   "connected_org": "EDJ HOLDING COMPANY, INC.",
+   "committee_id": "C00072025",
+   "name": "NATIONAL RURAL LETTER CARRIERS' ASSOCIATION POLITICAL ACTION COMMITTEE",
+   "connected_org": "NATIONAL RURAL LETTER CARRIERS' ASSOCIATION",
    "total": 3500.0
   },
   {
@@ -1408,12 +1420,6 @@
    "total": 2500.0
   },
   {
-   "committee_id": "C00147066",
-   "name": "AMERICAN COUNCIL OF LIFE INSURERS POLITICAL ACTION COMMITTEE",
-   "connected_org": "AMERICAN COUNCIL OF LIFE INSURERS",
-   "total": 2500.0
-  },
-  {
    "committee_id": "C00384818",
    "name": "CVS HEALTH PAC",
    "connected_org": "CVS HEALTH",
@@ -1528,6 +1534,12 @@
    "total": 2500.0
   },
   {
+   "committee_id": "C00082040",
+   "name": "CHAMBER OF COMMERCE OF THE UNITED STATES OF AMERICA PAC (US CHAMBER PAC)",
+   "connected_org": "CHAMBER OF COMMERCE OF THE UNITED STATES OF AMERICA",
+   "total": 2500.0
+  },
+  {
    "committee_id": "C00002261",
    "name": "FEDERATION OF AMERICAN HOSPITALS PAC",
    "connected_org": "FEDERATION OF AMERICAN HOSPITALS",
@@ -1621,6 +1633,12 @@
    "committee_id": "C00832139",
    "name": "MI CORN GROWERS ASSOCIATION PAC (MI CORN PAC)",
    "connected_org": "MICHIGAN CORN GROWERS ASSOCIATION",
+   "total": 2000.0
+  },
+  {
+   "committee_id": "C00163832",
+   "name": "CSX CORPORATION GOOD GOVERNMENT FUND",
+   "connected_org": "CSX CORPORATION",
    "total": 2000.0
   },
   {
@@ -1750,6 +1768,12 @@
    "total": 2000.0
   },
   {
+   "committee_id": "C00880062",
+   "name": "ELECT DEMS NOW PAC",
+   "connected_org": null,
+   "total": 2000.0
+  },
+  {
    "committee_id": "C00033969",
    "name": "NOVARTIS CORPORATION POLITICAL ACTION COMMITTEE",
    "connected_org": "NOVARTIS CORPORATION",
@@ -1768,15 +1792,15 @@
    "total": 2000.0
   },
   {
-   "committee_id": "C00849307",
-   "name": "GEVO, INC. POLITICAL ACTION COMMITTEE (GEVO PAC)",
-   "connected_org": null,
-   "total": 2000.0
-  },
-  {
    "committee_id": "C00516526",
    "name": "ALLIANCE FOR AUTOMOTIVE INNOVATION POLITICAL ACTION COMMITTEE (AUTO PAC)",
    "connected_org": "ALLIANCE FOR AUTOMOTIVE INNOVATION",
+   "total": 2000.0
+  },
+  {
+   "committee_id": "C00849307",
+   "name": "GEVO, INC. POLITICAL ACTION COMMITTEE (GEVO PAC)",
+   "connected_org": null,
    "total": 2000.0
   },
   {
@@ -1795,12 +1819,6 @@
    "committee_id": "C00696526",
    "name": "MARK KELLY FOR SENATE",
    "connected_org": "MARK KELLY VICTORY FUND",
-   "total": 2000.0
-  },
-  {
-   "committee_id": "C00880062",
-   "name": "ELECT DEMS NOW PAC",
-   "connected_org": null,
    "total": 2000.0
   },
   {
@@ -1846,6 +1864,12 @@
    "total": 2000.0
   },
   {
+   "committee_id": "C00040725",
+   "name": "INTERNATIONAL FRESH PRODUCE ASSOCIATION FRESH POLITICAL ACTION COMMITTEE (FRESH PAC)",
+   "connected_org": "INTERNATIONAL FRESH PRODUCE ASSOCIATION",
+   "total": 2000.0
+  },
+  {
    "committee_id": "C00104299",
    "name": "JPMORGAN CHASE & CO. FEDERAL POLITICAL ACTION COMMITTEE",
    "connected_org": "JPMORGAN CHASE & CO.",
@@ -1873,12 +1897,6 @@
    "committee_id": "C00000422",
    "name": "AMERICAN MEDICAL ASSOCIATION POLITICAL ACTION COMMITTEE",
    "connected_org": "AMERICAN MEDICAL ASSOCIATION",
-   "total": 2000.0
-  },
-  {
-   "committee_id": "C00252338",
-   "name": "AMERICAN CHEMISTRY COUNCIL PAC",
-   "connected_org": "AMERICAN CHEMISTRY COUNCIL",
    "total": 2000.0
   },
   {
@@ -2036,12 +2054,6 @@
    "name": "ANTHROPIC PBC POLITICAL ACTION COMMITTEE",
    "connected_org": null,
    "total": 1500.0
-  },
-  {
-   "committee_id": "C00163832",
-   "name": "CSX CORPORATION GOOD GOVERNMENT FUND",
-   "connected_org": "CSX CORPORATION",
-   "total": 1000.0
   },
   {
    "committee_id": "C00787812",
@@ -2218,18 +2230,6 @@
    "total": 1000.0
   },
   {
-   "committee_id": "C00540443",
-   "name": "GIFFORDS PAC",
-   "connected_org": null,
-   "total": 1000.0
-  },
-  {
-   "committee_id": "C00886978",
-   "name": "FREEDOM DEMOCRATS",
-   "connected_org": null,
-   "total": 1000.0
-  },
-  {
    "committee_id": "C00548008",
    "name": "NRDC ACTION FUND INC PAC",
    "connected_org": "NRDC ACTION FUND INC.",
@@ -2242,9 +2242,9 @@
    "total": 1000.0
   },
   {
-   "committee_id": "C00085316",
-   "name": "THE CIGNA GROUP EMPLOYEE POLITICAL ACTION COMMITTEE",
-   "connected_org": "THE CIGNA GROUP",
+   "committee_id": "C00886978",
+   "name": "FREEDOM DEMOCRATS",
+   "connected_org": null,
    "total": 1000.0
   },
   {
@@ -2269,6 +2269,18 @@
    "committee_id": "C00468660",
    "name": "VERTEX PHARMACEUTICALS INCORPORATED POLITICAL ACTION COMMITTEE (VPAC)",
    "connected_org": "VERTEX PHARMACEUTICALS INCORPORATED",
+   "total": 1000.0
+  },
+  {
+   "committee_id": "C00540443",
+   "name": "GIFFORDS PAC",
+   "connected_org": null,
+   "total": 1000.0
+  },
+  {
+   "committee_id": "C00085316",
+   "name": "THE CIGNA GROUP EMPLOYEE POLITICAL ACTION COMMITTEE",
+   "connected_org": "THE CIGNA GROUP",
    "total": 1000.0
   },
   {
@@ -2383,12 +2395,6 @@
    "committee_id": "C00279505",
    "name": "RAIN AND HAIL INSURANCE SOCIETY POLITICAL ACTION COMMITTEE",
    "connected_org": null,
-   "total": 1000.0
-  },
-  {
-   "committee_id": "C00040725",
-   "name": "INTERNATIONAL FRESH PRODUCE ASSOCIATION FRESH POLITICAL ACTION COMMITTEE (FRESH PAC)",
-   "connected_org": "INTERNATIONAL FRESH PRODUCE ASSOCIATION",
    "total": 1000.0
   },
   {
@@ -2650,9 +2656,21 @@
    "total": 1000.0
   },
   {
+   "committee_id": "C00483677",
+   "name": "AMERICAN PETROLEUM INSTITUTE POLITICAL ACTION COMMITTEE (API PAC)",
+   "connected_org": null,
+   "total": 1000.0
+  },
+  {
    "committee_id": "C00003160",
    "name": "NORTH AMERICA'S BUILDING TRADES UNIONS POLITICAL EDUCATIONAL FUND",
    "connected_org": "NORTH AMERICA'S BUILDING TRADES UNIONS POLITICAL EDUCATIONAL FUND",
+   "total": 1000.0
+  },
+  {
+   "committee_id": "C00014555",
+   "name": "FOOD MARKETPLACE INC. POLITICAL ACTION COMMITTEE FMI FOODPAC",
+   "connected_org": null,
    "total": 1000.0
   },
   {
@@ -2905,11 +2923,11 @@
  "pac_by_type": [
   {
    "type": "Corporate PACs",
-   "total": 463980.0
+   "total": 472480.0
   },
   {
    "type": "Other PACs",
-   "total": 330126.0
+   "total": 334626.0
   },
   {
    "type": "Leadership PACs (run by other politicians)",
@@ -2921,7 +2939,7 @@
   },
   {
    "type": "Trade association PACs",
-   "total": 224941.0
+   "total": 243441.0
   },
   {
    "type": "Membership group PACs",
@@ -2941,8 +2959,8 @@
   }
  ],
  "outside_spending": {
-  "support_total": 181087.0,
-  "oppose_total": 1734010.0,
+  "support_total": 184393.0,
+  "oppose_total": 1753782.0,
   "spenders": [
    {
     "committee_id": "C00504530",
@@ -2969,9 +2987,15 @@
     "oppose": 37739.0
    },
    {
+    "committee_id": "C00892471",
+    "name": "MAGA INC.",
+    "support": 0.0,
+    "oppose": 19772.0
+   },
+   {
     "committee_id": "C00786830",
     "name": "WELCOMEPAC",
-    "support": 13396.0,
+    "support": 16702.0,
     "oppose": 0.0
    },
    {

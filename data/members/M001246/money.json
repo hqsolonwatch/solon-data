@@ -154,6 +154,12 @@
    "total": 5000.0
   },
   {
+   "committee_id": "C00761957",
+   "name": "IN OUR HANDS",
+   "connected_org": "KIM",
+   "total": 5000.0
+  },
+  {
    "committee_id": "C00685297",
    "name": "ELECT DEMOCRATIC WOMEN",
    "connected_org": "PRO-CHOICE WOMEN",
@@ -307,12 +313,6 @@
    "committee_id": "C00008268",
    "name": "TRANSPORT WORKERS UNION OF AMERICA POLITICAL CONTRIBUTIONS COMMITTEE",
    "connected_org": "TRANSPORT WORKERS UNION OF AMERICA",
-   "total": 2500.0
-  },
-  {
-   "committee_id": "C00761957",
-   "name": "IN OUR HANDS",
-   "connected_org": "KIM",
    "total": 2500.0
   },
   {
@@ -594,12 +594,12 @@
  ],
  "pac_by_type": [
   {
-   "type": "Labor union PACs",
+   "type": "Leadership PACs (run by other politicians)",
    "total": 128500.0
   },
   {
-   "type": "Leadership PACs (run by other politicians)",
-   "total": 126000.0
+   "type": "Labor union PACs",
+   "total": 128500.0
   },
   {
    "type": "Other PACs",

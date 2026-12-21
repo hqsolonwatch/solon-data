@@ -478,6 +478,18 @@
    "total": 2500.0
   },
   {
+   "committee_id": "C00073056",
+   "name": "MASTERS, MATES AND PILOTS POLITICAL CONTRIBUTION FUND",
+   "connected_org": "MASTERS, MATES AND PILOTS POLITICAL CONTRIBUTION FUND",
+   "total": 2500.0
+  },
+  {
+   "committee_id": "C00163832",
+   "name": "CSX CORPORATION GOOD GOVERNMENT FUND",
+   "connected_org": "CSX CORPORATION",
+   "total": 2000.0
+  },
+  {
    "committee_id": "C00514893",
    "name": "PEOPLE FOR DEREK KILMER",
    "connected_org": "KILMER VICTORY FUND 2018",
@@ -592,21 +604,15 @@
    "total": 1000.0
   },
   {
-   "committee_id": "C00035451",
-   "name": "AIR LINE PILOTS ASSOCIATION PAC",
-   "connected_org": "AIR LINE PILOTS ASSOCIATION",
-   "total": 1000.0
-  },
-  {
-   "committee_id": "C00163832",
-   "name": "CSX CORPORATION GOOD GOVERNMENT FUND",
-   "connected_org": "CSX CORPORATION",
-   "total": 1000.0
-  },
-  {
    "committee_id": "C00040998",
    "name": "NATIONAL AUTOMOBILE DEALERS ASSOCIATION POLITICAL ACTION COMMITTEE",
    "connected_org": "NATIONAL AUTOMOBILE DEALERS ASSOCIATION",
+   "total": 1000.0
+  },
+  {
+   "committee_id": "C00035451",
+   "name": "AIR LINE PILOTS ASSOCIATION PAC",
+   "connected_org": "AIR LINE PILOTS ASSOCIATION",
    "total": 1000.0
   },
   {
@@ -628,15 +634,15 @@
    "total": 1000.0
   },
   {
-   "committee_id": "C00762369",
-   "name": "SUMMITT PAC",
-   "connected_org": "CRAIG",
-   "total": 1000.0
-  },
-  {
    "committee_id": "C00235036",
    "name": "ZURICH HOLDING COMPANY OF AMERICA, INC. COMMITTEE FOR GOOD GOVERNMENT (Z-PAC, ZURICH PAC)",
    "connected_org": null,
+   "total": 1000.0
+  },
+  {
+   "committee_id": "C00762369",
+   "name": "SUMMITT PAC",
+   "connected_org": "CRAIG",
    "total": 1000.0
   },
   {
@@ -898,6 +904,12 @@
    "total": 1000.0
   },
   {
+   "committee_id": "C00081414",
+   "name": "AMERICAN SUGAR CANE LEAGUE OF USA, INC PAC",
+   "connected_org": "AMERICAN SUGAR CANE LEAGUE OF USA, INC",
+   "total": 1000.0
+  },
+  {
    "committee_id": "C00023580",
    "name": "NATIONAL ASSOCIATION OF LETTER CARRIERS OF U.S.A. POLITICAL FUND (LETTER CARRIER POLITICAL FUND)",
    "connected_org": "BRANCH 193 NATIONAL ASSOCIATION OF LETTER CARRIERS POLITICAL ACTION COMMITTEE",
@@ -1003,7 +1015,7 @@
  "pac_by_type": [
   {
    "type": "Corporate PACs",
-   "total": 149500.0
+   "total": 150500.0
   },
   {
    "type": "Trade association PACs",
@@ -1015,11 +1027,11 @@
   },
   {
    "type": "Membership group PACs",
-   "total": 56494.0
+   "total": 57494.0
   },
   {
    "type": "Labor union PACs",
-   "total": 49000.0
+   "total": 51500.0
   },
   {
    "type": "Leadership PACs (run by other politicians)",

@@ -28,9 +28,9 @@
    "total": 10000.0
   },
   {
-   "committee_id": "C00365536",
-   "name": "CHC BOLD PAC",
-   "connected_org": "ELECT DIVERSE DEMOCRATS PAC",
+   "committee_id": "C00007922",
+   "name": "LABORERS' INTERNATIONAL UNION OF NORTH AMERICA (LIUNA) PAC",
+   "connected_org": "LABORERS' INTERNATIONAL UNION OF NORTH AMERICA",
    "total": 10000.0
   },
   {
@@ -40,9 +40,9 @@
    "total": 10000.0
   },
   {
-   "committee_id": "C00007922",
-   "name": "LABORERS' INTERNATIONAL UNION OF NORTH AMERICA (LIUNA) PAC",
-   "connected_org": "LABORERS' INTERNATIONAL UNION OF NORTH AMERICA",
+   "committee_id": "C00365536",
+   "name": "CHC BOLD PAC",
+   "connected_org": "ELECT DIVERSE DEMOCRATS PAC",
    "total": 10000.0
   },
   {
@@ -136,15 +136,15 @@
    "total": 5000.0
   },
   {
-   "committee_id": "C00344325",
-   "name": "POLITICAL ACTION COMMITTEE OF THE INTERNATIONAL ALLIANCE OF THEATRICAL STAGE EMPLOYEES",
-   "connected_org": "INTERNATIONAL ALLIANCE OF THEATRICAL STAGE EMPLOYEES",
-   "total": 5000.0
-  },
-  {
    "committee_id": "C00685552",
    "name": "MEDICARE FOR ALL",
    "connected_org": "JAYAPAL",
+   "total": 5000.0
+  },
+  {
+   "committee_id": "C00344325",
+   "name": "POLITICAL ACTION COMMITTEE OF THE INTERNATIONAL ALLIANCE OF THEATRICAL STAGE EMPLOYEES",
+   "connected_org": "INTERNATIONAL ALLIANCE OF THEATRICAL STAGE EMPLOYEES",
    "total": 5000.0
   },
   {
@@ -193,6 +193,12 @@
    "committee_id": "C00096156",
    "name": "HONEYWELL INTERNATIONAL INC. TECHNOLOGIES PUBLIC AFFAIRS COUNCIL (HONPAC)",
    "connected_org": "HONEYWELL INTERNATIONAL INC.",
+   "total": 5000.0
+  },
+  {
+   "committee_id": "C00107235",
+   "name": "PRICEWATERHOUSECOOPERS POLITICAL ACTION COMMITTEE I",
+   "connected_org": "NONE",
    "total": 5000.0
   },
   {
@@ -370,12 +376,6 @@
    "total": 2500.0
   },
   {
-   "committee_id": "C00807214",
-   "name": "LOS ANGELES/ORANGE COUNTIES BUILDING AND CONSTRUCTION TRADES COUNCIL FEDERAL POLITICAL ACTION COMMITTEE (PAC)",
-   "connected_org": null,
-   "total": 2500.0
-  },
-  {
    "committee_id": "C00034298",
    "name": "PPG INDUSTRIES INC. PAC",
    "connected_org": "PPG INDUSTRIES INC.",
@@ -424,6 +424,12 @@
    "total": 2500.0
   },
   {
+   "committee_id": "C00807214",
+   "name": "LOS ANGELES/ORANGE COUNTIES BUILDING AND CONSTRUCTION TRADES COUNCIL FEDERAL POLITICAL ACTION COMMITTEE (PAC)",
+   "connected_org": null,
+   "total": 2500.0
+  },
+  {
    "committee_id": "C00176214",
    "name": "INTERNATIONAL LONGSHORE AND WAREHOUSE UNION -- POLITICAL ACTION FUND",
    "connected_org": "INTERNATIONAL LONGSHORE AND WAREHOUSE UNION",
@@ -454,9 +460,21 @@
    "total": 2500.0
   },
   {
+   "committee_id": "C00104802",
+   "name": "DELTA AIR LINES PAC",
+   "connected_org": "DELTA AIRLINES",
+   "total": 2500.0
+  },
+  {
    "committee_id": "C00893578",
    "name": "PERIMETER SOLUTIONS INC. POLITICAL ACTION COMMITTEE",
    "connected_org": null,
+   "total": 2500.0
+  },
+  {
+   "committee_id": "C00710848",
+   "name": "DMFI PAC",
+   "connected_org": "JEWISH DEMOCRACY PROJECT",
    "total": 2500.0
   },
   {
@@ -472,15 +490,15 @@
    "total": 2000.0
   },
   {
-   "committee_id": "C00411900",
-   "name": "EDWARDS LIFESCIENCES POLITICAL ACTION COMMITTEE (A.K.A. EDWARDS PAC)",
-   "connected_org": "EDWARDS LIFESCIENCES",
-   "total": 2000.0
-  },
-  {
    "committee_id": "C00002972",
    "name": "NATIONAL RURAL ELECTRIC COOPERATIVE ASSOCIATION AMERICA'S ELECTRIC COOPERATIVES PAC",
    "connected_org": "NATIONAL RURAL ELECTRIC COOPERATIVE ASSOCIATION (NRECA)",
+   "total": 2000.0
+  },
+  {
+   "committee_id": "C00411900",
+   "name": "EDWARDS LIFESCIENCES POLITICAL ACTION COMMITTEE (A.K.A. EDWARDS PAC)",
+   "connected_org": "EDWARDS LIFESCIENCES",
    "total": 2000.0
   },
   {
@@ -616,15 +634,15 @@
    "total": 1000.0
   },
   {
-   "committee_id": "C00206136",
-   "name": "AMEREN CORPORATION FEDERAL POLITICAL ACTION COMMITTEE (AMEREN FEDPAC)",
-   "connected_org": "AMEREN CORPORATION",
-   "total": 1000.0
-  },
-  {
    "committee_id": "C00481309",
    "name": "NETJETS INC. PAC",
    "connected_org": "BNSF RAILWAY COMPANY RAILPAC (BNSF RAILPAC)",
+   "total": 1000.0
+  },
+  {
+   "committee_id": "C00206136",
+   "name": "AMEREN CORPORATION FEDERAL POLITICAL ACTION COMMITTEE (AMEREN FEDPAC)",
+   "connected_org": "AMEREN CORPORATION",
    "total": 1000.0
   },
   {
@@ -760,9 +778,15 @@
    "total": 1000.0
   },
   {
-   "committee_id": "C00104802",
-   "name": "DELTA AIR LINES PAC",
-   "connected_org": "DELTA AIRLINES",
+   "committee_id": "C00581785",
+   "name": "SUSTAINABLE ENERGY AND ENVIRONMENT COALITION PAC (SEEC PAC)",
+   "connected_org": null,
+   "total": 1000.0
+  },
+  {
+   "committee_id": "C00466813",
+   "name": "HUMANE WORLD ACTION FUND POLITICAL ACTION COMMITTEE",
+   "connected_org": "HUMANE WORLD ACTION FUND",
    "total": 1000.0
   },
   {
@@ -881,11 +905,11 @@
   },
   {
    "type": "Corporate PACs",
-   "total": 122288.0
+   "total": 128788.0
   },
   {
    "type": "Other PACs",
-   "total": 55000.0
+   "total": 58500.0
   },
   {
    "type": "Trade association PACs",
@@ -893,7 +917,7 @@
   },
   {
    "type": "Membership group PACs",
-   "total": 40094.0
+   "total": 41094.0
   },
   {
    "type": "Leadership PACs (run by other politicians)",

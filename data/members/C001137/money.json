@@ -22,6 +22,12 @@
    "total": 10000.0
   },
   {
+   "committee_id": "C00010421",
+   "name": "ASSOCIATED BUILDERS AND CONTRACTORS, INC. POLITICAL ACTION COMMITTEE (ABC PAC)",
+   "connected_org": null,
+   "total": 10000.0
+  },
+  {
    "committee_id": "C00103549",
    "name": "PARSONS CORPORATION POLITICAL ACTION COMMITTEE",
    "connected_org": "PARSONS CORPORATION",
@@ -40,15 +46,21 @@
    "total": 10000.0
   },
   {
+   "committee_id": "C00880724",
+   "name": "CONSERVATIVE SERVICE ACTION RESULTS (CSAR) PAC",
+   "connected_org": null,
+   "total": 10000.0
+  },
+  {
    "committee_id": "C00236489",
    "name": "KOCH, INC. POLITICAL ACTION COMMITTEE (KOCHPAC)",
    "connected_org": "KOCH, INC.",
    "total": 10000.0
   },
   {
-   "committee_id": "C00880724",
-   "name": "CONSERVATIVE SERVICE ACTION RESULTS (CSAR) PAC",
-   "connected_org": null,
+   "committee_id": "C00040998",
+   "name": "NATIONAL AUTOMOBILE DEALERS ASSOCIATION POLITICAL ACTION COMMITTEE",
+   "connected_org": "NATIONAL AUTOMOBILE DEALERS ASSOCIATION",
    "total": 10000.0
   },
   {
@@ -91,6 +103,12 @@
    "committee_id": "C00524314",
    "name": "AMERICA'S FIRST PAC",
    "connected_org": "WITTMAN",
+   "total": 10000.0
+  },
+  {
+   "committee_id": "C00540146",
+   "name": "FIRST IN FREEDOM PAC",
+   "connected_org": null,
    "total": 10000.0
   },
   {
@@ -170,12 +188,6 @@
    "name": "1890 PAC",
    "connected_org": "HAGEMAN VICTORY FUND",
    "total": 8000.0
-  },
-  {
-   "committee_id": "C00010421",
-   "name": "ASSOCIATED BUILDERS AND CONTRACTORS, INC. POLITICAL ACTION COMMITTEE (ABC PAC)",
-   "connected_org": null,
-   "total": 7500.0
   },
   {
    "committee_id": "C00255752",
@@ -274,6 +286,12 @@
    "total": 5000.0
   },
   {
+   "committee_id": "C00101105",
+   "name": "NATIONAL FEDERATION OF INDEPENDENT BUSINESS FEDERAL POLITICAL ACTION COMMITTEE",
+   "connected_org": "NATIONAL FEDERATION OF INDEPENDENT BUSINESS",
+   "total": 5000.0
+  },
+  {
    "committee_id": "C00383992",
    "name": "PERATON CORP. POLITICAL ACTION COMMITTEE (A.K.A. 'PERATON PAC')",
    "connected_org": "PERATON CORP.",
@@ -289,12 +307,6 @@
    "committee_id": "C00284885",
    "name": "THE HOME DEPOT INC. POLITICAL ACTION COMMITTEE",
    "connected_org": "THE HOME DEPOT INC.",
-   "total": 5000.0
-  },
-  {
-   "committee_id": "C00040998",
-   "name": "NATIONAL AUTOMOBILE DEALERS ASSOCIATION POLITICAL ACTION COMMITTEE",
-   "connected_org": "NATIONAL AUTOMOBILE DEALERS ASSOCIATION",
    "total": 5000.0
   },
   {
@@ -334,12 +346,6 @@
    "total": 5000.0
   },
   {
-   "committee_id": "C00540146",
-   "name": "FIRST IN FREEDOM PAC",
-   "connected_org": null,
-   "total": 5000.0
-  },
-  {
    "committee_id": "C00898734",
    "name": "FLORIDA FIRST PAC",
    "connected_org": "PATRONIS",
@@ -373,6 +379,12 @@
    "committee_id": "C00883413",
    "name": "AMERICA'S MOUNTAIN PAC",
    "connected_org": null,
+   "total": 5000.0
+  },
+  {
+   "committee_id": "C00623512",
+   "name": "IN THE ARENA PAC",
+   "connected_org": "TEAM HILL",
    "total": 5000.0
   },
   {
@@ -472,15 +484,15 @@
    "total": 3500.0
   },
   {
-   "committee_id": "C00085316",
-   "name": "THE CIGNA GROUP EMPLOYEE POLITICAL ACTION COMMITTEE",
-   "connected_org": "THE CIGNA GROUP",
-   "total": 3500.0
-  },
-  {
    "committee_id": "C00053553",
    "name": "NATIONAL RIFLE ASSOCIATION OF AMERICA POLITICAL VICTORY FUND",
    "connected_org": null,
+   "total": 3500.0
+  },
+  {
+   "committee_id": "C00085316",
+   "name": "THE CIGNA GROUP EMPLOYEE POLITICAL ACTION COMMITTEE",
+   "connected_org": "THE CIGNA GROUP",
    "total": 3500.0
   },
   {
@@ -727,12 +739,6 @@
    "committee_id": "C00446674",
    "name": "WESTERN SUGAR COOPERATIVE PAC",
    "connected_org": "WESTERN SUGAR COOPERATIVE",
-   "total": 2000.0
-  },
-  {
-   "committee_id": "C00101105",
-   "name": "NATIONAL FEDERATION OF INDEPENDENT BUSINESS FEDERAL POLITICAL ACTION COMMITTEE",
-   "connected_org": "NATIONAL FEDERATION OF INDEPENDENT BUSINESS",
    "total": 2000.0
   },
   {
@@ -1115,7 +1121,7 @@
   },
   {
    "type": "Leadership PACs (run by other politicians)",
-   "total": 208000.0
+   "total": 218000.0
   },
   {
    "type": "Other PACs",
@@ -1123,11 +1129,11 @@
   },
   {
    "type": "Trade association PACs",
-   "total": 86000.0
+   "total": 93500.0
   },
   {
    "type": "Membership group PACs",
-   "total": 36000.0
+   "total": 39000.0
   },
   {
    "type": "Other candidates’ campaigns",
@@ -1143,7 +1149,7 @@
   }
  ],
  "outside_spending": {
-  "support_total": 359916.0,
+  "support_total": 615552.0,
   "oppose_total": 725830.0,
   "spenders": [
    {
@@ -1151,6 +1157,12 @@
     "name": "AB PAC",
     "support": 0.0,
     "oppose": 259703.0
+   },
+   {
+    "committee_id": "C00687103",
+    "name": "AMERICANS FOR PROSPERITY ACTION, INC. (AFP ACTION) DBA CVA ACTION AND DBA LIBRE ACTION",
+    "support": 255636.0,
+    "oppose": 0.0
    },
    {
     "committee_id": "C00418897",

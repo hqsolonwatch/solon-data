@@ -154,6 +154,18 @@
    "total": 4000.0
   },
   {
+   "committee_id": "C00000901",
+   "name": "BUILD POLITICAL ACTION COMMITTEE OF THE NATIONAL ASSOCIATION OF HOME BUILDERS (BUILDPAC)",
+   "connected_org": "NATIONAL ASSOCIATION OF HOME BUILDERS",
+   "total": 4000.0
+  },
+  {
+   "committee_id": "C00647354",
+   "name": "TEAM AMERICA - BRINGING AMERICA TOGETHER PAC",
+   "connected_org": "TEAM FITZ",
+   "total": 3500.0
+  },
+  {
    "committee_id": "C00872481",
    "name": "PEACH STATE PAC",
    "connected_org": null,
@@ -202,6 +214,12 @@
    "total": 2500.0
   },
   {
+   "committee_id": "C00010421",
+   "name": "ASSOCIATED BUILDERS AND CONTRACTORS, INC. POLITICAL ACTION COMMITTEE (ABC PAC)",
+   "connected_org": null,
+   "total": 2500.0
+  },
+  {
    "committee_id": "C00818542",
    "name": "FIELD OF DREAMS PAC",
    "connected_org": "FINSTAD",
@@ -229,6 +247,12 @@
    "committee_id": "C00746529",
    "name": "NORTH DAKOTA PETROLEUM COUNCIL, INC. FEDERAL PAC",
    "connected_org": null,
+   "total": 2500.0
+  },
+  {
+   "committee_id": "C00362707",
+   "name": "CISCO SYSTEMS, INC. FEDERAL PAC",
+   "connected_org": "CISCO SYSTEMS, INC.",
    "total": 2500.0
   },
   {
@@ -268,6 +292,12 @@
    "total": 2000.0
   },
   {
+   "committee_id": "C00101105",
+   "name": "NATIONAL FEDERATION OF INDEPENDENT BUSINESS FEDERAL POLITICAL ACTION COMMITTEE",
+   "connected_org": "NATIONAL FEDERATION OF INDEPENDENT BUSINESS",
+   "total": 2000.0
+  },
+  {
    "committee_id": "C00097568",
    "name": "EMPLOYEES OF RTX CORPORATION POLITICAL ACTION COMMITTEE",
    "connected_org": "RTX CORPORATION",
@@ -298,6 +328,12 @@
    "total": 2000.0
   },
   {
+   "committee_id": "C00251876",
+   "name": "AMGEN INC. POLITICAL ACTION COMMITTEE",
+   "connected_org": "AMGEN INC.",
+   "total": 2000.0
+  },
+  {
    "committee_id": "C00226548",
    "name": "VISTRA EMPLOYEE POLITICAL ACTION COMMITTEE OF VISTRA CORP.",
    "connected_org": "VISTRA CORP.",
@@ -307,12 +343,6 @@
    "committee_id": "C00872473",
    "name": "BRIAN JACK FOR CONGRESS",
    "connected_org": null,
-   "total": 2000.0
-  },
-  {
-   "committee_id": "C00000901",
-   "name": "BUILD POLITICAL ACTION COMMITTEE OF THE NATIONAL ASSOCIATION OF HOME BUILDERS (BUILDPAC)",
-   "connected_org": "NATIONAL ASSOCIATION OF HOME BUILDERS",
    "total": 2000.0
   },
   {
@@ -349,12 +379,6 @@
    "committee_id": "C00170258",
    "name": "NATIONAL ASSOCIATION OF MUTUAL INSURANCE COMPANIES PAC",
    "connected_org": "NATIONAL ASSOCIATION OF MUTUAL INSURANCE COMPANIES",
-   "total": 1000.0
-  },
-  {
-   "committee_id": "C00101105",
-   "name": "NATIONAL FEDERATION OF INDEPENDENT BUSINESS FEDERAL POLITICAL ACTION COMMITTEE",
-   "connected_org": "NATIONAL FEDERATION OF INDEPENDENT BUSINESS",
    "total": 1000.0
   },
   {
@@ -478,12 +502,6 @@
    "total": 500.0
   },
   {
-   "committee_id": "C00010421",
-   "name": "ASSOCIATED BUILDERS AND CONTRACTORS, INC. POLITICAL ACTION COMMITTEE (ABC PAC)",
-   "connected_org": null,
-   "total": 0.0
-  },
-  {
    "committee_id": "C00248716",
    "name": "COMCAST CORPORATION & NBCUNIVERSAL POLITICAL ACTION COMMITTEE - FEDERAL",
    "connected_org": "COMCAST CORPORATION",
@@ -493,23 +511,23 @@
  "pac_by_type": [
   {
    "type": "Corporate PACs",
-   "total": 81000.0
+   "total": 85500.0
   },
   {
    "type": "Leadership PACs (run by other politicians)",
-   "total": 76000.0
+   "total": 79500.0
+  },
+  {
+   "type": "Trade association PACs",
+   "total": 23500.0
   },
   {
    "type": "Other PACs",
    "total": 21000.0
   },
   {
-   "type": "Trade association PACs",
-   "total": 19000.0
-  },
-  {
    "type": "Membership group PACs",
-   "total": 9000.0
+   "total": 10000.0
   },
   {
    "type": "Other candidates’ campaigns",

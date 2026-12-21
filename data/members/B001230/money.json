@@ -166,6 +166,12 @@
    "total": 3000.0
   },
   {
+   "committee_id": "C00170258",
+   "name": "NATIONAL ASSOCIATION OF MUTUAL INSURANCE COMPANIES PAC",
+   "connected_org": "NATIONAL ASSOCIATION OF MUTUAL INSURANCE COMPANIES",
+   "total": 3000.0
+  },
+  {
    "committee_id": "C00247569",
    "name": "HEALTHCARE DISTRIBUTION ALLIANCE POLITICAL ACTION COMMITTEE",
    "connected_org": "HEALTHCARE DISTRIBUTION ALLIANCE",
@@ -306,6 +312,12 @@
   {
    "committee_id": "C00872663",
    "name": "ALLIANCE OF COMMUNITY HEALTH PLANS, INC. POLITICAL ACTION COMMITTEE, INC.",
+   "connected_org": null,
+   "total": 2000.0
+  },
+  {
+   "committee_id": "C00077701",
+   "name": "THE KRAFT HEINZ COMPANY POLITICAL ACTION COMMITTEE (KRAFTHEINZPAC)",
    "connected_org": null,
    "total": 2000.0
   },
@@ -472,12 +484,6 @@
    "total": 1000.0
   },
   {
-   "committee_id": "C00077701",
-   "name": "THE KRAFT HEINZ COMPANY POLITICAL ACTION COMMITTEE (KRAFTHEINZPAC)",
-   "connected_org": null,
-   "total": 1000.0
-  },
-  {
    "committee_id": "C00390583",
    "name": "BHFS-E, PC PAC (BROWNSTEIN HYATT FARBER SCHRECK POLITICAL ACTION COMMITTEE)",
    "connected_org": "BHFS-E, PC",
@@ -528,6 +534,12 @@
   {
    "committee_id": "C00558452",
    "name": "PROFESSIONAL COMPOUNDING CENTERS OF AMERICA POLITICAL ACTION COMMITTEE",
+   "connected_org": null,
+   "total": 1000.0
+  },
+  {
+   "committee_id": "C00014555",
+   "name": "FOOD MARKETPLACE INC. POLITICAL ACTION COMMITTEE FMI FOODPAC",
    "connected_org": null,
    "total": 1000.0
   },
@@ -649,11 +661,11 @@
  "pac_by_type": [
   {
    "type": "Corporate PACs",
-   "total": 127000.0
+   "total": 128000.0
   },
   {
    "type": "Trade association PACs",
-   "total": 50500.0
+   "total": 54500.0
   },
   {
    "type": "Membership group PACs",

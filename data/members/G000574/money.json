@@ -346,12 +346,6 @@
    "total": 2500.0
   },
   {
-   "committee_id": "C00085316",
-   "name": "THE CIGNA GROUP EMPLOYEE POLITICAL ACTION COMMITTEE",
-   "connected_org": "THE CIGNA GROUP",
-   "total": 2500.0
-  },
-  {
    "committee_id": "C00491951",
    "name": "NOMURA HOLDING AMERICA INC. POLITICAL ACTION COMMITTEE (NOMURAPAC)",
    "connected_org": "NOMURA HOLDING AMERICA INC.",
@@ -367,6 +361,12 @@
    "committee_id": "C00108209",
    "name": "DOMINION ENERGY, INC. POLITICAL ACTION COMMITTEE - DOMINION PAC",
    "connected_org": "DOMINION ENERGY, INC.",
+   "total": 2500.0
+  },
+  {
+   "committee_id": "C00085316",
+   "name": "THE CIGNA GROUP EMPLOYEE POLITICAL ACTION COMMITTEE",
+   "connected_org": "THE CIGNA GROUP",
    "total": 2500.0
   },
   {
@@ -565,6 +565,12 @@
    "committee_id": "C00633354",
    "name": "STRUCTURED FINANCE COALITION, INC. POLITICAL ACTION COMMITTEE (STRUCTURED FINANCE PAC)",
    "connected_org": "STRUCTURED FINANCE COALITION, INC.",
+   "total": 2500.0
+  },
+  {
+   "committee_id": "C00920892",
+   "name": "BETTER GOVERNMENT COMMITTEE OF FIRST NATIONAL BANK TEXAS",
+   "connected_org": "FIRST NATIONAL BANK TEXAS",
    "total": 2500.0
   },
   {
@@ -814,12 +820,6 @@
    "total": 1000.0
   },
   {
-   "committee_id": "C00097568",
-   "name": "EMPLOYEES OF RTX CORPORATION POLITICAL ACTION COMMITTEE",
-   "connected_org": "RTX CORPORATION",
-   "total": 1000.0
-  },
-  {
    "committee_id": "C00420398",
    "name": "BOEHRINGER INGELHEIM USA CORPORATION POLITICAL ACTION COMMITTEE (BOEHRINGER PAC)",
    "connected_org": "BOEHRINGER INGELHEIM USA CORPORATION",
@@ -838,6 +838,12 @@
    "total": 1000.0
   },
   {
+   "committee_id": "C00097568",
+   "name": "EMPLOYEES OF RTX CORPORATION POLITICAL ACTION COMMITTEE",
+   "connected_org": "RTX CORPORATION",
+   "total": 1000.0
+  },
+  {
    "committee_id": "C00279455",
    "name": "ZENECA INC. POLITICAL ACTION COMMITTEE (AZPAC)",
    "connected_org": "ZENECA INC.",
@@ -850,12 +856,6 @@
    "total": 1000.0
   },
   {
-   "committee_id": "C00894881",
-   "name": "DEMOCRATS WIN FUND",
-   "connected_org": "DEMOCRATS WIN FUND ACTION",
-   "total": 1000.0
-  },
-  {
    "committee_id": "C00323048",
    "name": "ORACLE AMERICA, INC. POLITICAL ACTION COMMITTEE (ORACLE PAC)",
    "connected_org": "ORACLE AMERICA, INC.",
@@ -865,6 +865,12 @@
    "committee_id": "C00358234",
    "name": "HEINEKEN USA INC GOOD GOVERNMENT FUND",
    "connected_org": "HEINEKEN USA INC.",
+   "total": 1000.0
+  },
+  {
+   "committee_id": "C00894881",
+   "name": "DEMOCRATS WIN FUND",
+   "connected_org": "DEMOCRATS WIN FUND ACTION",
    "total": 1000.0
   },
   {
@@ -1096,6 +1102,12 @@
    "total": 1000.0
   },
   {
+   "committee_id": "C00040725",
+   "name": "INTERNATIONAL FRESH PRODUCE ASSOCIATION FRESH POLITICAL ACTION COMMITTEE (FRESH PAC)",
+   "connected_org": "INTERNATIONAL FRESH PRODUCE ASSOCIATION",
+   "total": 1000.0
+  },
+  {
    "committee_id": "C00101766",
    "name": "UNITED AIRLINES, INC. POLITICAL ACTION COMMITTEE (UAPAC)",
    "connected_org": "UNITED AIRLINES, INC.",
@@ -1177,7 +1189,7 @@
  "pac_by_type": [
   {
    "type": "Corporate PACs",
-   "total": 337161.0
+   "total": 339661.0
   },
   {
    "type": "Other PACs",
@@ -1185,7 +1197,7 @@
   },
   {
    "type": "Trade association PACs",
-   "total": 48000.0
+   "total": 49000.0
   },
   {
    "type": "Labor union PACs",

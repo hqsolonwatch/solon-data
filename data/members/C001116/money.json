@@ -40,6 +40,12 @@
    "total": 8500.0
   },
   {
+   "committee_id": "C00000901",
+   "name": "BUILD POLITICAL ACTION COMMITTEE OF THE NATIONAL ASSOCIATION OF HOME BUILDERS (BUILDPAC)",
+   "connected_org": "NATIONAL ASSOCIATION OF HOME BUILDERS",
+   "total": 6500.0
+  },
+  {
    "committee_id": "C00552851",
    "name": "FREEDOM CAUCUS FUND",
    "connected_org": "NONE",
@@ -97,12 +103,6 @@
    "committee_id": "C00319194",
    "name": "GEORGIA OILMEN'S ASSOCIATION INC PAC (GOAPAC)",
    "connected_org": "GEORGIA OILMEN'S ASSOC INC",
-   "total": 3000.0
-  },
-  {
-   "committee_id": "C00000901",
-   "name": "BUILD POLITICAL ACTION COMMITTEE OF THE NATIONAL ASSOCIATION OF HOME BUILDERS (BUILDPAC)",
-   "connected_org": "NATIONAL ASSOCIATION OF HOME BUILDERS",
    "total": 3000.0
   },
   {
@@ -166,12 +166,6 @@
    "total": 2000.0
   },
   {
-   "committee_id": "C00416594",
-   "name": "JIM JORDAN FOR CONGRESS",
-   "connected_org": "BUCKEYE VICTORY FUND",
-   "total": 2000.0
-  },
-  {
    "committee_id": "C00545749",
    "name": "EMMER FOR CONGRESS",
    "connected_org": "EMMER VICTORY COMMITTEE",
@@ -187,6 +181,12 @@
    "committee_id": "C00872473",
    "name": "BRIAN JACK FOR CONGRESS",
    "connected_org": null,
+   "total": 2000.0
+  },
+  {
+   "committee_id": "C00416594",
+   "name": "JIM JORDAN FOR CONGRESS",
+   "connected_org": "BUCKEYE VICTORY FUND",
    "total": 2000.0
   },
   {
@@ -284,16 +284,16 @@
    "total": 25500.0
   },
   {
+   "type": "Trade association PACs",
+   "total": 22500.0
+  },
+  {
    "type": "Membership group PACs",
    "total": 22000.0
   },
   {
    "type": "Other PACs",
    "total": 19592.0
-  },
-  {
-   "type": "Trade association PACs",
-   "total": 19000.0
   },
   {
    "type": "Other candidates’ campaigns",

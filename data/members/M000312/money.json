@@ -64,6 +64,12 @@
    "total": 10000.0
   },
   {
+   "committee_id": "C00002469",
+   "name": "MACHINISTS NON PARTISAN POLITICAL LEAGUE OF THE INTERNATIONAL ASSOCIATION OF MACHINISTS & AEROSPACE WORKERS",
+   "connected_org": "INTERNATIONAL ASSOCIATION OF MACHINISTS AND AEROSPACE WORKERS",
+   "total": 10000.0
+  },
+  {
    "committee_id": "C00110338",
    "name": "AMERICAN CRYSTAL SUGAR COMPANY POLITICAL ACTION COMMITTEE",
    "connected_org": "AMERICAN CRYSTAL SUGAR COMPAY",
@@ -196,12 +202,6 @@
    "total": 5000.0
   },
   {
-   "committee_id": "C00002469",
-   "name": "MACHINISTS NON PARTISAN POLITICAL LEAGUE OF THE INTERNATIONAL ASSOCIATION OF MACHINISTS & AEROSPACE WORKERS",
-   "connected_org": "INTERNATIONAL ASSOCIATION OF MACHINISTS AND AEROSPACE WORKERS",
-   "total": 5000.0
-  },
-  {
    "committee_id": "C00007880",
    "name": "AMERICA'S CREDIT UNIONS PAC",
    "connected_org": "AMERICA'S CREDIT UNIONS",
@@ -256,9 +256,21 @@
    "total": 3000.0
   },
   {
+   "committee_id": "C00081414",
+   "name": "AMERICAN SUGAR CANE LEAGUE OF USA, INC PAC",
+   "connected_org": "AMERICAN SUGAR CANE LEAGUE OF USA, INC",
+   "total": 3000.0
+  },
+  {
    "committee_id": "C00106146",
    "name": "AMERICAN HOSPITAL ASSOCIATION PAC",
    "connected_org": "AMERICAN HOSPITAL ASSOCIATION",
+   "total": 2500.0
+  },
+  {
+   "committee_id": "C00581785",
+   "name": "SUSTAINABLE ENERGY AND ENVIRONMENT COALITION PAC (SEEC PAC)",
+   "connected_org": null,
    "total": 2500.0
   },
   {
@@ -370,12 +382,6 @@
    "total": 1000.0
   },
   {
-   "committee_id": "C00581785",
-   "name": "SUSTAINABLE ENERGY AND ENVIRONMENT COALITION PAC (SEEC PAC)",
-   "connected_org": null,
-   "total": 1000.0
-  },
-  {
    "committee_id": "C00894881",
    "name": "DEMOCRATS WIN FUND",
    "connected_org": "DEMOCRATS WIN FUND ACTION",
@@ -445,7 +451,7 @@
  "pac_by_type": [
   {
    "type": "Labor union PACs",
-   "total": 140000.0
+   "total": 145000.0
   },
   {
    "type": "Trade association PACs",
@@ -453,11 +459,11 @@
   },
   {
    "type": "Other PACs",
-   "total": 38000.0
+   "total": 39500.0
   },
   {
    "type": "Membership group PACs",
-   "total": 26025.0
+   "total": 29025.0
   },
   {
    "type": "Cooperative PACs",

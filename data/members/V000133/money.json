@@ -124,6 +124,18 @@
    "total": 7500.0
   },
   {
+   "committee_id": "C00383489",
+   "name": "PUBLIC SERVICE ENTERPRISE GROUP INC. POLITICAL ACTION COMMITTEE (PEGPAC)",
+   "connected_org": "PUBLIC SERVICE ENTERPRISE GROUP",
+   "total": 7500.0
+  },
+  {
+   "committee_id": "C00000901",
+   "name": "BUILD POLITICAL ACTION COMMITTEE OF THE NATIONAL ASSOCIATION OF HOME BUILDERS (BUILDPAC)",
+   "connected_org": "NATIONAL ASSOCIATION OF HOME BUILDERS",
+   "total": 7000.0
+  },
+  {
    "committee_id": "C00144766",
    "name": "NATIONAL BEER WHOLESALERS ASSOCIATION POLITICAL ACTION COMMITTEE",
    "connected_org": "NATIONAL BEER WHOLESALERS ASSOCIATION",
@@ -286,12 +298,6 @@
    "total": 3500.0
   },
   {
-   "committee_id": "C00000901",
-   "name": "BUILD POLITICAL ACTION COMMITTEE OF THE NATIONAL ASSOCIATION OF HOME BUILDERS (BUILDPAC)",
-   "connected_org": "NATIONAL ASSOCIATION OF HOME BUILDERS",
-   "total": 3500.0
-  },
-  {
    "committee_id": "C00010983",
    "name": "JOHNSON & JOHNSON POLITICAL ACTION COMMITTEE",
    "connected_org": null,
@@ -355,12 +361,6 @@
    "committee_id": "C00013961",
    "name": "SHEET METAL & AIR CONDITIONING CONTRACTORS' NATIONAL ASSOC., INC. POLITICAL ACTION COMMITTEE",
    "connected_org": null,
-   "total": 2500.0
-  },
-  {
-   "committee_id": "C00383489",
-   "name": "PUBLIC SERVICE ENTERPRISE GROUP INC. POLITICAL ACTION COMMITTEE (PEGPAC)",
-   "connected_org": "PUBLIC SERVICE ENTERPRISE GROUP",
    "total": 2500.0
   },
   {
@@ -694,6 +694,18 @@
    "total": 1000.0
   },
   {
+   "committee_id": "C00081414",
+   "name": "AMERICAN SUGAR CANE LEAGUE OF USA, INC PAC",
+   "connected_org": "AMERICAN SUGAR CANE LEAGUE OF USA, INC",
+   "total": 1000.0
+  },
+  {
+   "committee_id": "C00163832",
+   "name": "CSX CORPORATION GOOD GOVERNMENT FUND",
+   "connected_org": "CSX CORPORATION",
+   "total": 1000.0
+  },
+  {
    "committee_id": "C00118208",
    "name": "AMERICAN ROAD & TRANSPORTATION BUILDERS ASSOCIATION PAC",
    "connected_org": "AMERICAN ROAD AND TRANSPORTATION BUILDERS ASSOC. (ARTBA)",
@@ -751,7 +763,7 @@
  "pac_by_type": [
   {
    "type": "Trade association PACs",
-   "total": 98000.0
+   "total": 101500.0
   },
   {
    "type": "Labor union PACs",
@@ -759,11 +771,11 @@
   },
   {
    "type": "Membership group PACs",
-   "total": 64994.0
+   "total": 65994.0
   },
   {
    "type": "Corporate PACs",
-   "total": 59200.0
+   "total": 65200.0
   },
   {
    "type": "Other PACs",
