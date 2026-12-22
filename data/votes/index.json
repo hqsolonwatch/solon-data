@@ -1,6 +1,138 @@
 {
- "count": 1741,
+ "count": 1744,
  "votes": [
+  {
+   "id": "house-119-2-383",
+   "chamber": "house",
+   "congress": 119,
+   "session": 2,
+   "number": 383,
+   "date": "2026-12-21",
+   "question": "On Motion to Suspend the Rules and Concur in the Senate Amendments",
+   "kind": "final_action",
+   "result": "Failed",
+   "bill": {
+    "type": "hr",
+    "number": 6504,
+    "label": "H.R. 6504",
+    "id": "hr6504-119"
+   },
+   "totals": {
+    "yea": 182,
+    "nay": 150,
+    "present": 0,
+    "not_voting": 100
+   },
+   "by_party": {
+    "R": {
+     "yea": 167,
+     "nay": 0,
+     "present": 0,
+     "not-voting": 51
+    },
+    "D": {
+     "yea": 15,
+     "nay": 150,
+     "present": 0,
+     "not-voting": 48
+    },
+    "I": {
+     "yea": 0,
+     "nay": 0,
+     "present": 0,
+     "not-voting": 1
+    }
+   },
+   "source_url": "https://clerk.house.gov/evs/2026/roll383.xml"
+  },
+  {
+   "id": "house-119-2-382",
+   "chamber": "house",
+   "congress": 119,
+   "session": 2,
+   "number": 382,
+   "date": "2026-12-21",
+   "question": "On Motion to Suspend the Rules and Pass",
+   "kind": "passage",
+   "result": "Passed",
+   "bill": {
+    "type": "s",
+    "number": 6088,
+    "label": "S. 6088",
+    "id": "s6088-119"
+   },
+   "totals": {
+    "yea": 331,
+    "nay": 0,
+    "present": 0,
+    "not_voting": 101
+   },
+   "by_party": {
+    "R": {
+     "yea": 166,
+     "nay": 0,
+     "present": 0,
+     "not-voting": 52
+    },
+    "D": {
+     "yea": 165,
+     "nay": 0,
+     "present": 0,
+     "not-voting": 48
+    },
+    "I": {
+     "yea": 0,
+     "nay": 0,
+     "present": 0,
+     "not-voting": 1
+    }
+   },
+   "source_url": "https://clerk.house.gov/evs/2026/roll382.xml"
+  },
+  {
+   "id": "house-119-2-381",
+   "chamber": "house",
+   "congress": 119,
+   "session": 2,
+   "number": 381,
+   "date": "2026-12-21",
+   "question": "On Motion to Suspend the Rules and Pass",
+   "kind": "passage",
+   "result": "Failed",
+   "bill": {
+    "type": "s",
+    "number": 2440,
+    "label": "S. 2440",
+    "id": "s2440-119"
+   },
+   "totals": {
+    "yea": 159,
+    "nay": 173,
+    "present": 0,
+    "not_voting": 100
+   },
+   "by_party": {
+    "R": {
+     "yea": 159,
+     "nay": 9,
+     "present": 0,
+     "not-voting": 50
+    },
+    "D": {
+     "yea": 0,
+     "nay": 164,
+     "present": 0,
+     "not-voting": 49
+    },
+    "I": {
+     "yea": 0,
+     "nay": 0,
+     "present": 0,
+     "not-voting": 1
+    }
+   },
+   "source_url": "https://clerk.house.gov/evs/2026/roll381.xml"
+  },
   {
    "id": "senate-119-2-340",
    "chamber": "senate",

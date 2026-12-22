@@ -11541,7 +11541,7 @@
   {
    "id": "C00342766",
    "name": "HF SINCLAIR CORPORATION POLITICAL ACTION COMMITTEE (DINO PAC)",
-   "connected_org": "HF SINCLAIR  CORPORATION",
+   "connected_org": "HF SINCLAIR CORPORATION",
    "org_type": "C",
    "type": "Q",
    "designation": "B"
@@ -18725,7 +18725,7 @@
   {
    "id": "C00453290",
    "name": "CONNECTICUT ASSOCIATION OF OPTOMETRISTS INC PAC; THE",
-   "connected_org": "NONE",
+   "connected_org": "CONNECTICUT ASSOCIATION OF OPTOMETRISTS",
    "org_type": "W",
    "type": "Q",
    "designation": "U"
@@ -30725,7 +30725,7 @@
   {
    "id": "C00662221",
    "name": "HOUSE FREEDOM ACTION",
-   "connected_org": "NONE",
+   "connected_org": null,
    "org_type": null,
    "type": "O",
    "designation": "U"
@@ -43499,6 +43499,38 @@
    "designation": "B"
   },
   {
+   "id": "C00800194",
+   "name": "CORNERSTONE ACTION POLITICAL ACTION COMMITTEE",
+   "connected_org": "NONE",
+   "org_type": null,
+   "type": "O",
+   "designation": "U"
+  },
+  {
+   "id": "C00800198",
+   "name": "GAY REPUBLICANS INCITE A NEED FOR DEMOCRATIC REPRESENTATION (GRINDR) PAC",
+   "connected_org": "NONE",
+   "org_type": null,
+   "type": "N",
+   "designation": "U"
+  },
+  {
+   "id": "C00800199",
+   "name": "SHORE RIGHT",
+   "connected_org": "NONE",
+   "org_type": null,
+   "type": "O",
+   "designation": "U"
+  },
+  {
+   "id": "C00800200",
+   "name": "THE ANDERSONS, INC. PAC (ANDE PAC)",
+   "connected_org": "THE ANDERSONS, INC.",
+   "org_type": "C",
+   "type": "N",
+   "designation": "U"
+  },
+  {
    "id": "C00800227",
    "name": "DC STATEHOOD PAC",
    "connected_org": null,
@@ -53477,7 +53509,7 @@
   {
    "id": "C00860163",
    "name": "DEMOCRATS 2024",
-   "connected_org": "BOLD AMERICA",
+   "connected_org": null,
    "org_type": null,
    "type": "O",
    "designation": "U"
@@ -66805,7 +66837,7 @@
   {
    "id": "C00902106",
    "name": "AMERICA'S RENEWAL PAC, INC.",
-   "connected_org": "NONE",
+   "connected_org": null,
    "org_type": null,
    "type": "O",
    "designation": "U"
@@ -81261,7 +81293,7 @@
   {
    "id": "C00953596",
    "name": "FOOD, FUEL, AND FIBER PAC",
-   "connected_org": "SELL",
+   "connected_org": null,
    "org_type": null,
    "type": "N",
    "designation": "D"
@@ -84293,7 +84325,7 @@
   {
    "id": "C00959759",
    "name": "BALE DALTON VICTORY FUND",
-   "connected_org": "NONE",
+   "connected_org": null,
    "org_type": null,
    "type": "N",
    "designation": "J"

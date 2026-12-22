@@ -154,103 +154,77 @@ var MEMBERS = [
     }
   },
   {
-    "sample": false,
+    "sample": true,
     "party": "Democrat",
     "chamber": "house",
     "name": "Rep. Katherine Clark",
     "role": "U.S. House, Massachusetts District 5",
     "vote": {
-      "bill": "H.R. 7273",
-      "url": "https://www.congress.gov/bill/119th-congress/house-bill/7273",
-      "title": "NASA Reauthorization Act of 2026",
-      "summary": "Reauthorizes through FY2027 the programs and activities of the National Aeronautics and Space Administration (NASA).",
+      "bill": "S. 6088",
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/6088",
+      "title": "Export Controls Modernization Act of 2026",
+      "summary": "[One plain-English sentence on what the bill does.]",
       "points": [],
       "replaced": null,
       "cast": "Yea",
-      "result": "Passed 413 to 10",
-      "date": "December 16, 2026",
-      "source": "clerk.house.gov, roll call 377, 2026"
+      "result": "Passed 331 to 0",
+      "date": "December 21, 2026",
+      "source": "clerk.house.gov, roll call 382, 2026"
     },
     "lobbying": {
       "cycle": "2026 cycle",
       "groups": [
         [
-          "The Boeing Company",
-          9000,
-          2700000
+          "[Organization A]",
+          0
         ],
         [
-          "Northrop Grumman",
-          10000,
-          2190000
+          "[Organization B]",
+          0
         ],
         [
-          "Blue Origin",
-          1000,
-          510000
-        ],
-        [
-          "L3harris Technologies",
-          0,
-          510000
-        ],
-        [
-          "Relativity Space",
-          0,
-          470000
+          "[Organization C]",
+          0
         ]
       ],
-      "source": "Lobbying reports naming this bill, filed under the Lobbying Disclosure Act (lda.gov). Shown: up to 5 groups with a federal PAC, ranked by the amount on their latest report naming the bill. Lobbying amounts are that report's total, across all issues. Donations: FEC contributions from committees to candidates, 2025 to 2026, from each group's PAC: The Boeing Company (C00142711); Northrop Grumman (C00088591); Blue Origin (C00557793); L3harris Technologies (C00100321); Relativity Space (C00856013)"
+      "source": "[Lobbying source]"
     }
   },
   {
-    "sample": false,
+    "sample": true,
     "party": "Republican",
     "chamber": "house",
     "name": "Rep. Tom Emmer",
     "role": "U.S. House, Minnesota District 6",
     "vote": {
-      "bill": "H.R. 7273",
-      "url": "https://www.congress.gov/bill/119th-congress/house-bill/7273",
-      "title": "NASA Reauthorization Act of 2026",
-      "summary": "Reauthorizes through FY2027 the programs and activities of the National Aeronautics and Space Administration (NASA).",
+      "bill": "S. 6088",
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/6088",
+      "title": "Export Controls Modernization Act of 2026",
+      "summary": "[One plain-English sentence on what the bill does.]",
       "points": [],
       "replaced": null,
       "cast": "Yea",
-      "result": "Passed 413 to 10",
-      "date": "December 16, 2026",
-      "source": "clerk.house.gov, roll call 377, 2026"
+      "result": "Passed 331 to 0",
+      "date": "December 21, 2026",
+      "source": "clerk.house.gov, roll call 382, 2026"
     },
     "lobbying": {
       "cycle": "2026 cycle",
       "groups": [
         [
-          "The Boeing Company",
-          10000,
-          2700000
+          "[Organization A]",
+          0
         ],
         [
-          "Northrop Grumman",
-          10000,
-          2190000
+          "[Organization B]",
+          0
         ],
         [
-          "Blue Origin",
-          0,
-          510000
-        ],
-        [
-          "L3harris Technologies",
-          2500,
-          510000
-        ],
-        [
-          "Relativity Space",
-          0,
-          470000
+          "[Organization C]",
+          0
         ]
       ],
-      "source": "Lobbying reports naming this bill, filed under the Lobbying Disclosure Act (lda.gov). Shown: up to 5 groups with a federal PAC, ranked by the amount on their latest report naming the bill. Lobbying amounts are that report's total, across all issues. Donations: FEC contributions from committees to candidates, 2025 to 2026, from each group's PAC: The Boeing Company (C00142711); Northrop Grumman (C00088591); Blue Origin (C00557793); L3harris Technologies (C00100321); Relativity Space (C00856013)"
+      "source": "[Lobbying source]"
     }
   }
 ];
@@ -557,14 +531,14 @@ var ROLLCALLS = {
     ],
     [
       "Dec 2026",
-      51,
+      54,
       60
     ]
   ],
   "meta": {
     "start": "January 3, 2025",
-    "through": "December 20, 2026",
-    "total": 1741,
+    "through": "December 21, 2026",
+    "total": 1744,
     "election": {
       "date": "November 3, 2026",
       "month": "Nov 2026",
@@ -575,42 +549,42 @@ var ROLLCALLS = {
 };
 
 var SCHEDULE = {
-  "updated": "2026-12-21",
+  "updated": "2026-12-22",
   "house": {
     "week": "December 21",
     "rows": [
       {
-        "bill": "S. 4035",
-        "title": "DEATH BETS Act",
+        "bill": "S. 620",
+        "title": "Veterinary Services to Improve Public Health in Rural Communities Act",
         "status": "Coming up",
         "roll": null,
-        "url": "https://www.congress.gov/bill/119th-congress/senate-bill/4035"
+        "url": "https://www.congress.gov/bill/119th-congress/senate-bill/620"
       },
       {
-        "bill": "S. 2440",
-        "title": "A bill to direct the Secretary of Agriculture to convey certain National Forest System…",
+        "bill": "S. 1514",
+        "title": "Quinault Indian Nation Land Transfer Act",
         "status": "Coming up",
         "roll": null,
-        "url": "https://www.congress.gov/bill/119th-congress/senate-bill/2440"
+        "url": "https://www.congress.gov/bill/119th-congress/senate-bill/1514"
       },
       {
-        "bill": "S. 1262",
-        "title": "A bill to require the Secretary of Agriculture to release a reversionary interest in…",
+        "bill": "S. 71",
+        "title": "Baby Changing on Board Act",
         "status": "Coming up",
         "roll": null,
-        "url": "https://www.congress.gov/bill/119th-congress/senate-bill/1262"
+        "url": "https://www.congress.gov/bill/119th-congress/senate-bill/71"
       },
       {
-        "bill": "S. 277",
-        "title": "A bill to release a Federal reversionary interest and convey mineral interests in Chester…",
+        "bill": "H.R. 6504",
+        "title": "An act to treat amounts received as a result of the Texas Smokehouse Creek Fire and the…",
         "status": "Coming up",
         "roll": null,
-        "url": "https://www.congress.gov/bill/119th-congress/senate-bill/277"
+        "url": "https://www.congress.gov/bill/119th-congress/house-bill/6504"
       }
     ],
     "listed": 15,
     "source": "docs.house.gov floor schedule",
-    "upcoming": 14,
+    "upcoming": 4,
     "over": false
   },
   "senate": [],
