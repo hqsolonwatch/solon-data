@@ -1,7 +1,7 @@
 {
  "source": "unitedstates/congress-legislators (public domain), from official House, Senate and Bioguide records",
  "source_url": "https://unitedstates.github.io/congress-legislators/legislators-current.json",
- "count": 539,
+ "count": 537,
  "members": [
   {
    "bioguide": "B001323",
@@ -2669,40 +2669,6 @@
    "title": "Rep. Pete Aguilar"
   },
   {
-   "bioguide": "G000585",
-   "lis": null,
-   "fec_ids": [
-    "H8CA34266"
-   ],
-   "name": "Jimmy Gomez",
-   "first": "Jimmy",
-   "last": "Gomez",
-   "party": "Democrat",
-   "chamber": "house",
-   "state": "CA",
-   "district": "CA-34",
-   "senate_class": null,
-   "term_start": "2025-01-03",
-   "term_end": "2027-01-03",
-   "contact": {
-    "website": "https://gomez.house.gov",
-    "contact_form": null,
-    "phone": "202-225-6235",
-    "dc_office": "506 Cannon House Office Building Washington DC 20515-0534",
-    "district_offices": [
-     {
-      "city": "Los Angeles",
-      "address": "350 S. Bixel St.",
-      "suite": "#120",
-      "zip": "90017",
-      "phone": "213-481-1425"
-     }
-    ]
-   },
-   "short_name": "Jimmy Gomez",
-   "title": "Rep. Jimmy Gomez"
-  },
-  {
    "bioguide": "T000474",
    "lis": null,
    "fec_ids": [
@@ -3625,47 +3591,6 @@
    },
    "short_name": "Jeff Hurd",
    "title": "Rep. Jeff Hurd"
-  },
-  {
-   "bioguide": "B000825",
-   "lis": null,
-   "fec_ids": [
-    "H0CO03165"
-   ],
-   "name": "Lauren Boebert",
-   "first": "Lauren",
-   "last": "Boebert",
-   "party": "Republican",
-   "chamber": "house",
-   "state": "CO",
-   "district": "CO-04",
-   "senate_class": null,
-   "term_start": "2025-01-03",
-   "term_end": "2027-01-03",
-   "contact": {
-    "website": "https://boebert.house.gov",
-    "contact_form": null,
-    "phone": "202-225-4761",
-    "dc_office": "1713 Longworth House Office Building Washington DC 20515-0604",
-    "district_offices": [
-     {
-      "city": "Castle Rock",
-      "address": "900 Castleton Rd.",
-      "suite": "Suite 112",
-      "zip": "80109",
-      "phone": "720-639-9165"
-     },
-     {
-      "city": "Eaton",
-      "address": "271 South Elm Ave.",
-      "suite": "Suite 1A",
-      "zip": "80615",
-      "phone": "970-702-2136"
-     }
-    ]
-   },
-   "short_name": "Lauren Boebert",
-   "title": "Rep. Lauren Boebert"
   },
   {
    "bioguide": "C001137",

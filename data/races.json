@@ -4589,7 +4589,7 @@
     "name": "GOMEZ, JIMMY",
     "party": "Democrat",
     "status": "Incumbent",
-    "bioguide": "G000585",
+    "bioguide": null,
     "receipts": 1421226.57,
     "cash_on_hand": 580261.7,
     "coverage_end": "11/23/2026"
@@ -6397,7 +6397,7 @@
     "name": "BOEBERT, LAUREN",
     "party": "Republican",
     "status": "Incumbent",
-    "bioguide": "B000825",
+    "bioguide": null,
     "receipts": 1354386.06,
     "cash_on_hand": 173508.46,
     "coverage_end": "11/23/2026"
@@ -8783,7 +8783,7 @@
     "status": "Challenger",
     "bioguide": null,
     "receipts": 1012958.5,
-    "cash_on_hand": 16404.4,
+    "cash_on_hand": 17404.4,
     "coverage_end": "11/23/2026"
    },
    {
@@ -10609,6 +10609,26 @@
     "coverage_end": "06/30/2026"
    },
    {
+    "candidate_id": "H2FL24037",
+    "name": "SANON-JULES, CHRISTINE ALEXANDRIA",
+    "party": "Democrat",
+    "status": "Open seat",
+    "bioguide": null,
+    "receipts": 6929.0,
+    "cash_on_hand": 0.0,
+    "coverage_end": "09/30/2026"
+   },
+   {
+    "candidate_id": "H0FL23041",
+    "name": "OLIVO, CHRISTINE ALEXANDRIA",
+    "party": "NPA",
+    "status": "Challenger",
+    "bioguide": null,
+    "receipts": 6929.0,
+    "cash_on_hand": 0.0,
+    "coverage_end": "09/30/2026"
+   },
+   {
     "candidate_id": "H6FL24061",
     "name": "DARO, ANDY",
     "party": "NPA",
@@ -10629,16 +10649,6 @@
     "coverage_end": "09/23/2026"
    },
    {
-    "candidate_id": "H2FL24037",
-    "name": "SANON-JULES, CHRISTINE ALEXANDRIA",
-    "party": "Democrat",
-    "status": "Open seat",
-    "bioguide": null,
-    "receipts": 0.0,
-    "cash_on_hand": 0.0,
-    "coverage_end": "03/31/2026"
-   },
-   {
     "candidate_id": "H4FL24041",
     "name": "SPICER, LAVERN",
     "party": "Republican",
@@ -10657,16 +10667,6 @@
     "receipts": 0.0,
     "cash_on_hand": -586.63,
     "coverage_end": "01/02/2025"
-   },
-   {
-    "candidate_id": "H0FL23041",
-    "name": "OLIVO, CHRISTINE ALEXANDRIA",
-    "party": "NPA",
-    "status": "Challenger",
-    "bioguide": null,
-    "receipts": 0.0,
-    "cash_on_hand": 0.0,
-    "coverage_end": "03/31/2026"
    }
   ],
   "FL-25": [
@@ -11097,7 +11097,7 @@
     "status": "Challenger",
     "bioguide": null,
     "receipts": 1012958.5,
-    "cash_on_hand": 16404.4,
+    "cash_on_hand": 17404.4,
     "coverage_end": "11/23/2026"
    },
    {
@@ -16523,8 +16523,8 @@
     "status": "Challenger",
     "bioguide": null,
     "receipts": 199388.44,
-    "cash_on_hand": 4959.18,
-    "coverage_end": "11/23/2026"
+    "cash_on_hand": 0.0,
+    "coverage_end": "12/31/2026"
    },
    {
     "candidate_id": "S6KS00247",
@@ -21657,6 +21657,16 @@
     "receipts": 2519524.84,
     "cash_on_hand": 1153299.47,
     "coverage_end": "09/30/2026"
+   },
+   {
+    "candidate_id": "S8MN00776",
+    "name": "MORRISON, KELLY LOUISE",
+    "party": "DFL",
+    "status": "",
+    "bioguide": null,
+    "receipts": 2030521.97,
+    "cash_on_hand": 365457.2,
+    "coverage_end": "11/23/2026"
    },
    {
     "candidate_id": "S6MN00457",
@@ -28775,8 +28785,8 @@
     "status": "Open seat",
     "bioguide": null,
     "receipts": 1193313.21,
-    "cash_on_hand": 35616.48,
-    "coverage_end": "09/30/2026"
+    "cash_on_hand": 0.59,
+    "coverage_end": "12/21/2026"
    },
    {
     "candidate_id": "H6NY12388",
@@ -40268,8 +40278,8 @@
     "party": "Republican",
     "status": "Challenger",
     "bioguide": "M001239",
-    "receipts": 2640650.18,
-    "cash_on_hand": 109862.48,
+    "receipts": 2640422.91,
+    "cash_on_hand": 108589.77,
     "coverage_end": "11/23/2026"
    },
    {
