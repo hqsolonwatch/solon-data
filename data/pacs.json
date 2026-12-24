@@ -573,7 +573,7 @@
   {
    "id": "C00008839",
    "name": "AMERICAN PODIATRIC MEDICAL ASSOCIATION POLITICAL ACTION COMMITTEE",
-   "connected_org": "AMERICAN PODIATRIC MEDICAL ASSOCIATION, INC.",
+   "connected_org": "AMERICAN PODIATRIC MEDICAL ASSOCIATION",
    "org_type": null,
    "type": "Q",
    "designation": "U"
@@ -6333,7 +6333,7 @@
   {
    "id": "C00187526",
    "name": "CITYPAC",
-   "connected_org": "NONE",
+   "connected_org": null,
    "org_type": null,
    "type": "Q",
    "designation": "B"
@@ -30965,7 +30965,7 @@
   {
    "id": "C00667196",
    "name": "UNITE AMERICA REFORM FUND",
-   "connected_org": "UNITE AMERICA PAC INC.",
+   "connected_org": null,
    "org_type": null,
    "type": "O",
    "designation": "U"
@@ -35893,7 +35893,7 @@
   {
    "id": "C00735670",
    "name": "REPUBLIC RENEWAL",
-   "connected_org": "UNITE AMERICA PAC INC.",
+   "connected_org": null,
    "org_type": null,
    "type": "O",
    "designation": "U"
@@ -43537,6 +43537,22 @@
    "org_type": null,
    "type": "V",
    "designation": "U"
+  },
+  {
+   "id": "C00800208",
+   "name": "BETTERTOGETHER",
+   "connected_org": "NONE",
+   "org_type": null,
+   "type": "N",
+   "designation": "B"
+  },
+  {
+   "id": "C00800209",
+   "name": "MORRISON VICTORY FUND",
+   "connected_org": "NONE",
+   "org_type": null,
+   "type": "N",
+   "designation": "J"
   },
   {
    "id": "C00800227",
@@ -66421,7 +66437,7 @@
   {
    "id": "C00900365",
    "name": "ID.ME, LLC PAC",
-   "connected_org": null,
+   "connected_org": "ID.ME, LLC",
    "org_type": "C",
    "type": "N",
    "designation": "B"
@@ -67053,7 +67069,7 @@
   {
    "id": "C00902908",
    "name": "YES MICHIGAN COMMITTEE INC.",
-   "connected_org": "NONE",
+   "connected_org": null,
    "org_type": null,
    "type": "O",
    "designation": "U"
@@ -71119,7 +71135,7 @@
    "name": "ABUNDANT AMERICA PAC",
    "connected_org": null,
    "org_type": null,
-   "type": "N",
+   "type": "Q",
    "designation": "U"
   },
   {
@@ -78237,7 +78253,7 @@
   {
    "id": "C00945238",
    "name": "MASSACHUSETTS TEACHERS ASSOCIATION INDEPENDENT EXPENDITURE POLITICAL ACTION COMMITTEE",
-   "connected_org": "MASSACHUSETTS TEACHERS ASSOCIATION",
+   "connected_org": null,
    "org_type": null,
    "type": "O",
    "designation": "U"
@@ -81029,7 +81045,7 @@
   {
    "id": "C00953075",
    "name": "ALEX VICTORY FUND",
-   "connected_org": "NONE",
+   "connected_org": null,
    "org_type": null,
    "type": "N",
    "designation": "J"
@@ -82621,7 +82637,7 @@
   {
    "id": "C00956581",
    "name": "ALAMEDA COME TOGETHER PAC",
-   "connected_org": "SAFER ALAMEDA COUNTY PAC",
+   "connected_org": null,
    "org_type": null,
    "type": "V",
    "designation": "U"
@@ -83101,7 +83117,7 @@
   {
    "id": "C00957449",
    "name": "GOLDEN TENNIS SHOE AWARDS 2026",
-   "connected_org": "NONE",
+   "connected_org": null,
    "org_type": null,
    "type": "N",
    "designation": "J"

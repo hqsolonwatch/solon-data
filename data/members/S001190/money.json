@@ -2474,8 +2474,8 @@
   "coverage_end": "2026-11-23T00:00:00",
   "receipts": 3818064.05,
   "amounts": {
-   "individuals_200_or_less": 115366.77,
-   "individuals_over_200": 1861481.63,
+   "individuals_200_or_less": 115341.77,
+   "individuals_over_200": 1861506.63,
    "pacs_and_parties": 1700621.22,
    "candidate_own": 0.0,
    "transfers_from_authorized": 138600.0,
@@ -2601,14 +2601,9 @@
      "count": 6
     },
     {
-     "employer": "HIGHLAND BAKING",
+     "employer": "CAPITAL GROUP COMPANIES, INC",
      "total": 7000.0,
-     "count": 2
-    },
-    {
-     "employer": "SIDLEY AUSTIN LLP",
-     "total": 7000.0,
-     "count": 2
+     "count": 3
     },
     {
      "employer": "HENRY CROWN AND COMPANY",
@@ -2616,7 +2611,12 @@
      "count": 3
     },
     {
-     "employer": "NEUBERGER BERMAN",
+     "employer": "ON BALANCE LLC",
+     "total": 7000.0,
+     "count": 9
+    },
+    {
+     "employer": "SIDLEY AUSTIN LLP",
      "total": 7000.0,
      "count": 2
     }
@@ -2624,7 +2624,7 @@
    "note": "Itemized donations from individuals (over $200), grouped by the employer donors listed, as spelled in FEC records. Retired, self-employed and not-employed entries are left out."
   }
  },
- "detail_fetched_ts": 1797527766.5791013,
+ "detail_fetched_ts": 1798134646.7001886,
  "sources": {
   "summary": "FEC candidate summary file (weball)",
   "pac_contributions": "FEC contributions from committees to candidates (pas2), direct and in-kind contributions; outside spending from independent expenditures in the same file",

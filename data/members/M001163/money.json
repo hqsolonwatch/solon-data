@@ -1398,7 +1398,7 @@
   {
    "committee_id": "C00008839",
    "name": "AMERICAN PODIATRIC MEDICAL ASSOCIATION POLITICAL ACTION COMMITTEE",
-   "connected_org": "AMERICAN PODIATRIC MEDICAL ASSOCIATION, INC.",
+   "connected_org": "AMERICAN PODIATRIC MEDICAL ASSOCIATION",
    "total": 1500.0
   },
   {
@@ -2040,28 +2040,28 @@
    ]
   ],
   "donor_states": {
-   "itemized_total": 1086746.93,
+   "itemized_total": 1150807.91,
    "home_state": "CA",
-   "home_state_total": 540937.93,
-   "home_state_share": 50,
+   "home_state_total": 593688.91,
+   "home_state_share": 52,
    "top": [
     {
      "state": "CA",
      "state_full": "California",
-     "total": 540937.93,
-     "count": 599
+     "total": 593688.91,
+     "count": 657
     },
     {
      "state": "DC",
      "state_full": "District Of Columbia",
-     "total": 253250.0,
-     "count": 172
+     "total": 253300.0,
+     "count": 173
     },
     {
      "state": "VA",
      "state_full": "Virginia",
-     "total": 82250.0,
-     "count": 66
+     "total": 86750.0,
+     "count": 69
     },
     {
      "state": "NY",
@@ -2072,8 +2072,8 @@
     {
      "state": "MD",
      "state_full": "Maryland",
-     "total": 58500.0,
-     "count": 44
+     "total": 58750.0,
+     "count": 45
     },
     {
      "state": "TX",
@@ -2088,6 +2088,12 @@
      "count": 9
     },
     {
+     "state": "LA",
+     "state_full": "Louisiana",
+     "total": 8500.0,
+     "count": 4
+    },
+    {
      "state": "SC",
      "state_full": "South Carolina",
      "total": 7639.0,
@@ -2098,12 +2104,6 @@
      "state_full": "Washington",
      "total": 7250.0,
      "count": 3
-    },
-    {
-     "state": "PA",
-     "state_full": "Pennsylvania",
-     "total": 6000.0,
-     "count": 3
     }
    ],
    "note": "Itemized donations from individuals (over $200), by the donor's state."
@@ -2112,8 +2112,8 @@
    "top": [
     {
      "employer": "SUTTER HEALTH",
-     "total": 24000.0,
-     "count": 13
+     "total": 38930.12,
+     "count": 24
     },
     {
      "employer": "ANTHROPIC",
@@ -2136,9 +2136,19 @@
      "count": 3
     },
     {
+     "employer": "KELLEY DRYE & WARREN",
+     "total": 10000.0,
+     "count": 4
+    },
+    {
      "employer": "BGR GROUP",
      "total": 9500.0,
      "count": 18
+    },
+    {
+     "employer": "SUTTER",
+     "total": 9000.0,
+     "count": 4
     },
     {
      "employer": "MIT",
@@ -2149,22 +2159,12 @@
      "employer": "MCLARTY ASSOCIATES",
      "total": 8000.0,
      "count": 3
-    },
-    {
-     "employer": "KELLEY DRYE & WARREN",
-     "total": 7500.0,
-     "count": 3
-    },
-    {
-     "employer": "SUTTER",
-     "total": 7500.0,
-     "count": 3
     }
    ],
    "note": "Itemized donations from individuals (over $200), grouped by the employer donors listed, as spelled in FEC records. Retired, self-employed and not-employed entries are left out."
   }
  },
- "detail_fetched_ts": 1797527766.5791013,
+ "detail_fetched_ts": 1798134646.7001886,
  "sources": {
   "summary": "FEC candidate summary file (weball)",
   "pac_contributions": "FEC contributions from committees to candidates (pas2), direct and in-kind contributions; outside spending from independent expenditures in the same file",
