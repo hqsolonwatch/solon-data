@@ -47,9 +47,9 @@ function toast(text) {
 
 // ---------------------------------------------------------------- state
 const S = {
-  core: null, bills: null, geo: null,
+  core: null, bills: null,
   loc: store.get("loc", null),            // { district, zip }
-  ui: { mapOpen: false, zoom: 1, pin: null, zipMsg: "", showAll: {}, money: { ch: "s", party: "all", sort: "r", q: "" } },
+  ui: { mapOpen: false, pin: null, addrMsg: "", busy: false, showAll: {}, money: { ch: "s", party: "all", sort: "r", q: "" } },
   sb: null, user: null, follows: new Set(), digest: true,
 };
 const byId = () => { if (!S._byId) S._byId = Object.fromEntries(S.core.members.map((m) => [m.id, m])); return S._byId; };
@@ -61,7 +61,114 @@ function repsFor(code) {
   return { sens, rep };
 }
 async function loadBills() { if (!S.bills) S.bills = await getJSON("app/bills.json"); return S.bills; }
-async function loadGeo() { if (!S.geo) S.geo = await getJSON("app/geo.json"); return S.geo; }
+const FIPS = { "01": "AL", "02": "AK", "04": "AZ", "05": "AR", "06": "CA", "08": "CO", "09": "CT", "10": "DE", "11": "DC", "12": "FL", "13": "GA", "15": "HI", "16": "ID", "17": "IL", "18": "IN", "19": "IA", "20": "KS", "21": "KY", "22": "LA", "23": "ME", "24": "MD", "25": "MA", "26": "MI", "27": "MN", "28": "MS", "29": "MO", "30": "MT", "31": "NE", "32": "NV", "33": "NH", "34": "NJ", "35": "NM", "36": "NY", "37": "NC", "38": "ND", "39": "OH", "40": "OK", "41": "OR", "42": "PA", "44": "RI", "45": "SC", "46": "SD", "47": "TN", "48": "TX", "49": "UT", "50": "VT", "51": "VA", "53": "WA", "54": "WV", "55": "WI", "56": "WY", "60": "AS", "66": "GU", "69": "MP", "72": "PR", "78": "VI" };
+
+// Address -> district, from the U.S. Census Bureau's free geocoder. It doesn't allow ordinary
+// cross-site requests, so it's called the way its documentation says: JSONP with a callback.
+function censusLookup(address) {
+  return new Promise((resolve, reject) => {
+    const cb = "solonGeo" + Date.now() + Math.floor(Math.random() * 1e4);
+    const tag = document.createElement("script");
+    const done = () => { clearTimeout(timer); delete window[cb]; tag.remove(); };
+    const timer = setTimeout(() => { done(); reject(new Error("timeout")); }, 15000);
+    window[cb] = (data) => { done(); resolve(data); };
+    tag.onerror = () => { done(); reject(new Error("network")); };
+    tag.src = "https://geocoding.geo.census.gov/geocoder/geographies/onelineaddress?address=" + encodeURIComponent(address) +
+      "&benchmark=Public_AR_Current&vintage=Current_Current&format=jsonp&callback=" + cb;
+    document.head.appendChild(tag);
+  });
+}
+async function findAddress(address) {
+  const data = await censusLookup(address);
+  const m = data?.result?.addressMatches?.[0];
+  if (!m) return { error: "No match for that address. Include the street number, city and state, like 2 Portland Fish Pier, Portland, ME." };
+  const geos = m.geographies || {};
+  const keys = Object.keys(geos).filter((k) => /congressional district/i.test(k));
+  const key = keys.find((k) => k.includes(S.core.congress + "th")) || keys[0];
+  const cd = key && geos[key][0];
+  if (!cd) return { error: "That address was found, but not its congressional district. Try picking it on the map." };
+  const st = FIPS[String(cd.GEOID || "").slice(0, 2)] || FIPS[cd.STATE];
+  const num = String(cd.GEOID || "").slice(2, 4) || String(cd[Object.keys(cd).find((x) => /^CD\d+$/.test(x))] || "");
+  if (!st || num === "98" || num === "ZZ") return { error: "That address is in Washington, D.C., or a U.S. territory, which has a non-voting delegate in the House." };
+  const code = `${st}-${num === "00" ? "AL" : num.padStart(2, "0")}`;
+  const zip = (/(\d{5})\s*$/.exec(m.matchedAddress || "") || [])[1] || "";
+  return { code, zip, lng: m.coordinates.x, lat: m.coordinates.y, matched: m.matchedAddress };
+}
+
+// ---------------------------------------------------------------- street-level map
+// MapLibre with OpenFreeMap's free tiles. District lines: a light national file at first, then each
+// state's full-detail Census lines as you zoom in. The map element is created once and kept, so
+// redrawing the page doesn't reload it.
+const MAP = { el: null, map: null, ready: null, us: null, hi: { type: "FeatureCollection", features: [] }, states: new Set(), marker: null };
+function loadAsset(tag, attrs) { return new Promise((res, rej) => { const e = document.createElement(tag); Object.assign(e, attrs); e.onload = res; e.onerror = rej; document.head.appendChild(e); }); }
+function ensureMap() {
+  if (MAP.ready) return MAP.ready;
+  MAP.el = document.createElement("div");
+  MAP.el.className = "mlmap";
+  MAP.ready = (async () => {
+    await Promise.all([
+      loadAsset("link", { rel: "stylesheet", href: "https://unpkg.com/maplibre-gl@5/dist/maplibre-gl.css" }),
+      loadAsset("script", { src: "https://unpkg.com/maplibre-gl@5/dist/maplibre-gl.js" }),
+    ]);
+    const map = new maplibregl.Map({ container: MAP.el, style: "https://tiles.openfreemap.org/styles/dark", center: [-96.5, 38.5], zoom: 3.2, minZoom: 2, maxZoom: 17, cooperativeGestures: matchMedia("(pointer: coarse)").matches });
+    MAP.map = map;
+    map.addControl(new maplibregl.NavigationControl({ showCompass: false }), "top-right");
+    await new Promise((r) => map.on("load", r));
+    MAP.us = await getJSON("app/districts/us.geojson");
+    map.addSource("lo", { type: "geojson", data: MAP.us });
+    map.addSource("hi", { type: "geojson", data: MAP.hi });
+    map.addLayer({ id: "lo-fill", type: "fill", source: "lo", paint: { "fill-color": "#000", "fill-opacity": 0.01 } });
+    map.addLayer({ id: "lo-line", type: "line", source: "lo", maxzoom: 9, paint: { "line-color": "#e8b923", "line-opacity": 0.6, "line-width": 1 } });
+    map.addLayer({ id: "hi-fill", type: "fill", source: "hi", paint: { "fill-color": "#000", "fill-opacity": 0.01 } });
+    map.addLayer({ id: "sel-fill", type: "fill", source: "hi", filter: ["==", ["get", "code"], ""], paint: { "fill-color": "#8fdcb4", "fill-opacity": 0.18 } });
+    map.addLayer({ id: "sel-fill-lo", type: "fill", source: "lo", filter: ["==", ["get", "code"], ""], paint: { "fill-color": "#8fdcb4", "fill-opacity": 0.18 } });
+    map.addLayer({ id: "hi-line", type: "line", source: "hi", minzoom: 6, paint: { "line-color": "#e8b923", "line-opacity": 0.9, "line-width": ["interpolate", ["linear"], ["zoom"], 6, 1, 12, 2.5, 16, 4] } });
+    map.addLayer({ id: "sel-line", type: "line", source: "hi", filter: ["==", ["get", "code"], ""], paint: { "line-color": "#8fdcb4", "line-width": ["interpolate", ["linear"], ["zoom"], 6, 2, 14, 4] } });
+    map.on("moveend", loadVisibleStates);
+    map.on("click", (e) => {
+      const f = map.queryRenderedFeatures(e.point, { layers: ["hi-fill"] })[0] || map.queryRenderedFeatures(e.point, { layers: ["lo-fill"] })[0];
+      setPin(f ? f.properties.code : null, e.lngLat.lng, e.lngLat.lat);
+      render();
+    });
+    map.on("mouseenter", "lo-fill", () => { map.getCanvas().style.cursor = "crosshair"; });
+    return map;
+  })();
+  return MAP.ready;
+}
+async function loadState(st) {
+  if (MAP.states.has(st)) return;
+  MAP.states.add(st);
+  let feats = [];
+  try { feats = (await getJSON(`app/districts/${st}.geojson`)).features; }
+  catch {
+    // Full-detail lines not built yet: use each district's medium-detail outline.
+    const codes = MAP.us.features.map((f) => f.properties.code).filter((c) => c.startsWith(st + "-"));
+    const got = await Promise.all(codes.map((c) => getJSON(`districts/shapes/${c}.geojson`).catch(() => null)));
+    feats = got.filter(Boolean).map((f) => ({ type: "Feature", properties: { code: f.properties.code }, geometry: f.geometry }));
+  }
+  MAP.hi.features.push(...feats);
+  MAP.map?.getSource("hi")?.setData(MAP.hi);
+}
+function loadVisibleStates() {
+  const map = MAP.map;
+  if (!map || map.getZoom() < 6) return;
+  const seen = new Set(map.queryRenderedFeatures({ layers: ["lo-fill"] }).map((f) => f.properties.code.slice(0, 2)));
+  [...seen].slice(0, 6).forEach(loadState);
+}
+function setPin(code, lng, lat) {
+  S.ui.pin = { code, lng, lat };
+  const map = MAP.map; if (!map) return;
+  const f = ["==", ["get", "code"], code || ""];
+  ["sel-fill", "sel-fill-lo", "sel-line"].forEach((id) => map.setFilter(id, f));
+  if (!MAP.marker) MAP.marker = new maplibregl.Marker({ color: "#e8b923" });
+  MAP.marker.setLngLat([lng, lat]).addTo(map);
+}
+async function showOnMap(code, lng, lat, zoom = 13) {
+  const map = await ensureMap();
+  if (code) await loadState(code.slice(0, 2));
+  setPin(code, lng, lat);
+  map.flyTo({ center: [lng, lat], zoom, essential: true });
+}
 
 // ---------------------------------------------------------------- accounts (Supabase)
 async function initAuth() {
@@ -116,8 +223,8 @@ const followBtn = (bid) => {
   return `<button class="btn small" type="button" data-follow="${esc(bid)}" aria-pressed="${on}">${on ? "Following" : "Follow"}</button>`;
 };
 
-function setLocation(code, zip) {
-  S.loc = { district: code, zip: zip || "" };
+function setLocation(code, zip, addr) {
+  S.loc = { district: code, zip: zip || "", addr: addr || "" };
   store.set("loc", S.loc);
   saveProfile();
 }
@@ -200,8 +307,9 @@ function personRow(m) {
   return `<li><span class="chamber ${m.ch}" aria-hidden="true">${m.ch === "s" ? "S" : "H"}</span>
     <span><span class="who">${esc(m.n)}</span><br><span class="sub">${m.ch === "s" ? "Senator" : "Representative"}, <span class="party ${m.p}">${PARTY[m.p]}</span></span></span></li>`;
 }
-function whatLine(x) {
-  return `${x.w ? `<p class="what">${esc(x.w)}</p>` : `<p class="what" style="color:var(--muted)">No plain-English summary from the Congressional Research Service yet.</p>`}${x.was ? `<span class="was">Introduced as the ${esc(x.was)}</span>` : ""}`;
+function whatLine(x, id) {
+  const bid = x.bid || id;
+  return `${x.w ? `<p class="what">${esc(x.w)}${bid ? ` <a class="full" href="#/bill/${esc(bid)}?full=1">Full explanation</a>` : ""}</p>` : `<p class="what" style="color:var(--muted)">No official summary of this bill yet.${bid ? ` <a class="full" href="#/bill/${esc(bid)}">Bill details</a>` : ""}</p>`}${x.was ? `<span class="was">Introduced as the ${esc(x.was)}</span>` : ""}`;
 }
 function billHeading(b, bid, label) {
   return `<span class="bill-num">${esc(label)}</span>${b.t ? ` <a href="#/bill/${esc(bid)}" style="color:var(--chalk);font-weight:700;text-decoration:none">${esc(b.t)}</a>` : ` <a href="#/bill/${esc(bid)}">Bill details</a>`}`;
@@ -220,41 +328,31 @@ function viewHome() {
     <section class="sign" aria-labelledby="h1">
       <button class="tab" type="button" data-act="map">${code ? esc(code) : "Find yours"}</button>
       <h1 id="h1">Your Congress</h1>
-      <p>${code ? `${esc(districtName(code))}. ${R.sens.length ? "Two senators and one House member" : "One House member"} speak for you.` : "Enter your ZIP code or drop a pin to see who speaks for you in Congress."}</p>
-      <form class="where" id="zipform">
-        <div class="field"><label for="zip">ZIP code</label>
-          <input id="zip" inputmode="numeric" autocomplete="postal-code" maxlength="5" value="${esc(S.loc?.zip || "")}" required></div>
-        <button class="btn go" type="submit">Find my district</button>
+      <p>${code ? `${esc(districtName(code))}. ${R.sens.length ? "Two senators and one House member" : "One House member"} speak for you.` : "Enter your address or drop a pin to see who speaks for you in Congress."}</p>
+      <form class="where" id="addrform">
+        <div class="field grow"><label for="addr">Your street address</label>
+          <input id="addr" type="text" autocomplete="street-address" placeholder="2 Portland Fish Pier, Portland, ME" value="${esc(S.loc?.addr || "")}" required></div>
+        <button class="btn go" type="submit" ${S.ui.busy ? "disabled" : ""}>${S.ui.busy ? "Looking it up…" : "Find my district"}</button>
         <button class="btn on-sign" type="button" data-act="map" aria-expanded="${S.ui.mapOpen}">Pick on the map</button>
       </form>
-      ${S.ui.zipMsg ? `<p class="msg-err" role="alert">${esc(S.ui.zipMsg)}</p>` : ""}
-      ${code && S.loc?.zip ? `<p style="font-size:16px"><button class="linkish" type="button" data-act="map">ZIP codes can cross district lines. Check your exact spot on the map.</button></p>` : ""}
+      ${S.ui.addrMsg ? `<p class="msg-err" role="alert">${esc(S.ui.addrMsg)}</p>` : ""}
+      <p class="sign-note">Your address is sent to the U.S. Census Bureau to find your district, and remembered only on this device.</p>
     </section>`;
 
   const map = S.ui.mapOpen ? `
     <section class="map" aria-labelledby="maph">
-      <div class="map-head"><h2 id="maph">Drop a pin anywhere</h2>
-        <div class="map-tools"><span class="zoom">${Math.round(S.ui.zoom * 10) / 10}×</span>
-          <button class="icon-btn" type="button" data-act="zoom-out" aria-label="Zoom out">−</button>
-          <button class="icon-btn" type="button" data-act="zoom-in" aria-label="Zoom in">+</button>
-          <button class="icon-btn" type="button" data-act="map-close" aria-label="Close map">×</button></div></div>
+      <div class="map-head"><h2 id="maph">District lines, street by street</h2>
+        <div class="map-tools"><button class="icon-btn" type="button" data-act="map-close" aria-label="Close map">×</button></div></div>
       <div class="map-body">
-        <div class="map-view" id="mapview">
-          <div class="map-canvas" style="width:${Math.round(S.ui.zoom * 100)}%">
-            <img src="${DATA}app/districts.svg" alt="" draggable="false">
-            <button class="map-hit" type="button" id="maphit" aria-label="Place a pin on the map. You can also type a ZIP code above."></button>
-            <svg viewBox="0 0 960 600" aria-hidden="true"><path d="${esc(pin?.path || "")}" fill="#8fdcb4" fill-opacity=".3" stroke="#e8b923" stroke-width="${(1.6 / Math.sqrt(S.ui.zoom)).toFixed(2)}" stroke-linejoin="round"/></svg>
-            ${pin ? `<span class="pin" style="left:${pin.x * 100}%;top:${pin.y * 100}%"></span>` : ""}
-          </div>
-        </div>
+        <div class="map-view" id="mapslot"></div>
         <div class="map-side" aria-live="polite">
-          ${!S.geo ? `<p class="kicker">Loading the map…</p>` : pin?.code ? `
+          ${pin?.code ? `
             <span class="code">${esc(pin.code)}</span><h3>${esc(districtName(pin.code))}</h3>
             <ul class="people">${pinPeople.map(personRow).join("")}${pinPeople.some((m) => m.ch === "h") ? "" : `<li><span class="chamber h">H</span><span><span class="who">Vacant seat</span><br><span class="sub">Filled by a special election</span></span></li>`}</ul>
             ${pp != null ? `<p class="kicker">District shape score (Polsby-Popper): <b class="num" style="color:var(--chalk)">${pp.toFixed(2)}</b>. A circle scores 1.</p>` : ""}
-            <div class="row-btns"><button class="btn go" type="button" data-act="use-pin">Use this location</button></div>` : pin ? `
-            <h3>No House district there</h3><p class="kicker">That spot is outside the 50 states’ House districts. Try another.</p>` : `
-            <h3>Pick a spot</h3><p class="kicker">Click or tap the map to see who represents that place. Zoom in to place a pin inside a city.</p>`}
+            ${pin.code === code ? `<p class="kicker"><b style="color:var(--reflect)">This is your district.</b></p>` : `<div class="row-btns"><button class="btn go" type="button" data-act="use-pin">Use this location</button></div>`}` : pin ? `
+            <h3>No House district there</h3><p class="kicker">That spot is outside the House districts of the 50 states. Try another.</p>` : `
+            <h3>Pick a spot</h3><p class="kicker">Zoom in to a neighborhood. The yellow lines are district boundaries, drawn from the Census Bureau’s maps. Tap any spot to see who represents it.</p>`}
         </div>
       </div>
     </section>` : "";
@@ -322,40 +420,26 @@ function viewHome() {
 
   main.innerHTML = hero + map + reps + coming + votes;
 
-  $("#zipform").addEventListener("submit", async (e) => {
+  if (S.ui.mapOpen) {
+    ensureMap().then((m) => { const slot = $("#mapslot"); if (slot && MAP.el.parentNode !== slot) { slot.appendChild(MAP.el); m.resize(); } })
+      .catch(() => { const slot = $("#mapslot"); if (slot) slot.innerHTML = `<p class="kicker" style="padding:18px">The map didn’t load. Check your connection and try again.</p>`; });
+    if (MAP.el && $("#mapslot")) { $("#mapslot").appendChild(MAP.el); MAP.map?.resize(); }
+  }
+  $("#addrform").addEventListener("submit", async (e) => {
     e.preventDefault();
-    const z = $("#zip").value.replace(/\D/g, "").slice(0, 5);
-    if (!/^\d{5}$/.test(z)) { S.ui.zipMsg = "Enter a 5-digit ZIP code."; return render(); }
-    S.ui.zipMsg = "";
-    try { await loadGeo(); } catch { S.ui.zipMsg = "The ZIP code lookup didn’t load. Check your connection and try again."; return render(); }
-    const i = S.geo.zips[z];
-    if (!i) { S.ui.zipMsg = "That ZIP code isn’t in a voting House district. Washington, D.C., and the territories have a non-voting delegate. Try the map."; return render(); }
-    setLocation(S.geo.codes[i - 1], z); render();
-  });
-  const hit = $("#maphit");
-  if (hit) hit.addEventListener("click", (e) => {
-    const r = hit.getBoundingClientRect();
-    const fx = (e.clientX - r.left) / r.width, fy = (e.clientY - r.top) / r.height;
-    const g = S.geo; if (!g) return;
-    const y = Math.floor(fy * g.h), x = Math.floor(fx * g.w);
-    let code = null;
-    if (y >= 0 && y < g.h) { const row = g.rows[y]; let pos = 0; for (let i = 0; i < row.length; i += 2) { pos += row[i + 1]; if (x < pos) { code = row[i] ? g.codes[row[i] - 1] : null; break; } } }
-    S.ui.pin = { x: fx, y: fy, code, path: code ? g.paths[g.codes.indexOf(code)] : "" };
-    const view = $("#mapview"), keep = view ? [view.scrollLeft, view.scrollTop] : null;
+    const addr = $("#addr").value.trim();
+    if (addr.length < 6) { S.ui.addrMsg = "Enter a street address with city and state."; return render(); }
+    S.ui.addrMsg = ""; S.ui.busy = true; render();
+    let r;
+    try { r = await findAddress(addr); }
+    catch { r = { error: "The address lookup didn’t respond. Check your connection, try again, or pick your spot on the map." }; }
+    S.ui.busy = false;
+    if (r.error) { S.ui.addrMsg = r.error; return render(); }
+    setLocation(r.code, r.zip, addr);
+    S.ui.mapOpen = true;
     render();
-    if (keep && $("#mapview")) [$("#mapview").scrollLeft, $("#mapview").scrollTop] = keep;
+    showOnMap(r.code, r.lng, r.lat).then(render).catch(() => {});
   });
-}
-
-function zoomMap(f) {
-  const view = $("#mapview");
-  const old = S.ui.zoom, next = Math.min(8, Math.max(1, old * f));
-  if (next === old) return;
-  const cx = view ? (view.scrollLeft + view.clientWidth / 2) / (view.scrollWidth) : .5;
-  const cy = view ? (view.scrollTop + view.clientHeight / 2) / (view.scrollHeight) : .5;
-  S.ui.zoom = next; render();
-  const v = $("#mapview");
-  if (v) { v.scrollLeft = cx * v.scrollWidth - v.clientWidth / 2; v.scrollTop = cy * v.scrollHeight - v.clientHeight / 2; }
 }
 
 function viewMoney(selId) {
@@ -446,7 +530,7 @@ async function viewBills() {
       <input id="bq" type="search" value="${esc(S.ui.billQ || "")}" placeholder="H.R. 2347, farm bill, permits"></div></div>
     <ul class="bills" style="margin:0 4px">${rows.map(([id, b]) => `
       <li class="bill"><div class="bill-text"><span class="bill-num">${esc(b.b)}</span>${b.law ? ` <span class="kicker">Law</span>` : ""}
-        <h3><a href="#/bill/${esc(id)}">${esc(b.t || b.b)}</a></h3>${whatLine(b)}
+        <h3><a href="#/bill/${esc(id)}">${esc(b.t || b.b)}</a></h3>${whatLine(b, id)}
         <p class="status">${esc(b.act?.t || "")}${b.act?.dt ? ` (${esc(dayYear(b.act.dt))})` : ""}</p></div>
         <div class="bill-acts">${followBtn(id)}</div></li>`).join("") || `<li class="empty">No bills match.</li>`}</ul>
     <p class="src" style="margin-left:4px">Showing up to 60, most recent action first.</p>`;
@@ -454,7 +538,7 @@ async function viewBills() {
   bq.addEventListener("input", (e) => { S.ui.billQ = e.target.value; const p = bq.selectionStart; viewBills().then(() => { const n = $("#bq"); n.focus(); n.setSelectionRange(p, p); }); });
 }
 
-async function viewBill(bid) {
+async function viewBill(bid, params = new URLSearchParams()) {
   await loadBills();
   const b = S.bills[bid];
   const up = S.core.upcoming.find((c) => c.bid === bid);
@@ -468,8 +552,9 @@ async function viewBill(bid) {
     <section class="sign bill-hero" aria-labelledby="h1">
       <p style="margin:0 0 8px;font-family:var(--display);font-weight:800;color:#fff">${esc(label)}${lawNo ? `, Public Law ${esc(lawNo[1])}` : ""}</p>
       <h1 id="h1">${esc(x.t || label)}</h1>
-      ${x.w ? `<p>${esc(x.w)}</p>` : `<p>The Congressional Research Service hasn’t published a plain-English summary of ${x.outdated ? "the current text" : "this bill"} yet.</p>`}
+      ${x.w ? `<p>${esc(x.w)}</p>` : `<p>The Congressional Research Service hasn’t published a summary of ${x.outdated ? "the current text" : "this bill"} yet.</p>`}
     </section>
+    ${x.w ? `<p class="facts" style="margin-top:-12px">${x.pl ? "Simple explanation written with AI from the official summary." : "From the official summary."} <a href="#full" data-act="full">Read the full explanation</a></p>` : ""}
     <div class="facts">${x.act?.t ? `<span>Latest: <b>${esc(x.act.t)}</b>${x.act.dt ? ` ${esc(dayYear(x.act.dt))}` : ""}</span>` : ""}
       ${up ? `<span>Status: <b>${esc(up.status)}</b></span>` : ""}${x.sp ? `<span>Sponsor: ${esc(x.sp)}</span>` : ""}${x.intro ? `<span>Introduced ${esc(dayYear(x.intro))}</span>` : ""}</div>
     ${x.was ? `<section class="replaced" aria-labelledby="reph"><h2 id="reph">This isn’t the bill that was introduced</h2>
@@ -488,6 +573,12 @@ async function viewBill(bid) {
               <span class="kicker">${esc(bp)}</span>
               <div class="yours" data-roll="${esc(r.id)}"></div></div></li>`; }).join("")}</ul>
             <p class="src">Official roll calls from senate.gov and clerk.house.gov.</p>` : `<p class="empty">No recorded votes yet.${up ? " It’s on the schedule." : ""}</p>`}
+        </section>
+        <section aria-labelledby="fullh" id="full" style="margin-bottom:36px">
+          <details class="fullbox" ${params.get("full") ? "open" : ""}>
+            <summary><span class="sign-small" style="margin-bottom:0"><h2 id="fullh">Full explanation</h2></span><span class="kicker">The official summary from the Congressional Research Service</span></summary>
+            <div class="fulltext" id="fulltext"><p class="kicker">Loading…</p></div>
+          </details>
         </section>
         <section aria-labelledby="lbh" id="lobby"></section>
       </div>
@@ -515,6 +606,18 @@ async function viewBill(bid) {
       }).catch(() => {});
     }
   }
+  // Full official summary, from the bill's own file.
+  getJSON(`bills/${bid}.json`).then((f) => {
+    const el = $("#fulltext"); if (!el) return;
+    let txt = (f.summary || "").replace(/^The following analysis is based on[^.]*\.\s*/i, "");
+    for (const t of [f.current_title, f.short_title, f.title, x.t]) if (t && txt.startsWith(t)) { txt = txt.slice(t.length).trim(); break; }
+    el.innerHTML = txt
+      ? `${f.summary_outdated ? `<p class="kicker">This summary describes an earlier version of the bill, before its text was replaced.</p>` : ""}
+         ${txt.split(/(?<=\.)\s+(?=[A-Z(])/).reduce((acc, sent, i) => { if (i % 3 === 0) acc.push([]); acc[acc.length - 1].push(sent); return acc; }, []).map((g) => `<p>${esc(g.join(" "))}</p>`).join("")}
+         <p class="src">Congressional Research Service, via Congress.gov${f.summary_version ? `. Describes the version: ${esc(f.summary_version)}` : ""}.</p>`
+      : `<p class="kicker">There’s no official summary of this bill yet. ${x.url ? `<a href="${esc(x.url)}" target="_blank" rel="noopener">Read the bill on Congress.gov</a>.` : ""}</p>`;
+    if (params.get("full")) $("#full").scrollIntoView({ behavior: "smooth", block: "start" });
+  }).catch(() => { const el = $("#fulltext"); if (el) el.innerHTML = `<p class="kicker">No official summary yet.</p>`; });
   // Lobbying on this bill.
   getJSON(`lobbying/${bid}.json`).then((L) => {
     const g = (L.groups_shown || []).slice(0, 5);
@@ -588,7 +691,7 @@ async function render() {
   try {
     if (parts[0] === "money") viewMoney(parts[1]);
     else if (parts[0] === "bills") await viewBills();
-    else if (parts[0] === "bill" && parts[1]) await viewBill(parts[1]);
+    else if (parts[0] === "bill" && parts[1]) await viewBill(parts[1], params);
     else if (parts[0] === "account") await viewAccount(params);
     else viewHome();
     document.title = `Solon Watch: ${titles[nav] || "Your account"}`;
@@ -603,11 +706,10 @@ document.addEventListener("click", (e) => {
   const t = e.target.closest("button, a");
   if (!t || !main.contains(t) && !dlg.contains(t)) return;
   const act = t.dataset.act;
-  if (act === "map") { S.ui.mapOpen = !S.ui.mapOpen || t.classList.contains("tab") || t.classList.contains("linkish"); render(); if (S.ui.mapOpen) loadGeo().then(render).catch(() => {}); }
+  if (act === "map") { S.ui.mapOpen = !S.ui.mapOpen || t.classList.contains("tab"); render(); }
   else if (act === "map-close") { S.ui.mapOpen = false; render(); }
-  else if (act === "zoom-in") zoomMap(1.6);
-  else if (act === "zoom-out") zoomMap(1 / 1.6);
-  else if (act === "use-pin" && S.ui.pin?.code) { setLocation(S.ui.pin.code, ""); S.ui.mapOpen = false; render(); window.scrollTo({ top: 0, behavior: "smooth" }); }
+  else if (act === "full") { e.preventDefault(); const d = $("#full details"); if (d) { d.open = true; $("#full").scrollIntoView({ behavior: "smooth" }); } }
+  else if (act === "use-pin" && S.ui.pin?.code) { setLocation(S.ui.pin.code, "", ""); render(); window.scrollTo({ top: 0, behavior: "smooth" }); }
   else if (t.dataset.follow) toggleFollow(t.dataset.follow);
   else if (t.dataset.more) { S.ui.showAll[t.dataset.more] = true; render(); }
   else if (t.dataset.msg) { const m = byId()[t.dataset.msg]; openComposer({ label: "", title: "", before: false, people: [m], generic: true }); }

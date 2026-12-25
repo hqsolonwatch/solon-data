@@ -100,7 +100,7 @@ main:focus { outline: none; }
 .where { display: flex; flex-wrap: wrap; gap: 10px; align-items: flex-end; margin-top: 22px; }
 .field { display: flex; flex-direction: column; gap: 4px; }
 .field label { font-size: 15px; color: #e6f1ea; }
-.where input { width: 9.5ch; font-family: var(--display); font-size: 22px; font-weight: 700; letter-spacing: .04em; padding: 10px 12px 7px; border-radius: 6px; border: 2px solid var(--sign-edge); background: #fff; color: #17181a; }
+.where input:not(#addr) { width: 9.5ch; font-family: var(--display); font-size: 22px; font-weight: 700; letter-spacing: .04em; padding: 10px 12px 7px; border-radius: 6px; border: 2px solid var(--sign-edge); background: #fff; color: #17181a; }
 .btn { display: inline-flex; align-items: center; justify-content: center; gap: 8px; min-height: 46px; padding: 10px 18px 8px; border-radius: 6px; border: 1.5px solid var(--seam);
   background: var(--asphalt-2); color: var(--chalk); font-family: var(--display); font-weight: 700; font-size: 16px; text-decoration: none; cursor: pointer; line-height: 1.1; }
 .btn:hover { border-color: var(--reflect); color: var(--chalk); }
@@ -278,3 +278,17 @@ footer div { max-width: 1160px; margin: 0 auto; padding: 22px 20px; display: fle
 .howto { background: var(--asphalt-2); border: 1px solid var(--seam); border-radius: 8px; padding: 12px 16px 4px; margin: 14px 0 4px; font-size: 15.5px; }
 .howto ol { margin: 0 0 8px; padding-left: 1.3em; }
 .howto li { margin-bottom: 4px; }
+
+.where .grow { flex: 1 1 320px; }
+.where input#addr { width: 100%; font-family: var(--text); font-size: 18px; font-weight: 400; letter-spacing: 0; padding: 11px 12px 9px; }
+.sign-note { font-size: 14.5px !important; color: #cfe6da !important; margin-top: 12px !important; }
+.mlmap { width: 100%; height: 100%; }
+.map-view { height: min(64vh, 540px); }
+.maplibregl-ctrl-attrib { font-size: 11px; }
+.full { font-size: 14.5px; font-weight: 700; white-space: nowrap; }
+.fullbox summary { list-style: none; cursor: pointer; display: flex; flex-wrap: wrap; align-items: center; gap: 6px 14px; }
+.fullbox summary::-webkit-details-marker { display: none; }
+.fullbox summary::after { content: "Show"; font-family: var(--display); font-weight: 700; color: var(--reflect); font-size: 15px; }
+.fullbox[open] summary::after { content: "Hide"; }
+.fulltext { max-width: 70ch; margin-top: 10px; }
+.fulltext p { margin-bottom: .9em; }

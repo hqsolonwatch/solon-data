@@ -31,6 +31,8 @@ districts:
   boundary_year: 2025
   district_file: "https://www2.census.gov/geo/tiger/GENZ{year}/shp/cb_{year}_us_cd{congress}_500k.zip"
   county_file: "https://www2.census.gov/geo/tiger/GENZ{year}/shp/cb_{year}_us_county_500k.zip"
+  # Full-detail district lines for the web app's street-level map.
+  detailed_file: "https://www2.census.gov/geo/tiger/TIGER{year}/CD/tl_{year}_us_cd{congress}.zip"
   # Election used for area-by-area results.
   results_election_date: "20241105"
 

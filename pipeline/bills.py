@@ -102,7 +102,11 @@ def points(b):
 
 def current_title(b):
     o = override(b.get("id"))
-    return o.get("title") or b.get("current_title") or b.get("short_title") or b.get("title")
+    short = b.get("short_title")
+    # A short title that belongs to one part of the bill ("for portions of this bill") isn't the bill's name.
+    if short and short in (b.get("included_acts") or []):
+        short = None
+    return o.get("title") or b.get("current_title") or short or b.get("title")
 
 
 SUBSTITUTE = re.compile(r"in the nature of a substitute", re.I)

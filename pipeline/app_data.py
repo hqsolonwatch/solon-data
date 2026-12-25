@@ -17,7 +17,7 @@ import re
 from datetime import date, timedelta
 from pathlib import Path
 
-from . import bills
+from . import bills, plain
 from .core import LAWMAKING_TYPES, out_path, read_json
 
 log = logging.getLogger("solon")
@@ -64,8 +64,15 @@ class Bills:
     """Bill names and summaries, read once each."""
 
     def __init__(self, cfg):
+        self.cfg = cfg
         self.dir = Path(cfg["output_dir"]) / "bills"
         self.cache = {}
+        self.plain = read_json(Path(cfg["output_dir"]) / "plain.json") or {}
+
+    def what(self, bid, b):
+        """Simple explanation if there is one, else the CRS summary's first sentence."""
+        p = plain.get(self.cfg, self.plain, bid, b)
+        return (p, True) if p else (bills.short_summary(b), False)
 
     def get(self, bid):
         if bid not in self.cache:
@@ -78,8 +85,9 @@ class Bills:
             return {"t": "", "w": "", "was": None}
         if not b.get("id"):
             b["id"] = bid
+        w, _ = self.what(bid, b)
         return {"t": _clip(bills.current_title(b) or "", 110) if bills.current_title(b) != label else "",
-                "w": _clip(bills.short_summary(b) or "", 240),
+                "w": _clip(w or "", 260),
                 "was": bills.introduced_title(b)}
 
 
@@ -209,8 +217,9 @@ def build(cfg, members, today=None):
         o = bills.override(b["id"])
         rep = b.get("text_replaced") or o.get("replaced")
         act = b.get("latest_action") or {}
+        w, is_plain = B.what(b["id"], b)
         allb[b["id"]] = {
-            "b": b.get("label"), "t": bills.current_title(b), "w": bills.short_summary(b),
+            "b": b.get("label"), "t": bills.current_title(b), "w": w, "pl": is_plain,
             "was": bills.introduced_title(b), "pts": bills.points(b),
             "rep": {k: rep.get(k) for k in ("label", "date", "chamber")} if rep else None,
             "law": bool(b.get("became_law")), "act": {"dt": act.get("actionDate"), "t": act.get("text")},
@@ -224,166 +233,54 @@ def build(cfg, members, today=None):
     return True
 
 
-# ---------------------------------------------------------------- map and ZIP lookup
+# ---------------------------------------------------------------- street-level map
 
-W, H, SCALE = 960, 600, 2   # the drawing is 960 x 600; the lookup grid is twice as fine
-
-
-def _albers(lat0, lon0, p1, p2):
-    r = math.radians
-    n = (math.sin(r(p1)) + math.sin(r(p2))) / 2
-    C = math.cos(r(p1)) ** 2 + 2 * n * math.sin(r(p1))
-    rho0 = math.sqrt(C - 2 * n * math.sin(r(lat0))) / n
-
-    def f(lon, lat):
-        rho = math.sqrt(max(C - 2 * n * math.sin(r(lat)), 0)) / n
-        th = n * r(lon - lon0)
-        return rho * math.sin(th), rho0 - rho * math.cos(th)
-    return f
+def _round(coords, nd):
+    if isinstance(coords[0], (int, float)):
+        return [round(coords[0], nd), round(coords[1], nd)]
+    return [_round(c, nd) for c in coords]
 
 
-def _polys(geom):
-    return geom["coordinates"] if geom["type"] == "MultiPolygon" else [geom["coordinates"]]
-
-
-def _simplify(pts, tol):
-    if len(pts) < 4:
-        return pts
-    keep = [False] * len(pts)
-    keep[0] = keep[-1] = True
-    stack = [(0, len(pts) - 1)]
-    while stack:
-        a, b = stack.pop()
-        ax, ay = pts[a]
-        bx, by = pts[b]
-        dx, dy = bx - ax, by - ay
-        L = math.hypot(dx, dy) or 1e-9
-        best, bi = -1, -1
-        for i in range(a + 1, b):
-            px, py = pts[i]
-            d = abs(dy * px - dx * py + bx * ay - by * ax) / L
-            if d > best:
-                best, bi = d, i
-        if best > tol:
-            keep[bi] = True
-            stack += [(a, bi), (bi, b)]
-    return [p for p, k in zip(pts, keep) if k]
-
-
-def build_geo(cfg):
-    from PIL import Image, ImageDraw
-    import zipcodes
-
+def build_map(cfg):
+    """data/app/districts/us.geojson: every district, lightly detailed, for the zoomed-out map."""
     root = Path(cfg["output_dir"])
     gj = read_json(root / "districts" / "lookup.geojson")
     if not gj:
         log.warning("App map: no districts/lookup.geojson yet")
         return False
-    feats = [(f["properties"]["code"], f["geometry"]) for f in gj["features"]]
-    L48 = _albers(37.5, -96, 29.5, 45.5)
-    AK = _albers(50, -154, 55, 65)
-    HI = _albers(3, -157, 8, 18)
+    feats = [{"type": "Feature", "properties": {"code": f["properties"]["code"]},
+              "geometry": {"type": f["geometry"]["type"], "coordinates": _round(f["geometry"]["coordinates"], 3)}}
+             for f in gj["features"]]
+    _write(out_path(cfg, "app", "districts", "us.geojson"), {"type": "FeatureCollection", "features": feats})
+    log.info("App map: %d districts in the national file", len(feats))
+    return True
 
-    def raw(lon, lat, st):
-        if st == "AK":
-            return AK(lon - 360 if lon > 0 else lon, lat)
-        return (HI if st == "HI" else L48)(lon, lat)
 
-    def box(states):
-        xs, ys = [], []
-        for code, g in feats:
-            if code[:2] in states:
-                for p in _polys(g):
-                    for lon, lat in p[0][::3]:
-                        x, y = raw(lon, lat, code[:2])
-                        xs.append(x)
-                        ys.append(y)
-        return min(xs), max(xs), min(ys), max(ys)
+def build_detailed(cfg, http, local=None):
+    """data/app/districts/{state}.geojson: each state's districts from the Census Bureau's full-detail
+    TIGER/Line file, which follows streets and blocks, so the map shows where a line splits a neighborhood."""
+    from shapely.geometry import mapping, shape
+    from .districts import STATES, fetch_shapefile
 
-    lower = {c[:2] for c, _ in feats} - {"AK", "HI"}
-    x0, x1, y0, y1 = box(lower)
-    s = min((W - 40) / (x1 - x0), (H - 40) / (y1 - y0))
-    ab, hb = box({"AK"}), box({"HI"})
-    aks, his = 160 / (ab[1] - ab[0]), 100 / (hb[1] - hb[0])
-
-    def proj(lon, lat, st):
-        x, y = raw(lon, lat, st)
-        if st == "AK":
-            return 30 + (x - ab[0]) * aks, H - 25 - (y - ab[2]) * aks
-        if st == "HI":
-            return 215 + (x - hb[0]) * his, H - 25 - (y - hb[2]) * his
-        return 20 + (x - x0) * s, H - 20 - (y - y0) * s
-
-    codes = sorted(c for c, _ in feats)
-    idx = {c: i + 1 for i, c in enumerate(codes)}
-    rings, paths, area = {}, {}, {}
-    for code, g in feats:
-        rs, ds, a = [], [], 0
-        for p in _polys(g):
-            for ri, ring in enumerate(p):
-                pts = [proj(lon, lat, code[:2]) for lon, lat in ring]
-                q = pts[:-1] if pts[0] == pts[-1] else pts
-                if len(q) < 3:
-                    continue
-                rs.append((ri == 0, q))
-                if ri == 0:
-                    a += abs(sum(q[i][0] * q[i - 1][1] - q[i - 1][0] * q[i][1] for i in range(len(q)))) / 2
-                far = max(range(len(q)), key=lambda i: (q[i][0] - q[0][0]) ** 2 + (q[i][1] - q[0][1]) ** 2)
-                sp = _simplify(q[:far + 1], 0.25)[:-1] + _simplify(q[far:] + [q[0]], 0.25)[:-1]
-                if len(sp) >= 3:
-                    ds.append("M" + "L".join(f"{x:.1f} {y:.1f}" for x, y in sp) + "Z")
-        rings[code], paths[code], area[code] = rs, "".join(ds), a
-
-    # Lookup grid: each pixel holds its district's number. Small districts are drawn last so enclaves win.
-    img = Image.new("I", (W * SCALE, H * SCALE), 0)
-    draw = ImageDraw.Draw(img)
-    for code in sorted(codes, key=lambda c: area[c], reverse=True):
-        for outer, q in rings[code]:
-            if outer:
-                draw.polygon([(x * SCALE, y * SCALE) for x, y in q], fill=idx[code])
-    px = img.load()
-    rows = []
-    for y in range(H * SCALE):
-        r, cur, n = [], px[0, y], 0
-        for x in range(W * SCALE):
-            v = px[x, y]
-            if v == cur:
-                n += 1
-            else:
-                r += [cur, n]
-                cur, n = v, 1
-        rows.append(r + [cur, n])
-
-    def at(x, y):
-        xi, yi = int(x * SCALE), int(y * SCALE)
-        return px[xi, yi] if 0 <= xi < W * SCALE and 0 <= yi < H * SCALE else 0
-
-    # ZIP codes: each ZIP's center point, matched to the district under it (same state only).
-    zips = {}
-    for z in zipcodes.list_all():
-        if not z.get("active") or not z.get("lat"):
+    d = cfg["districts"]
+    url = d.get("detailed_file", "https://www2.census.gov/geo/tiger/TIGER{year}/CD/tl_{year}_us_cd{congress}.zip")
+    url = url.format(year=d["boundary_year"], congress=cfg["congress"])
+    rd = fetch_shapefile(http, url, local)
+    fp_field = next(f[0] for f in rd.fields[1:] if f[0].startswith("CD") and f[0].endswith("FP"))
+    by_state = {}
+    for sr in rd.iterShapeRecords():
+        rec = sr.record.as_dict()
+        st, num = STATES.get(rec["STATEFP"]), rec[fp_field]
+        if st is None or num in ("98", "ZZ"):
             continue
-        st = z["state"]
-        x, y = proj(float(z["long"]), float(z["lat"]), st)
-        v = at(x, y)
-        if not (v and codes[v - 1][:2] == st):
-            v = 0
-            for rad in (1, 2, 3, 4, 6):
-                hit = [at(x + dx / SCALE, y + dy / SCALE) for dx in range(-rad, rad + 1) for dy in range(-rad, rad + 1)]
-                hit = [h for h in hit if h and codes[h - 1][:2] == st]
-                if hit:
-                    v = max(set(hit), key=hit.count)
-                    break
-        if v:
-            zips[z["zip_code"]] = v
-
-    svg = ['<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 600">'
-           '<g fill="#3d4146" stroke="#2a2c2f" stroke-width="0.6" stroke-linejoin="round">']
-    svg += [f'<path d="{paths[c]}"/>' for c in codes]
-    svg.append("</g></svg>")
-    p = out_path(cfg, "app", "districts.svg")
-    p.write_text("".join(svg), encoding="utf-8")
-    _write(out_path(cfg, "app", "geo.json"), {"w": W * SCALE, "h": H * SCALE, "codes": codes, "rows": rows,
-                                              "paths": [paths[c] for c in codes], "zips": zips})
-    log.info("App map: %d districts, %d ZIP codes", len(codes), len(zips))
+        code = f"{st}-AL" if num == "00" else f"{st}-{num}"
+        g = shape(sr.shape.__geo_interface__).buffer(0).simplify(0.00003, preserve_topology=True)   # about 3 meters
+        gm = mapping(g)
+        by_state.setdefault(st, []).append({"type": "Feature", "properties": {"code": code},
+                                            "geometry": {"type": gm["type"], "coordinates": _round(gm["coordinates"], 5)}})
+    for st, feats in by_state.items():
+        _write(out_path(cfg, "app", "districts", f"{st}.geojson"), {"type": "FeatureCollection", "features": feats})
+    _write(out_path(cfg, "app", "districts", "index.json"),
+           {"source": url.rsplit("/", 1)[-1], "states": sorted(by_state)})
+    log.info("App map: detailed districts for %d states from %s", len(by_state), url.rsplit("/", 1)[-1])
     return True
