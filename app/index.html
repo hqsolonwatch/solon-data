@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Solon Watch: Democracy Should Be Easy</title>
+<meta name="description" content="See how your senators and House member vote, who funds them, and what bills are coming up. Follow bills and tell your representatives what you think before they vote.">
+<meta name="theme-color" content="#2a2c2f">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible+Next:ital,wght@0,400;0,700;1,400&family=Overpass:wght@600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="app.css">
+</head>
+<body>
+<a class="sr" href="#main">Skip to content</a>
+<header class="top">
+  <div class="top-in">
+    <a class="logo" href="#/" aria-label="Solon Watch home">S<span class="eye"></span>l<span class="eye"></span>n<span class="w">Watch</span></a>
+    <nav class="nav" aria-label="Main">
+      <a href="#/" data-nav="home">Your Congress</a>
+      <a href="#/bills" data-nav="bills">Bills</a>
+      <a href="#/money" data-nav="money">Money</a>
+    </nav>
+    <a class="acct" href="#/account" id="acct-link">Sign in</a>
+  </div>
+</header>
+<div class="notice" id="notice" hidden></div>
+<main id="main" class="road" tabindex="-1">
+  <p class="loading">Loading the public record…</p>
+</main>
+<dialog id="dlg" aria-labelledby="dlg-title"></dialog>
+<footer>
+  <div>
+    <span>Solon Watch. Democracy Should Be Easy.</span>
+    <span>We show the public record behind every number and don’t endorse candidates or parties. <a href="privacy.html">Privacy</a></span>
+  </div>
+</footer>
+<script src="config.js"></script>
+<script type="module" src="app.js"></script>
+</body>
+</html>

@@ -18,6 +18,9 @@ Everything here is written by the pipeline. Don't edit these files by hand; chan
 | `districts/{code}.json` | One district: score, member, an SVG outline (480 × 360) and the counties it overlaps, drawn in the same box. |
 | `districts/shapes/{code}.geojson` | One district's boundary (simplified to about 200 meters), for maps. |
 | `districts/lookup.geojson` | All districts in one smaller file, for finding the district that contains a point (an address after geocoding). |
+| `app/core.json` | For the web app: every member (money, latest bill vote, contact form and phone), bill votes from the last two weeks with how each member voted, bills coming up, and district shape scores. Daily. |
+| `app/bills.json` | For the web app: every saved bill with its current name, what it does, the name it was introduced under (when its text was replaced), status and roll calls. Daily. |
+| `app/geo.json`, `app/districts.svg` | For the web app's map: district outlines, the lookup grid behind "drop a pin," and ZIP code to district. With the district maps. |
 | `state/` | Bookkeeping so each run only fetches new votes. |
 | `status_daily.json`, `status_districts.json` | What the last run did: each step, whether it worked, errors, and request counts. |
 

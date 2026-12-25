@@ -16,6 +16,7 @@ This program collects the public records Solon Watch needs and saves them as fil
 | District maps, compactness scores, and the counties in each district | U.S. Census Bureau | Monthly |
 | Area-by-area election results | OpenElections, or hand-checked files in `overrides/district_results` | With district maps |
 | The example data for the pre-launch page | All of the above | Daily |
+| Files for the web app in `app/` (see `LAUNCH.md`) | All of the above, plus ZIP code locations from the `zipcodes` package | Daily; map files with district maps |
 
 `data/README.md` lists every file the program creates and what's in it.
 

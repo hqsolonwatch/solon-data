@@ -1,6 +1,6 @@
 """Run the Solon Watch data pipeline.
 
-    python -m pipeline.run daily       members, votes, bills, upcoming, money, lobbying, landing page
+    python -m pipeline.run daily       members, votes, bills, upcoming, money, lobbying, landing page, web app data
     python -m pipeline.run districts   district shapes and compactness (run a few times a year)
     python -m pipeline.run all         both
 """
@@ -11,7 +11,7 @@ import time
 import traceback
 from pathlib import Path
 
-from . import bills, districts, fec, landing, lobbying, members, upcoming, votes
+from . import app_data, bills, districts, fec, landing, lobbying, members, upcoming, votes
 from .core import LAWMAKING_TYPES, Http, load_config, out_path, read_json, write_json
 
 log = logging.getLogger("solon")
@@ -65,6 +65,9 @@ def daily(cfg, http, status):
     if not (Path(cfg["output_dir"]) / "districts" / "index.json").exists():
         step("districts", lambda: districts.build(cfg, http, mem), status)
     step("landing", lambda: landing.build(cfg, http, mem), status)
+    step("app", lambda: app_data.build(cfg, mem), status)
+    if not (Path(cfg["output_dir"]) / "app" / "geo.json").exists():
+        step("app_map", lambda: app_data.build_geo(cfg), status)
 
 
 def main(argv):
@@ -79,6 +82,7 @@ def main(argv):
         mem = step("members", lambda: members.build(cfg, http), status)
         if mem:
             step("districts", lambda: districts.build(cfg, http, mem), status)
+            step("app_map", lambda: app_data.build_geo(cfg), status)
     if what in ("daily", "all"):
         daily(cfg, http, status)
     status["requests"] = http.counts

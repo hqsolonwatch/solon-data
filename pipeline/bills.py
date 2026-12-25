@@ -24,8 +24,11 @@ def strip_html(s):
     return re.sub(r"\s+", " ", html.unescape(s)).strip()
 
 
-BOILERPLATE = re.compile(r"^The following analysis is based on draft bill text.*?as introduced\.\s*", re.I | re.S)
+BOILERPLATE = re.compile(r"^The following analysis is based on (?:draft )?bill text.*?(?:as introduced|House of Representatives|Senate|Rules Committee Print[^.]*)\.\s*", re.I | re.S)
 OPENING = re.compile(r"\bThis (bill|act|joint resolution|concurrent resolution|resolution|measure) ", re.I)
+
+
+ABBREV = re.compile(r"(?:\b(?:U\.S|U\.N|D\.C|Inc|Co|Corp|Ltd|No|Nos|St|Dept|Gen|Gov|Sen|Rep|Mr|Mrs|Ms|Dr|Jr|Sr|vs|etc|e\.g|i\.e|Pub|L|Stat|Sec|U\.S\.C)|(?<![A-Za-z])[A-Z])\.$")
 
 
 def first_sentence(text, limit=320):
@@ -34,9 +37,18 @@ def first_sentence(text, limit=320):
     m = OPENING.search(text[:400])
     if m:
         text = text[m.end():]
+        text = re.sub(r"^\([^)]{0,80}\)\s*", "", text)   # "(commonly known as the farm bill) reauthorizes ..."
         text = text[:1].upper() + text[1:]
-    m = re.search(r"^(.{40,}?[.;])(\s|$)", text)
-    s = m.group(1) if m else text
+    s = text
+    for m in re.finditer(r"[.;](?=\s|$)", text):
+        end = m.end()
+        if end < 40:
+            continue
+        # Don't stop at an abbreviation such as "U.S." or "Inc." or a single initial.
+        if text[m.start()] == "." and ABBREV.search(text[:end]):
+            continue
+        s = text[:end]
+        break
     if s.endswith(";"):
         s = s[:-1] + "."
     if len(s) > limit:
@@ -127,6 +139,24 @@ def pick_titles(titles):
     return current, included
 
 
+def first_short_title(titles):
+    """The bill's short title as introduced (its oldest whole-bill short title)."""
+    shorts = [t for t in titles or [] if "short title" in (t.get("titleType") or "").lower()
+              and "portions" not in t["titleType"].lower()]
+    intro = [t for t in shorts if (t.get("billTextVersionCode") or "").upper() in ("IH", "IS")]
+    pool = intro or shorts
+    return min(pool, key=lambda t: t.get("updateDate") or "")["title"] if pool else None
+
+
+def introduced_title(b):
+    """The name the bill was introduced under, shown only when its text was later replaced."""
+    o = override(b.get("id"))
+    if not (b.get("text_replaced") or o.get("replaced")):
+        return None
+    t = o.get("introduced_as") or b.get("introduced_title")
+    return t if t and t != current_title(b) else None
+
+
 def overrides():
     p = ROOT / "overrides" / "summaries.yaml"
     return (yaml.safe_load(open(p, encoding="utf-8")) or {}) if p.exists() else {}
@@ -158,6 +188,7 @@ def fetch_bill(http, key, congress, btype, number):
     text = strip_html(latest["text"]) if latest else ""
     short = next((t["title"] for t in titles if "short title" in (t.get("titleType") or "").lower()), None)
     current, included = pick_titles(titles)
+    introduced = first_short_title(titles)
     replaced = text_replacement(amdts)
     # A CRS summary dated before the text was replaced describes text that is no longer in the bill.
     outdated = bool(replaced and latest and (latest.get("actionDate") or "") < (replaced["date"] or ""))
@@ -176,6 +207,7 @@ def fetch_bill(http, key, congress, btype, number):
         "summary_short": first_sentence(text) if text else None,
         "key_points": key_points(latest["text"]) if latest else [],
         "current_title": current, "included_acts": included,
+        "introduced_title": introduced if introduced and introduced != current else None,
         "text_replaced": replaced, "summary_outdated": outdated,
         "summary_version": latest.get("actionDesc") if latest else None,
         "summary_source": "Congressional Research Service, via Congress.gov" if text else None,
