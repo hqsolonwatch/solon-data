@@ -314,3 +314,9 @@ ol.howto li { margin-bottom: 4px; }
 .list { display: flex; flex-direction: column; }
 .list-scroll { flex: 1 1 0; min-height: 480px; max-height: none; }
 @media (max-width: 900px) { .list-scroll { flex: none; max-height: 560px; } }
+
+/* Purpose line at the top of the home page, from the landing page */
+.intro { margin: 4px 4px 34px; max-width: 760px; }
+.intro-h { font-family: var(--display); font-weight: 800; color: var(--chalk); font-size: clamp(1.9rem, 4.6vw, 3rem); line-height: 1.05; letter-spacing: -.015em; margin: 0 0 12px; text-wrap: balance; }
+.intro p:last-child { font-size: var(--step-1); color: var(--body); margin: 0; max-width: 58ch; }
+.sign .tab { animation: none; }
