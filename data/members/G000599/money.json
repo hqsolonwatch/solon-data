@@ -953,15 +953,15 @@
   "committee_id": "C00816660",
   "committee_name": "DAN GOLDMAN FOR NEW YORK",
   "coverage_start": "2025-01-01T00:00:00",
-  "coverage_end": "2026-09-30T00:00:00",
-  "receipts": 8699480.02,
+  "coverage_end": "2026-12-21T00:00:00",
+  "receipts": 8812054.59,
   "amounts": {
    "individuals_200_or_less": 389483.95,
    "individuals_over_200": 4608409.2,
    "pacs_and_parties": 484364.0,
-   "candidate_own": 2450000.0,
-   "transfers_from_authorized": 748122.5,
-   "other_receipts": 0.0
+   "candidate_own": 2550000.0,
+   "transfers_from_authorized": 758018.07,
+   "other_receipts": 2111.86
   },
   "types": [
    [
@@ -970,7 +970,7 @@
    ],
    [
     "Individuals giving more than $200",
-    58
+    57
    ],
    [
     "PACs and party committees",
@@ -978,7 +978,7 @@
    ],
    [
     "Candidate’s own money",
-    31
+    32
    ]
   ],
   "donor_states": {
@@ -1106,7 +1106,7 @@
    "note": "Itemized donations from individuals (over $200), grouped by the employer donors listed, as spelled in FEC records. Retired, self-employed and not-employed entries are left out."
   }
  },
- "detail_fetched_ts": 1797612686.6199558,
+ "detail_fetched_ts": 1798221105.1149273,
  "sources": {
   "summary": "FEC candidate summary file (weball)",
   "pac_contributions": "FEC contributions from committees to candidates (pas2), direct and in-kind contributions; outside spending from independent expenditures in the same file",

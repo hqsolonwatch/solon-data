@@ -334,8 +334,8 @@
     {
      "state": "CA",
      "state_full": "California",
-     "total": 119656.93,
-     "count": 115
+     "total": 118656.93,
+     "count": 114
     },
     {
      "state": "FL",
@@ -364,8 +364,8 @@
     {
      "state": "MA",
      "state_full": "Massachusetts",
-     "total": 39000.0,
-     "count": 24
+     "total": 40000.0,
+     "count": 25
     },
     {
      "state": "TX",
@@ -400,16 +400,6 @@
      "count": 1
     },
     {
-     "employer": "MILLER BARONDESS",
-     "total": 7000.0,
-     "count": 2
-    },
-    {
-     "employer": "BUSINESSES. OWNERS",
-     "total": 7000.0,
-     "count": 2
-    },
-    {
      "employer": "MEGHNA SHARMA",
      "total": 7000.0,
      "count": 2
@@ -420,7 +410,7 @@
      "count": 2
     },
     {
-     "employer": "GTS",
+     "employer": "BUSINESSES. OWNERS",
      "total": 7000.0,
      "count": 2
     },
@@ -430,7 +420,17 @@
      "count": 2
     },
     {
+     "employer": "MILLER BARONDESS",
+     "total": 7000.0,
+     "count": 2
+    },
+    {
      "employer": "TPMG",
+     "total": 7000.0,
+     "count": 2
+    },
+    {
+     "employer": "GTS",
      "total": 7000.0,
      "count": 2
     }
@@ -438,7 +438,7 @@
    "note": "Itemized donations from individuals (over $200), grouped by the employer donors listed, as spelled in FEC records. Retired, self-employed and not-employed entries are left out."
   }
  },
- "detail_fetched_ts": 1797612686.6199558,
+ "detail_fetched_ts": 1798221105.1149273,
  "sources": {
   "summary": "FEC candidate summary file (weball)",
   "pac_contributions": "FEC contributions from committees to candidates (pas2), direct and in-kind contributions; outside spending from independent expenditures in the same file",

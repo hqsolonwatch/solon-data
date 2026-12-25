@@ -916,14 +916,14 @@
   "committee_name": "JIM JORDAN FOR CONGRESS",
   "coverage_start": "2025-01-01T00:00:00",
   "coverage_end": "2026-11-23T00:00:00",
-  "receipts": 6159410.5,
+  "receipts": 6180910.5,
   "amounts": {
-   "individuals_200_or_less": 2347479.87,
-   "individuals_over_200": 1788059.59,
-   "pacs_and_parties": 680065.34,
+   "individuals_200_or_less": 2347519.87,
+   "individuals_over_200": 1789019.59,
+   "pacs_and_parties": 690565.34,
    "candidate_own": 0.0,
    "transfers_from_authorized": 240222.87,
-   "other_receipts": 915684.42
+   "other_receipts": 925684.42
   },
   "types": [
    [
@@ -1025,7 +1025,7 @@
      "count": 11
     },
     {
-     "employer": "PRESIDENT",
+     "employer": "CONSULTANT",
      "total": 14000.0,
      "count": 4
     },
@@ -1035,7 +1035,7 @@
      "count": 4
     },
     {
-     "employer": "CONSULTANT",
+     "employer": "PRESIDENT",
      "total": 14000.0,
      "count": 4
     },
@@ -1050,14 +1050,14 @@
      "count": 4
     },
     {
-     "employer": "LAWYER",
-     "total": 12000.0,
-     "count": 4
-    },
-    {
      "employer": "REAL ESTATE",
      "total": 12000.0,
      "count": 5
+    },
+    {
+     "employer": "LAWYER",
+     "total": 12000.0,
+     "count": 4
     },
     {
      "employer": "CHAIRMAN",
@@ -1068,7 +1068,7 @@
    "note": "Itemized donations from individuals (over $200), grouped by the employer donors listed, as spelled in FEC records. Retired, self-employed and not-employed entries are left out."
   }
  },
- "detail_fetched_ts": 1797612686.6199558,
+ "detail_fetched_ts": 1798221105.1149273,
  "sources": {
   "summary": "FEC candidate summary file (weball)",
   "pac_contributions": "FEC contributions from committees to candidates (pas2), direct and in-kind contributions; outside spending from independent expenditures in the same file",

@@ -638,70 +638,70 @@
    ]
   ],
   "donor_states": {
-   "itemized_total": 11513567.3,
+   "itemized_total": 12020148.18,
    "home_state": "NJ",
-   "home_state_total": 2032693.12,
+   "home_state_total": 2153297.86,
    "home_state_share": 18,
    "top": [
     {
      "state": "CA",
      "state_full": "California",
-     "total": 2397778.49,
-     "count": 15052
+     "total": 2566080.79,
+     "count": 15736
     },
     {
      "state": "NJ",
      "state_full": "New Jersey",
-     "total": 2032693.12,
-     "count": 13629
+     "total": 2153297.86,
+     "count": 14194
     },
     {
      "state": "NY",
      "state_full": "New York",
-     "total": 1725998.72,
-     "count": 6550
+     "total": 1811953.0,
+     "count": 6765
     },
     {
      "state": "TX",
      "state_full": "Texas",
-     "total": 589086.68,
-     "count": 3010
+     "total": 592892.52,
+     "count": 3102
     },
     {
      "state": "FL",
      "state_full": "Florida",
-     "total": 437164.46,
-     "count": 3041
+     "total": 452289.96,
+     "count": 3146
     },
     {
      "state": "MA",
      "state_full": "Massachusetts",
-     "total": 404080.77,
-     "count": 2930
+     "total": 417412.03,
+     "count": 3038
     },
     {
      "state": "IL",
      "state_full": "Illinois",
-     "total": 329865.05,
-     "count": 1970
+     "total": 333227.55,
+     "count": 2040
     },
     {
      "state": "MD",
      "state_full": "Maryland",
-     "total": 317846.77,
-     "count": 2258
+     "total": 321265.77,
+     "count": 2328
     },
     {
      "state": "PA",
      "state_full": "Pennsylvania",
-     "total": 311784.09,
-     "count": 2591
+     "total": 318438.09,
+     "count": 2711
     },
     {
      "state": "WA",
      "state_full": "Washington",
-     "total": 285079.15,
-     "count": 3463
+     "total": 304674.91,
+     "count": 3640
     }
    ],
    "note": "Itemized donations from individuals (over $200), by the donor's state."
@@ -719,34 +719,34 @@
      "count": 10
     },
     {
+     "employer": "ANTHROPIC",
+     "total": 28000.0,
+     "count": 8
+    },
+    {
+     "employer": "BNY",
+     "total": 27000.0,
+     "count": 9
+    },
+    {
      "employer": "WINSTON & STRAWN LLP",
      "total": 26055.4,
      "count": 22
     },
     {
      "employer": "LOWENSTEIN SANDLER LLP",
-     "total": 21500.0,
-     "count": 13
+     "total": 25955.0,
+     "count": 22
     },
     {
-     "employer": "BNY",
-     "total": 21000.0,
-     "count": 6
-    },
-    {
-     "employer": "ANTHROPIC",
-     "total": 21000.0,
-     "count": 6
+     "employer": "GOOGLE",
+     "total": 22146.9,
+     "count": 45
     },
     {
      "employer": "KESSLER TOPAZ MELTZER & CHECK, LLP",
      "total": 20400.0,
      "count": 11
-    },
-    {
-     "employer": "GOOGLE",
-     "total": 20046.9,
-     "count": 41
     },
     {
      "employer": "APOLLO",
@@ -755,14 +755,14 @@
     },
     {
      "employer": "WELLS FARGO",
-     "total": 15620.5,
-     "count": 59
+     "total": 15635.5,
+     "count": 61
     }
    ],
    "note": "Itemized donations from individuals (over $200), grouped by the employer donors listed, as spelled in FEC records. Retired, self-employed and not-employed entries are left out."
   }
  },
- "detail_fetched_ts": 1797612686.6199558,
+ "detail_fetched_ts": 1798221105.1149273,
  "sources": {
   "summary": "FEC candidate summary file (weball)",
   "pac_contributions": "FEC contributions from committees to candidates (pas2), direct and in-kind contributions; outside spending from independent expenditures in the same file",

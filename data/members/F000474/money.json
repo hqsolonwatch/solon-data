@@ -1735,11 +1735,11 @@
   "committee_name": "MIKE FLOOD FOR CONGRESS",
   "coverage_start": "2025-01-01T00:00:00",
   "coverage_end": "2026-11-23T00:00:00",
-  "receipts": 3058292.72,
+  "receipts": 3058567.72,
   "amounts": {
-   "individuals_200_or_less": 84044.14,
-   "individuals_over_200": 1236923.35,
-   "pacs_and_parties": 1496877.38,
+   "individuals_200_or_less": 84319.14,
+   "individuals_over_200": 1237423.35,
+   "pacs_and_parties": 1496377.38,
    "candidate_own": 0.0,
    "transfers_from_authorized": 232606.89,
    "other_receipts": 7840.96
@@ -1834,22 +1834,22 @@
   "donor_employers": {
    "top": [
     {
-     "employer": "SUMMIT AGRICULTURAL GROUP",
-     "total": 14000.0,
-     "count": 4
-    },
-    {
      "employer": "ARNOLD VENTURES",
      "total": 14000.0,
      "count": 4
     },
     {
-     "employer": "HAWKINS CONSTRUCTION COMPANY",
+     "employer": "SUMMIT AGRICULTURAL GROUP",
      "total": 14000.0,
      "count": 4
     },
     {
      "employer": "SANDHILLS PUBLISHING",
+     "total": 14000.0,
+     "count": 4
+    },
+    {
+     "employer": "HAWKINS CONSTRUCTION COMPANY",
      "total": 14000.0,
      "count": 4
     },
@@ -1879,15 +1879,15 @@
      "count": 4
     },
     {
-     "employer": "BLACKSTONE",
+     "employer": "LOVE SIGNS NEBRASKA",
      "total": 8500.0,
-     "count": 4
+     "count": 3
     }
    ],
    "note": "Itemized donations from individuals (over $200), grouped by the employer donors listed, as spelled in FEC records. Retired, self-employed and not-employed entries are left out."
   }
  },
- "detail_fetched_ts": 1797612686.6199558,
+ "detail_fetched_ts": 1798221105.1149273,
  "sources": {
   "summary": "FEC candidate summary file (weball)",
   "pac_contributions": "FEC contributions from committees to candidates (pas2), direct and in-kind contributions; outside spending from independent expenditures in the same file",

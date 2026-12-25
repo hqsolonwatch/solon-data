@@ -526,70 +526,70 @@
    ]
   ],
   "donor_states": {
-   "itemized_total": 13844670.45,
+   "itemized_total": 15230069.64,
    "home_state": "NH",
-   "home_state_total": 2701949.76,
-   "home_state_share": 20,
+   "home_state_total": 2955379.88,
+   "home_state_share": 19,
    "top": [
     {
      "state": "NH",
      "state_full": "New Hampshire",
-     "total": 2701949.76,
-     "count": 15836
+     "total": 2955379.88,
+     "count": 17475
     },
     {
      "state": "CA",
      "state_full": "California",
-     "total": 2187002.35,
-     "count": 9625
+     "total": 2423203.62,
+     "count": 10781
     },
     {
      "state": "MA",
      "state_full": "Massachusetts",
-     "total": 1793452.24,
-     "count": 6443
+     "total": 1952619.0,
+     "count": 7190
     },
     {
      "state": "NY",
      "state_full": "New York",
-     "total": 1611471.17,
-     "count": 4513
+     "total": 1778035.38,
+     "count": 5075
     },
     {
      "state": "DC",
      "state_full": "District Of Columbia",
-     "total": 513037.83,
-     "count": 876
-    },
-    {
-     "state": "FL",
-     "state_full": "Florida",
-     "total": 500302.45,
-     "count": 2384
+     "total": 560705.69,
+     "count": 998
     },
     {
      "state": "MD",
      "state_full": "Maryland",
-     "total": 499433.07,
-     "count": 1710
+     "total": 554879.37,
+     "count": 1968
+    },
+    {
+     "state": "FL",
+     "state_full": "Florida",
+     "total": 534961.27,
+     "count": 2657
     },
     {
      "state": "WA",
      "state_full": "Washington",
-     "total": 377398.24,
-     "count": 2288
+     "total": 412085.76,
+     "count": 2570
     },
     {
      "state": "IL",
      "state_full": "Illinois",
-     "total": 362606.38,
-     "count": 2005
+     "total": 408160.73,
+     "count": 2295
     },
     {
      "state": "TX",
      "state_full": "Texas",
-     "total": 333077.66,
-     "count": 2313
+     "total": 361874.66,
+     "count": 2548
     }
    ],
    "note": "Itemized donations from individuals (over $200), by the donor's state."
@@ -607,6 +607,11 @@
      "count": 8
     },
     {
+     "employer": "HARVARD UNIVERSITY",
+     "total": 26943.52,
+     "count": 28
+    },
+    {
      "employer": "CORNERSTONE GOVERNMENT AFFAIRS",
      "total": 26850.0,
      "count": 36
@@ -617,14 +622,9 @@
      "count": 9
     },
     {
-     "employer": "HARVARD UNIVERSITY",
-     "total": 25718.52,
-     "count": 24
-    },
-    {
      "employer": "DARTMOUTH COLLEGE",
-     "total": 21205.0,
-     "count": 59
+     "total": 22086.25,
+     "count": 64
     },
     {
      "employer": "LIEFF CABRASER HEIMANN & BERNSTEIN, LL",
@@ -633,13 +633,13 @@
     },
     {
      "employer": "WILMERHALE",
-     "total": 20002.0,
-     "count": 14
+     "total": 21002.0,
+     "count": 15
     },
     {
      "employer": "GOOGLE",
-     "total": 19190.0,
-     "count": 15
+     "total": 20440.0,
+     "count": 17
     },
     {
      "employer": "CLIFFORD LAW OFFICES P.C.",
@@ -650,7 +650,7 @@
    "note": "Itemized donations from individuals (over $200), grouped by the employer donors listed, as spelled in FEC records. Retired, self-employed and not-employed entries are left out."
   }
  },
- "detail_fetched_ts": 1797612686.6199558,
+ "detail_fetched_ts": 1798221105.1149273,
  "sources": {
   "summary": "FEC candidate summary file (weball)",
   "pac_contributions": "FEC contributions from committees to candidates (pas2), direct and in-kind contributions; outside spending from independent expenditures in the same file",
