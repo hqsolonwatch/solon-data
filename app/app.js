@@ -285,6 +285,7 @@ async function toggleFollow(bid) {
   render();
 }
 const followBtn = (bid) => {
+  if (!S.sb) return "";   // following needs accounts, which turn on once Supabase is set up
   const on = S.follows.has(bid);
   return `<button class="btn small" type="button" data-follow="${esc(bid)}" aria-pressed="${on}">${on ? "Following" : "Follow"}</button>`;
 };
@@ -389,6 +390,10 @@ function viewHome() {
   const pp = pin?.code ? S.core.pp[pin.code] : null;
 
   const hero = `
+    <section class="intro" aria-label="About Solon Watch">
+      <p class="intro-h">You voted them in. Now tell them what you want.</p>
+      <p>Most people only hear about bills from attack ads. See what Congress is voting on, how your representatives vote and who funds them, and tell them where you stand before they vote.</p>
+    </section>
     <section class="sign has-tab" aria-labelledby="h1">
       <button class="tab" type="button" data-act="map" aria-label="${code ? "Your district, " + esc(code) + ". Open the map" : "Open the map"}">${code ? esc(code) : "Map"}</button>
       <h1 id="h1">Your Congress</h1>
@@ -455,11 +460,11 @@ function viewHome() {
               ${c.status === "Coming up" || c.status.startsWith("Expected") ? `<button class="btn go small" type="button" data-before="${esc(c.bid)}" data-ch="${c.ch}">Message before vote</button>` : ""}
               ${followBtn(c.bid)}</div></li>`).join("")}</ul>${up.length > 6 && !S.ui.showAll.up ? `<button class="btn small more" type="button" data-more="up">Show all ${up.length} bills on the schedule</button>` : ""}` : `<p class="empty">Nothing scheduled yet.</p>`}
       </section>
-      <aside>
+      ${S.sb ? `<aside>
         <div class="panel"><h2>Daily digest</h2>
           <p style="font-size:15.5px">One email when bills you follow move. Free.</p>
           ${S.user ? `<a class="btn small" href="#/account">Your bills (${S.follows.size})</a>` : `<a class="btn go small" href="#/account">Sign in</a>`}</div>
-      </aside>
+      </aside>` : ""}
     </div>`;
 
   const week = S.core.week;
@@ -657,7 +662,7 @@ async function viewBill(bid, params = new URLSearchParams()) {
         <section aria-labelledby="lbh" id="lobby"></section>
       </div>
       <aside>
-        <div class="panel"><h2>Follow</h2>${followBtn(bid)}</div>
+        ${S.sb ? `<div class="panel"><h2>Follow</h2>${followBtn(bid)}</div>` : ""}
         <div class="panel"><h2>${up?.status === "Coming up" || up?.status?.startsWith("Expected") ? "Tell them before the vote" : "Tell them what you think"}</h2>
           ${S.loc ? `<button class="btn go" type="button" data-billmsg="${esc(bid)}">Write a message</button>` : `<p style="font-size:15.5px"><a href="#/">Add your address</a> first.</p>`}</div>
         ${x.url ? `<div class="panel"><a href="${esc(x.url)}" rel="noopener" target="_blank">Full text on Congress.gov</a></div>` : ""}
@@ -809,6 +814,7 @@ function notice() {
   catch { main.innerHTML = `<section class="sign"><h1>Something didn’t load</h1><p>The public record didn’t download. Check your connection and reload the page.</p></section>`; return; }
   notice();
   await initAuth();
+  if (!S.sb) $("#acct-link").hidden = true;
   window.addEventListener("hashchange", () => { render(); main.focus({ preventScroll: true }); if (!location.hash.startsWith("#/money/")) window.scrollTo(0, 0); });
   await render();
 })();
