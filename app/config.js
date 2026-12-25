@@ -7,6 +7,6 @@
 window.SOLON_CONFIG = {
   SUPABASE_URL: "",        // looks like https://abcdefghijkl.supabase.co
   SUPABASE_ANON_KEY: "",   // the publishable key (sb_publishable_...) or legacy anon key (eyJ...)
-  GEOAPIFY_KEY: "",        // optional: address suggestions while typing (free at geoapify.com; public key)
+  GEOAPIFY_KEY: "064dfc3f66104b99924ad203ee7614a7",        // optional: address suggestions while typing (free at geoapify.com; public key)
   DATA_URL: "../data/"     // where the pipeline's files are, relative to this folder
 };
