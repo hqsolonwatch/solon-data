@@ -161,6 +161,7 @@ def build(cfg, members, today=None):
         rec = {"id": bid_, "n": m.get("short_name") or m["name"], "p": PARTY.get(m["party"], "I"),
                "ch": "s" if m["chamber"] == "senate" else "h", "st": m["state"], "d": m.get("district"),
                "form": c.get("contact_form") or (site.rstrip("/") + "/contact" if site else None),
+               "fv": bool(c.get("contact_form")),   # True: a known contact-form address; False: the usual /contact page
                "web": site, "ph": c.get("phone")}
         mo = read_json(root / "members" / bid_ / "money.json")
         if mo:
