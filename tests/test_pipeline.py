@@ -418,3 +418,14 @@ def test_replaced_text_and_key_points():
     assert bills.key_points(html_sum) == ["Permitting Reform", "Electric Transmission"]
     b = {"id": "x1-119", "summary": "This bill does an old thing.", "summary_outdated": True, "key_points": ["Old"]}
     assert bills.short_summary(b) is None and bills.points(b) == []
+
+
+def test_first_sentence_keeps_abbreviations():
+    from pipeline.bills import first_sentence
+    s = first_sentence("Earth MRI Act This bill reauthorizes the Earth Mapping Resources Initiative, a U.S. Geological Survey program for mapping U.S. resources. More text.")
+    assert s == "Reauthorizes the Earth Mapping Resources Initiative, a U.S. Geological Survey program for mapping U.S. resources."
+
+
+def test_app_pac_names_readable():
+    from pipeline.app_data import pac_name
+    assert pac_name("EMPLOYEES OF RTX CORPORATION POLITICAL ACTION COMMITTEE") == "Employees of RTX Corporation PAC"
