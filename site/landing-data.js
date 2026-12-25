@@ -9,7 +9,7 @@ var MEMBERS = [
       "bill": "H.R. 11270",
       "url": "https://www.congress.gov/bill/119th-congress/house-bill/11270",
       "title": "Farm, Food, and National Security Act of 2026",
-      "summary": "(commonly known as the farm bill) reauthorizes through FY2031 and modifies Department of Agriculture programs that address commodity support, conservation, trade and international food aid, nutrition assistance, farm credit, rural development, research and extension activities, forestry, energy, horticulture, crop…",
+      "summary": "Reauthorizes through FY2031 and modifies Department of Agriculture programs that address commodity support, conservation, trade and international food aid, nutrition assistance, farm credit, rural development, research and extension activities, forestry, energy, horticulture, crop insurance, livestock and other…",
       "points": [],
       "replaced": null,
       "cast": "Yea",
@@ -86,7 +86,7 @@ var MEMBERS = [
       "bill": "H.R. 11270",
       "url": "https://www.congress.gov/bill/119th-congress/house-bill/11270",
       "title": "Farm, Food, and National Security Act of 2026",
-      "summary": "(commonly known as the farm bill) reauthorizes through FY2031 and modifies Department of Agriculture programs that address commodity support, conservation, trade and international food aid, nutrition assistance, farm credit, rural development, research and extension activities, forestry, energy, horticulture, crop…",
+      "summary": "Reauthorizes through FY2031 and modifies Department of Agriculture programs that address commodity support, conservation, trade and international food aid, nutrition assistance, farm credit, rural development, research and extension activities, forestry, energy, horticulture, crop insurance, livestock and other…",
       "points": [],
       "replaced": null,
       "cast": "Yea",
@@ -549,42 +549,42 @@ var ROLLCALLS = {
 };
 
 var SCHEDULE = {
-  "updated": "2026-12-24",
+  "updated": "2026-12-25",
   "house": {
     "week": "December 21",
     "rows": [
       {
-        "bill": "S. 620",
-        "title": "Veterinary Services to Improve Public Health in Rural Communities Act",
+        "bill": "S. 4035",
+        "title": "DEATH BETS Act",
         "status": "Coming up",
         "roll": null,
-        "url": "https://www.congress.gov/bill/119th-congress/senate-bill/620"
+        "url": "https://www.congress.gov/bill/119th-congress/senate-bill/4035"
       },
       {
-        "bill": "S. 1514",
-        "title": "Quinault Indian Nation Land Transfer Act",
+        "bill": "S. 1262",
+        "title": "A bill to require the Secretary of Agriculture to release a reversionary interest in…",
         "status": "Coming up",
         "roll": null,
-        "url": "https://www.congress.gov/bill/119th-congress/senate-bill/1514"
+        "url": "https://www.congress.gov/bill/119th-congress/senate-bill/1262"
       },
       {
-        "bill": "S. 71",
-        "title": "Baby Changing on Board Act",
+        "bill": "S. 277",
+        "title": "A bill to release a Federal reversionary interest and convey mineral interests in Chester…",
         "status": "Coming up",
         "roll": null,
-        "url": "https://www.congress.gov/bill/119th-congress/senate-bill/71"
+        "url": "https://www.congress.gov/bill/119th-congress/senate-bill/277"
       },
       {
-        "bill": "H.R. 6504",
-        "title": "An act to treat amounts received as a result of the Texas Smokehouse Creek Fire and the…",
+        "bill": "H.R. 8770",
+        "title": "SAFEGUARDS Act of 2026",
         "status": "Coming up",
         "roll": null,
-        "url": "https://www.congress.gov/bill/119th-congress/house-bill/6504"
+        "url": "https://www.congress.gov/bill/119th-congress/house-bill/8770"
       }
     ],
     "listed": 15,
     "source": "docs.house.gov floor schedule",
-    "upcoming": 4,
+    "upcoming": 12,
     "over": false
   },
   "senate": [],
