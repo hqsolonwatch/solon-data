@@ -10,6 +10,13 @@ Nothing here changes the landing page. Visitors keep seeing it until step 6.
 2. Click **Merge pull request**, then **Confirm merge**.
 3. Wait about two minutes, then open `https://hqsolonwatch.github.io/solon-data/app/`. The site works now, without accounts. Try a ZIP code and the map.
 
+## 1b. Build the street-level map lines (2 minutes, then it runs on its own)
+
+The map shows district lines over real streets. The full-detail lines come from the Census Bureau and are built by the **District maps update**. Run it once now instead of waiting for the 3rd of the month:
+
+1. Click the **Actions** tab, then **District maps update** on the left, then **Run workflow**, then the green **Run workflow** button.
+2. It takes several minutes. Until it finishes, the map shows slightly simpler lines.
+
 ## 2. Turn on accounts with Supabase (20 minutes)
 
 1. Go to https://supabase.com, sign up, and click **New project**. Name it `solon-watch`. Pick a United States region. Save the database password somewhere safe (you won't need it day to day).
@@ -47,6 +54,16 @@ This needs control of solonwatch.com's DNS settings (the Zoho request). Until th
 4. Make sign-in emails unlimited too: in Supabase, **Authentication → Emails → SMTP Settings**, turn on custom SMTP and enter host `smtp.resend.com`, port `465`, username `resend`, password = the Resend API key, sender `digest@solonwatch.com`, sender name `Solon Watch`.
 
 The first digest run saves a starting point and sends nothing. From the next morning on, people get one email on days when a bill they follow moves. The free plan sends 100 emails a day; the digest stops at 95 and logs how many people it skipped.
+
+## 4b. Simple explanations for every bill (optional, pennies a month)
+
+The bills on the site at launch already have simple explanations. New bills get one automatically if you add an Anthropic API key; without it, new bills show the first sentence of the official summary until one is written. Every bill also links to its full official explanation either way.
+
+1. Sign up at https://console.anthropic.com, add a payment method and buy the smallest amount of credit offered.
+2. Click **API Keys → Create Key**. Copy it.
+3. Add a GitHub secret named `ANTHROPIC_API_KEY` with the key.
+
+The pipeline uses Claude Haiku 5.5 and only sends bills whose official summary is new or changed. At the published price ($0.10 per million tokens in and $0.50 per million out; a token is about three-quarters of a word), explaining all 500-plus bills tracked so far costs well under a dollar, and a normal day costs a fraction of a cent. To write or correct one by hand, add it to `overrides/summaries.yaml`; hand-written ones always win.
 
 ## 5. Point solonwatch.com at the site (after the domain works)
 

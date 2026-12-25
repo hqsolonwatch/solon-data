@@ -40,6 +40,7 @@ jobs:
         env:
           API_DATA_GOV_KEY: ${{ secrets.API_DATA_GOV_KEY }}
           LDA_API_KEY: ${{ secrets.LDA_API_KEY }}
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: python -m pipeline.run daily
 

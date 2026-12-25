@@ -25,7 +25,7 @@
 
     <h2>What Solon Watch keeps</h2>
     <ul>
-      <li><b>Your location, if you enter one.</b> A ZIP code or a spot you pick on the map is turned into a congressional district so the site can show your representatives. Without an account, it’s saved only in your own browser on your device. With an account, your ZIP code and district are saved with your account.</li>
+      <li><b>Your location, if you enter one.</b> When you type your address, it’s sent to the U.S. Census Bureau’s geocoder, a free government service, which returns your congressional district. Your address is remembered only in your own browser on your device. Without an account, your district stays there too. With an account, your district and ZIP code are saved with your account, but your street address is not.</li>
       <li><b>Your email address, if you create an account.</b> It’s used to send your sign-in links and, if you leave it on, the daily digest.</li>
       <li><b>The bills you follow</b>, and whether your daily digest is on.</li>
     </ul>
@@ -39,7 +39,8 @@
       <li><b>Supabase</b> stores accounts, locations and followed bills, and sends sign-in emails.</li>
       <li><b>Resend</b> delivers the daily digest email.</li>
       <li><b>GitHub Pages</b> hosts the website. Like any web host, it receives your IP address when you load a page.</li>
-      <li><b>Google Fonts</b> provides the typefaces, and receives your IP address the way any website you visit does.</li>
+      <li><b>The U.S. Census Bureau</b> receives the address you type, to find your district.</li>
+      <li><b>OpenFreeMap</b> provides the street map, and <b>unpkg</b> provides the map software. Like <b>Google Fonts</b>, which provides the typefaces, they receive your IP address the way any website you visit does.</li>
     </ul>
     <p>Solon Watch does not sell, rent or share your information with anyone for their own use, and never shares it with campaigns, candidates, parties or political committees.</p>
 

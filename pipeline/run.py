@@ -11,7 +11,7 @@ import time
 import traceback
 from pathlib import Path
 
-from . import app_data, bills, districts, fec, landing, lobbying, members, upcoming, votes
+from . import app_data, bills, plain, districts, fec, landing, lobbying, members, upcoming, votes
 from .core import LAWMAKING_TYPES, Http, load_config, out_path, read_json, write_json
 
 log = logging.getLogger("solon")
@@ -65,9 +65,12 @@ def daily(cfg, http, status):
     if not (Path(cfg["output_dir"]) / "districts" / "index.json").exists():
         step("districts", lambda: districts.build(cfg, http, mem), status)
     step("landing", lambda: landing.build(cfg, http, mem), status)
+    step("plain", lambda: plain.update(cfg), status)
     step("app", lambda: app_data.build(cfg, mem), status)
-    if not (Path(cfg["output_dir"]) / "app" / "geo.json").exists():
-        step("app_map", lambda: app_data.build_geo(cfg), status)
+    if not (Path(cfg["output_dir"]) / "app" / "districts" / "us.geojson").exists():
+        step("app_map", lambda: app_data.build_map(cfg), status)
+    if not (Path(cfg["output_dir"]) / "app" / "districts" / "index.json").exists():
+        step("app_map_detail", lambda: app_data.build_detailed(cfg, http), status)
 
 
 def main(argv):
@@ -82,7 +85,8 @@ def main(argv):
         mem = step("members", lambda: members.build(cfg, http), status)
         if mem:
             step("districts", lambda: districts.build(cfg, http, mem), status)
-            step("app_map", lambda: app_data.build_geo(cfg), status)
+            step("app_map", lambda: app_data.build_map(cfg), status)
+            step("app_map_detail", lambda: app_data.build_detailed(cfg, http), status)
     if what in ("daily", "all"):
         daily(cfg, http, status)
     status["requests"] = http.counts
