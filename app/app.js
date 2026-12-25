@@ -132,6 +132,8 @@ function openComposer({ bid, label, title, before, people, generic }) {
       : `I ${stance === "n" ? "oppose" : "support"} ${label}${title ? `, the ${title}` : ""}, and I wanted you to know where I stand on your vote.`;
     return [`Hello,`, ``, `I’m a constituent${loc?.zip ? ` in ZIP code ${loc.zip}` : loc ? ` in ${districtName(loc.district)}` : ""}. ${ask}`, why ? `\n${why}` : "", ``, `Thank you.`].filter((x, i, a) => !(x === "" && a[i - 1] === "")).join("\n");
   };
+  const key = "draft:" + (bid || "to:" + people.map((m) => m.id).join(","));
+  const saved = store.get(key, null);
   dlg.innerHTML = `
     <div class="dlg-head"><h2 id="dlg-title">${generic ? "Message " + esc(people.map(honor).join(" and ")) : (before ? "Message before the vote: " : "Tell them what you think: ") + esc(label)}</h2>
       <button class="icon-btn" type="button" data-close aria-label="Close">×</button></div>
@@ -143,30 +145,51 @@ function openComposer({ bid, label, title, before, people, generic }) {
         </div></fieldset>
       <label class="kicker" for="why">${generic ? "What you want them to know" : "Why it matters to you (optional, goes in the message)"}</label>
       <textarea id="why" rows="2" style="min-height:70px" placeholder="In your own words."></textarea>
-      <label class="kicker" for="draft" style="display:block;margin-top:12px">Your message. Edit anything.</label>
+      <label class="kicker" for="draft" style="display:block;margin-top:12px">Your message. Edit anything. It’s saved on this device until you send it.</label>
       <textarea id="draft"></textarea>
+      <div class="howto">
+        <p><b>How sending works.</b> Each office only accepts messages through its own website, and other sites can’t fill in its form. So:</p>
+        <ol><li>Tap a button below. Your message is copied and the office’s page opens in a new tab.</li>
+          <li>Fill in your name and address on their form (offices check that you live in their district).</li>
+          <li>Paste your message into the message box: long-press and choose Paste on a phone, or Ctrl+V (⌘V on a Mac).</li></ol>
+      </div>
       <ul class="send-list">${people.map((m) => `
-        <li><span><b style="color:var(--chalk)">${esc(honor(m))}</b><br><span class="kicker">${m.ph ? `Or call <a href="tel:${esc(m.ph)}">${esc(m.ph)}</a>` : ""}</span></span>
-          <button class="btn go small" type="button" data-send="${esc(m.id)}">Copy message, open contact form</button></li>`).join("")}
+        <li><span><b style="color:var(--chalk)">${esc(honor(m))}</b><br><span class="kicker">${m.ph ? `Or call <a href="tel:${esc(m.ph)}">${esc(m.ph)}</a>` : ""}${m.web ? `${m.ph ? ". " : ""}<a href="${esc(m.web)}" target="_blank" rel="noopener">Website</a>` : ""}</span>
+            <span class="sent-note kicker" data-note="${esc(m.id)}" role="status"></span></span>
+          <button class="btn go small" type="button" data-send="${esc(m.id)}">${m.fv ? "Copy message, open contact form" : "Copy message, open contact page"}</button></li>`).join("")}
       </ul>
-      <p class="src">Your message is copied so you can paste it into the official’s own contact form, which opens in a new tab. Solon Watch doesn’t see or store what you send.</p>
+      <p class="src">Solon Watch doesn’t see, store or send your message.</p>
     </div>`;
-  let stance = "y";
+  let stance = saved?.stance || "y";
   const why = $("#why", dlg), box = $("#draft", dlg);
-  let edited = false;
-  const refresh = () => { if (!edited) box.value = draft(stance, why.value.trim()); };
+  let edited = !!saved?.edited;
+  why.value = saved?.why || "";
+  const keep = () => store.set(key, { stance, why: why.value, text: box.value, edited });
+  const refresh = () => { if (!edited) box.value = draft(stance, why.value.trim()); keep(); };
+  if (saved?.edited && saved.text) box.value = saved.text;
+  dlg.querySelectorAll("[data-stance]").forEach((x) => x.setAttribute("aria-pressed", String(x.dataset.stance === stance)));
   refresh();
-  box.addEventListener("input", () => { edited = true; });
+  box.addEventListener("input", () => { edited = true; keep(); });
   why.addEventListener("input", refresh);
   dlg.querySelectorAll("[data-stance]").forEach((b) => b.addEventListener("click", () => {
     stance = b.dataset.stance;
     dlg.querySelectorAll("[data-stance]").forEach((x) => x.setAttribute("aria-pressed", String(x === b)));
     edited = false; refresh();
   }));
-  dlg.querySelectorAll("[data-send]").forEach((b) => b.addEventListener("click", async () => {
+  dlg.querySelectorAll("[data-send]").forEach((b) => b.addEventListener("click", () => {
     const m = byId()[b.dataset.send];
-    try { await navigator.clipboard.writeText(box.value); toast("Message copied. Paste it into the form."); } catch { box.select(); toast("Select the message and copy it, then paste it into the form."); }
-    if (m.form || m.web) window.open(m.form || m.web, "_blank", "noopener");
+    // Copy first, while the tap still counts as the person's action. The selection-based copy
+    // works everywhere; the clipboard API is tried as well where it's available.
+    let copied = false;
+    box.focus(); box.select(); box.setSelectionRange(0, box.value.length);
+    try { copied = document.execCommand("copy"); } catch { copied = false; }
+    try { navigator.clipboard?.writeText(box.value).catch(() => {}); copied = copied || !!navigator.clipboard; } catch { /* older browsers */ }
+    const url = m.form || m.web;
+    if (url) window.open(url, "_blank", "noopener");
+    const note = dlg.querySelector(`[data-note="${CSS.escape(m.id)}"]`);
+    if (note) note.innerHTML = copied
+      ? `<br><b style="color:var(--reflect)">Copied.</b> Paste it into the message box on ${esc(honor(m))}’s page.`
+      : `<br><b style="color:var(--lane)">Copy didn’t work here.</b> The message is selected above: copy it, then paste it on their page.`;
   }));
   dlg.querySelector("[data-close]").addEventListener("click", () => dlg.close());
   dlg.showModal();
