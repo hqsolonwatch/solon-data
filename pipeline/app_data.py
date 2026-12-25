@@ -51,7 +51,7 @@ def pac_name(n):
     words = []
     for i, w in enumerate(re.sub(r"\s+", " ", n).strip().split(" ")):
         core = w.upper().strip(",.")
-        if core in ACRONYMS or not re.search(r"[AEIOUY]", core):
+        if core in ACRONYMS or not re.search(r"[AEIOUY]", core) or re.fullmatch(r"(?:[A-Z]\.){2,}[A-Z]?", w.upper().strip(",")):
             words.append(w.upper())
         elif i and w.lower() in LOW:
             words.append(w.lower())
@@ -70,9 +70,9 @@ class Bills:
         self.plain = read_json(Path(cfg["output_dir"]) / "plain.json") or {}
 
     def what(self, bid, b):
-        """Simple explanation if there is one, else the CRS summary's first sentence."""
-        p = plain.get(self.cfg, self.plain, bid, b)
-        return (p, True) if p else (bills.short_summary(b), False)
+        """(text, source kind): the simple explanation if there is one, else the CRS summary's first sentence."""
+        p, kind = plain.get(self.cfg, self.plain, bid, b)
+        return (p, kind) if p else (bills.short_summary(b), None)
 
     def get(self, bid):
         if bid not in self.cache:
@@ -195,11 +195,36 @@ def build(cfg, members, today=None):
             rec["wk"] = casts[bid_]
         out.append(rec)
 
+    # Biggest lobbying spenders this year: each lobbying report counted once, even if it names many bills.
+    year = today.year if any(True for _ in (root / "lobbying").glob("*.json")) else None
+    seen, spend, names, reports = set(), {}, {}, {}
+    for f in (root / "lobbying").glob("*.json"):
+        L = read_json(f) or {}
+        for c in L.get("clients", []):
+            names[c["client"]] = re.sub(r"\b(?:[A-Za-z]\.){2,}", lambda m: m.group(0).upper(), c.get("display_name") or c["client"])
+        for x in L.get("filings", []):
+            if x.get("year") != (year or 0) or not x.get("amount") or x["filing_uuid"] in seen:
+                continue
+            seen.add(x["filing_uuid"])
+            spend[x["client"]] = spend.get(x["client"], 0) + x["amount"]
+            reports[x["client"]] = reports.get(x["client"], 0) + 1
+    if not spend and year:          # early in a year: use last year
+        year -= 1
+        for f in (root / "lobbying").glob("*.json"):
+            for x in (read_json(f) or {}).get("filings", []):
+                if x.get("year") == year and x.get("amount") and x["filing_uuid"] not in seen:
+                    seen.add(x["filing_uuid"])
+                    spend[x["client"]] = spend.get(x["client"], 0) + x["amount"]
+                    reports[x["client"]] = reports.get(x["client"], 0) + 1
+    top = sorted(spend.items(), key=lambda t: -t[1])[:3]
+    lobby = {"year": year, "reports": len(seen),
+             "top": [{"n": names.get(c, c.title()), "amt": round(a), "r": reports[c]} for c, a in top]}
+
     dist = read_json(root / "districts" / "index.json") or {}
     pp = {d["code"]: d.get("polsby_popper") for d in dist.get("districts", [])}
     _write(out_path(cfg, "app", "core.json"), {
         "asof": today.isoformat(), "congress": cfg["congress"], "cycle": cfg["election_cycle"],
-        "members": out, "week": week, "upcoming": coming, "pp": pp})
+        "members": out, "week": week, "upcoming": coming, "pp": pp, "lobby": lobby})
 
     # Every saved bill, for bill pages and followed-bill digests.
     rolls = {}
@@ -217,9 +242,9 @@ def build(cfg, members, today=None):
         o = bills.override(b["id"])
         rep = b.get("text_replaced") or o.get("replaced")
         act = b.get("latest_action") or {}
-        w, is_plain = B.what(b["id"], b)
+        w, kind = B.what(b["id"], b)
         allb[b["id"]] = {
-            "b": b.get("label"), "t": bills.current_title(b), "w": w, "pl": is_plain,
+            "b": b.get("label"), "t": bills.current_title(b), "w": w, "pl": kind,
             "was": bills.introduced_title(b), "pts": bills.points(b),
             "rep": {k: rep.get(k) for k in ("label", "date", "chamber")} if rep else None,
             "law": bool(b.get("became_law")), "act": {"dt": act.get("actionDate"), "t": act.get("text")},

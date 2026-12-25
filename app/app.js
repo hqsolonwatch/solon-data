@@ -78,21 +78,87 @@ function censusLookup(address) {
     document.head.appendChild(tag);
   });
 }
+function censusCoords(lng, lat) {
+  return new Promise((resolve, reject) => {
+    const cb = "solonGeo" + Date.now() + Math.floor(Math.random() * 1e4);
+    const tag = document.createElement("script");
+    const done = () => { clearTimeout(timer); delete window[cb]; tag.remove(); };
+    const timer = setTimeout(() => { done(); reject(new Error("timeout")); }, 15000);
+    window[cb] = (data) => { done(); resolve(data); };
+    tag.onerror = () => { done(); reject(new Error("network")); };
+    tag.src = `https://geocoding.geo.census.gov/geocoder/geographies/coordinates?x=${lng}&y=${lat}&benchmark=Public_AR_Current&vintage=Current_Current&format=jsonp&callback=${cb}`;
+    document.head.appendChild(tag);
+  });
+}
+async function findCoords(lng, lat, zip) {
+  const data = await censusCoords(lng, lat);
+  const r = districtFrom(data?.result?.geographies || {});
+  return r.error ? r : { ...r, zip: zip || "", lng, lat };
+}
 async function findAddress(address) {
   const data = await censusLookup(address);
   const m = data?.result?.addressMatches?.[0];
-  if (!m) return { error: "No match for that address. Include the street number, city and state, like 2 Portland Fish Pier, Portland, ME." };
-  const geos = m.geographies || {};
+  if (!m) return { error: "Address not found. Include street number, city and state." };
+  const r = districtFrom(m.geographies || {});
+  if (r.error) return r;
+  const zip = (/(\d{5})\s*$/.exec(m.matchedAddress || "") || [])[1] || "";
+  return { ...r, zip, lng: m.coordinates.x, lat: m.coordinates.y };
+}
+function districtFrom(geos) {
   const keys = Object.keys(geos).filter((k) => /congressional district/i.test(k));
   const key = keys.find((k) => k.includes(S.core.congress + "th")) || keys[0];
   const cd = key && geos[key][0];
-  if (!cd) return { error: "That address was found, but not its congressional district. Try picking it on the map." };
+  if (!cd) return { error: "District not found for that spot. Try the map." };
   const st = FIPS[String(cd.GEOID || "").slice(0, 2)] || FIPS[cd.STATE];
   const num = String(cd.GEOID || "").slice(2, 4) || String(cd[Object.keys(cd).find((x) => /^CD\d+$/.test(x))] || "");
-  if (!st || num === "98" || num === "ZZ") return { error: "That address is in Washington, D.C., or a U.S. territory, which has a non-voting delegate in the House." };
-  const code = `${st}-${num === "00" ? "AL" : num.padStart(2, "0")}`;
-  const zip = (/(\d{5})\s*$/.exec(m.matchedAddress || "") || [])[1] || "";
-  return { code, zip, lng: m.coordinates.x, lat: m.coordinates.y, matched: m.matchedAddress };
+  if (!st || num === "98" || num === "ZZ") return { error: "D.C. and U.S. territories have a non-voting delegate, not a House district." };
+  return { code: `${st}-${num === "00" ? "AL" : num.padStart(2, "0")}` };
+}
+
+// Address suggestions while typing (Geoapify, free plan). Optional: without a key, the box works without suggestions.
+function setupSuggest(input, onPick) {
+  const key = CFG.GEOAPIFY_KEY;
+  if (!key) return;
+  const list = document.createElement("ul");
+  list.id = "addr-list"; list.className = "suggest"; list.setAttribute("role", "listbox"); list.hidden = true;
+  input.parentNode.appendChild(list);
+  input.setAttribute("role", "combobox"); input.setAttribute("aria-autocomplete", "list");
+  input.setAttribute("aria-controls", "addr-list"); input.setAttribute("aria-expanded", "false");
+  let items = [], active = -1, timer = null, ctrl = null;
+  const close = () => { list.hidden = true; input.setAttribute("aria-expanded", "false"); active = -1; };
+  const draw = () => {
+    list.innerHTML = items.map((it, i) => `<li role="option" id="addr-opt-${i}" aria-selected="${i === active}" data-i="${i}">${esc(it.line1)}<span>${esc(it.line2)}</span></li>`).join("")
+      + `<li class="credit" aria-hidden="true">Powered by <a href="https://www.geoapify.com/" target="_blank" rel="noopener">Geoapify</a></li>`;
+    list.hidden = !items.length; input.setAttribute("aria-expanded", String(!!items.length));
+    input.setAttribute("aria-activedescendant", active >= 0 ? `addr-opt-${active}` : "");
+  };
+  const pick = (i) => { const it = items[i]; if (!it) return; input.value = it.full; close(); onPick(it); };
+  input.addEventListener("input", () => {
+    clearTimeout(timer);
+    const q = input.value.trim();
+    if (q.length < 4) { items = []; close(); return; }
+    timer = setTimeout(async () => {
+      try {
+        ctrl?.abort(); ctrl = new AbortController();
+        const r = await fetch(`https://api.geoapify.com/v1/geocode/autocomplete?text=${encodeURIComponent(q)}&filter=countrycode:us&limit=5&lang=en&format=json&apiKey=${encodeURIComponent(key)}`, { signal: ctrl.signal });
+        const d = await r.json();
+        items = (d.results || []).filter((x) => x.lat && x.lon).map((x) => ({
+          line1: x.address_line1 || x.formatted, line2: x.address_line2 || "", full: x.formatted, lat: x.lat, lng: x.lon,
+          zip: x.postcode || "", exact: ["building", "amenity"].includes(x.result_type) || !!x.housenumber,
+        }));
+        active = -1; draw();
+      } catch { /* aborted or offline: keep typing */ }
+    }, 250);
+  });
+  input.addEventListener("keydown", (e) => {
+    if (list.hidden) return;
+    if (e.key === "ArrowDown") { e.preventDefault(); active = (active + 1) % items.length; draw(); }
+    else if (e.key === "ArrowUp") { e.preventDefault(); active = (active - 1 + items.length) % items.length; draw(); }
+    else if (e.key === "Enter" && active >= 0) { e.preventDefault(); pick(active); }
+    else if (e.key === "Escape") close();
+  });
+  list.addEventListener("mousedown", (e) => { const li = e.target.closest("[data-i]"); if (li) { e.preventDefault(); pick(Number(li.dataset.i)); } });
+  input.addEventListener("blur", () => setTimeout(close, 150));
 }
 
 // ---------------------------------------------------------------- street-level map
@@ -250,22 +316,20 @@ function openComposer({ bid, label, title, before, people, generic }) {
           <button class="btn" type="button" data-stance="y" aria-pressed="true">${before ? "Yes" : "Support it"}</button>
           <button class="btn" type="button" data-stance="n" aria-pressed="false">${before ? "No" : "Oppose it"}</button>
         </div></fieldset>
-      <label class="kicker" for="why">${generic ? "What you want them to know" : "Why it matters to you (optional, goes in the message)"}</label>
+      <label class="kicker" for="why">${generic ? "What you want them to know" : "Why it matters to you (optional)"}</label>
       <textarea id="why" rows="2" style="min-height:70px" placeholder="In your own words."></textarea>
-      <label class="kicker" for="draft" style="display:block;margin-top:12px">Your message. Edit anything. It’s saved on this device until you send it.</label>
+      <label class="kicker" for="draft" style="display:block;margin-top:12px">Your message</label>
       <textarea id="draft"></textarea>
-      <div class="howto">
-        <p><b>How sending works.</b> Each office only accepts messages through its own website, and other sites can’t fill in its form. So:</p>
-        <ol><li>Tap a button below. Your message is copied and the office’s page opens in a new tab.</li>
-          <li>Fill in your name and address on their form (offices check that you live in their district).</li>
-          <li>Paste your message into the message box: long-press and choose Paste on a phone, or Ctrl+V (⌘V on a Mac).</li></ol>
-      </div>
+      <ol class="howto">
+        <li>Tap a button. Your message is copied and their form opens.</li>
+        <li>Add your name and address there.</li>
+        <li>Paste your message and send.</li></ol>
       <ul class="send-list">${people.map((m) => `
         <li><span><b style="color:var(--chalk)">${esc(honor(m))}</b><br><span class="kicker">${m.ph ? `Or call <a href="tel:${esc(m.ph)}">${esc(m.ph)}</a>` : ""}${m.web ? `${m.ph ? ". " : ""}<a href="${esc(m.web)}" target="_blank" rel="noopener">Website</a>` : ""}</span>
             <span class="sent-note kicker" data-note="${esc(m.id)}" role="status"></span></span>
           <button class="btn go small" type="button" data-send="${esc(m.id)}">${m.fv ? "Copy message, open contact form" : "Copy message, open contact page"}</button></li>`).join("")}
       </ul>
-      <p class="src">Solon Watch doesn’t see, store or send your message.</p>
+      <p class="src">Saved on this device until you send it. Solon Watch never sees it.</p>
     </div>`;
   let stance = saved?.stance || "y";
   const why = $("#why", dlg), box = $("#draft", dlg);
@@ -295,8 +359,8 @@ function openComposer({ bid, label, title, before, people, generic }) {
     if (url) window.open(url, "_blank", "noopener");
     const note = dlg.querySelector(`[data-note="${CSS.escape(m.id)}"]`);
     if (note) note.innerHTML = copied
-      ? `<br><b style="color:var(--reflect)">Copied.</b> Paste it into the message box on ${esc(honor(m))}’s page.`
-      : `<br><b style="color:var(--lane)">Copy didn’t work here.</b> The message is selected above: copy it, then paste it on their page.`;
+      ? `<br><b style="color:var(--reflect)">Copied.</b> Paste it on their form.`
+      : `<br><b style="color:var(--lane)">Copy it from the box above,</b> then paste it on their form.`;
   }));
   dlg.querySelector("[data-close]").addEventListener("click", () => dlg.close());
   dlg.showModal();
@@ -309,7 +373,7 @@ function personRow(m) {
 }
 function whatLine(x, id) {
   const bid = x.bid || id;
-  return `${x.w ? `<p class="what">${esc(x.w)}${bid ? ` <a class="full" href="#/bill/${esc(bid)}?full=1">Full explanation</a>` : ""}</p>` : `<p class="what" style="color:var(--muted)">No official summary of this bill yet.${bid ? ` <a class="full" href="#/bill/${esc(bid)}">Bill details</a>` : ""}</p>`}${x.was ? `<span class="was">Introduced as the ${esc(x.was)}</span>` : ""}`;
+  return `${x.w ? `<p class="what">${esc(x.w)}${bid ? ` <a class="full" href="#/bill/${esc(bid)}?full=1">Full explanation</a>` : ""}</p>` : `<p class="what" style="color:var(--muted)">No summary yet.${bid ? ` <a class="full" href="#/bill/${esc(bid)}">Bill details</a>` : ""}</p>`}${x.was ? `<span class="was">Introduced as the ${esc(x.was)}</span>` : ""}`;
 }
 function billHeading(b, bid, label) {
   return `<span class="bill-num">${esc(label)}</span>${b.t ? ` <a href="#/bill/${esc(bid)}" style="color:var(--chalk);font-weight:700;text-decoration:none">${esc(b.t)}</a>` : ` <a href="#/bill/${esc(bid)}">Bill details</a>`}`;
@@ -325,23 +389,23 @@ function viewHome() {
   const pp = pin?.code ? S.core.pp[pin.code] : null;
 
   const hero = `
-    <section class="sign" aria-labelledby="h1">
-      <button class="tab" type="button" data-act="map">${code ? esc(code) : "Find yours"}</button>
+    <section class="sign has-tab" aria-labelledby="h1">
+      <button class="tab" type="button" data-act="map" aria-label="${code ? "Your district, " + esc(code) + ". Open the map" : "Open the map"}">${code ? esc(code) : "Map"}</button>
       <h1 id="h1">Your Congress</h1>
-      <p>${code ? `${esc(districtName(code))}. ${R.sens.length ? "Two senators and one House member" : "One House member"} speak for you.` : "Enter your address or drop a pin to see who speaks for you in Congress."}</p>
+      <p>${code ? esc(districtName(code)) : "Enter your address to see who represents you."}</p>
       <form class="where" id="addrform">
         <div class="field grow"><label for="addr">Your street address</label>
-          <input id="addr" type="text" autocomplete="street-address" placeholder="2 Portland Fish Pier, Portland, ME" value="${esc(S.loc?.addr || "")}" required></div>
+          <input id="addr" type="text" autocomplete="${CFG.GEOAPIFY_KEY ? "off" : "street-address"}" placeholder="2 Portland Fish Pier, Portland, ME" value="${esc(S.loc?.addr || "")}" required></div>
         <button class="btn go" type="submit" ${S.ui.busy ? "disabled" : ""}>${S.ui.busy ? "Looking it up…" : "Find my district"}</button>
         <button class="btn on-sign" type="button" data-act="map" aria-expanded="${S.ui.mapOpen}">Pick on the map</button>
       </form>
       ${S.ui.addrMsg ? `<p class="msg-err" role="alert">${esc(S.ui.addrMsg)}</p>` : ""}
-      <p class="sign-note">Your address is sent to the U.S. Census Bureau to find your district, and remembered only on this device.</p>
+      <p class="sign-note">Looked up by the U.S. Census Bureau. Saved only on this device.</p>
     </section>`;
 
   const map = S.ui.mapOpen ? `
     <section class="map" aria-labelledby="maph">
-      <div class="map-head"><h2 id="maph">District lines, street by street</h2>
+      <div class="map-head"><h2 id="maph">District map</h2>
         <div class="map-tools"><button class="icon-btn" type="button" data-act="map-close" aria-label="Close map">×</button></div></div>
       <div class="map-body">
         <div class="map-view" id="mapslot"></div>
@@ -349,10 +413,10 @@ function viewHome() {
           ${pin?.code ? `
             <span class="code">${esc(pin.code)}</span><h3>${esc(districtName(pin.code))}</h3>
             <ul class="people">${pinPeople.map(personRow).join("")}${pinPeople.some((m) => m.ch === "h") ? "" : `<li><span class="chamber h">H</span><span><span class="who">Vacant seat</span><br><span class="sub">Filled by a special election</span></span></li>`}</ul>
-            ${pp != null ? `<p class="kicker">District shape score (Polsby-Popper): <b class="num" style="color:var(--chalk)">${pp.toFixed(2)}</b>. A circle scores 1.</p>` : ""}
-            ${pin.code === code ? `<p class="kicker"><b style="color:var(--reflect)">This is your district.</b></p>` : `<div class="row-btns"><button class="btn go" type="button" data-act="use-pin">Use this location</button></div>`}` : pin ? `
-            <h3>No House district there</h3><p class="kicker">That spot is outside the House districts of the 50 states. Try another.</p>` : `
-            <h3>Pick a spot</h3><p class="kicker">Zoom in to a neighborhood. The yellow lines are district boundaries, drawn from the Census Bureau’s maps. Tap any spot to see who represents it.</p>`}
+            ${pp != null ? `<p class="kicker">Compactness <b class="num" style="color:var(--chalk)">${pp.toFixed(2)}</b> (a circle is 1)</p>` : ""}
+            ${pin.code === code ? `<p class="kicker"><b style="color:var(--reflect)">Your district</b></p>` : `<div class="row-btns"><button class="btn go" type="button" data-act="use-pin">Use this location</button></div>`}` : pin ? `
+            <h3>No district there</h3><p class="kicker">Try another spot.</p>` : `
+            <h3>Tap a spot</h3><p class="kicker">Yellow lines are district boundaries. Zoom in to see streets.</p>`}
         </div>
       </div>
     </section>` : "";
@@ -365,22 +429,22 @@ function viewHome() {
           <div><span class="party ${m.p}">${PARTY[m.p]}</span><h3>${esc(m.n)}</h3>
           <p class="role">${m.ch === "s" ? "U.S. Senator, " + esc(STATES[m.st] || m.st) : "U.S. Representative, " + esc(m.d)}</p></div></div>
         <div><p class="kicker">Latest bill vote</p>
-          ${lv ? `<p style="margin:0"><span class="cast ${castClass(lv.c)}">${esc(lv.c)}</span> on ${billHeading(lv, lv.bid, lv.b)}. ${esc(lv.r)}, ${esc(day(lv.dt))}.</p>${whatLine(lv)}` : `<p class="what">No bill votes recorded yet.</p>`}</div>
-        <div><p class="kicker">Raised this cycle: <b class="num" style="color:var(--chalk)">${esc(short(m.r))}</b></p>
+          ${lv ? `<p style="margin:0"><span class="cast ${castClass(lv.c)}">${esc(lv.c)}</span> on ${billHeading(lv, lv.bid, lv.b)}. ${esc(lv.r)}, ${esc(day(lv.dt))}.</p>${whatLine(lv)}` : `<p class="what">No bill votes yet.</p>`}</div>
+        <div><p class="kicker">Raised: <b class="num" style="color:var(--chalk)">${esc(short(m.r))}</b></p>
           ${m.sh ? `<div class="mix" role="img" aria-label="${m.sh[0]}% from donors giving $200 or less, ${m.sh[1]}% from larger donors, ${m.sh[2]}% from PACs and parties"><span style="width:${m.sh[0]}%"></span><span style="width:${m.sh[1]}%"></span><span style="width:${m.sh[2]}%"></span></div>
-          <p class="mix-key">${m.sh[0]}% small donors, ${m.sh[1]}% large donors, ${m.sh[2]}% PACs</p>` : `<p class="mix-key">Donor breakdown not filed yet.</p>`}</div>
+          <p class="mix-key">${m.sh[0]}% small donors, ${m.sh[1]}% large, ${m.sh[2]}% PACs</p>` : ""}</div>
         <div class="row-btns">
-          <button class="btn go small" type="button" data-msg="${esc(m.id)}">Send a message</button>
+          <button class="btn go small" type="button" data-msg="${esc(m.id)}">Message</button>
           <a class="btn small" href="#/money/${esc(m.id)}">Money</a></div>
       </article>`; }).join("")}
-      ${R.rep ? "" : `<article class="rep"><div class="rep-id"><span class="chamber h">H</span><div><h3>Vacant seat</h3><p class="role">U.S. Representative, ${esc(code)}</p></div></div><p class="what">This seat is empty until a special election fills it.</p></article>`}
+      ${R.rep ? "" : `<article class="rep"><div class="rep-id"><span class="chamber h">H</span><div><h3>Vacant seat</h3><p class="role">U.S. Representative, ${esc(code)}</p></div></div><p class="what">Empty until a special election.</p></article>`}
     </section>` : "";
 
   const up = S.core.upcoming;
   const coming = `
     <div class="two">
       <section class="main" aria-labelledby="ahead">
-        <div class="sign-small"><h2 id="ahead">Coming up for a vote</h2></div>
+        <div class="sign-small"><h2 id="ahead">Coming up</h2></div>
         ${up.length ? `<ul class="bills">${up.slice(0, S.ui.showAll.up ? 99 : 6).map((c) => `
           <li class="bill"><div class="bill-text">
             <span class="bill-num">${esc(c.b)}</span> <span class="kicker">${c.ch === "h" ? "House floor" : "Senate floor"}</span>
@@ -388,15 +452,13 @@ function viewHome() {
             ${whatLine(c)}
             <p class="status">${c.status === "Coming up" ? "<b>Coming up</b>" : esc(c.status)}${c.week ? `, week of ${esc(day(c.week))}` : ""}</p></div>
             <div class="bill-acts">
-              ${c.status === "Coming up" || c.status.startsWith("Expected") ? `<button class="btn go small" type="button" data-before="${esc(c.bid)}" data-ch="${c.ch}">Message before the vote</button>` : ""}
-              ${followBtn(c.bid)}</div></li>`).join("")}</ul>${up.length > 6 && !S.ui.showAll.up ? `<button class="btn small more" type="button" data-more="up">Show all ${up.length} bills on the schedule</button>` : ""}` : `<p class="empty">Nothing is scheduled yet. Congress posts floor schedules the week before votes.</p>`}
+              ${c.status === "Coming up" || c.status.startsWith("Expected") ? `<button class="btn go small" type="button" data-before="${esc(c.bid)}" data-ch="${c.ch}">Message before vote</button>` : ""}
+              ${followBtn(c.bid)}</div></li>`).join("")}</ul>${up.length > 6 && !S.ui.showAll.up ? `<button class="btn small more" type="button" data-more="up">Show all ${up.length} bills on the schedule</button>` : ""}` : `<p class="empty">Nothing scheduled yet.</p>`}
       </section>
       <aside>
-        <div class="panel"><h2>Follow bills, get one email a day</h2>
-          <p>Follow any bill and Solon Watch sends a daily digest when something happens to it: scheduled, voted on, changed or signed. Free.</p>
-          ${S.user ? `<a class="btn small" href="#/account">Manage your bills (${S.follows.size})</a>` : `<a class="btn go small" href="#/account">Sign in with your email</a>`}</div>
-        <div class="panel"><h2>Where the numbers come from</h2>
-          <p style="font-size:15.5px">Votes: official roll calls from senate.gov and clerk.house.gov. Money: the Federal Election Commission. Bill summaries: the Congressional Research Service. Updated every morning.</p></div>
+        <div class="panel"><h2>Daily digest</h2>
+          <p style="font-size:15.5px">One email when bills you follow move. Free.</p>
+          ${S.user ? `<a class="btn small" href="#/account">Your bills (${S.follows.size})</a>` : `<a class="btn go small" href="#/account">Sign in</a>`}</div>
       </aside>
     </div>`;
 
@@ -407,15 +469,15 @@ function viewHome() {
   const table = (all, cols, cells, label, key) => { const rows = all.slice(0, S.ui.showAll[key] ? 999 : 8); return all.length ? `<div class="scroll"><table><caption class="sr">${label}</caption>
       <thead><tr><th scope="col">Bill</th><th scope="col">Date</th>${cols.map((c) => `<th scope="col">${esc(c)}</th>`).join("")}<th scope="col">Result</th></tr></thead>
       <tbody>${rows.map((w) => `<tr>${billCell(w)}<td class="num" style="white-space:nowrap">${esc(day(w.dt))}</td>${cells(w)}<td style="white-space:nowrap">${esc(w.res)}</td></tr>`).join("")}</tbody></table></div>${all.length > rows.length ? `<button class="btn small more" type="button" data-more="${key}">Show all ${all.length} ${label.split(" ")[0]} bill votes</button>` : ""}`
-    : `<p class="empty">No bill votes in the last two weeks.</p>`; };
+    : `<p class="empty">No votes in the last two weeks.</p>`; };
   const votes = `
     <section class="tables" aria-labelledby="votesh">
-      <div class="sign-small"><h2 id="votesh">How they voted, last two weeks</h2></div>
+      <div class="sign-small"><h2 id="votesh">How they voted</h2></div>
       <h3 class="table-title"><span class="chamber s" aria-hidden="true">S</span>Senate</h3>
       ${table(sRows, code ? R.sens.map((m) => lastName(m.n)) : [], (w) => code ? R.sens.map((m) => castCell(m, w.id)).join("") : "", "Senate bill votes", "s")}
       <h3 class="table-title"><span class="chamber h" aria-hidden="true">H</span>House</h3>
       ${table(hRows, code ? [R.rep ? lastName(R.rep.n) : "Vacant"] : [], (w) => code ? castCell(R.rep, w.id) : "", "House bill votes", "h")}
-      <p class="src">Bill votes only (passage and final votes). Records as of ${esc(dayYear(S.core.asof))}.</p>
+      <p class="src">Final votes on bills, last two weeks. Updated ${esc(dayYear(S.core.asof))}.</p>
     </section>`;
 
   main.innerHTML = hero + map + reps + coming + votes;
@@ -425,21 +487,27 @@ function viewHome() {
       .catch(() => { const slot = $("#mapslot"); if (slot) slot.innerHTML = `<p class="kicker" style="padding:18px">The map didn’t load. Check your connection and try again.</p>`; });
     if (MAP.el && $("#mapslot")) { $("#mapslot").appendChild(MAP.el); MAP.map?.resize(); }
   }
-  $("#addrform").addEventListener("submit", async (e) => {
-    e.preventDefault();
-    const addr = $("#addr").value.trim();
-    if (addr.length < 6) { S.ui.addrMsg = "Enter a street address with city and state."; return render(); }
-    S.ui.addrMsg = ""; S.ui.busy = true; render();
+  const lookUp = async (addr, fn) => {
+    S.ui.addrMsg = ""; S.ui.busy = true; S.loc = { ...(S.loc || {}), addr }; render();
     let r;
-    try { r = await findAddress(addr); }
-    catch { r = { error: "The address lookup didn’t respond. Check your connection, try again, or pick your spot on the map." }; }
+    try { r = await fn(); } catch { r = { error: "The lookup didn’t respond. Try again or use the map." }; }
     S.ui.busy = false;
     if (r.error) { S.ui.addrMsg = r.error; return render(); }
     setLocation(r.code, r.zip, addr);
     S.ui.mapOpen = true;
     render();
     showOnMap(r.code, r.lng, r.lat).then(render).catch(() => {});
+  };
+  $("#addrform").addEventListener("submit", (e) => {
+    e.preventDefault();
+    const addr = $("#addr").value.trim();
+    if (addr.length < 6) { S.ui.addrMsg = "Enter a street address, city and state."; return render(); }
+    lookUp(addr, () => findAddress(addr));
   });
+  setupSuggest($("#addr"), (it) => lookUp(it.full, async () => {
+    const byAddr = it.exact ? await findAddress(it.full).catch(() => ({ error: "x" })) : { error: "x" };
+    return byAddr.error ? findCoords(it.lng, it.lat, it.zip) : byAddr;
+  }));
 }
 
 function viewMoney(selId) {
@@ -465,11 +533,11 @@ function viewMoney(selId) {
 
   main.innerHTML = `
     <section class="sign" aria-labelledby="h1"><h1 id="h1">Money in Congress</h1>
-      <p>What every senator and House member raised for the ${esc(String(S.core.cycle - 1))}–${esc(String(S.core.cycle))} election cycle, from their campaigns’ reports to the Federal Election Commission.</p></section>
+      <p>${esc(String(S.core.cycle - 1))}–${esc(String(S.core.cycle))} campaign fundraising, from FEC reports.</p></section>
     <div class="tiles">
-      <div class="tile"><div class="big">${short(sum(sen, (m) => m.r))}</div><div class="lbl">raised by ${sen.length} senators</div></div>
-      <div class="tile"><div class="big">${short(sum(hou, (m) => m.r))}</div><div class="lbl">raised by ${hou.length} House members${hou.length > 435 ? ", including delegates" : ""}</div></div>
-      <div class="tile"><div class="big">${small}%</div><div class="lbl">of direct contributions came from donors giving $200 or less</div></div>
+      <div class="tile"><div class="big">${short(sum(sen, (m) => m.r))}</div><div class="lbl">${sen.length} senators</div></div>
+      <div class="tile"><div class="big">${short(sum(hou, (m) => m.r))}</div><div class="lbl">${hou.length} House members${hou.length > 435 ? " and delegates" : ""}</div></div>
+      <div class="tile"><div class="big">${small}%</div><div class="lbl">from donors giving $200 or less</div></div>
     </div>
     <div class="filters">
       <div class="seg" role="tablist" aria-label="Who to show">${tab("s", "Senate")}${tab("h", "House")}${S.loc ? tab("mine", "Your members, " + esc(S.loc.district)) : ""}</div>
@@ -477,7 +545,7 @@ function viewMoney(selId) {
         ${[["all", "All parties"], ["D", "Democrats"], ["R", "Republicans"], ["I", "Independents"]].map(([v, l]) => `<option value="${v}" ${M.party === v ? "selected" : ""}>${l}</option>`).join("")}</select></div>
       <div class="field"><label for="sort">Sort by</label><select id="sort">
         ${[["r", "Most raised"], ["c", "Most cash on hand"], ["small", "Highest small-donor share"], ["pac", "Highest PAC share"]].map(([v, l]) => `<option value="${v}" ${M.sort === v ? "selected" : ""}>${l}</option>`).join("")}</select></div>
-      <div class="field" style="flex:1 1 220px"><label for="q">Find a member</label><input id="q" type="search" value="${esc(M.q)}" placeholder="Name or state, like Ossoff or TX"></div>
+      <div class="field" style="flex:1 1 220px"><label for="q">Search</label><input id="q" type="search" value="${esc(M.q)}" placeholder="Name or state"></div>
     </div>
     <div class="money">
       <section class="list" aria-label="Members">
@@ -487,9 +555,15 @@ function viewMoney(selId) {
             <span class="num" style="color:var(--muted);font-size:15px">${i + 1}</span>
             <span style="min-width:0"><span class="nm">${esc(m.n)}</span><span class="sub"><span class="party ${m.p}">${m.p}</span>, ${esc(m.ch === "s" ? STATES[m.st] || m.st : m.d)}</span></span>
             <span class="num r" style="color:var(--chalk)">${short(m.r)}</span><span class="num r m">${metric(m)}</span></button>`).join("") : `<p class="empty" style="padding:16px">No members match.</p>`}</div>
-        <p class="src" style="padding:0 16px 12px">${list.length} ${list.length === 1 ? "member" : "members"} shown</p>
+        
       </section>
-      <aside class="detail" aria-live="polite">${chosen ? moneyDetail(chosen) : `<p class="kicker">Pick a member to see where their money comes from.</p>`}</aside>
+      <div class="money-side">
+        <aside class="detail" aria-live="polite">${chosen ? moneyDetail(chosen) : `<p class="kicker">Pick a member.</p>`}</aside>
+        ${S.core.lobby?.top?.length ? `<section class="panel lobby" aria-labelledby="lobh">
+          <h2 id="lobh">Biggest lobbying spenders, ${esc(String(S.core.lobby.year))}</h2>
+          <ol class="pacs">${S.core.lobby.top.map((x) => `<li><span>${esc(x.n)}</span><span class="num">${short(x.amt)}</span></li>`).join("")}</ol>
+          <p class="src">Lobbying reports to Congress (lda.gov) that name bills Solon Watch tracks. Each report counted once.</p></section>` : ""}
+      </div>
     </div>`;
 
   main.querySelectorAll("[data-tab]").forEach((b) => b.addEventListener("click", () => { M.ch = b.dataset.tab; location.hash = "#/money"; render(); }));
@@ -505,16 +579,16 @@ function moneyDetail(m) {
   const mix = sh ? [["PACs and party committees", sh[2], "#d7d8d2"], ["Individuals giving over $200", sh[1], "#8b9095"], ["Individuals giving $200 or less", sh[0], "#8fdcb4"]] : [];
   return `<span class="party ${m.p}">${PARTY[m.p]}</span><h2>${esc(m.n)}</h2>
     <p class="role" style="color:var(--muted);margin:2px 0 0">${m.ch === "s" ? "U.S. Senator, " + esc(STATES[m.st] || m.st) : "U.S. Representative, " + esc(districtName(m.d))}</p>
-    <div class="figs"><div><span class="kicker">Raised</span><br><span class="big">${m.r != null ? money(m.r) : "—"}</span></div>
-      <div><span class="kicker">Cash on hand</span><br><span class="big">${m.c != null ? money(m.c) : "—"}</span></div></div>
-    <h3 style="font-size:var(--step-1);margin-bottom:8px">Who gave</h3>
-    ${mix.length ? mix.map(([l, p, c]) => `<div style="display:flex;justify-content:space-between;font-size:15.5px"><span>${l}</span><b class="num">${p}%</b></div><div class="bar"><i style="width:${p}%;background:${c}"></i></div>`).join("") : `<p class="kicker">Donor breakdown not filed yet.</p>`}
-    ${m.hs != null ? `<p class="kicker">${m.hs}% of itemized money from individuals came from ${esc(STATES[m.st] || m.st)}.</p>` : ""}
-    ${m.pacs?.length ? `<h3 style="font-size:var(--step-1);margin:16px 0 0">Largest PAC gifts</h3><ul class="pacs">${m.pacs.map(([n, a]) => `<li><span>${esc(n)}</span><span class="num">${money(a)}</span></li>`).join("")}</ul>` : ""}
+    <div class="figs"><div><span class="kicker">Raised</span><br><span class="big" title="${m.r != null ? money(m.r) : ""}">${short(m.r)}</span></div>
+      <div><span class="kicker">Cash on hand</span><br><span class="big" title="${m.c != null ? money(m.c) : ""}">${short(m.c)}</span></div></div>
+    <h3 style="font-size:var(--step-1);margin-bottom:8px">Donors</h3>
+    ${mix.length ? mix.map(([l, p, c]) => `<div style="display:flex;justify-content:space-between;font-size:15.5px"><span>${l}</span><b class="num">${p}%</b></div><div class="bar"><i style="width:${p}%;background:${c}"></i></div>`).join("") : ""}
+    ${m.hs != null ? `<p class="kicker">${m.hs}% of individual money from ${esc(STATES[m.st] || m.st)}</p>` : ""}
+    ${m.pacs?.length ? `<h3 style="font-size:var(--step-1);margin:16px 0 0">Top PACs</h3><ul class="pacs">${m.pacs.map(([n, a]) => `<li><span>${esc(n)}</span><span class="num">${money(a)}</span></li>`).join("")}</ul>` : ""}
     <p class="kicker" style="margin-top:12px">Latest bill vote</p>
     ${lv ? `<p style="margin:0"><span class="cast ${castClass(lv.c)}">${esc(lv.c)}</span> on ${billHeading(lv, lv.bid, lv.b)}. ${esc(lv.r)}, ${esc(day(lv.dt))}.</p>${whatLine(lv)}` : `<p class="what">No bill votes recorded yet.</p>`}
-    <div class="row-btns" style="margin-top:16px"><button class="btn go" type="button" data-msg="${esc(m.id)}">Send ${esc(honor(m))} a message</button></div>
-    <p class="src">Federal Election Commission filings${m.end ? " through " + esc(m.end) : ""}${m.cmte ? `, committee ${esc(m.cmte)}` : ""}. Votes: official roll calls.</p>`;
+    <div class="row-btns" style="margin-top:16px"><button class="btn go" type="button" data-msg="${esc(m.id)}">Message ${esc(honor(m))}</button></div>
+    <p class="src">FEC filings${m.end ? " through " + esc(m.end) : ""}.</p>`;
 }
 
 async function viewBills() {
@@ -525,15 +599,15 @@ async function viewBills() {
     .sort((a, b) => (b[1].act?.dt || "").localeCompare(a[1].act?.dt || "")).slice(0, 60);
   main.innerHTML = `
     <section class="sign" aria-labelledby="h1"><h1 id="h1">Bills</h1>
-      <p>Every bill Solon Watch tracks: the name it has now, what it actually does, and where it stands.</p></section>
-    <div class="filters"><div class="field" style="flex:1 1 320px"><label for="bq">Search by number, name or topic</label>
+      <p>What each bill actually does.</p></section>
+    <div class="filters"><div class="field" style="flex:1 1 320px"><label for="bq">Search</label>
       <input id="bq" type="search" value="${esc(S.ui.billQ || "")}" placeholder="H.R. 2347, farm bill, permits"></div></div>
     <ul class="bills" style="margin:0 4px">${rows.map(([id, b]) => `
       <li class="bill"><div class="bill-text"><span class="bill-num">${esc(b.b)}</span>${b.law ? ` <span class="kicker">Law</span>` : ""}
         <h3><a href="#/bill/${esc(id)}">${esc(b.t || b.b)}</a></h3>${whatLine(b, id)}
         <p class="status">${esc(b.act?.t || "")}${b.act?.dt ? ` (${esc(dayYear(b.act.dt))})` : ""}</p></div>
         <div class="bill-acts">${followBtn(id)}</div></li>`).join("") || `<li class="empty">No bills match.</li>`}</ul>
-    <p class="src" style="margin-left:4px">Showing up to 60, most recent action first.</p>`;
+    `;
   const bq = $("#bq");
   bq.addEventListener("input", (e) => { S.ui.billQ = e.target.value; const p = bq.selectionStart; viewBills().then(() => { const n = $("#bq"); n.focus(); n.setSelectionRange(p, p); }); });
 }
@@ -554,11 +628,11 @@ async function viewBill(bid, params = new URLSearchParams()) {
       <h1 id="h1">${esc(x.t || label)}</h1>
       ${x.w ? `<p>${esc(x.w)}</p>` : `<p>The Congressional Research Service hasn’t published a summary of ${x.outdated ? "the current text" : "this bill"} yet.</p>`}
     </section>
-    ${x.w ? `<p class="facts" style="margin-top:-12px">${x.pl ? "Simple explanation written with AI from the official summary." : "From the official summary."} <a href="#full" data-act="full">Read the full explanation</a></p>` : ""}
+    ${x.w ? `<p class="facts" style="margin-top:-12px">${x.pl === "text" ? "Written with AI from the bill’s text." : x.pl === "title" ? "Written with AI from the bill’s official title." : x.pl ? "Written with AI from the official summary." : "From the official summary."} <a href="#full" data-act="full">Full explanation</a></p>` : ""}
     <div class="facts">${x.act?.t ? `<span>Latest: <b>${esc(x.act.t)}</b>${x.act.dt ? ` ${esc(dayYear(x.act.dt))}` : ""}</span>` : ""}
       ${up ? `<span>Status: <b>${esc(up.status)}</b></span>` : ""}${x.sp ? `<span>Sponsor: ${esc(x.sp)}</span>` : ""}${x.intro ? `<span>Introduced ${esc(dayYear(x.intro))}</span>` : ""}</div>
-    ${x.was ? `<section class="replaced" aria-labelledby="reph"><h2 id="reph">This isn’t the bill that was introduced</h2>
-      <p style="margin:0">${esc(label)} was introduced as the ${esc(x.was)}. ${x.rep ? `On ${esc(dayYear(replacedDate))}, the ${esc(x.rep.chamber)} replaced its text with ${esc(x.rep.label)}` : "Its text was later replaced"}${x.t ? ` and it became the ${esc(x.t)}` : ""}. The summary above describes what it does now.</p></section>` : ""}
+    ${x.was ? `<section class="replaced" aria-labelledby="reph"><h2 id="reph">Not the bill that was introduced</h2>
+      <p style="margin:0">Introduced as the ${esc(x.was)}. ${x.rep ? `The ${esc(x.rep.chamber)} replaced its text on ${esc(dayYear(replacedDate))} (${esc(x.rep.label)}).` : "Its text was later replaced."}</p></section>` : ""}
     <div class="two">
       <div class="main">
         ${x.pts?.length ? `<section aria-labelledby="pth" style="margin-bottom:36px"><div class="sign-small"><h2 id="pth">What it does</h2></div>
@@ -572,22 +646,21 @@ async function viewBill(bid, params = new URLSearchParams()) {
               <div class="split" role="img" aria-label="${t.yea} yes, ${t.nay} no"><i class="y" style="width:${(t.yea / tot) * 100}%"></i><i class="n" style="width:${(t.nay / tot) * 100}%"></i></div>
               <span class="kicker">${esc(bp)}</span>
               <div class="yours" data-roll="${esc(r.id)}"></div></div></li>`; }).join("")}</ul>
-            <p class="src">Official roll calls from senate.gov and clerk.house.gov.</p>` : `<p class="empty">No recorded votes yet.${up ? " It’s on the schedule." : ""}</p>`}
+            ` : `<p class="empty">No recorded votes yet.${up ? " It’s on the schedule." : ""}</p>`}
         </section>
         <section aria-labelledby="fullh" id="full" style="margin-bottom:36px">
           <details class="fullbox" ${params.get("full") ? "open" : ""}>
-            <summary><span class="sign-small" style="margin-bottom:0"><h2 id="fullh">Full explanation</h2></span><span class="kicker">The official summary from the Congressional Research Service</span></summary>
+            <summary><span class="sign-small" style="margin-bottom:0"><h2 id="fullh">Full explanation</h2></span></summary>
             <div class="fulltext" id="fulltext"><p class="kicker">Loading…</p></div>
           </details>
         </section>
         <section aria-labelledby="lbh" id="lobby"></section>
       </div>
       <aside>
-        <div class="panel"><h2>Follow this bill</h2><p style="font-size:15.5px">Get it in your daily digest whenever it’s scheduled, voted on, changed or signed.</p>${followBtn(bid)}</div>
+        <div class="panel"><h2>Follow</h2>${followBtn(bid)}</div>
         <div class="panel"><h2>${up?.status === "Coming up" || up?.status?.startsWith("Expected") ? "Tell them before the vote" : "Tell them what you think"}</h2>
-          ${S.loc ? `<p style="font-size:15.5px">Write once and send it through each of your representatives’ official contact forms.</p>
-          <button class="btn go" type="button" data-billmsg="${esc(bid)}">Write a message</button>` : `<p style="font-size:15.5px">Set your location on <a href="#/">Your Congress</a> to message your representatives.</p>`}</div>
-        ${x.url ? `<div class="panel"><h2>Full text and history</h2><p style="font-size:15.5px"><a href="${esc(x.url)}" rel="noopener" target="_blank">This bill on Congress.gov</a></p></div>` : ""}
+          ${S.loc ? `<button class="btn go" type="button" data-billmsg="${esc(bid)}">Write a message</button>` : `<p style="font-size:15.5px"><a href="#/">Add your address</a> first.</p>`}</div>
+        ${x.url ? `<div class="panel"><a href="${esc(x.url)}" rel="noopener" target="_blank">Full text on Congress.gov</a></div>` : ""}
       </aside>
     </div>`;
   const msgBtn = main.querySelector("[data-billmsg]");
@@ -624,7 +697,7 @@ async function viewBill(bid, params = new URLSearchParams()) {
     if (!g.length) return;
     $("#lobby").innerHTML = `<div class="sign-small"><h2 id="lbh">Who lobbied on it</h2></div>
       <ul class="pacs">${g.map((x) => `<li><span>${esc(x.display_name || x.client)}</span><span class="num">${x.latest_report_amount != null ? money(x.latest_report_amount) : ""}</span></li>`).join("")}</ul>
-      <p class="src">Groups that named this bill in federal lobbying reports (lda.gov). Amounts are each group’s latest report total, across all the issues it lobbied on.</p>`;
+      <p class="src">Groups naming this bill in lobbying reports (lda.gov). Each amount is that report’s total, across all issues.</p>`;
   }).catch(() => {});
 }
 
@@ -634,18 +707,18 @@ async function viewAccount(params) {
     return;
   }
   if (!S.user) {
-    main.innerHTML = `<section class="sign" aria-labelledby="h1"><h1 id="h1">Sign in</h1><p>No password. Enter your email and we’ll send a sign-in link.</p></section>
+    main.innerHTML = `<section class="sign" aria-labelledby="h1"><h1 id="h1">Sign in</h1><p>No password. We’ll email you a link.</p></section>
       <form class="area" id="signin" style="margin:0 4px">
         <div class="field"><label for="em">Email address</label><input id="em" type="email" autocomplete="email" required></div>
-        <div class="row-btns" style="margin-top:12px"><button class="btn go" type="submit">Email me a sign-in link</button></div>
-        <p class="src">Signing in saves your location and the bills you follow, and turns on the daily digest. You can delete your account any time.</p>
+        <div class="row-btns" style="margin-top:12px"><button class="btn go" type="submit">Send link</button></div>
+        
         <p id="signin-msg" role="status"></p></form>`;
     $("#signin").addEventListener("submit", async (e) => {
       e.preventDefault();
       const email = $("#em").value.trim();
       store.set("next", params.get("next") || "#/account");
       const { error } = await S.sb.auth.signInWithOtp({ email, options: { emailRedirectTo: location.origin + location.pathname } });
-      $("#signin-msg").innerHTML = error ? `<span class="msg-err">That didn’t send: ${esc(error.message)}</span>` : `<b style="color:var(--chalk)">Check your email.</b> The link signs you in on this device.`;
+      $("#signin-msg").innerHTML = error ? `<span class="msg-err">That didn’t send: ${esc(error.message)}</span>` : `<b style="color:var(--chalk)">Check your email.</b>`;
     });
     return;
   }
@@ -659,15 +732,15 @@ async function viewAccount(params) {
           const old = congressOf(id) && congressOf(id) < S.core.congress && !b.law;
           return `<li class="bill"><div class="bill-text"><span class="bill-num">${esc(b.b || labelFromId(id))}</span>
             <h3><a href="#/bill/${esc(id)}">${esc(b.t || labelFromId(id))}</a></h3>${old ? `<p class="kicker">This bill ended with the ${ordinal(congressOf(id))} Congress without becoming law.</p>` : b.w ? `<p class="what">${esc(b.w)}</p>` : ""}</div>
-            <div class="bill-acts">${followBtn(id)}</div></li>`; }).join("")}</ul>` : `<p class="empty">You aren’t following any bills yet. Use Follow on any bill.</p>`}
+            <div class="bill-acts">${followBtn(id)}</div></li>`; }).join("")}</ul>` : `<p class="empty">No bills yet.</p>`}
       </section></div>
       <aside>
-        <div class="panel"><h2>Your location</h2><p>${S.loc ? esc(districtName(S.loc.district)) + (S.loc.zip ? ` (ZIP ${esc(S.loc.zip)})` : "") : "Not set."}</p><a class="btn small" href="#/">Change on Your Congress</a></div>
-        <div class="panel"><h2>Daily digest</h2><p style="font-size:15.5px">One email a day, only when a bill you follow moves.</p>
+        <div class="panel"><h2>Your location</h2><p>${S.loc ? esc(districtName(S.loc.district)) + (S.loc.zip ? ` (ZIP ${esc(S.loc.zip)})` : "") : "Not set."}</p><a class="btn small" href="#/">Change</a></div>
+        <div class="panel"><h2>Daily digest</h2>
           <button class="btn small" type="button" id="digest" aria-pressed="${S.digest}">${S.digest ? "Digest on" : "Digest off"}</button></div>
         <div class="panel"><div class="row-btns"><button class="btn small" type="button" id="out">Sign out</button>
           <button class="btn small" type="button" id="del">Delete my account</button></div>
-          <p class="src">Deleting removes your email, location and followed bills for good.</p></div>
+          </div>
       </aside></div>`;
   $("#digest").addEventListener("click", async () => { S.digest = !S.digest; await saveProfile(); render(); });
   $("#out").addEventListener("click", async () => { await S.sb.auth.signOut(); location.hash = "#/"; });
@@ -726,7 +799,7 @@ document.addEventListener("click", (e) => {
 function notice() {
   const n = $("#notice");
   if (S.core.congress === 119 && new Date() < new Date("2027-01-04T00:00:00")) {
-    n.innerHTML = `<p>The 120th Congress begins January 3. New members, new district maps in several states and new bill numbers arrive that day. Bills that haven’t passed by then end, and you’ll stop getting updates on them.</p>`;
+    n.innerHTML = `<p>January 3: the new Congress starts. Members, maps and bill numbers change, and bills that haven’t passed end.</p>`;
     n.hidden = false;
   }
 }

@@ -38,6 +38,14 @@ Test it: open the app, click **Sign in**, enter your email, and click the link i
 
 Supabase's built-in email sender is meant for testing and sends only a few sign-in emails an hour. That's fine for the first testers. Step 4 removes the limit.
 
+## 2b. Address suggestions while typing (5 minutes, free)
+
+1. Sign up at https://www.geoapify.com (no credit card) and create a project. Copy its API key.
+2. In the key's settings, limit it to your site's address (`hqsolonwatch.github.io`, and later `solonwatch.com`) so others can't use it.
+3. On GitHub, open `app/config.js`, click the pencil, paste the key after `GEOAPIFY_KEY:`, and commit.
+
+The free plan covers 3,000 lookups a day, enough for several hundred people entering an address. Without a key, the address box still works; it just doesn't suggest.
+
 ## 3. Check on a phone (10 minutes)
 
 On your phone, open the app and try: enter a ZIP code, drop a pin on the map, sign in, follow a bill, and use **Message before the vote** (it copies your message and opens the official's contact form).
