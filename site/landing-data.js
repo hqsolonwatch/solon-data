@@ -549,43 +549,43 @@ var ROLLCALLS = {
 };
 
 var SCHEDULE = {
-  "updated": "2026-12-25",
+  "updated": "2026-12-26",
   "house": {
     "week": "December 21",
     "rows": [
       {
+        "bill": "S. 2440",
+        "title": "A bill to direct the Secretary of Agriculture to convey certain National Forest System…",
+        "status": "Failed 159 to 173",
+        "roll": 381,
+        "url": "https://www.congress.gov/bill/119th-congress/senate-bill/2440"
+      },
+      {
+        "bill": "S. 6088",
+        "title": "Export Controls Modernization Act",
+        "status": "Passed 331 to 0",
+        "roll": 382,
+        "url": "https://www.congress.gov/bill/119th-congress/senate-bill/6088"
+      },
+      {
         "bill": "S. 4035",
         "title": "DEATH BETS Act",
-        "status": "Coming up",
+        "status": "Not voted on",
         "roll": null,
         "url": "https://www.congress.gov/bill/119th-congress/senate-bill/4035"
       },
       {
         "bill": "S. 1262",
         "title": "A bill to require the Secretary of Agriculture to release a reversionary interest in…",
-        "status": "Coming up",
+        "status": "Not voted on",
         "roll": null,
         "url": "https://www.congress.gov/bill/119th-congress/senate-bill/1262"
-      },
-      {
-        "bill": "S. 277",
-        "title": "A bill to release a Federal reversionary interest and convey mineral interests in Chester…",
-        "status": "Coming up",
-        "roll": null,
-        "url": "https://www.congress.gov/bill/119th-congress/senate-bill/277"
-      },
-      {
-        "bill": "H.R. 8770",
-        "title": "SAFEGUARDS Act of 2026",
-        "status": "Coming up",
-        "roll": null,
-        "url": "https://www.congress.gov/bill/119th-congress/house-bill/8770"
       }
     ],
     "listed": 15,
-    "source": "docs.house.gov floor schedule",
-    "upcoming": 12,
-    "over": false
+    "source": "docs.house.gov floor schedule; results from House Clerk roll calls 381 and 382",
+    "upcoming": 0,
+    "over": true
   },
   "senate": [],
   "senate_recent": [
