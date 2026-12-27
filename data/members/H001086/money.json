@@ -1488,8 +1488,8 @@
   "coverage_end": "2026-11-23T00:00:00",
   "receipts": 1627428.96,
   "amounts": {
-   "individuals_200_or_less": 126733.64,
-   "individuals_over_200": 467148.99,
+   "individuals_200_or_less": 126658.64,
+   "individuals_over_200": 467223.99,
    "pacs_and_parties": 897000.0,
    "candidate_own": 0.0,
    "transfers_from_authorized": 38638.28,
@@ -1595,14 +1595,14 @@
      "count": 2
     },
     {
-     "employer": "ATTORNEY",
+     "employer": "DUCHOSSOIS CAPITAL MANAGEMENT",
      "total": 7000.0,
      "count": 2
     },
     {
-     "employer": "BEAMAN AUTOMOTIVE",
+     "employer": "ATTORNEY",
      "total": 7000.0,
-     "count": 3
+     "count": 2
     },
     {
      "employer": "SEI CONSTRUCTION",
@@ -1610,14 +1610,14 @@
      "count": 4
     },
     {
-     "employer": "DUCHOSSOIS CAPITAL MANAGEMENT",
+     "employer": "PAYROLL & INSURANCE GROUP",
      "total": 7000.0,
      "count": 2
     },
     {
-     "employer": "PAYROLL & INSURANCE GROUP",
+     "employer": "BEAMAN AUTOMOTIVE",
      "total": 7000.0,
-     "count": 2
+     "count": 3
     },
     {
      "employer": "REVELATION PHARMA",
@@ -1638,7 +1638,7 @@
    "note": "Itemized donations from individuals (over $200), grouped by the employer donors listed, as spelled in FEC records. Retired, self-employed and not-employed entries are left out."
   }
  },
- "detail_fetched_ts": 1797783297.9882846,
+ "detail_fetched_ts": 1798392505.5758212,
  "sources": {
   "summary": "FEC candidate summary file (weball)",
   "pac_contributions": "FEC contributions from committees to candidates (pas2), direct and in-kind contributions; outside spending from independent expenditures in the same file",
