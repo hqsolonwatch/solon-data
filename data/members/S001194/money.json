@@ -256,15 +256,15 @@
    "total": 3500.0
   },
   {
-   "committee_id": "C00395947",
-   "name": "BARNES & THORNBURG POLITICAL ACTION COMMITTEE",
-   "connected_org": null,
-   "total": 3500.0
-  },
-  {
    "committee_id": "C00436188",
    "name": "ALLIANCE FOR RETIRED AMERICANS POLITICAL ACTION FUND",
    "connected_org": "ALLIANCE FOR RETIRED AMERICANS",
+   "total": 3500.0
+  },
+  {
+   "committee_id": "C00395947",
+   "name": "BARNES & THORNBURG POLITICAL ACTION COMMITTEE",
+   "connected_org": null,
    "total": 3500.0
   },
   {
@@ -292,9 +292,21 @@
    "total": 3500.0
   },
   {
+   "committee_id": "C00014878",
+   "name": "GENERAL AVIATION MANUFACTURERS ASSOCIATION POLITICAL ACTION COMMITTEE",
+   "connected_org": "GENERAL AVIATION MANUFACTURERS ASSOCIATION",
+   "total": 3500.0
+  },
+  {
    "committee_id": "C00501429",
    "name": "TD BANK US HOLDING COMPANY POLITICAL ACTION COMMITTEE (TD BANK PAC)",
    "connected_org": null,
+   "total": 3500.0
+  },
+  {
+   "committee_id": "C00125641",
+   "name": "INTEL CORPORATION POLITICAL ACTION COMMITTEE",
+   "connected_org": "INTEL CORPORATION",
    "total": 3500.0
   },
   {
@@ -562,12 +574,6 @@
    "total": 2500.0
   },
   {
-   "committee_id": "C00035675",
-   "name": "BRISTOL-MYERS SQUIBB COMPANY POLITICAL ACTION COMMITTEE",
-   "connected_org": "BRISTOL-MYERS SQUIBB COMPANY",
-   "total": 2500.0
-  },
-  {
    "committee_id": "C00033969",
    "name": "NOVARTIS CORPORATION POLITICAL ACTION COMMITTEE",
    "connected_org": "NOVARTIS CORPORATION",
@@ -670,21 +676,27 @@
    "total": 2500.0
   },
   {
+   "committee_id": "C00035675",
+   "name": "BRISTOL-MYERS SQUIBB COMPANY POLITICAL ACTION COMMITTEE",
+   "connected_org": "BRISTOL-MYERS SQUIBB COMPANY",
+   "total": 2500.0
+  },
+  {
    "committee_id": "C00097568",
    "name": "EMPLOYEES OF RTX CORPORATION POLITICAL ACTION COMMITTEE",
    "connected_org": "RTX CORPORATION",
    "total": 2000.0
   },
   {
-   "committee_id": "C00441949",
-   "name": "JSTREETPAC",
-   "connected_org": "J STREET",
-   "total": 2000.0
-  },
-  {
    "committee_id": "C00109017",
    "name": "AT&T INC. EMPLOYEE FEDERAL POLITICAL ACTION COMMITTEE (AT&T EMPLOYEE FEDERAL PAC)",
    "connected_org": "AT&T INC.",
+   "total": 2000.0
+  },
+  {
+   "committee_id": "C00441949",
+   "name": "JSTREETPAC",
+   "connected_org": "J STREET",
    "total": 2000.0
   },
   {
@@ -844,15 +856,15 @@
    "total": 1000.0
   },
   {
-   "committee_id": "C00280743",
-   "name": "ASSOCIATION OF AMERICAN RAILROADS POLITICAL ACTION COMMITTEE (RAILPAC)",
-   "connected_org": null,
-   "total": 1000.0
-  },
-  {
    "committee_id": "C00353797",
    "name": "SIEMENS CORPORATION PAC",
    "connected_org": "SIEMENS CORPORATION",
+   "total": 1000.0
+  },
+  {
+   "committee_id": "C00280743",
+   "name": "ASSOCIATION OF AMERICAN RAILROADS POLITICAL ACTION COMMITTEE (RAILPAC)",
+   "connected_org": null,
    "total": 1000.0
   },
   {
@@ -949,12 +961,6 @@
    "committee_id": "C00431361",
    "name": "TEACHERS INSURANCE ANNUITY ASSOCIATION OF AMERICA PAC (TIAA PAC)",
    "connected_org": null,
-   "total": 1000.0
-  },
-  {
-   "committee_id": "C00014878",
-   "name": "GENERAL AVIATION MANUFACTURERS ASSOCIATION POLITICAL ACTION COMMITTEE",
-   "connected_org": "GENERAL AVIATION MANUFACTURERS ASSOCIATION",
    "total": 1000.0
   },
   {
@@ -1090,6 +1096,12 @@
    "total": 1000.0
   },
   {
+   "committee_id": "C00886960",
+   "name": "ARRAY TECHNOLOGIES INC PAC",
+   "connected_org": "ARRAY TECHNOLOGIES, INC",
+   "total": 1000.0
+  },
+  {
    "committee_id": "C00170258",
    "name": "NATIONAL ASSOCIATION OF MUTUAL INSURANCE COMPANIES PAC",
    "connected_org": "NATIONAL ASSOCIATION OF MUTUAL INSURANCE COMPANIES",
@@ -1201,11 +1213,11 @@
  "pac_by_type": [
   {
    "type": "Corporate PACs",
-   "total": 310900.0
+   "total": 315400.0
   },
   {
    "type": "Trade association PACs",
-   "total": 84750.0
+   "total": 87250.0
   },
   {
    "type": "Other PACs",

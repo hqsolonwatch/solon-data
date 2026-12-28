@@ -46,15 +46,15 @@
    "total": 10000.0
   },
   {
-   "committee_id": "C00303024",
-   "name": "LOCKHEED MARTIN CORPORATION EMPLOYEES' POLITICAL ACTION COMMITTEE",
-   "connected_org": "LOCKHEED MARTIN CORPORATION",
-   "total": 10000.0
-  },
-  {
    "committee_id": "C00342766",
    "name": "HF SINCLAIR CORPORATION POLITICAL ACTION COMMITTEE (DINO PAC)",
    "connected_org": "HF SINCLAIR CORPORATION",
+   "total": 10000.0
+  },
+  {
+   "committee_id": "C00303024",
+   "name": "LOCKHEED MARTIN CORPORATION EMPLOYEES' POLITICAL ACTION COMMITTEE",
+   "connected_org": "LOCKHEED MARTIN CORPORATION",
    "total": 10000.0
   },
   {
@@ -508,15 +508,15 @@
    "total": 3500.0
   },
   {
-   "committee_id": "C00039578",
-   "name": "THE COUNCIL OF INSURANCE AGENTS & BROKERS POLITICAL ACTION COMMITTEE",
-   "connected_org": "COUNCIL OF INSURANCE AGENTS & BROKERS",
-   "total": 3500.0
-  },
-  {
    "committee_id": "C00126763",
    "name": "NATIONAL ASSOCIATION OF CONVENIENCE STORES POLITICAL ACTION COMMITTEE",
    "connected_org": "NATIONAL ASSOCIATION OF CONVENIENCE STORES",
+   "total": 3500.0
+  },
+  {
+   "committee_id": "C00039578",
+   "name": "THE COUNCIL OF INSURANCE AGENTS & BROKERS POLITICAL ACTION COMMITTEE",
+   "connected_org": "COUNCIL OF INSURANCE AGENTS & BROKERS",
    "total": 3500.0
   },
   {
@@ -640,15 +640,15 @@
    "total": 2500.0
   },
   {
-   "committee_id": "C00477653",
-   "name": "COX ENTERPRISES PAC (COXPAC) INC.",
-   "connected_org": null,
-   "total": 2500.0
-  },
-  {
    "committee_id": "C00847897",
    "name": "GOD, FAMILY, & COUNTRY PAC",
    "connected_org": "FAITH, HONOR, & COURAGE",
+   "total": 2500.0
+  },
+  {
+   "committee_id": "C00477653",
+   "name": "COX ENTERPRISES PAC (COXPAC) INC.",
+   "connected_org": null,
    "total": 2500.0
   },
   {
@@ -814,15 +814,15 @@
    "total": 2500.0
   },
   {
-   "committee_id": "C00346353",
-   "name": "CRH AMERICAS, INC. PAC",
-   "connected_org": "CRH AMERICAS, INC.",
-   "total": 2000.0
-  },
-  {
    "committee_id": "C00147173",
    "name": "WINE AND SPIRITS WHOLESALERS OF AMERICA, INC. POLITICAL ACTION COMMITTEE",
    "connected_org": "WINE & SPIRITS WHOLESALERS OF AMERICA",
+   "total": 2000.0
+  },
+  {
+   "committee_id": "C00346353",
+   "name": "CRH AMERICAS, INC. PAC",
+   "connected_org": "CRH AMERICAS, INC.",
    "total": 2000.0
   },
   {
@@ -847,6 +847,12 @@
    "committee_id": "C00562546",
    "name": "NOVOCURE INC. PAC (A.K.A. NOVOCURE PAC)",
    "connected_org": "NOVOCURE INC.",
+   "total": 2000.0
+  },
+  {
+   "committee_id": "C00394957",
+   "name": "SCALISE FOR CONGRESS",
+   "connected_org": "SCALISE LEADERSHIP FUND",
    "total": 2000.0
   },
   {
@@ -901,12 +907,6 @@
    "committee_id": "C00108035",
    "name": "MCKESSON CORPORATION EMPLOYEES POLITICAL FUND",
    "connected_org": "MCKESSON CORPORATION",
-   "total": 2000.0
-  },
-  {
-   "committee_id": "C00394957",
-   "name": "SCALISE FOR CONGRESS",
-   "connected_org": "SCALISE LEADERSHIP FUND",
    "total": 2000.0
   },
   {
@@ -1090,15 +1090,15 @@
    "total": 1000.0
   },
   {
-   "committee_id": "C00082917",
-   "name": "ASSOCIATED GENERAL CONTRACTORS OF AMERICA POLITICAL ACTION COMMITTEE",
-   "connected_org": "ASSOCIATED GENERAL CONTRACTORS OF AMERICA",
-   "total": 1000.0
-  },
-  {
    "committee_id": "C00074096",
    "name": "DOW INC. PAC (DOWPAC)",
    "connected_org": "DOW INC.",
+   "total": 1000.0
+  },
+  {
+   "committee_id": "C00082917",
+   "name": "ASSOCIATED GENERAL CONTRACTORS OF AMERICA POLITICAL ACTION COMMITTEE",
+   "connected_org": "ASSOCIATED GENERAL CONTRACTORS OF AMERICA",
    "total": 1000.0
   },
   {
@@ -1186,15 +1186,15 @@
    "total": 1000.0
   },
   {
-   "committee_id": "C00312777",
-   "name": "COZEN O'CONNOR POLITICAL ACTION COMMITTEE",
-   "connected_org": "COZEN O'CONNOR",
-   "total": 1000.0
-  },
-  {
    "committee_id": "C00164939",
    "name": "MINN-DAK FARMERS COOPERATIVE SUGAR PAC (MDSPAC)",
    "connected_org": "MINN-DAK FARMERS COOPERATIVE",
+   "total": 1000.0
+  },
+  {
+   "committee_id": "C00312777",
+   "name": "COZEN O'CONNOR POLITICAL ACTION COMMITTEE",
+   "connected_org": "COZEN O'CONNOR",
    "total": 1000.0
   },
   {
@@ -1294,6 +1294,12 @@
    "total": 1000.0
   },
   {
+   "committee_id": "C00544817",
+   "name": "STATE FARM MUTUAL AUTOMOBILE INSURANCE COMPANY FEDERAL POLITICAL ACTION COMMITTEE (STATE FARM FEDERAL PAC)",
+   "connected_org": "STATE FARM MUTUAL AUTOMOBILE INSURANCE COMPANY",
+   "total": 1000.0
+  },
+  {
    "committee_id": "C00567388",
    "name": "NEXSTAR MEDIA GROUP, INC. POLITICAL ACTION COMMITTEE (NEXSTAR PAC)",
    "connected_org": "NEXSTAR MEDIA GROUP, INC.",
@@ -1327,12 +1333,6 @@
    "committee_id": "C00690735",
    "name": "CGCN PAC",
    "connected_org": "NONE",
-   "total": 1000.0
-  },
-  {
-   "committee_id": "C00544817",
-   "name": "STATE FARM MUTUAL AUTOMOBILE INSURANCE COMPANY FEDERAL POLITICAL ACTION COMMITTEE (STATE FARM FEDERAL PAC)",
-   "connected_org": "STATE FARM MUTUAL AUTOMOBILE INSURANCE COMPANY",
    "total": 1000.0
   },
   {

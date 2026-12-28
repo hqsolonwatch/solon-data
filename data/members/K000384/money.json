@@ -106,15 +106,15 @@
    "total": 3000.0
   },
   {
-   "committee_id": "C00016683",
-   "name": "PFIZER INC. PAC",
-   "connected_org": "PFIZER INC.",
-   "total": 2500.0
-  },
-  {
    "committee_id": "C00396895",
    "name": "GILEAD SCIENCES INC HEALTHCARE POLICY PAC",
    "connected_org": "GILEAD SCIENCES, INC.",
+   "total": 2500.0
+  },
+  {
+   "committee_id": "C00016683",
+   "name": "PFIZER INC. PAC",
+   "connected_org": "PFIZER INC.",
    "total": 2500.0
   },
   {
@@ -376,6 +376,18 @@
    "total": 1000.0
   },
   {
+   "committee_id": "C00861161",
+   "name": "GE VERNOVA INC. POLITICAL ACTION COMMITTEE",
+   "connected_org": null,
+   "total": 1000.0
+  },
+  {
+   "committee_id": "C00544817",
+   "name": "STATE FARM MUTUAL AUTOMOBILE INSURANCE COMPANY FEDERAL POLITICAL ACTION COMMITTEE (STATE FARM FEDERAL PAC)",
+   "connected_org": "STATE FARM MUTUAL AUTOMOBILE INSURANCE COMPANY",
+   "total": 1000.0
+  },
+  {
    "committee_id": "C00542365",
    "name": "TOYOTA MOTOR NORTH AMERICA, INC POLITICAL ACTION COMMITTEE (TOYOTA/LEXUS PAC)",
    "connected_org": "TOYOTA MOTOR NORTH AMERICA, INC",
@@ -403,12 +415,6 @@
    "committee_id": "C00066472",
    "name": "AMERICAN PROPERTY CASUALTY INSURANCE ASSOCIATION POLITICAL ACTION COMMITTEE (INSURING AMERICA PAC)",
    "connected_org": "AMERICAN PROPERTY CASUALTY INSURANCE ASSOCIATION",
-   "total": 1000.0
-  },
-  {
-   "committee_id": "C00544817",
-   "name": "STATE FARM MUTUAL AUTOMOBILE INSURANCE COMPANY FEDERAL POLITICAL ACTION COMMITTEE (STATE FARM FEDERAL PAC)",
-   "connected_org": "STATE FARM MUTUAL AUTOMOBILE INSURANCE COMPANY",
    "total": 1000.0
   },
   {
@@ -499,7 +505,7 @@
  "pac_by_type": [
   {
    "type": "Corporate PACs",
-   "total": 91208.0
+   "total": 92208.0
   },
   {
    "type": "Trade association PACs",

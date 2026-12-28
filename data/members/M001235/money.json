@@ -52,15 +52,15 @@
    "total": 10000.0
   },
   {
-   "committee_id": "C00142711",
-   "name": "THE BOEING COMPANY PAC",
-   "connected_org": "THE BOEING COMPANY",
-   "total": 10000.0
-  },
-  {
    "committee_id": "C00236489",
    "name": "KOCH, INC. POLITICAL ACTION COMMITTEE (KOCHPAC)",
    "connected_org": "KOCH, INC.",
+   "total": 10000.0
+  },
+  {
+   "committee_id": "C00142711",
+   "name": "THE BOEING COMPANY PAC",
+   "connected_org": "THE BOEING COMPANY",
    "total": 10000.0
   },
   {
@@ -370,15 +370,15 @@
    "total": 3500.0
   },
   {
-   "committee_id": "C00007880",
-   "name": "AMERICA'S CREDIT UNIONS PAC",
-   "connected_org": "AMERICA'S CREDIT UNIONS",
-   "total": 3500.0
-  },
-  {
    "committee_id": "C00197228",
    "name": "ELEVANCE HEALTH, INC. POLITICAL ACTION COMMITTEE (ELEVANCE HEALTH PAC)",
    "connected_org": "ELEVANCE HEALTH, INC.",
+   "total": 3500.0
+  },
+  {
+   "committee_id": "C00007880",
+   "name": "AMERICA'S CREDIT UNIONS PAC",
+   "connected_org": "AMERICA'S CREDIT UNIONS",
    "total": 3500.0
   },
   {
@@ -628,15 +628,15 @@
    "total": 2000.0
   },
   {
-   "committee_id": "C00170258",
-   "name": "NATIONAL ASSOCIATION OF MUTUAL INSURANCE COMPANIES PAC",
-   "connected_org": "NATIONAL ASSOCIATION OF MUTUAL INSURANCE COMPANIES",
-   "total": 2000.0
-  },
-  {
    "committee_id": "C00001198",
    "name": "AMERICAN HOTEL AND LODGING ASSOCIATION POLITICAL ACTION COMMITTEE ('HOTELPAC')",
    "connected_org": null,
+   "total": 2000.0
+  },
+  {
+   "committee_id": "C00170258",
+   "name": "NATIONAL ASSOCIATION OF MUTUAL INSURANCE COMPANIES PAC",
+   "connected_org": "NATIONAL ASSOCIATION OF MUTUAL INSURANCE COMPANIES",
    "total": 2000.0
   },
   {
@@ -1030,6 +1030,12 @@
    "total": 1000.0
   },
   {
+   "committee_id": "C00502906",
+   "name": "META PLATFORMS, INC. PAC",
+   "connected_org": "META PLATFORMS, INC.",
+   "total": 1000.0
+  },
+  {
    "committee_id": "C00466094",
    "name": "FGS GLOBAL (US) LLC POLITICAL ACTION COMMITTEE",
    "connected_org": null,
@@ -1075,7 +1081,7 @@
  "pac_by_type": [
   {
    "type": "Corporate PACs",
-   "total": 269000.0
+   "total": 270000.0
   },
   {
    "type": "Trade association PACs",

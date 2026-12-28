@@ -76,15 +76,15 @@
    "total": 10000.0
   },
   {
-   "committee_id": "C00248716",
-   "name": "COMCAST CORPORATION & NBCUNIVERSAL POLITICAL ACTION COMMITTEE - FEDERAL",
-   "connected_org": "COMCAST CORPORATION",
-   "total": 10000.0
-  },
-  {
    "committee_id": "C00005249",
    "name": "NATIONAL ASSOCIATION OF INSURANCE AND FINANCIAL ADVISORS POLITICAL ACTION COMM",
    "connected_org": "NATIONAL ASSOCIATION OF INSURANCE AND FINANCIAL ADVISORS",
+   "total": 10000.0
+  },
+  {
+   "committee_id": "C00248716",
+   "name": "COMCAST CORPORATION & NBCUNIVERSAL POLITICAL ACTION COMMITTEE - FEDERAL",
+   "connected_org": "COMCAST CORPORATION",
    "total": 10000.0
   },
   {
@@ -142,15 +142,15 @@
    "total": 10000.0
   },
   {
-   "committee_id": "C00572271",
-   "name": "BUILDING AMERICA'S REPUBLICAN REPRESENTATION PAC",
-   "connected_org": null,
-   "total": 10000.0
-  },
-  {
    "committee_id": "C00227546",
    "name": "MICROSOFT CORPORATION STAKEHOLDERS VOLUNTARY PAC - MSVPAC",
    "connected_org": "MICROSOFT CORPORATION",
+   "total": 10000.0
+  },
+  {
+   "committee_id": "C00572271",
+   "name": "BUILDING AMERICA'S REPUBLICAN REPRESENTATION PAC",
+   "connected_org": null,
    "total": 10000.0
   },
   {
@@ -460,6 +460,12 @@
    "total": 5000.0
   },
   {
+   "committee_id": "C00681437",
+   "name": "HSBC TECHNOLOGY AND SERVICES USA INC. FEDERAL PAC (HSBC FEDERAL PAC)",
+   "connected_org": null,
+   "total": 5000.0
+  },
+  {
    "committee_id": "C00379768",
    "name": "EXPERIAN NORTH AMERICA, INC POLITICAL ACTION COMMITTEE (EXPERIAN PAC)",
    "connected_org": null,
@@ -532,15 +538,15 @@
    "total": 5000.0
   },
   {
-   "committee_id": "C00592089",
-   "name": "ELECTING MAJORITY MAKING EFFECTIVE REPUBLICANS PAC",
-   "connected_org": "EMMER VICTORY COMMITTEE",
-   "total": 5000.0
-  },
-  {
    "committee_id": "C00007922",
    "name": "LABORERS' INTERNATIONAL UNION OF NORTH AMERICA (LIUNA) PAC",
    "connected_org": "LABORERS' INTERNATIONAL UNION OF NORTH AMERICA",
+   "total": 5000.0
+  },
+  {
+   "committee_id": "C00592089",
+   "name": "ELECTING MAJORITY MAKING EFFECTIVE REPUBLICANS PAC",
+   "connected_org": "EMMER VICTORY COMMITTEE",
    "total": 5000.0
   },
   {
@@ -565,6 +571,12 @@
    "committee_id": "C00040394",
    "name": "THE WILLIAMS COMPANIES, INC. POLITICAL ACTION COMMITTEE",
    "connected_org": "THE WILLIAMS COMPANIES, INC.",
+   "total": 5000.0
+  },
+  {
+   "committee_id": "C00409714",
+   "name": "FINANCIAL SERVICES INSTITUTE PAC",
+   "connected_org": null,
    "total": 5000.0
   },
   {
@@ -808,12 +820,6 @@
    "total": 2500.0
   },
   {
-   "committee_id": "C00681437",
-   "name": "HSBC TECHNOLOGY AND SERVICES USA INC. FEDERAL PAC (HSBC FEDERAL PAC)",
-   "connected_org": null,
-   "total": 2500.0
-  },
-  {
    "committee_id": "C00780304",
    "name": "ROBINHOOD MARKETS, INC. PAC",
    "connected_org": "ROBINHOOD MARKETS, INC",
@@ -826,14 +832,14 @@
    "total": 2500.0
   },
   {
-   "committee_id": "C00409516",
-   "name": "DIRECT SUPPLY, INC. PARTNERS PAC (DSI PARTNERS PAC)",
+   "committee_id": "C00325332",
+   "name": "AMERICAN SENIORS HOUSING ASSOCIATION (SENIORS HOUSING PAC)",
    "connected_org": null,
    "total": 2500.0
   },
   {
-   "committee_id": "C00325332",
-   "name": "AMERICAN SENIORS HOUSING ASSOCIATION (SENIORS HOUSING PAC)",
+   "committee_id": "C00409516",
+   "name": "DIRECT SUPPLY, INC. PARTNERS PAC (DSI PARTNERS PAC)",
    "connected_org": null,
    "total": 2500.0
   },
@@ -946,15 +952,15 @@
    "total": 2000.0
   },
   {
-   "committee_id": "C00749481",
-   "name": "RAPTOR PAC",
-   "connected_org": "PFLUGER VICTORY FUND",
-   "total": 2000.0
-  },
-  {
    "committee_id": "C00394957",
    "name": "SCALISE FOR CONGRESS",
    "connected_org": "SCALISE LEADERSHIP FUND",
+   "total": 2000.0
+  },
+  {
+   "committee_id": "C00749481",
+   "name": "RAPTOR PAC",
+   "connected_org": "PFLUGER VICTORY FUND",
    "total": 2000.0
   },
   {
@@ -1312,6 +1318,12 @@
    "total": 1000.0
   },
   {
+   "committee_id": "C00207795",
+   "name": "NBT PAC FEDERAL FUND",
+   "connected_org": null,
+   "total": 1000.0
+  },
+  {
    "committee_id": "C00023580",
    "name": "NATIONAL ASSOCIATION OF LETTER CARRIERS OF U.S.A. POLITICAL FUND (LETTER CARRIER POLITICAL FUND)",
    "connected_org": "BRANCH 193 NATIONAL ASSOCIATION OF LETTER CARRIERS POLITICAL ACTION COMMITTEE",
@@ -1339,7 +1351,7 @@
  "pac_by_type": [
   {
    "type": "Corporate PACs",
-   "total": 449500.0
+   "total": 453000.0
   },
   {
    "type": "Trade association PACs",
@@ -1350,12 +1362,12 @@
    "total": 76494.0
   },
   {
-   "type": "Leadership PACs (run by other politicians)",
-   "total": 64000.0
+   "type": "Other PACs",
+   "total": 68000.0
   },
   {
-   "type": "Other PACs",
-   "total": 63000.0
+   "type": "Leadership PACs (run by other politicians)",
+   "total": 64000.0
   },
   {
    "type": "Labor union PACs",

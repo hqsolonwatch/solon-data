@@ -82,6 +82,12 @@
    "total": 9500.0
   },
   {
+   "committee_id": "C00828905",
+   "name": "THALES USA, INC. POLITICAL ACTION COMMITTEE (THALES USA PAC)",
+   "connected_org": "THALES USA, INC",
+   "total": 8000.0
+  },
+  {
    "committee_id": "C00193631",
    "name": "THE FARM CREDIT COUNCIL POLITICAL ACTION COMMITTEE",
    "connected_org": "THE FARM CREDIT COUNCIL",
@@ -91,12 +97,6 @@
    "committee_id": "C00003251",
    "name": "NEA FUND FOR CHILDREN AND PUBLIC EDUCATION",
    "connected_org": "NATIONAL EDUCATION ASSOCIATION",
-   "total": 7000.0
-  },
-  {
-   "committee_id": "C00828905",
-   "name": "THALES USA, INC. POLITICAL ACTION COMMITTEE (THALES USA PAC)",
-   "connected_org": "THALES USA, INC",
    "total": 7000.0
   },
   {
@@ -604,15 +604,15 @@
    "total": 1000.0
   },
   {
-   "committee_id": "C00040998",
-   "name": "NATIONAL AUTOMOBILE DEALERS ASSOCIATION POLITICAL ACTION COMMITTEE",
-   "connected_org": "NATIONAL AUTOMOBILE DEALERS ASSOCIATION",
-   "total": 1000.0
-  },
-  {
    "committee_id": "C00035451",
    "name": "AIR LINE PILOTS ASSOCIATION PAC",
    "connected_org": "AIR LINE PILOTS ASSOCIATION",
+   "total": 1000.0
+  },
+  {
+   "committee_id": "C00040998",
+   "name": "NATIONAL AUTOMOBILE DEALERS ASSOCIATION POLITICAL ACTION COMMITTEE",
+   "connected_org": "NATIONAL AUTOMOBILE DEALERS ASSOCIATION",
    "total": 1000.0
   },
   {
@@ -622,21 +622,15 @@
    "total": 1000.0
   },
   {
-   "committee_id": "C00397851",
-   "name": "CENTENE CORPORATION POLITICAL ACTION COMMITTEE (CENTENE PAC)",
-   "connected_org": "CENTENE CORPORATION POLITICAL ACTION COMMITTEE (CENTENE PAC)",
-   "total": 1000.0
-  },
-  {
    "committee_id": "C00511444",
    "name": "THE HARTFORD INSURANCE GROUP, INC. FEDERAL PAC (AKA HARTFORD ADVOCATES FEDERAL FUND)",
    "connected_org": "THE HARTFORD INSURANCE GROUP, INC.",
    "total": 1000.0
   },
   {
-   "committee_id": "C00235036",
-   "name": "ZURICH HOLDING COMPANY OF AMERICA, INC. COMMITTEE FOR GOOD GOVERNMENT (Z-PAC, ZURICH PAC)",
-   "connected_org": null,
+   "committee_id": "C00397851",
+   "name": "CENTENE CORPORATION POLITICAL ACTION COMMITTEE (CENTENE PAC)",
+   "connected_org": "CENTENE CORPORATION POLITICAL ACTION COMMITTEE (CENTENE PAC)",
    "total": 1000.0
   },
   {
@@ -648,6 +642,12 @@
   {
    "committee_id": "C00550889",
    "name": "SELECTIVE INSURANCE COMPANY OF AMERICA POLITICAL ACTION COMMITTEE",
+   "connected_org": null,
+   "total": 1000.0
+  },
+  {
+   "committee_id": "C00235036",
+   "name": "ZURICH HOLDING COMPANY OF AMERICA, INC. COMMITTEE FOR GOOD GOVERNMENT (Z-PAC, ZURICH PAC)",
    "connected_org": null,
    "total": 1000.0
   },
@@ -1015,7 +1015,7 @@
  "pac_by_type": [
   {
    "type": "Corporate PACs",
-   "total": 150500.0
+   "total": 151500.0
   },
   {
    "type": "Trade association PACs",

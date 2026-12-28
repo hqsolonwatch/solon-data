@@ -76,12 +76,6 @@
    "total": 10000.0
   },
   {
-   "committee_id": "C00010322",
-   "name": "AMERICAN POSTAL WORKERS UNION COMMITTEE ON POLITICAL ACTION",
-   "connected_org": "AMERICAN POSTAL WORKERS UNION",
-   "total": 10000.0
-  },
-  {
    "committee_id": "C00409730",
    "name": "NEW DEMOCRAT COALITION ACTION FUND",
    "connected_org": "DEFEND DEMOCRACY NOW PAC",
@@ -91,6 +85,12 @@
    "committee_id": "C00029447",
    "name": "INTERNATIONAL ASSOCIATION OF FIREFIGHTERS INTERESTED IN REGISTRATION AND EDUCATION PAC",
    "connected_org": "INTERNATIONAL ASSOCIATION OF FIRE FIGHTERS",
+   "total": 10000.0
+  },
+  {
+   "committee_id": "C00010322",
+   "name": "AMERICAN POSTAL WORKERS UNION COMMITTEE ON POLITICAL ACTION",
+   "connected_org": "AMERICAN POSTAL WORKERS UNION",
    "total": 10000.0
   },
   {
@@ -115,6 +115,12 @@
    "committee_id": "C00024521",
    "name": "AMERICAN ASSOCIATION FOR JUSTICE POLITICAL ACTION COMMITTEE (AAJ PAC)",
    "connected_org": "AMERICAN ASSOCIATION FOR JUSTICE (AAJ)",
+   "total": 10000.0
+  },
+  {
+   "committee_id": "C00271338",
+   "name": "AMERIPAC: THE FUND FOR A GREATER AMERICA",
+   "connected_org": "HOYER",
    "total": 10000.0
   },
   {
@@ -190,15 +196,15 @@
    "total": 10000.0
   },
   {
-   "committee_id": "C00011114",
-   "name": "AMERICAN FEDERATION OF STATE COUNTY & MUNICIPAL EMPLOYEES  P E O P L E",
-   "connected_org": "AMERICAN FEDERATION OF STATE, COUNTY AND MUNICIPAL EMPLOYEES, AFL-CIO",
-   "total": 10000.0
-  },
-  {
    "committee_id": "C00034157",
    "name": "AFLAC POLITICAL ACTION COMMITTEE (AFLAC PAC)",
    "connected_org": null,
+   "total": 10000.0
+  },
+  {
+   "committee_id": "C00011114",
+   "name": "AMERICAN FEDERATION OF STATE COUNTY & MUNICIPAL EMPLOYEES  P E O P L E",
+   "connected_org": "AMERICAN FEDERATION OF STATE, COUNTY AND MUNICIPAL EMPLOYEES, AFL-CIO",
    "total": 10000.0
   },
   {
@@ -214,27 +220,21 @@
    "total": 10000.0
   },
   {
-   "committee_id": "C00431361",
-   "name": "TEACHERS INSURANCE ANNUITY ASSOCIATION OF AMERICA PAC (TIAA PAC)",
-   "connected_org": null,
-   "total": 10000.0
-  },
-  {
    "committee_id": "C00100321",
    "name": "L3HARRIS TECHNOLOGIES, INC. PAC",
    "connected_org": "L3HARRIS TECHNOLOGIES, INC.",
    "total": 10000.0
   },
   {
-   "committee_id": "C00271338",
-   "name": "AMERIPAC: THE FUND FOR A GREATER AMERICA",
-   "connected_org": "HOYER",
-   "total": 10000.0
-  },
-  {
    "committee_id": "C00490474",
    "name": "INSURED RETIREMENT INSTITUTE POLITICAL ACTION COMMITTEE (IRI PAC)",
    "connected_org": "INSURED RETIREMENT INSTITUTE",
+   "total": 10000.0
+  },
+  {
+   "committee_id": "C00431361",
+   "name": "TEACHERS INSURANCE ANNUITY ASSOCIATION OF AMERICA PAC (TIAA PAC)",
+   "connected_org": null,
    "total": 10000.0
   },
   {
@@ -262,15 +262,15 @@
    "total": 10000.0
   },
   {
-   "committee_id": "C00110338",
-   "name": "AMERICAN CRYSTAL SUGAR COMPANY POLITICAL ACTION COMMITTEE",
-   "connected_org": "AMERICAN CRYSTAL SUGAR COMPAY",
-   "total": 10000.0
-  },
-  {
    "committee_id": "C00113241",
    "name": "NATIONAL APARTMENT ASSOCIATION POLITICAL ACTION COMMITTEE",
    "connected_org": "NATIONAL APARTMENT ASSOCIATION",
+   "total": 10000.0
+  },
+  {
+   "committee_id": "C00110338",
+   "name": "AMERICAN CRYSTAL SUGAR COMPANY POLITICAL ACTION COMMITTEE",
+   "connected_org": "AMERICAN CRYSTAL SUGAR COMPAY",
    "total": 10000.0
   },
   {
@@ -367,6 +367,12 @@
    "committee_id": "C00785014",
    "name": "CONQUERING CANCER PAC",
    "connected_org": "NONE",
+   "total": 10000.0
+  },
+  {
+   "committee_id": "C00004325",
+   "name": "SEAFARERS POLITICAL ACTIVITY DONATION - SEAFARERS INTERNATIONAL UNION OF NA-AGLIW",
+   "connected_org": "SEAFARERS INTERNATIONAL UNION OF NA-AGLIW",
    "total": 10000.0
   },
   {
@@ -484,15 +490,21 @@
    "total": 7500.0
   },
   {
-   "committee_id": "C00068528",
-   "name": "PACIFIC LIFE INSURANCE COMPANY POLITICAL ACTION COMMITTEE",
-   "connected_org": "PACIFIC LIFE INSURANCE COMPANY",
+   "committee_id": "C00551168",
+   "name": "PUGET PAC",
+   "connected_org": null,
    "total": 7500.0
   },
   {
    "committee_id": "C00238725",
    "name": "NATIONAL AIR TRAFFIC CONTROLLERS ASSOCIATION PAC",
    "connected_org": "NATIONAL AIR TRAFFIC CONTROLLERS ASSOCIATION",
+   "total": 7500.0
+  },
+  {
+   "committee_id": "C00068528",
+   "name": "PACIFIC LIFE INSURANCE COMPANY POLITICAL ACTION COMMITTEE",
+   "connected_org": "PACIFIC LIFE INSURANCE COMPANY",
    "total": 7500.0
   },
   {
@@ -598,6 +610,12 @@
    "total": 7000.0
   },
   {
+   "committee_id": "C00841908",
+   "name": "A PLEASANT PENINSULA PAC",
+   "connected_org": "SCHOLTEN",
+   "total": 7000.0
+  },
+  {
    "committee_id": "C00826297",
    "name": "DEMOCRACY ACTION NOW PAC",
    "connected_org": null,
@@ -614,12 +632,6 @@
    "name": "BROADRIDGE FINANCIAL SOLUTIONS PAC",
    "connected_org": "BROADRIDGE FINANCIAL SOLUTIONS",
    "total": 7000.0
-  },
-  {
-   "committee_id": "C00551168",
-   "name": "PUGET PAC",
-   "connected_org": null,
-   "total": 6500.0
   },
   {
    "committee_id": "C00344325",
@@ -868,15 +880,21 @@
    "total": 5000.0
   },
   {
-   "committee_id": "C00840462",
-   "name": "SILICORN VALLEY PAC",
-   "connected_org": null,
+   "committee_id": "C00073056",
+   "name": "MASTERS, MATES AND PILOTS POLITICAL CONTRIBUTION FUND",
+   "connected_org": "MASTERS, MATES AND PILOTS POLITICAL CONTRIBUTION FUND",
    "total": 5000.0
   },
   {
    "committee_id": "C00375360",
    "name": "AMERICAN COLLEGE OF CARDIOLOGY PAC (HEARTPAC)",
    "connected_org": "AMERICAN COLLEGE OF CARDIOLOGY",
+   "total": 5000.0
+  },
+  {
+   "committee_id": "C00840462",
+   "name": "SILICORN VALLEY PAC",
+   "connected_org": null,
    "total": 5000.0
   },
   {
@@ -916,6 +934,12 @@
    "total": 5000.0
   },
   {
+   "committee_id": "C00495028",
+   "name": "HMP",
+   "connected_org": "MINNESOTA SECOND DISTRICT VICTORY COMMITTEE",
+   "total": 5000.0
+  },
+  {
    "committee_id": "C00348938",
    "name": "CHUBB GROUP HOLDINGS INC. POLITICAL ACTION COMMITTEE",
    "connected_org": "RAIN AND HAIL INSURANCE SOCIETY POLITICAL ACTION COMMITTEE",
@@ -928,15 +952,15 @@
    "total": 5000.0
   },
   {
-   "committee_id": "C00400333",
-   "name": "INTERDIGITAL, INC., PAC",
-   "connected_org": null,
-   "total": 5000.0
-  },
-  {
    "committee_id": "C00248716",
    "name": "COMCAST CORPORATION & NBCUNIVERSAL POLITICAL ACTION COMMITTEE - FEDERAL",
    "connected_org": "COMCAST CORPORATION",
+   "total": 5000.0
+  },
+  {
+   "committee_id": "C00400333",
+   "name": "INTERDIGITAL, INC., PAC",
+   "connected_org": null,
    "total": 5000.0
   },
   {
@@ -988,12 +1012,6 @@
    "total": 5000.0
   },
   {
-   "committee_id": "C00495028",
-   "name": "HMP",
-   "connected_org": "MINNESOTA SECOND DISTRICT VICTORY COMMITTEE",
-   "total": 5000.0
-  },
-  {
    "committee_id": "C00774075",
    "name": "ARTHRITIS KNEE PAIN CENTERS, LLC OSTEOARTHRITIS RELIEF PAC",
    "connected_org": null,
@@ -1021,12 +1039,6 @@
    "committee_id": "C00004036",
    "name": "SEIU COPE (SERVICE EMPLOYEES INTERNATIONAL UNION COMMITTEE ON POLITICAL EDUCATION)",
    "connected_org": "SERVICE EMPLOYEES INTERNATIONAL UNION",
-   "total": 5000.0
-  },
-  {
-   "committee_id": "C00004325",
-   "name": "SEAFARERS POLITICAL ACTIVITY DONATION - SEAFARERS INTERNATIONAL UNION OF NA-AGLIW",
-   "connected_org": "SEAFARERS INTERNATIONAL UNION OF NA-AGLIW",
    "total": 5000.0
   },
   {
@@ -1456,15 +1468,15 @@
    "total": 3000.0
   },
   {
-   "committee_id": "C00107128",
-   "name": "NATIONAL TREASURY EMPLOYEES UNION POLITICAL ACTION COMMITTEE",
-   "connected_org": null,
-   "total": 3000.0
-  },
-  {
    "committee_id": "C00913012",
    "name": "DEMOCRATIC ACTION NETWORK",
    "connected_org": "NONE",
+   "total": 3000.0
+  },
+  {
+   "committee_id": "C00107128",
+   "name": "NATIONAL TREASURY EMPLOYEES UNION POLITICAL ACTION COMMITTEE",
+   "connected_org": null,
    "total": 3000.0
   },
   {
@@ -1567,12 +1579,6 @@
    "committee_id": "C00009936",
    "name": "AMERICAN FEDERATION OF GOVT. EMPL. POLITICAL ACTION COMMITTEE",
    "connected_org": "AMERICAN FEDERATION OF GOV'T EMPLOYEES",
-   "total": 2500.0
-  },
-  {
-   "committee_id": "C00073056",
-   "name": "MASTERS, MATES AND PILOTS POLITICAL CONTRIBUTION FUND",
-   "connected_org": "MASTERS, MATES AND PILOTS POLITICAL CONTRIBUTION FUND",
    "total": 2500.0
   },
   {
@@ -1810,6 +1816,12 @@
    "total": 2000.0
   },
   {
+   "committee_id": "C00786822",
+   "name": "MAXWELL ALEJANDRO FROST FOR CONGRESS",
+   "connected_org": "MADSOUL VICTORY FUND",
+   "total": 2000.0
+  },
+  {
    "committee_id": "C00361758",
    "name": "T-MOBILE US, INC.  POLITICAL ACTION COMMITTEE (T-PAC)",
    "connected_org": "T-MOBILE US, INC.  POLITICAL ACTION COMMITTEE (T-PAC)",
@@ -1819,12 +1831,6 @@
    "committee_id": "C00003251",
    "name": "NEA FUND FOR CHILDREN AND PUBLIC EDUCATION",
    "connected_org": "NATIONAL EDUCATION ASSOCIATION",
-   "total": 2000.0
-  },
-  {
-   "committee_id": "C00786822",
-   "name": "MAXWELL ALEJANDRO FROST FOR CONGRESS",
-   "connected_org": "MADSOUL VICTORY FUND",
    "total": 2000.0
   },
   {
@@ -1882,21 +1888,15 @@
    "total": 2000.0
   },
   {
-   "committee_id": "C00841908",
-   "name": "A PLEASANT PENINSULA PAC",
-   "connected_org": "SCHOLTEN",
+   "committee_id": "C00403881",
+   "name": "AMERICAN COLLEGE OF PHYSICIAN SERVICES INC PAC; AKA ACP SERVICES PAC",
+   "connected_org": "AMERICAN COLLEGE OF PHYSICIAN SERVICES, INC",
    "total": 2000.0
   },
   {
    "committee_id": "C00034132",
    "name": "FLUOR CORPORATION POLITICAL ACTION COMMITTEE (FLUOR PAC)",
    "connected_org": "FLUOR CORPORATION",
-   "total": 2000.0
-  },
-  {
-   "committee_id": "C00403881",
-   "name": "AMERICAN COLLEGE OF PHYSICIAN SERVICES INC PAC; AKA ACP SERVICES PAC",
-   "connected_org": "AMERICAN COLLEGE OF PHYSICIAN SERVICES, INC",
    "total": 2000.0
   },
   {
@@ -2182,6 +2182,12 @@
    "total": 1500.0
   },
   {
+   "committee_id": "C00125641",
+   "name": "INTEL CORPORATION POLITICAL ACTION COMMITTEE",
+   "connected_org": "INTEL CORPORATION",
+   "total": 1500.0
+  },
+  {
    "committee_id": "C00420596",
    "name": "CURTISS WRIGHT CORPORATION EMPLOYEES POLITICAL ACTION COMMITTEE",
    "connected_org": null,
@@ -2458,15 +2464,15 @@
    "total": 1000.0
   },
   {
-   "committee_id": "C00139071",
-   "name": "ARCHIPAC - THE AMERICAN INSTITUTE OF ARCHITECTS",
-   "connected_org": "THE AMERICAN INSTITUTE OF ARCHITECTS",
-   "total": 1000.0
-  },
-  {
    "committee_id": "C00164939",
    "name": "MINN-DAK FARMERS COOPERATIVE SUGAR PAC (MDSPAC)",
    "connected_org": "MINN-DAK FARMERS COOPERATIVE",
+   "total": 1000.0
+  },
+  {
+   "committee_id": "C00139071",
+   "name": "ARCHIPAC - THE AMERICAN INSTITUTE OF ARCHITECTS",
+   "connected_org": "THE AMERICAN INSTITUTE OF ARCHITECTS",
    "total": 1000.0
   },
   {
@@ -2722,6 +2728,12 @@
    "total": 1000.0
   },
   {
+   "committee_id": "C00946822",
+   "name": "STOP KINGS",
+   "connected_org": "THE NO KINGS PAC",
+   "total": 1000.0
+  },
+  {
    "committee_id": "C00163832",
    "name": "CSX CORPORATION GOOD GOVERNMENT FUND",
    "connected_org": "CSX CORPORATION",
@@ -2911,23 +2923,23 @@
  "pac_by_type": [
   {
    "type": "Corporate PACs",
-   "total": 647000.0
+   "total": 648500.0
   },
   {
    "type": "Trade association PACs",
    "total": 308500.0
   },
   {
-   "type": "Other PACs",
-   "total": 241800.0
+   "type": "Leadership PACs (run by other politicians)",
+   "total": 245500.0
   },
   {
-   "type": "Leadership PACs (run by other politicians)",
-   "total": 239500.0
+   "type": "Other PACs",
+   "total": 242800.0
   },
   {
    "type": "Labor union PACs",
-   "total": 229000.0
+   "total": 236500.0
   },
   {
    "type": "Membership group PACs",

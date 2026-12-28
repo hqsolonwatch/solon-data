@@ -64,15 +64,15 @@
    "total": 15000.0
   },
   {
-   "committee_id": "C00498931",
-   "name": "COMMONWEALTH PAC",
-   "connected_org": null,
-   "total": 15000.0
-  },
-  {
    "committee_id": "C00027342",
    "name": "INTERNATIONAL BROTHERHOOD OF ELECTRICAL WORKERS POLITICAL ACTION COMMITTEE",
    "connected_org": "INTERNATIONAL BROTHERHOOD OF ELECTRICAL WORKERS",
+   "total": 15000.0
+  },
+  {
+   "committee_id": "C00498931",
+   "name": "COMMONWEALTH PAC",
+   "connected_org": null,
    "total": 15000.0
   },
   {
@@ -94,15 +94,21 @@
    "total": 15000.0
   },
   {
+   "committee_id": "C00211318",
+   "name": "DELOITTE POLITICAL ACTION COMMITTEE",
+   "connected_org": "NONE",
+   "total": 15000.0
+  },
+  {
    "committee_id": "C00300418",
    "name": "SCIENCE APPLICATIONS INTERNATIONAL CORPORATION VOLUNTARY POLITICAL ACTION COMMITTEE",
    "connected_org": "SCIENCE APPLICATIONS INTERNATIONAL CORPORATION",
    "total": 15000.0
   },
   {
-   "committee_id": "C00211318",
-   "name": "DELOITTE POLITICAL ACTION COMMITTEE",
-   "connected_org": "NONE",
+   "committee_id": "C00024521",
+   "name": "AMERICAN ASSOCIATION FOR JUSTICE POLITICAL ACTION COMMITTEE (AAJ PAC)",
+   "connected_org": "AMERICAN ASSOCIATION FOR JUSTICE (AAJ)",
    "total": 15000.0
   },
   {
@@ -152,12 +158,6 @@
    "name": "CAPITAL ONE FINANCIAL CORP. ASSOC. POLITICAL FUND",
    "connected_org": "CAPITAL ONE FINANCIAL CORP.",
    "total": 13500.0
-  },
-  {
-   "committee_id": "C00024521",
-   "name": "AMERICAN ASSOCIATION FOR JUSTICE POLITICAL ACTION COMMITTEE (AAJ PAC)",
-   "connected_org": "AMERICAN ASSOCIATION FOR JUSTICE (AAJ)",
-   "total": 12500.0
   },
   {
    "committee_id": "C00238725",
@@ -421,6 +421,12 @@
    "committee_id": "C00092957",
    "name": "NATIONAL ASSOCIATION OF POSTAL SUPERVISORS PAC",
    "connected_org": "NATIONAL ASSOCIATION OF POSTAL SUPERVISORS",
+   "total": 5500.0
+  },
+  {
+   "committee_id": "C00002089",
+   "name": "COMMUNICATIONS WORKERS OF AMERICA - COPE POLITICAL CONTRIBUTIONS COMMITTEE",
+   "connected_org": "COMMUNICATIONS WORKERS OF AMERICA",
    "total": 5500.0
   },
   {
@@ -1294,12 +1300,6 @@
    "total": 500.0
   },
   {
-   "committee_id": "C00002089",
-   "name": "COMMUNICATIONS WORKERS OF AMERICA - COPE POLITICAL CONTRIBUTIONS COMMITTEE",
-   "connected_org": "COMMUNICATIONS WORKERS OF AMERICA",
-   "total": 500.0
-  },
-  {
    "committee_id": "C00638213",
    "name": "PATENT OFFICE PROFESSIONAL ASSOCIATION POLITICAL ACTION COMMITTEE",
    "connected_org": "PATENT OFFICE PROFESSIONAL ASSOCIATION",
@@ -1331,7 +1331,7 @@
   },
   {
    "type": "Labor union PACs",
-   "total": 296500.0
+   "total": 301500.0
   },
   {
    "type": "Trade association PACs",
@@ -1343,7 +1343,7 @@
   },
   {
    "type": "Membership group PACs",
-   "total": 61818.0
+   "total": 64318.0
   },
   {
    "type": "Leadership PACs (run by other politicians)",

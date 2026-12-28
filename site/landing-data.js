@@ -61,7 +61,7 @@ var MEMBERS = [
         ],
         [
           "Other PACs",
-          168550
+          168826
         ],
         [
           "Trade association PACs",
@@ -130,7 +130,7 @@ var MEMBERS = [
       "sectors": [
         [
           "Corporate PACs",
-          1207863
+          1210863
         ],
         [
           "Trade association PACs",
@@ -142,11 +142,11 @@ var MEMBERS = [
         ],
         [
           "Other PACs",
-          289900
+          290900
         ],
         [
           "Membership group PACs",
-          202216
+          207216
         ]
       ],
       "sectorsHeading": "PAC money by type",
@@ -549,44 +549,8 @@ var ROLLCALLS = {
 };
 
 var SCHEDULE = {
-  "updated": "2026-12-27",
-  "house": {
-    "week": "December 21",
-    "rows": [
-      {
-        "bill": "S. 2440",
-        "title": "A bill to direct the Secretary of Agriculture to convey certain National Forest System…",
-        "status": "Failed 159 to 173",
-        "roll": 381,
-        "url": "https://www.congress.gov/bill/119th-congress/senate-bill/2440"
-      },
-      {
-        "bill": "S. 6088",
-        "title": "Export Controls Modernization Act",
-        "status": "Passed 331 to 0",
-        "roll": 382,
-        "url": "https://www.congress.gov/bill/119th-congress/senate-bill/6088"
-      },
-      {
-        "bill": "S. 4035",
-        "title": "DEATH BETS Act",
-        "status": "Not voted on",
-        "roll": null,
-        "url": "https://www.congress.gov/bill/119th-congress/senate-bill/4035"
-      },
-      {
-        "bill": "S. 1262",
-        "title": "A bill to require the Secretary of Agriculture to release a reversionary interest in…",
-        "status": "Not voted on",
-        "roll": null,
-        "url": "https://www.congress.gov/bill/119th-congress/senate-bill/1262"
-      }
-    ],
-    "listed": 15,
-    "source": "docs.house.gov floor schedule; results from House Clerk roll calls 381 and 382",
-    "upcoming": 0,
-    "over": true
-  },
+  "updated": "2026-12-28",
+  "house": null,
   "senate": [],
   "senate_recent": [
     {

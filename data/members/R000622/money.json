@@ -58,6 +58,12 @@
    "total": 10000.0
   },
   {
+   "committee_id": "C00030718",
+   "name": "NATIONAL ASSOCIATION OF REALTORS POLITICAL ACTION COMMITTEE",
+   "connected_org": "NATIONAL ASSOCIATION OF REALTORS",
+   "total": 10000.0
+  },
+  {
    "committee_id": "C00003632",
    "name": "INT'L UNION OF BRICKLAYERS AND ALLIED CRAFTWORKERS",
    "connected_org": "INT'L UNION OF BRICKLAYERS AND ALLIED CRAFTWORKERS",
@@ -76,9 +82,9 @@
    "total": 10000.0
   },
   {
-   "committee_id": "C00030718",
-   "name": "NATIONAL ASSOCIATION OF REALTORS POLITICAL ACTION COMMITTEE",
-   "connected_org": "NATIONAL ASSOCIATION OF REALTORS",
+   "committee_id": "C00271338",
+   "name": "AMERIPAC: THE FUND FOR A GREATER AMERICA",
+   "connected_org": "HOYER",
    "total": 10000.0
   },
   {
@@ -136,12 +142,6 @@
    "total": 10000.0
   },
   {
-   "committee_id": "C00271338",
-   "name": "AMERIPAC: THE FUND FOR A GREATER AMERICA",
-   "connected_org": "HOYER",
-   "total": 10000.0
-  },
-  {
    "committee_id": "C00028860",
    "name": "AMERICAN FEDERATION OF TEACHERS, AFL-CIO COMMITTEE ON POLITICAL EDUCATION",
    "connected_org": null,
@@ -151,12 +151,6 @@
    "committee_id": "C00001388",
    "name": "DAIRY FARMERS OF AMERICA, INC. POLITICAL ACTION COMMITTEE; AKA DFA-PAC",
    "connected_org": "DAIRY FARMERS OF AMERICA, INC.",
-   "total": 10000.0
-  },
-  {
-   "committee_id": "C00757419",
-   "name": "SD PAC",
-   "connected_org": "CRUSH MAGA PAC",
    "total": 10000.0
   },
   {
@@ -187,6 +181,12 @@
    "committee_id": "C00581785",
    "name": "SUSTAINABLE ENERGY AND ENVIRONMENT COALITION PAC (SEEC PAC)",
    "connected_org": null,
+   "total": 10000.0
+  },
+  {
+   "committee_id": "C00757419",
+   "name": "SD PAC",
+   "connected_org": "CRUSH MAGA PAC",
    "total": 10000.0
   },
   {
@@ -226,6 +226,12 @@
    "total": 7500.0
   },
   {
+   "committee_id": "C00551168",
+   "name": "PUGET PAC",
+   "connected_org": null,
+   "total": 7500.0
+  },
+  {
    "committee_id": "C00753947",
    "name": "LA BAMBA PAC",
    "connected_org": "TORRES",
@@ -247,12 +253,6 @@
    "committee_id": "C00573261",
    "name": "END CITIZENS UNITED",
    "connected_org": "LET AMERICA VOTE PAC",
-   "total": 6500.0
-  },
-  {
-   "committee_id": "C00551168",
-   "name": "PUGET PAC",
-   "connected_org": null,
    "total": 6500.0
   },
   {
@@ -322,12 +322,6 @@
    "total": 5000.0
   },
   {
-   "committee_id": "C00580068",
-   "name": "PROGRESSIVE TURNOUT PROJECT",
-   "connected_org": "STOP THESE OPPRESSIVE PEOPLE: TYRANTS RACISTS UNQUALIFIEDS MISOGYNISTS PROPAGANDISTS (STOP TRUMP)",
-   "total": 5000.0
-  },
-  {
    "committee_id": "C00881698",
    "name": "REBUILD AMERICA PAC",
    "connected_org": null,
@@ -358,6 +352,12 @@
    "total": 5000.0
   },
   {
+   "committee_id": "C00495028",
+   "name": "HMP",
+   "connected_org": "MINNESOTA SECOND DISTRICT VICTORY COMMITTEE",
+   "total": 5000.0
+  },
+  {
    "committee_id": "C00029447",
    "name": "INTERNATIONAL ASSOCIATION OF FIREFIGHTERS INTERESTED IN REGISTRATION AND EDUCATION PAC",
    "connected_org": "INTERNATIONAL ASSOCIATION OF FIRE FIGHTERS",
@@ -370,15 +370,15 @@
    "total": 5000.0
   },
   {
-   "committee_id": "C00880062",
-   "name": "ELECT DEMS NOW PAC",
-   "connected_org": null,
+   "committee_id": "C00580068",
+   "name": "PROGRESSIVE TURNOUT PROJECT",
+   "connected_org": "STOP THESE OPPRESSIVE PEOPLE: TYRANTS RACISTS UNQUALIFIEDS MISOGYNISTS PROPAGANDISTS (STOP TRUMP)",
    "total": 5000.0
   },
   {
-   "committee_id": "C00003590",
-   "name": "UNITED STEELWORKERS POLITICAL ACTION FUND",
-   "connected_org": "UNITED STEELWORKERS",
+   "committee_id": "C00880062",
+   "name": "ELECT DEMS NOW PAC",
+   "connected_org": null,
    "total": 5000.0
   },
   {
@@ -388,15 +388,15 @@
    "total": 5000.0
   },
   {
-   "committee_id": "C00032979",
-   "name": "D.R.I.V.E. - DEM, REP, IND VOTER ED (THE PAC OF THE INT'L BRHD OF TEAMSTERS)",
-   "connected_org": "INTERNATIONAL BROTHERHOOD OF TEAMSTERS",
+   "committee_id": "C00003590",
+   "name": "UNITED STEELWORKERS POLITICAL ACTION FUND",
+   "connected_org": "UNITED STEELWORKERS",
    "total": 5000.0
   },
   {
-   "committee_id": "C00495028",
-   "name": "HMP",
-   "connected_org": "MINNESOTA SECOND DISTRICT VICTORY COMMITTEE",
+   "committee_id": "C00032979",
+   "name": "D.R.I.V.E. - DEM, REP, IND VOTER ED (THE PAC OF THE INT'L BRHD OF TEAMSTERS)",
+   "connected_org": "INTERNATIONAL BROTHERHOOD OF TEAMSTERS",
    "total": 5000.0
   },
   {
@@ -844,15 +844,15 @@
    "total": 2000.0
   },
   {
-   "committee_id": "C00426775",
-   "name": "CHARTER COMMUNICATIONS INC. POLITICAL ACTION COMMITTEE",
-   "connected_org": "CHARTER COMMUNICATIONS INC.",
-   "total": 2000.0
-  },
-  {
    "committee_id": "C00655647",
    "name": "LORI TRAHAN FOR CONGRESS COMMITTEE",
    "connected_org": "CLARK TRAHAN PRESSLEY VICTORY FUND",
+   "total": 2000.0
+  },
+  {
+   "committee_id": "C00426775",
+   "name": "CHARTER COMMUNICATIONS INC. POLITICAL ACTION COMMITTEE",
+   "connected_org": "CHARTER COMMUNICATIONS INC.",
    "total": 2000.0
   },
   {
@@ -1174,6 +1174,18 @@
    "total": 1000.0
   },
   {
+   "committee_id": "C00540443",
+   "name": "GIFFORDS PAC",
+   "connected_org": null,
+   "total": 1000.0
+  },
+  {
+   "committee_id": "C00913012",
+   "name": "DEMOCRATIC ACTION NETWORK",
+   "connected_org": "NONE",
+   "total": 1000.0
+  },
+  {
    "committee_id": "C00171330",
    "name": "HOLLAND & KNIGHT COMMITTEE FOR EFFECTIVE GOVERNMENT",
    "connected_org": "NONE",
@@ -1194,18 +1206,6 @@
   {
    "committee_id": "C00823773",
    "name": "JUSTICE LEAGUE PAC",
-   "connected_org": null,
-   "total": 1000.0
-  },
-  {
-   "committee_id": "C00913012",
-   "name": "DEMOCRATIC ACTION NETWORK",
-   "connected_org": "NONE",
-   "total": 1000.0
-  },
-  {
-   "committee_id": "C00540443",
-   "name": "GIFFORDS PAC",
    "connected_org": null,
    "total": 1000.0
   },
@@ -1348,12 +1348,6 @@
    "total": 1000.0
   },
   {
-   "committee_id": "C00938571",
-   "name": "FIGHT FOR FAIR LINES PAC",
-   "connected_org": "NONE",
-   "total": 1000.0
-  },
-  {
    "committee_id": "C00003160",
    "name": "NORTH AMERICA'S BUILDING TRADES UNIONS POLITICAL EDUCATIONAL FUND",
    "connected_org": "NORTH AMERICA'S BUILDING TRADES UNIONS POLITICAL EDUCATIONAL FUND",
@@ -1363,6 +1357,12 @@
    "committee_id": "C00829663",
    "name": "NOT SO OLD FASHIONED PAC",
    "connected_org": null,
+   "total": 1000.0
+  },
+  {
+   "committee_id": "C00946822",
+   "name": "STOP KINGS",
+   "connected_org": "THE NO KINGS PAC",
    "total": 1000.0
   },
   {
@@ -1411,6 +1411,12 @@
    "committee_id": "C00844639",
    "name": "DEMOCRATIC TURNOUT PROJECT PAC",
    "connected_org": "BATTLEGROUND TURNOUT PROJECT PAC",
+   "total": 1000.0
+  },
+  {
+   "committee_id": "C00938571",
+   "name": "FIGHT FOR FAIR LINES PAC",
+   "connected_org": "NONE",
    "total": 1000.0
   },
   {
@@ -1495,7 +1501,7 @@
  "pac_by_type": [
   {
    "type": "Leadership PACs (run by other politicians)",
-   "total": 282250.0
+   "total": 283250.0
   },
   {
    "type": "Labor union PACs",
@@ -1503,7 +1509,7 @@
   },
   {
    "type": "Other PACs",
-   "total": 172651.0
+   "total": 173651.0
   },
   {
    "type": "Membership group PACs",

@@ -22,21 +22,27 @@
    "total": 10000.0
   },
   {
-   "committee_id": "C00088591",
-   "name": "EMPLOYEES OF NORTHROP GRUMMAN CORPORATION PAC",
-   "connected_org": "NORTHROP GRUMMAN CORPORATION",
-   "total": 10000.0
-  },
-  {
    "committee_id": "C00344234",
    "name": "PAC TO THE FUTURE",
    "connected_org": "PELOSI",
    "total": 10000.0
   },
   {
+   "committee_id": "C00088591",
+   "name": "EMPLOYEES OF NORTHROP GRUMMAN CORPORATION PAC",
+   "connected_org": "NORTHROP GRUMMAN CORPORATION",
+   "total": 10000.0
+  },
+  {
    "committee_id": "C00030718",
    "name": "NATIONAL ASSOCIATION OF REALTORS POLITICAL ACTION COMMITTEE",
    "connected_org": "NATIONAL ASSOCIATION OF REALTORS",
+   "total": 10000.0
+  },
+  {
+   "committee_id": "C00271338",
+   "name": "AMERIPAC: THE FUND FOR A GREATER AMERICA",
+   "connected_org": "HOYER",
    "total": 10000.0
   },
   {
@@ -67,12 +73,6 @@
    "committee_id": "C00303024",
    "name": "LOCKHEED MARTIN CORPORATION EMPLOYEES' POLITICAL ACTION COMMITTEE",
    "connected_org": "LOCKHEED MARTIN CORPORATION",
-   "total": 10000.0
-  },
-  {
-   "committee_id": "C00271338",
-   "name": "AMERIPAC: THE FUND FOR A GREATER AMERICA",
-   "connected_org": "HOYER",
    "total": 10000.0
   },
   {
@@ -220,27 +220,27 @@
    "total": 5000.0
   },
   {
-   "committee_id": "C00617803",
-   "name": "JOBS, EDUCATION, & FAMILIES FIRST  JEFF PAC",
-   "connected_org": "JEFFRIES",
-   "total": 5000.0
-  },
-  {
    "committee_id": "C00035451",
    "name": "AIR LINE PILOTS ASSOCIATION PAC",
    "connected_org": "AIR LINE PILOTS ASSOCIATION",
    "total": 5000.0
   },
   {
-   "committee_id": "C00219568",
-   "name": "INTERNATIONAL UNION OF OPERATING ENGINEERS LOCAL NO. 12 FEDERAL PAC",
-   "connected_org": "INTERNATIONAL UNION OF OPERATING ENGINEERS LOCAL NO. 12",
+   "committee_id": "C00617803",
+   "name": "JOBS, EDUCATION, & FAMILIES FIRST  JEFF PAC",
+   "connected_org": "JEFFRIES",
    "total": 5000.0
   },
   {
    "committee_id": "C00633248",
    "name": "314 ACTION FUND",
    "connected_org": "314 ACTION VICTORY FUND",
+   "total": 5000.0
+  },
+  {
+   "committee_id": "C00219568",
+   "name": "INTERNATIONAL UNION OF OPERATING ENGINEERS LOCAL NO. 12 FEDERAL PAC",
+   "connected_org": "INTERNATIONAL UNION OF OPERATING ENGINEERS LOCAL NO. 12",
    "total": 5000.0
   },
   {
@@ -262,15 +262,15 @@
    "total": 5000.0
   },
   {
-   "committee_id": "C00580068",
-   "name": "PROGRESSIVE TURNOUT PROJECT",
-   "connected_org": "STOP THESE OPPRESSIVE PEOPLE: TYRANTS RACISTS UNQUALIFIEDS MISOGYNISTS PROPAGANDISTS (STOP TRUMP)",
-   "total": 5000.0
-  },
-  {
    "committee_id": "C00215285",
    "name": "GENERAL ATOMICS POLITICAL ACTION COMMITTEE",
    "connected_org": "GENERAL ATOMICS",
+   "total": 5000.0
+  },
+  {
+   "committee_id": "C00495028",
+   "name": "HMP",
+   "connected_org": "MINNESOTA SECOND DISTRICT VICTORY COMMITTEE",
    "total": 5000.0
   },
   {
@@ -286,15 +286,15 @@
    "total": 5000.0
   },
   {
-   "committee_id": "C00007542",
-   "name": "INTERNATIONAL ASSOCIATION OF SHEET METAL, AIR, RAIL AND TRANSPORTATION WORKERS POLITICAL ACTION LEAGUE",
-   "connected_org": "INTERNATIONAL ASSOCIATION OF SHEET METAL, AIR, RAIL AND TRANSPORTATION WORKERS",
+   "committee_id": "C00580068",
+   "name": "PROGRESSIVE TURNOUT PROJECT",
+   "connected_org": "STOP THESE OPPRESSIVE PEOPLE: TYRANTS RACISTS UNQUALIFIEDS MISOGYNISTS PROPAGANDISTS (STOP TRUMP)",
    "total": 5000.0
   },
   {
-   "committee_id": "C00495028",
-   "name": "HMP",
-   "connected_org": "MINNESOTA SECOND DISTRICT VICTORY COMMITTEE",
+   "committee_id": "C00007542",
+   "name": "INTERNATIONAL ASSOCIATION OF SHEET METAL, AIR, RAIL AND TRANSPORTATION WORKERS POLITICAL ACTION LEAGUE",
+   "connected_org": "INTERNATIONAL ASSOCIATION OF SHEET METAL, AIR, RAIL AND TRANSPORTATION WORKERS",
    "total": 5000.0
   },
   {
@@ -562,15 +562,15 @@
    "total": 2500.0
   },
   {
-   "committee_id": "C00367995",
-   "name": "SIERRA NEVADA COMPANY, LLC POLITICAL ACTION COMMITTEE",
-   "connected_org": "SIERRA NEVADA COMPANY, LLC",
-   "total": 2500.0
-  },
-  {
    "committee_id": "C00001198",
    "name": "AMERICAN HOTEL AND LODGING ASSOCIATION POLITICAL ACTION COMMITTEE ('HOTELPAC')",
    "connected_org": null,
+   "total": 2500.0
+  },
+  {
+   "committee_id": "C00367995",
+   "name": "SIERRA NEVADA COMPANY, LLC POLITICAL ACTION COMMITTEE",
+   "connected_org": "SIERRA NEVADA COMPANY, LLC",
    "total": 2500.0
   },
   {
@@ -964,6 +964,12 @@
    "total": 1000.0
   },
   {
+   "committee_id": "C00786822",
+   "name": "MAXWELL ALEJANDRO FROST FOR CONGRESS",
+   "connected_org": "MADSOUL VICTORY FUND",
+   "total": 1000.0
+  },
+  {
    "committee_id": "C00787812",
    "name": "NIKKI FOR CONGRESS",
    "connected_org": "BUDZINSKI VICTORY FUND",
@@ -979,12 +985,6 @@
    "committee_id": "C00370122",
    "name": "COMMITTEE FOR A DEMOCRATIC FUTURE",
    "connected_org": null,
-   "total": 1000.0
-  },
-  {
-   "committee_id": "C00786822",
-   "name": "MAXWELL ALEJANDRO FROST FOR CONGRESS",
-   "connected_org": "MADSOUL VICTORY FUND",
    "total": 1000.0
   },
   {
@@ -1030,15 +1030,15 @@
    "total": 1000.0
   },
   {
-   "committee_id": "C00881052",
-   "name": "O PAC",
-   "connected_org": null,
-   "total": 1000.0
-  },
-  {
    "committee_id": "C00458125",
    "name": "JUDY CHU FOR CONGRESS",
    "connected_org": "TOGETHER WE RISE",
+   "total": 1000.0
+  },
+  {
+   "committee_id": "C00881052",
+   "name": "O PAC",
+   "connected_org": null,
    "total": 1000.0
   },
   {
@@ -1048,14 +1048,14 @@
    "total": 1000.0
   },
   {
-   "committee_id": "C00695395",
-   "name": "ELECT MORE DEMOCRATS PAC",
+   "committee_id": "C00888743",
+   "name": "TOMORROW PAC",
    "connected_org": null,
    "total": 1000.0
   },
   {
-   "committee_id": "C00888743",
-   "name": "TOMORROW PAC",
+   "committee_id": "C00695395",
+   "name": "ELECT MORE DEMOCRATS PAC",
    "connected_org": null,
    "total": 1000.0
   },
@@ -1072,12 +1072,6 @@
    "total": 1000.0
   },
   {
-   "committee_id": "C00692319",
-   "name": "VPP",
-   "connected_org": "UNITEDEMOCRATS PAC",
-   "total": 1000.0
-  },
-  {
    "committee_id": "C00326389",
    "name": "AMALGAMATED SUGAR COMPANY POLITICAL ACTION COMMITTEE",
    "connected_org": "AMALGAMATED SUGAR COMPANY",
@@ -1087,6 +1081,12 @@
    "committee_id": "C00834291",
    "name": "LATEEFAH FOR CONGRESS",
    "connected_org": "THE EMPOWERMENT FUND",
+   "total": 1000.0
+  },
+  {
+   "committee_id": "C00692319",
+   "name": "VPP",
+   "connected_org": "UNITEDEMOCRATS PAC",
    "total": 1000.0
   },
   {
@@ -1114,15 +1114,15 @@
    "total": 1000.0
   },
   {
-   "committee_id": "C00729277",
-   "name": "DEBORAH ROSS FOR CONGRESS",
-   "connected_org": null,
-   "total": 1000.0
-  },
-  {
    "committee_id": "C00758862",
    "name": "GETTING RESULTS BY ENGAGING THE GRASSROOTS PAC",
    "connected_org": "STANTON",
+   "total": 1000.0
+  },
+  {
+   "committee_id": "C00729277",
+   "name": "DEBORAH ROSS FOR CONGRESS",
+   "connected_org": null,
    "total": 1000.0
   },
   {
@@ -1132,15 +1132,15 @@
    "total": 1000.0
   },
   {
-   "committee_id": "C00300418",
-   "name": "SCIENCE APPLICATIONS INTERNATIONAL CORPORATION VOLUNTARY POLITICAL ACTION COMMITTEE",
-   "connected_org": "SCIENCE APPLICATIONS INTERNATIONAL CORPORATION",
-   "total": 1000.0
-  },
-  {
    "committee_id": "C00366070",
    "name": "FAA MANAGERS ASSOCIATION INC. PAC",
    "connected_org": "FAA MANAGERS ASSOCIATION",
+   "total": 1000.0
+  },
+  {
+   "committee_id": "C00300418",
+   "name": "SCIENCE APPLICATIONS INTERNATIONAL CORPORATION VOLUNTARY POLITICAL ACTION COMMITTEE",
+   "connected_org": "SCIENCE APPLICATIONS INTERNATIONAL CORPORATION",
    "total": 1000.0
   },
   {
@@ -1168,14 +1168,14 @@
    "total": 1000.0
   },
   {
-   "committee_id": "C00797530",
-   "name": "AEROVIRONMENT, INC PAC",
+   "committee_id": "C00462697",
+   "name": "GARAMENDI FOR CONGRESS",
    "connected_org": null,
    "total": 1000.0
   },
   {
-   "committee_id": "C00462697",
-   "name": "GARAMENDI FOR CONGRESS",
+   "committee_id": "C00797530",
+   "name": "AEROVIRONMENT, INC PAC",
    "connected_org": null,
    "total": 1000.0
   },
@@ -1204,21 +1204,27 @@
    "total": 1000.0
   },
   {
-   "committee_id": "C00254656",
-   "name": "SUGAR CANE GROWERS COOPERATIVE OF FLORIDA (PAC)",
-   "connected_org": "SUGAR CANE GROWERS COOPERATIVE OF FLORIDA (PAC)",
-   "total": 1000.0
-  },
-  {
    "committee_id": "C00787945",
    "name": "BLUEWAVEAMERICA",
    "connected_org": null,
    "total": 1000.0
   },
   {
+   "committee_id": "C00254656",
+   "name": "SUGAR CANE GROWERS COOPERATIVE OF FLORIDA (PAC)",
+   "connected_org": "SUGAR CANE GROWERS COOPERATIVE OF FLORIDA (PAC)",
+   "total": 1000.0
+  },
+  {
    "committee_id": "C00716670",
    "name": "FIGHT FOR PROGRESS PAC",
    "connected_org": "NONE",
+   "total": 1000.0
+  },
+  {
+   "committee_id": "C00540443",
+   "name": "GIFFORDS PAC",
+   "connected_org": null,
    "total": 1000.0
   },
   {
@@ -1255,12 +1261,6 @@
    "committee_id": "C00701680",
    "name": "HOPE PAC",
    "connected_org": "NEGUSE",
-   "total": 1000.0
-  },
-  {
-   "committee_id": "C00540443",
-   "name": "GIFFORDS PAC",
-   "connected_org": null,
    "total": 1000.0
   },
   {

@@ -40,6 +40,12 @@
    "total": 10000.0
   },
   {
+   "committee_id": "C00096156",
+   "name": "HONEYWELL INTERNATIONAL INC. TECHNOLOGIES PUBLIC AFFAIRS COUNCIL (HONPAC)",
+   "connected_org": "HONEYWELL INTERNATIONAL INC.",
+   "total": 10000.0
+  },
+  {
    "committee_id": "C00103549",
    "name": "PARSONS CORPORATION POLITICAL ACTION COMMITTEE",
    "connected_org": "PARSONS CORPORATION",
@@ -61,12 +67,6 @@
    "committee_id": "C00004275",
    "name": "AMERICAN BANKERS ASSOCIATION PAC (BANKPAC)",
    "connected_org": "AMERICAN BANKERS ASSOCIATION (ABA)",
-   "total": 10000.0
-  },
-  {
-   "committee_id": "C00096156",
-   "name": "HONEYWELL INTERNATIONAL INC. TECHNOLOGIES PUBLIC AFFAIRS COUNCIL (HONPAC)",
-   "connected_org": "HONEYWELL INTERNATIONAL INC.",
    "total": 10000.0
   },
   {
@@ -688,15 +688,15 @@
    "total": 2000.0
   },
   {
-   "committee_id": "C00238725",
-   "name": "NATIONAL AIR TRAFFIC CONTROLLERS ASSOCIATION PAC",
-   "connected_org": "NATIONAL AIR TRAFFIC CONTROLLERS ASSOCIATION",
-   "total": 2000.0
-  },
-  {
    "committee_id": "C00394957",
    "name": "SCALISE FOR CONGRESS",
    "connected_org": "SCALISE LEADERSHIP FUND",
+   "total": 2000.0
+  },
+  {
+   "committee_id": "C00238725",
+   "name": "NATIONAL AIR TRAFFIC CONTROLLERS ASSOCIATION PAC",
+   "connected_org": "NATIONAL AIR TRAFFIC CONTROLLERS ASSOCIATION",
    "total": 2000.0
   },
   {
@@ -736,15 +736,15 @@
    "total": 2000.0
   },
   {
-   "committee_id": "C00588657",
-   "name": "TEXANS FOR JODEY ARRINGTON",
-   "connected_org": "ARRINGTON VICTORY COMMITTEE",
-   "total": 2000.0
-  },
-  {
    "committee_id": "C00053553",
    "name": "NATIONAL RIFLE ASSOCIATION OF AMERICA POLITICAL VICTORY FUND",
    "connected_org": null,
+   "total": 2000.0
+  },
+  {
+   "committee_id": "C00588657",
+   "name": "TEXANS FOR JODEY ARRINGTON",
+   "connected_org": "ARRINGTON VICTORY COMMITTEE",
    "total": 2000.0
   },
   {
@@ -790,6 +790,12 @@
    "total": 2000.0
   },
   {
+   "committee_id": "C00082792",
+   "name": "ELI LILLY AND COMPANY POLITICAL ACTION COMMITTEE",
+   "connected_org": "ELI LILLY AND COMPANY",
+   "total": 2000.0
+  },
+  {
    "committee_id": "C00527457",
    "name": "FRIENDS OF DAVE JOYCE",
    "connected_org": "STRATEGIC DEFENSE FUND",
@@ -799,12 +805,6 @@
    "committee_id": "C00023028",
    "name": "NATIONAL COTTON COUNCIL OF AMERICA COMMITTEE FOR THE ADVANCEMENT OF COTTON",
    "connected_org": "NATIONAL COTTON COUNCIL OF AMERICA",
-   "total": 2000.0
-  },
-  {
-   "committee_id": "C00082792",
-   "name": "ELI LILLY AND COMPANY POLITICAL ACTION COMMITTEE",
-   "connected_org": "ELI LILLY AND COMPANY",
    "total": 2000.0
   },
   {
@@ -841,6 +841,12 @@
    "committee_id": "C00930727",
    "name": "Y COMBINATOR MANAGEMENT, LLC POLITICAL COMMITTEE (LITTLE TECH PAC)",
    "connected_org": "Y COMBINATOR MANAGEMENT, LLC",
+   "total": 1500.0
+  },
+  {
+   "committee_id": "C00122101",
+   "name": "SAFARI CLUB INTERNATIONAL PAC (SCI-PAC)",
+   "connected_org": "SAFARI CLUB INTERNATIONAL",
    "total": 1500.0
   },
   {
@@ -1105,7 +1111,7 @@
   },
   {
    "type": "Membership group PACs",
-   "total": 40494.0
+   "total": 41994.0
   },
   {
    "type": "Leadership PACs (run by other politicians)",

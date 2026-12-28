@@ -154,15 +154,15 @@
    "total": 7500.0
   },
   {
-   "committee_id": "C00016683",
-   "name": "PFIZER INC. PAC",
-   "connected_org": "PFIZER INC.",
-   "total": 7500.0
-  },
-  {
    "committee_id": "C00426775",
    "name": "CHARTER COMMUNICATIONS INC. POLITICAL ACTION COMMITTEE",
    "connected_org": "CHARTER COMMUNICATIONS INC.",
+   "total": 7500.0
+  },
+  {
+   "committee_id": "C00016683",
+   "name": "PFIZER INC. PAC",
+   "connected_org": "PFIZER INC.",
    "total": 7500.0
   },
   {
@@ -610,6 +610,12 @@
    "total": 3500.0
   },
   {
+   "committee_id": "C00400705",
+   "name": "PUBLIX SUPER MARKETS, INC. ASSOCIATES POLITICAL ACTION COMMITTEE",
+   "connected_org": "PUBLIX SUPER MARKETS, INC.",
+   "total": 3500.0
+  },
+  {
    "committee_id": "C00262295",
    "name": "CTIA - THE WIRELESS ASSOCIATION POLITICAL ACTION COMMITTEE",
    "connected_org": "CTIA - THE WIRELESS ASSOCIATION",
@@ -748,15 +754,15 @@
    "total": 2500.0
   },
   {
-   "committee_id": "C00462630",
-   "name": "COVINGTON AND BURLING LLP PAC",
-   "connected_org": null,
-   "total": 2500.0
-  },
-  {
    "committee_id": "C00240911",
    "name": "JM FAMILY ENTERPRISES, INC PAC",
    "connected_org": "JM FAMILY ENTERPRISES, INC.",
+   "total": 2500.0
+  },
+  {
+   "committee_id": "C00462630",
+   "name": "COVINGTON AND BURLING LLP PAC",
+   "connected_org": null,
    "total": 2500.0
   },
   {
@@ -832,6 +838,12 @@
    "total": 2500.0
   },
   {
+   "committee_id": "C00068528",
+   "name": "PACIFIC LIFE INSURANCE COMPANY POLITICAL ACTION COMMITTEE",
+   "connected_org": "PACIFIC LIFE INSURANCE COMPANY",
+   "total": 2500.0
+  },
+  {
    "committee_id": "C00034884",
    "name": "ALTICOR, INC. POLITICAL ACTION COMMITTEE ALTIPAC",
    "connected_org": "ALTICOR, INC.",
@@ -859,12 +871,6 @@
    "committee_id": "C00035006",
    "name": "CHEVRON EMPLOYEES POLITICAL ACTION COMMITTEE - CHEVRON CORPORATION",
    "connected_org": "CHEVRON CORPORATION",
-   "total": 2500.0
-  },
-  {
-   "committee_id": "C00068528",
-   "name": "PACIFIC LIFE INSURANCE COMPANY POLITICAL ACTION COMMITTEE",
-   "connected_org": "PACIFIC LIFE INSURANCE COMPANY",
    "total": 2500.0
   },
   {
@@ -1060,6 +1066,12 @@
    "total": 2000.0
   },
   {
+   "committee_id": "C00486217",
+   "name": "LPL FINANCIAL LLC POLITICAL ACTION COMMITTEE (LPL PAC)",
+   "connected_org": "LPL FINANCIAL LLC",
+   "total": 2000.0
+  },
+  {
    "committee_id": "C00491456",
    "name": "NORTH CAROLINA SOYBEAN PRODUCERS ASSOCIATION NC SOYPAC",
    "connected_org": "NORTH CAROLINA SOYBEAN PRODUCERS ASSOCIATION NC SOYPAC",
@@ -1144,15 +1156,15 @@
    "total": 1000.0
   },
   {
-   "committee_id": "C00247569",
-   "name": "HEALTHCARE DISTRIBUTION ALLIANCE POLITICAL ACTION COMMITTEE",
-   "connected_org": "HEALTHCARE DISTRIBUTION ALLIANCE",
-   "total": 1000.0
-  },
-  {
    "committee_id": "C00384354",
    "name": "MICHIGAN SUGAR COMPANY GROWERS POLITICAL ACTION COMMITTEE",
    "connected_org": "MICHIGAN SUGAR COMPANY GROWERS ASSOCIATION",
+   "total": 1000.0
+  },
+  {
+   "committee_id": "C00247569",
+   "name": "HEALTHCARE DISTRIBUTION ALLIANCE POLITICAL ACTION COMMITTEE",
+   "connected_org": "HEALTHCARE DISTRIBUTION ALLIANCE",
    "total": 1000.0
   },
   {
@@ -1231,12 +1243,6 @@
    "committee_id": "C00400333",
    "name": "INTERDIGITAL, INC., PAC",
    "connected_org": null,
-   "total": 1000.0
-  },
-  {
-   "committee_id": "C00400705",
-   "name": "PUBLIX SUPER MARKETS, INC. ASSOCIATES POLITICAL ACTION COMMITTEE",
-   "connected_org": "PUBLIX SUPER MARKETS, INC.",
    "total": 1000.0
   },
   {
@@ -1345,12 +1351,6 @@
    "committee_id": "C00040725",
    "name": "INTERNATIONAL FRESH PRODUCE ASSOCIATION FRESH POLITICAL ACTION COMMITTEE (FRESH PAC)",
    "connected_org": "INTERNATIONAL FRESH PRODUCE ASSOCIATION",
-   "total": 1000.0
-  },
-  {
-   "committee_id": "C00035675",
-   "name": "BRISTOL-MYERS SQUIBB COMPANY POLITICAL ACTION COMMITTEE",
-   "connected_org": "BRISTOL-MYERS SQUIBB COMPANY",
    "total": 1000.0
   },
   {
@@ -1510,6 +1510,12 @@
    "total": 1000.0
   },
   {
+   "committee_id": "C00035675",
+   "name": "BRISTOL-MYERS SQUIBB COMPANY POLITICAL ACTION COMMITTEE",
+   "connected_org": "BRISTOL-MYERS SQUIBB COMPANY",
+   "total": 1000.0
+  },
+  {
    "committee_id": "C00257956",
    "name": "THE GOOD FUND",
    "connected_org": "NONE",
@@ -1555,7 +1561,7 @@
  "pac_by_type": [
   {
    "type": "Corporate PACs",
-   "total": 361500.0
+   "total": 366000.0
   },
   {
    "type": "Trade association PACs",

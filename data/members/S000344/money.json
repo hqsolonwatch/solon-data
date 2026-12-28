@@ -64,15 +64,15 @@
    "total": 10000.0
   },
   {
-   "committee_id": "C00364778",
-   "name": "BANK OF AMERICA CORPORATION FEDERAL PAC",
-   "connected_org": "BANK OF AMERICA CORPORATION",
-   "total": 10000.0
-  },
-  {
    "committee_id": "C00030718",
    "name": "NATIONAL ASSOCIATION OF REALTORS POLITICAL ACTION COMMITTEE",
    "connected_org": "NATIONAL ASSOCIATION OF REALTORS",
+   "total": 10000.0
+  },
+  {
+   "committee_id": "C00364778",
+   "name": "BANK OF AMERICA CORPORATION FEDERAL PAC",
+   "connected_org": "BANK OF AMERICA CORPORATION",
    "total": 10000.0
   },
   {
@@ -292,6 +292,18 @@
    "total": 7500.0
   },
   {
+   "committee_id": "C00024521",
+   "name": "AMERICAN ASSOCIATION FOR JUSTICE POLITICAL ACTION COMMITTEE (AAJ PAC)",
+   "connected_org": "AMERICAN ASSOCIATION FOR JUSTICE (AAJ)",
+   "total": 7500.0
+  },
+  {
+   "committee_id": "C00300178",
+   "name": "WELLS FARGO AND COMPANY EMPLOYEES GOOD GOVERNMENT FEDERAL FUND II",
+   "connected_org": "WELLS FARGO AND COMPANY",
+   "total": 7000.0
+  },
+  {
    "committee_id": "C00022343",
    "name": "INDEPENDENT INSURANCE AGENTS & BROKERS OF AMERICA, INC. POLITICAL ACTION COMMITTEE (INSURPAC)",
    "connected_org": "INDEPENDENT INSURANCE AGENTS & BROKERS OF AMERICA, INC.",
@@ -349,12 +361,6 @@
    "committee_id": "C00247403",
    "name": "NORPAC",
    "connected_org": "NONE",
-   "total": 5000.0
-  },
-  {
-   "committee_id": "C00300178",
-   "name": "WELLS FARGO AND COMPANY EMPLOYEES GOOD GOVERNMENT FEDERAL FUND II",
-   "connected_org": "WELLS FARGO AND COMPANY",
    "total": 5000.0
   },
   {
@@ -424,15 +430,15 @@
    "total": 5000.0
   },
   {
-   "committee_id": "C00027342",
-   "name": "INTERNATIONAL BROTHERHOOD OF ELECTRICAL WORKERS POLITICAL ACTION COMMITTEE",
-   "connected_org": "INTERNATIONAL BROTHERHOOD OF ELECTRICAL WORKERS",
-   "total": 5000.0
-  },
-  {
    "committee_id": "C00076299",
    "name": "CME GROUP INC. PAC",
    "connected_org": null,
+   "total": 5000.0
+  },
+  {
+   "committee_id": "C00027342",
+   "name": "INTERNATIONAL BROTHERHOOD OF ELECTRICAL WORKERS POLITICAL ACTION COMMITTEE",
+   "connected_org": "INTERNATIONAL BROTHERHOOD OF ELECTRICAL WORKERS",
    "total": 5000.0
   },
   {
@@ -445,12 +451,6 @@
    "committee_id": "C00838193",
    "name": "FORGE GLOBAL HOLDINGS POLITICAL ACTION COMMITTEE",
    "connected_org": null,
-   "total": 5000.0
-  },
-  {
-   "committee_id": "C00024521",
-   "name": "AMERICAN ASSOCIATION FOR JUSTICE POLITICAL ACTION COMMITTEE (AAJ PAC)",
-   "connected_org": "AMERICAN ASSOCIATION FOR JUSTICE (AAJ)",
    "total": 5000.0
   },
   {
@@ -502,6 +502,12 @@
    "total": 5000.0
   },
   {
+   "committee_id": "C00497917",
+   "name": "DEPOSITORY TRUST AND CLEARING CORPORATION PAC - DTCC PAC; THE",
+   "connected_org": "THE DEPOSITORY TRUST AND CLEARING CORPORATION",
+   "total": 5000.0
+  },
+  {
    "committee_id": "C00437467",
    "name": "SOUTHERN CALIFORNIA PIPE TRADES DISTRICT COUNCIL 16 FEDERAL PAC",
    "connected_org": "SOUTHERN CALIFORNIA PIPE TRADES DISTRICT COUNCIL 16",
@@ -544,15 +550,15 @@
    "total": 4000.0
   },
   {
-   "committee_id": "C00303024",
-   "name": "LOCKHEED MARTIN CORPORATION EMPLOYEES' POLITICAL ACTION COMMITTEE",
-   "connected_org": "LOCKHEED MARTIN CORPORATION",
-   "total": 4000.0
-  },
-  {
    "committee_id": "C00003251",
    "name": "NEA FUND FOR CHILDREN AND PUBLIC EDUCATION",
    "connected_org": "NATIONAL EDUCATION ASSOCIATION",
+   "total": 4000.0
+  },
+  {
+   "committee_id": "C00303024",
+   "name": "LOCKHEED MARTIN CORPORATION EMPLOYEES' POLITICAL ACTION COMMITTEE",
+   "connected_org": "LOCKHEED MARTIN CORPORATION",
    "total": 4000.0
   },
   {
@@ -682,15 +688,15 @@
    "total": 2500.0
   },
   {
-   "committee_id": "C00443168",
-   "name": "INTERCONTINENTAL EXCHANGE INC PAC",
-   "connected_org": "INTERCONTINENTALEXCHANGE INC.",
-   "total": 2500.0
-  },
-  {
    "committee_id": "C00488882",
    "name": "U.S. BANCORP FEDERAL POLITICAL ACTION COMMITTEE",
    "connected_org": "U.S. BANCORP",
+   "total": 2500.0
+  },
+  {
+   "committee_id": "C00443168",
+   "name": "INTERCONTINENTAL EXCHANGE INC PAC",
+   "connected_org": "INTERCONTINENTALEXCHANGE INC.",
    "total": 2500.0
   },
   {
@@ -808,6 +814,12 @@
    "total": 2500.0
   },
   {
+   "committee_id": "C00792127",
+   "name": "FAIR ISAAC CORPORATION POLITICAL ACTION COMMITTEE (FICO PAC)",
+   "connected_org": null,
+   "total": 2500.0
+  },
+  {
    "committee_id": "C00302166",
    "name": "RADIAN GROUP, INC. POLITICAL ACTION COMMITTEE (RAD PAC)",
    "connected_org": null,
@@ -817,6 +829,12 @@
    "committee_id": "C00164145",
    "name": "UNITED SERVICES AUTOMOBILE ASSOCIATION EMPLOYEE PAC - USAA EMPLOYEE PAC",
    "connected_org": "UNITED SERVICES AUTOMOBILE ASSOCIATION",
+   "total": 2500.0
+  },
+  {
+   "committee_id": "C00906172",
+   "name": "SNAP FINANCE LLC EMPLOYEE PAC",
+   "connected_org": null,
    "total": 2500.0
   },
   {
@@ -1123,7 +1141,7 @@
  "pac_by_type": [
   {
    "type": "Corporate PACs",
-   "total": 349500.0
+   "total": 361500.0
   },
   {
    "type": "Trade association PACs",
@@ -1135,7 +1153,7 @@
   },
   {
    "type": "Membership group PACs",
-   "total": 96994.0
+   "total": 99494.0
   },
   {
    "type": "Other PACs",

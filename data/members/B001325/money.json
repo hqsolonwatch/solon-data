@@ -280,6 +280,12 @@
    "total": 3000.0
   },
   {
+   "committee_id": "C00122101",
+   "name": "SAFARI CLUB INTERNATIONAL PAC (SCI-PAC)",
+   "connected_org": "SAFARI CLUB INTERNATIONAL",
+   "total": 3000.0
+  },
+  {
    "committee_id": "C00491118",
    "name": "LUNDBECK LLC EMPLOYEE POLITICAL ACTION COMMITTEE",
    "connected_org": "LUNDBECK LLC",
@@ -307,6 +313,12 @@
    "committee_id": "C00007880",
    "name": "AMERICA'S CREDIT UNIONS PAC",
    "connected_org": "AMERICA'S CREDIT UNIONS",
+   "total": 2500.0
+  },
+  {
+   "committee_id": "C00340075",
+   "name": "BASF CORPORATION EMPLOYEES POLITICAL ACTION COMMITTEE",
+   "connected_org": "BASF CORPORATION",
    "total": 2500.0
   },
   {
@@ -382,12 +394,6 @@
    "total": 2000.0
   },
   {
-   "committee_id": "C00122101",
-   "name": "SAFARI CLUB INTERNATIONAL PAC (SCI-PAC)",
-   "connected_org": "SAFARI CLUB INTERNATIONAL",
-   "total": 2000.0
-  },
-  {
    "committee_id": "C00772863",
    "name": "SIG SAUER, INC. POLITICAL ACTION COMMITTEE (AKA 'SIG SAUER PAC')",
    "connected_org": "SIG SAUER, INC.",
@@ -436,15 +442,15 @@
    "total": 2000.0
   },
   {
-   "committee_id": "C00166348",
-   "name": "SOUTHERN MINNESOTA BEET SUGAR COOPERATIVE POLITICAL ACTION COMMITTEE",
-   "connected_org": "SOUTHERN MINNESOTA BEET SUGAR COOPERATIVE",
-   "total": 2000.0
-  },
-  {
    "committee_id": "C00394957",
    "name": "SCALISE FOR CONGRESS",
    "connected_org": "SCALISE LEADERSHIP FUND",
+   "total": 2000.0
+  },
+  {
+   "committee_id": "C00166348",
+   "name": "SOUTHERN MINNESOTA BEET SUGAR COOPERATIVE POLITICAL ACTION COMMITTEE",
+   "connected_org": "SOUTHERN MINNESOTA BEET SUGAR COOPERATIVE",
    "total": 2000.0
   },
   {
@@ -478,15 +484,15 @@
    "total": 1000.0
   },
   {
-   "committee_id": "C00147173",
-   "name": "WINE AND SPIRITS WHOLESALERS OF AMERICA, INC. POLITICAL ACTION COMMITTEE",
-   "connected_org": "WINE & SPIRITS WHOLESALERS OF AMERICA",
-   "total": 1000.0
-  },
-  {
    "committee_id": "C00126763",
    "name": "NATIONAL ASSOCIATION OF CONVENIENCE STORES POLITICAL ACTION COMMITTEE",
    "connected_org": "NATIONAL ASSOCIATION OF CONVENIENCE STORES",
+   "total": 1000.0
+  },
+  {
+   "committee_id": "C00147173",
+   "name": "WINE AND SPIRITS WHOLESALERS OF AMERICA, INC. POLITICAL ACTION COMMITTEE",
+   "connected_org": "WINE & SPIRITS WHOLESALERS OF AMERICA",
    "total": 1000.0
   },
   {
@@ -496,15 +502,15 @@
    "total": 1000.0
   },
   {
-   "committee_id": "C00480863",
-   "name": "NATIONAL SHOOTING SPORTS FOUNDATION, INC. POLITICAL ACTION COMMITTEE (NSSF PAC)",
-   "connected_org": "NATIONAL SHOOTING SPORTS FOUNDATION, INC.",
-   "total": 1000.0
-  },
-  {
    "committee_id": "C00238725",
    "name": "NATIONAL AIR TRAFFIC CONTROLLERS ASSOCIATION PAC",
    "connected_org": "NATIONAL AIR TRAFFIC CONTROLLERS ASSOCIATION",
+   "total": 1000.0
+  },
+  {
+   "committee_id": "C00480863",
+   "name": "NATIONAL SHOOTING SPORTS FOUNDATION, INC. POLITICAL ACTION COMMITTEE (NSSF PAC)",
+   "connected_org": "NATIONAL SHOOTING SPORTS FOUNDATION, INC.",
    "total": 1000.0
   },
   {
@@ -574,15 +580,15 @@
    "total": 1000.0
   },
   {
-   "committee_id": "C00783423",
-   "name": "CACI INTERNATIONAL INC POLITICAL ACTION COMMITTEE (CACI PAC)",
-   "connected_org": "CACI INTERNATIONAL INC",
-   "total": 1000.0
-  },
-  {
    "committee_id": "C00332833",
    "name": "CARDINAL HEALTH INC. PAC",
    "connected_org": null,
+   "total": 1000.0
+  },
+  {
+   "committee_id": "C00783423",
+   "name": "CACI INTERNATIONAL INC POLITICAL ACTION COMMITTEE (CACI PAC)",
+   "connected_org": "CACI INTERNATIONAL INC",
    "total": 1000.0
   },
   {
@@ -637,12 +643,6 @@
    "committee_id": "C00308478",
    "name": "USA RICE FEDERATION PAC",
    "connected_org": "USA RICE FEDERATION",
-   "total": 1000.0
-  },
-  {
-   "committee_id": "C00340075",
-   "name": "BASF CORPORATION EMPLOYEES POLITICAL ACTION COMMITTEE",
-   "connected_org": "BASF CORPORATION",
    "total": 1000.0
   },
   {
@@ -739,7 +739,7 @@
  "pac_by_type": [
   {
    "type": "Corporate PACs",
-   "total": 95725.0
+   "total": 97225.0
   },
   {
    "type": "Trade association PACs",
@@ -747,7 +747,7 @@
   },
   {
    "type": "Membership group PACs",
-   "total": 59994.0
+   "total": 60994.0
   },
   {
    "type": "Leadership PACs (run by other politicians)",

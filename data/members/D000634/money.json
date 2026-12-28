@@ -58,15 +58,15 @@
    "total": 10000.0
   },
   {
-   "committee_id": "C00122101",
-   "name": "SAFARI CLUB INTERNATIONAL PAC (SCI-PAC)",
-   "connected_org": "SAFARI CLUB INTERNATIONAL",
-   "total": 10000.0
-  },
-  {
    "committee_id": "C00030718",
    "name": "NATIONAL ASSOCIATION OF REALTORS POLITICAL ACTION COMMITTEE",
    "connected_org": "NATIONAL ASSOCIATION OF REALTORS",
+   "total": 10000.0
+  },
+  {
+   "committee_id": "C00122101",
+   "name": "SAFARI CLUB INTERNATIONAL PAC (SCI-PAC)",
+   "connected_org": "SAFARI CLUB INTERNATIONAL",
    "total": 10000.0
   },
   {
@@ -1132,15 +1132,15 @@
    "total": 1000.0
   },
   {
-   "committee_id": "C00486217",
-   "name": "LPL FINANCIAL LLC POLITICAL ACTION COMMITTEE (LPL PAC)",
-   "connected_org": "LPL FINANCIAL LLC",
-   "total": 1000.0
-  },
-  {
    "committee_id": "C00035451",
    "name": "AIR LINE PILOTS ASSOCIATION PAC",
    "connected_org": "AIR LINE PILOTS ASSOCIATION",
+   "total": 1000.0
+  },
+  {
+   "committee_id": "C00486217",
+   "name": "LPL FINANCIAL LLC POLITICAL ACTION COMMITTEE (LPL PAC)",
+   "connected_org": "LPL FINANCIAL LLC",
    "total": 1000.0
   },
   {
@@ -1168,15 +1168,15 @@
    "total": 1000.0
   },
   {
-   "committee_id": "C00313700",
-   "name": "TRANSUNION POLITICAL ACTION COMMITTEE (TU PAC)",
-   "connected_org": null,
-   "total": 1000.0
-  },
-  {
    "committee_id": "C00607721",
    "name": "LAND OF OPPORTUNITY PAC",
    "connected_org": "WESTERMAN VICTORY FUND",
+   "total": 1000.0
+  },
+  {
+   "committee_id": "C00313700",
+   "name": "TRANSUNION POLITICAL ACTION COMMITTEE (TU PAC)",
+   "connected_org": null,
    "total": 1000.0
   },
   {
@@ -1372,6 +1372,12 @@
    "total": 1000.0
   },
   {
+   "committee_id": "C00681437",
+   "name": "HSBC TECHNOLOGY AND SERVICES USA INC. FEDERAL PAC (HSBC FEDERAL PAC)",
+   "connected_org": null,
+   "total": 1000.0
+  },
+  {
    "committee_id": "C00128918",
    "name": "PRINCIPAL LIFE INSURANCE COMPANY POLITICAL ACTION COMMITTEE",
    "connected_org": "PRINCIPAL LIFE INSURANCE COMPANY",
@@ -1441,7 +1447,7 @@
  "pac_by_type": [
   {
    "type": "Corporate PACs",
-   "total": 383500.0
+   "total": 384500.0
   },
   {
    "type": "Trade association PACs",

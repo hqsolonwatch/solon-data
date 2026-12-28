@@ -184,6 +184,12 @@
    "total": 7500.0
   },
   {
+   "committee_id": "C00400705",
+   "name": "PUBLIX SUPER MARKETS, INC. ASSOCIATES POLITICAL ACTION COMMITTEE",
+   "connected_org": "PUBLIX SUPER MARKETS, INC.",
+   "total": 7500.0
+  },
+  {
    "committee_id": "C00109546",
    "name": "VALERO ENERGY CORPORATION POLITICAL ACTION COMMITTEE",
    "connected_org": "VALERO ENERGY CORPORATION",
@@ -688,15 +694,15 @@
    "total": 3500.0
   },
   {
-   "committee_id": "C00457754",
-   "name": "U.S. TRAVEL ASSOCIATION PAC",
-   "connected_org": "U.S. TRAVEL ASSOCIATION",
-   "total": 3000.0
-  },
-  {
    "committee_id": "C00144774",
    "name": "SOUTHERN COMPANY EMPLOYEES PAC",
    "connected_org": null,
+   "total": 3000.0
+  },
+  {
+   "committee_id": "C00457754",
+   "name": "U.S. TRAVEL ASSOCIATION PAC",
+   "connected_org": "U.S. TRAVEL ASSOCIATION",
    "total": 3000.0
   },
   {
@@ -808,6 +814,12 @@
    "total": 2500.0
   },
   {
+   "committee_id": "C00258236",
+   "name": "EMD SERONO, INC. POLITICAL ACTION COMMITTEE",
+   "connected_org": "EMD SERONO, INC.",
+   "total": 2500.0
+  },
+  {
    "committee_id": "C00271007",
    "name": "HUMANA INC. POLITICAL ACTION COMMITTEE",
    "connected_org": "HUMANA INC.",
@@ -826,20 +838,14 @@
    "total": 2500.0
   },
   {
-   "committee_id": "C00400705",
-   "name": "PUBLIX SUPER MARKETS, INC. ASSOCIATES POLITICAL ACTION COMMITTEE",
-   "connected_org": "PUBLIX SUPER MARKETS, INC.",
+   "committee_id": "C00279505",
+   "name": "RAIN AND HAIL INSURANCE SOCIETY POLITICAL ACTION COMMITTEE",
+   "connected_org": null,
    "total": 2500.0
   },
   {
    "committee_id": "C00235036",
    "name": "ZURICH HOLDING COMPANY OF AMERICA, INC. COMMITTEE FOR GOOD GOVERNMENT (Z-PAC, ZURICH PAC)",
-   "connected_org": null,
-   "total": 2500.0
-  },
-  {
-   "committee_id": "C00279505",
-   "name": "RAIN AND HAIL INSURANCE SOCIETY POLITICAL ACTION COMMITTEE",
    "connected_org": null,
    "total": 2500.0
   },
@@ -1126,12 +1132,6 @@
    "total": 2000.0
   },
   {
-   "committee_id": "C00258236",
-   "name": "EMD SERONO, INC. POLITICAL ACTION COMMITTEE",
-   "connected_org": "EMD SERONO, INC.",
-   "total": 1500.0
-  },
-  {
    "committee_id": "C00033969",
    "name": "NOVARTIS CORPORATION POLITICAL ACTION COMMITTEE",
    "connected_org": "NOVARTIS CORPORATION",
@@ -1210,15 +1210,15 @@
    "total": 1000.0
   },
   {
-   "committee_id": "C00245548",
-   "name": "NATIONAL MARINE MANUFACTURERS ASSOCIATION AND MARINE RETAILERS ASSOCIATION BOAT PAC",
-   "connected_org": "NATIONAL MARINE MANUFACTURERS ASSOCIATION",
-   "total": 1000.0
-  },
-  {
    "committee_id": "C00365122",
    "name": "VISA, INC. POLITICAL ACTION COMMITTEE",
    "connected_org": "VISA INC",
+   "total": 1000.0
+  },
+  {
+   "committee_id": "C00245548",
+   "name": "NATIONAL MARINE MANUFACTURERS ASSOCIATION AND MARINE RETAILERS ASSOCIATION BOAT PAC",
+   "connected_org": "NATIONAL MARINE MANUFACTURERS ASSOCIATION",
    "total": 1000.0
   },
   {
@@ -1549,7 +1549,7 @@
  "pac_by_type": [
   {
    "type": "Corporate PACs",
-   "total": 369000.0
+   "total": 375000.0
   },
   {
    "type": "Trade association PACs",

@@ -328,15 +328,15 @@
    "total": 5000.0
   },
   {
-   "committee_id": "C00789602",
-   "name": "SYLVAMO CORPORATION PAC",
-   "connected_org": "SYLVAMO CORPORATION",
-   "total": 5000.0
-  },
-  {
    "committee_id": "C00082792",
    "name": "ELI LILLY AND COMPANY POLITICAL ACTION COMMITTEE",
    "connected_org": "ELI LILLY AND COMPANY",
+   "total": 5000.0
+  },
+  {
+   "committee_id": "C00789602",
+   "name": "SYLVAMO CORPORATION PAC",
+   "connected_org": "SYLVAMO CORPORATION",
    "total": 5000.0
   },
   {
@@ -778,6 +778,12 @@
    "total": 2500.0
   },
   {
+   "committee_id": "C00002089",
+   "name": "COMMUNICATIONS WORKERS OF AMERICA - COPE POLITICAL CONTRIBUTIONS COMMITTEE",
+   "connected_org": "COMMUNICATIONS WORKERS OF AMERICA",
+   "total": 2500.0
+  },
+  {
    "committee_id": "C00354753",
    "name": "DEVON ENERGY CORPORATION POLITICAL ACTION COMMITTEE (DEC PAC)",
    "connected_org": "DEVON ENERGY CORPORATION",
@@ -814,15 +820,15 @@
    "total": 2000.0
   },
   {
-   "committee_id": "C00144345",
-   "name": "SANOFI US SERVICES INC. EMPLOYEES' POLITICAL ACTION COMMITTEE",
-   "connected_org": null,
-   "total": 2000.0
-  },
-  {
    "committee_id": "C00003251",
    "name": "NEA FUND FOR CHILDREN AND PUBLIC EDUCATION",
    "connected_org": "NATIONAL EDUCATION ASSOCIATION",
+   "total": 2000.0
+  },
+  {
+   "committee_id": "C00144345",
+   "name": "SANOFI US SERVICES INC. EMPLOYEES' POLITICAL ACTION COMMITTEE",
+   "connected_org": null,
    "total": 2000.0
   },
   {
@@ -1239,7 +1245,7 @@
   },
   {
    "type": "Labor union PACs",
-   "total": 119500.0
+   "total": 122000.0
   },
   {
    "type": "Other PACs",

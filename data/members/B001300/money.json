@@ -52,6 +52,12 @@
    "total": 10000.0
   },
   {
+   "committee_id": "C00426775",
+   "name": "CHARTER COMMUNICATIONS INC. POLITICAL ACTION COMMITTEE",
+   "connected_org": "CHARTER COMMUNICATIONS INC.",
+   "total": 10000.0
+  },
+  {
    "committee_id": "C00280222",
    "name": "KPMG PARTNERS/PRINCIPALS AND EMPLOYEES PAC",
    "connected_org": "NONE",
@@ -61,12 +67,6 @@
    "committee_id": "C00130773",
    "name": "NATIONAL MULTIFAMILY HOUSING COUNCIL AND REAL ESTATE TECHNOLOGY AND TRANSFORMATION CENTER POLITICAL ACTION COMMITTEE (NMHC PAC)",
    "connected_org": "NATIONAL MULTIFAMILY HOUSING COUNCIL",
-   "total": 10000.0
-  },
-  {
-   "committee_id": "C00426775",
-   "name": "CHARTER COMMUNICATIONS INC. POLITICAL ACTION COMMITTEE",
-   "connected_org": "CHARTER COMMUNICATIONS INC.",
    "total": 10000.0
   },
   {
@@ -106,15 +106,15 @@
    "total": 10000.0
   },
   {
-   "committee_id": "C00213819",
-   "name": "DELTA DENTAL PLANS ASSOCIATION PAC",
-   "connected_org": null,
-   "total": 10000.0
-  },
-  {
    "committee_id": "C00030718",
    "name": "NATIONAL ASSOCIATION OF REALTORS POLITICAL ACTION COMMITTEE",
    "connected_org": "NATIONAL ASSOCIATION OF REALTORS",
+   "total": 10000.0
+  },
+  {
+   "committee_id": "C00213819",
+   "name": "DELTA DENTAL PLANS ASSOCIATION PAC",
+   "connected_org": null,
    "total": 10000.0
   },
   {
@@ -814,6 +814,12 @@
    "total": 2500.0
   },
   {
+   "committee_id": "C00073056",
+   "name": "MASTERS, MATES AND PILOTS POLITICAL CONTRIBUTION FUND",
+   "connected_org": "MASTERS, MATES AND PILOTS POLITICAL CONTRIBUTION FUND",
+   "total": 2500.0
+  },
+  {
    "committee_id": "C00357863",
    "name": "BOSTON SCIENTIFIC CORPORATION POLITICAL ACTION COMMITTEE (BSC PAC)",
    "connected_org": "BOSTON SCIENTIFIC CORPORATION",
@@ -844,15 +850,15 @@
    "total": 2000.0
   },
   {
-   "committee_id": "C00830208",
-   "name": "GE HEALTHCARE TECHNOLOGIES INC. PAC",
-   "connected_org": "GE HEALTHCARE TECHNOLOGIES INC.",
-   "total": 2000.0
-  },
-  {
    "committee_id": "C00817585",
    "name": "WESTERN ALLIANCE BANCORPORATION POLITICAL ACTION COMMITTEE (WABPAC)",
    "connected_org": "WESTERN ALLIANCE BANCORPORATION",
+   "total": 2000.0
+  },
+  {
+   "committee_id": "C00830208",
+   "name": "GE HEALTHCARE TECHNOLOGIES INC. PAC",
+   "connected_org": "GE HEALTHCARE TECHNOLOGIES INC.",
    "total": 2000.0
   },
   {
@@ -1279,7 +1285,7 @@
   },
   {
    "type": "Labor union PACs",
-   "total": 107000.0
+   "total": 109500.0
   },
   {
    "type": "Other PACs",

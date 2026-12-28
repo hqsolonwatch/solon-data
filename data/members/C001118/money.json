@@ -322,12 +322,6 @@
    "total": 5000.0
   },
   {
-   "committee_id": "C00623512",
-   "name": "IN THE ARENA PAC",
-   "connected_org": "TEAM HILL",
-   "total": 5000.0
-  },
-  {
    "committee_id": "C00563726",
    "name": "MR. SOUTHERN MISSOURIAN IN THE HOUSE PAC",
    "connected_org": "SMITH VICTORY",
@@ -355,6 +349,12 @@
    "committee_id": "C00434811",
    "name": "TEVA PHARMACEUTICALS USA INC. POLITICAL ACTION COMMITTEE (TEVA PAC)",
    "connected_org": "TEVA PHARMACEUTICALS USA, INC.",
+   "total": 5000.0
+  },
+  {
+   "committee_id": "C00623512",
+   "name": "IN THE ARENA PAC",
+   "connected_org": "TEAM HILL",
    "total": 5000.0
   },
   {
@@ -790,6 +790,12 @@
    "total": 2000.0
   },
   {
+   "committee_id": "C00502906",
+   "name": "META PLATFORMS, INC. PAC",
+   "connected_org": "META PLATFORMS, INC.",
+   "total": 2000.0
+  },
+  {
    "committee_id": "C00097568",
    "name": "EMPLOYEES OF RTX CORPORATION POLITICAL ACTION COMMITTEE",
    "connected_org": "RTX CORPORATION",
@@ -826,15 +832,15 @@
    "total": 2000.0
   },
   {
-   "committee_id": "C00588657",
-   "name": "TEXANS FOR JODEY ARRINGTON",
-   "connected_org": "ARRINGTON VICTORY COMMITTEE",
-   "total": 2000.0
-  },
-  {
    "committee_id": "C00053553",
    "name": "NATIONAL RIFLE ASSOCIATION OF AMERICA POLITICAL VICTORY FUND",
    "connected_org": null,
+   "total": 2000.0
+  },
+  {
+   "committee_id": "C00588657",
+   "name": "TEXANS FOR JODEY ARRINGTON",
+   "connected_org": "ARRINGTON VICTORY COMMITTEE",
    "total": 2000.0
   },
   {
@@ -1039,12 +1045,6 @@
    "committee_id": "C00641142",
    "name": "AMERICANS FOR LEGISLATING EXCELLENCE PAC",
    "connected_org": null,
-   "total": 1000.0
-  },
-  {
-   "committee_id": "C00502906",
-   "name": "META PLATFORMS, INC. PAC",
-   "connected_org": "META PLATFORMS, INC.",
    "total": 1000.0
   },
   {
@@ -1363,7 +1363,7 @@
  "pac_by_type": [
   {
    "type": "Corporate PACs",
-   "total": 326606.0
+   "total": 327606.0
   },
   {
    "type": "Trade association PACs",

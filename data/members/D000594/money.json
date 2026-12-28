@@ -874,6 +874,12 @@
    "total": 3000.0
   },
   {
+   "committee_id": "C00500793",
+   "name": "WELLS PAC",
+   "connected_org": "SCOTT",
+   "total": 3000.0
+  },
+  {
    "committee_id": "C00033423",
    "name": "HSBC TECHNOLOGY AND SERVICES USA INC. FEDERAL, STATE, AND LOCAL PAC (HSBC COMBINED PAC)",
    "connected_org": null,
@@ -1168,6 +1174,12 @@
    "total": 2000.0
   },
   {
+   "committee_id": "C00053553",
+   "name": "NATIONAL RIFLE ASSOCIATION OF AMERICA POLITICAL VICTORY FUND",
+   "connected_org": null,
+   "total": 2000.0
+  },
+  {
    "committee_id": "C00089136",
    "name": "ALTRIA GROUP,  INC. POLITICAL ACTION COMMITTEE (ALTRIAPAC)",
    "connected_org": "ALTRIA GROUP, INC.",
@@ -1177,12 +1189,6 @@
    "committee_id": "C00588657",
    "name": "TEXANS FOR JODEY ARRINGTON",
    "connected_org": "ARRINGTON VICTORY COMMITTEE",
-   "total": 2000.0
-  },
-  {
-   "committee_id": "C00053553",
-   "name": "NATIONAL RIFLE ASSOCIATION OF AMERICA POLITICAL VICTORY FUND",
-   "connected_org": null,
    "total": 2000.0
   },
   {
@@ -1366,12 +1372,6 @@
    "total": 1000.0
   },
   {
-   "committee_id": "C00303024",
-   "name": "LOCKHEED MARTIN CORPORATION EMPLOYEES' POLITICAL ACTION COMMITTEE",
-   "connected_org": "LOCKHEED MARTIN CORPORATION",
-   "total": 1000.0
-  },
-  {
    "committee_id": "C00576249",
    "name": "NORCAL WATER JOBS LIBERTY PAC",
    "connected_org": null,
@@ -1387,6 +1387,12 @@
    "committee_id": "C00490474",
    "name": "INSURED RETIREMENT INSTITUTE POLITICAL ACTION COMMITTEE (IRI PAC)",
    "connected_org": "INSURED RETIREMENT INSTITUTE",
+   "total": 1000.0
+  },
+  {
+   "committee_id": "C00303024",
+   "name": "LOCKHEED MARTIN CORPORATION EMPLOYEES' POLITICAL ACTION COMMITTEE",
+   "connected_org": "LOCKHEED MARTIN CORPORATION",
    "total": 1000.0
   },
   {
@@ -1703,7 +1709,7 @@
   },
   {
    "type": "Leadership PACs (run by other politicians)",
-   "total": 241000.0
+   "total": 244000.0
   },
   {
    "type": "Trade association PACs",

@@ -58,6 +58,12 @@
    "total": 10000.0
   },
   {
+   "committee_id": "C00792127",
+   "name": "FAIR ISAAC CORPORATION POLITICAL ACTION COMMITTEE (FICO PAC)",
+   "connected_org": null,
+   "total": 10000.0
+  },
+  {
    "committee_id": "C00431361",
    "name": "TEACHERS INSURANCE ANNUITY ASSOCIATION OF AMERICA PAC (TIAA PAC)",
    "connected_org": null,
@@ -112,15 +118,15 @@
    "total": 5500.0
   },
   {
-   "committee_id": "C00024521",
-   "name": "AMERICAN ASSOCIATION FOR JUSTICE POLITICAL ACTION COMMITTEE (AAJ PAC)",
-   "connected_org": "AMERICAN ASSOCIATION FOR JUSTICE (AAJ)",
-   "total": 5000.0
-  },
-  {
    "committee_id": "C00096156",
    "name": "HONEYWELL INTERNATIONAL INC. TECHNOLOGIES PUBLIC AFFAIRS COUNCIL (HONPAC)",
    "connected_org": "HONEYWELL INTERNATIONAL INC.",
+   "total": 5000.0
+  },
+  {
+   "committee_id": "C00024521",
+   "name": "AMERICAN ASSOCIATION FOR JUSTICE POLITICAL ACTION COMMITTEE (AAJ PAC)",
+   "connected_org": "AMERICAN ASSOCIATION FOR JUSTICE (AAJ)",
    "total": 5000.0
   },
   {
@@ -139,12 +145,6 @@
    "committee_id": "C00177436",
    "name": "UNUM GROUP POLITICAL ACTION COMMITTEE (UNUMPAC)",
    "connected_org": "UNUM GROUP",
-   "total": 5000.0
-  },
-  {
-   "committee_id": "C00792127",
-   "name": "FAIR ISAAC CORPORATION POLITICAL ACTION COMMITTEE (FICO PAC)",
-   "connected_org": null,
    "total": 5000.0
   },
   {
@@ -665,7 +665,7 @@
   },
   {
    "type": "Corporate PACs",
-   "total": 118500.0
+   "total": 123500.0
   },
   {
    "type": "Trade association PACs",

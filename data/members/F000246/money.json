@@ -88,15 +88,15 @@
    "total": 7500.0
   },
   {
-   "committee_id": "C00088591",
-   "name": "EMPLOYEES OF NORTHROP GRUMMAN CORPORATION PAC",
-   "connected_org": "NORTHROP GRUMMAN CORPORATION",
-   "total": 7500.0
-  },
-  {
    "committee_id": "C00426775",
    "name": "CHARTER COMMUNICATIONS INC. POLITICAL ACTION COMMITTEE",
    "connected_org": "CHARTER COMMUNICATIONS INC.",
+   "total": 7500.0
+  },
+  {
+   "committee_id": "C00088591",
+   "name": "EMPLOYEES OF NORTHROP GRUMMAN CORPORATION PAC",
+   "connected_org": "NORTHROP GRUMMAN CORPORATION",
    "total": 7500.0
   },
   {
@@ -514,6 +514,12 @@
    "total": 2000.0
   },
   {
+   "committee_id": "C00296822",
+   "name": "ROLLS-ROYCE NORTH AMERICA HOLDINGS INC. PAC (ROLLS-ROYCE NORTH AMERICA PAC)",
+   "connected_org": "ROLLS-ROYCE NORTH AMERICA HOLDINGS INC.",
+   "total": 2000.0
+  },
+  {
    "committee_id": "C00173153",
    "name": "AMERICAN ASSOCIATION OF NURSE ANESTHETISTS SEPARATE SEGREGATED FUND (CRNA-PAC)",
    "connected_org": "AMERICAN ASSOCIATION OF NURSE ANESTHETISTS",
@@ -562,14 +568,14 @@
    "total": 1000.0
   },
   {
-   "committee_id": "C00010082",
-   "name": "NCTA - THE INTERNET & TELEVISION ASSOCIATION POLITICAL ACTION COMMITTEE (NCTAPAC)",
+   "committee_id": "C00254847",
+   "name": "WESTERN PEANUT GROWERS ASSOCIATION, INC. POLITICAL ACTION COMMITTEE",
    "connected_org": null,
    "total": 1000.0
   },
   {
-   "committee_id": "C00254847",
-   "name": "WESTERN PEANUT GROWERS ASSOCIATION, INC. POLITICAL ACTION COMMITTEE",
+   "committee_id": "C00010082",
+   "name": "NCTA - THE INTERNET & TELEVISION ASSOCIATION POLITICAL ACTION COMMITTEE (NCTAPAC)",
    "connected_org": null,
    "total": 1000.0
   },
@@ -655,12 +661,6 @@
    "committee_id": "C00823351",
    "name": "REPUBLICANS UNITED TO DEFEND YOU PAC",
    "connected_org": "YAKYM",
-   "total": 1000.0
-  },
-  {
-   "committee_id": "C00296822",
-   "name": "ROLLS-ROYCE NORTH AMERICA HOLDINGS INC. PAC (ROLLS-ROYCE NORTH AMERICA PAC)",
-   "connected_org": "ROLLS-ROYCE NORTH AMERICA HOLDINGS INC.",
    "total": 1000.0
   },
   {
@@ -769,7 +769,7 @@
  "pac_by_type": [
   {
    "type": "Corporate PACs",
-   "total": 226000.0
+   "total": 227000.0
   },
   {
    "type": "Membership group PACs",

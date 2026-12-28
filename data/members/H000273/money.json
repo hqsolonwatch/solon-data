@@ -94,12 +94,6 @@
    "total": 10000.0
   },
   {
-   "committee_id": "C00010082",
-   "name": "NCTA - THE INTERNET & TELEVISION ASSOCIATION POLITICAL ACTION COMMITTEE (NCTAPAC)",
-   "connected_org": null,
-   "total": 10000.0
-  },
-  {
    "committee_id": "C00654475",
    "name": "SMART SOLUTIONS PAC",
    "connected_org": null,
@@ -136,6 +130,12 @@
    "total": 10000.0
   },
   {
+   "committee_id": "C00010082",
+   "name": "NCTA - THE INTERNET & TELEVISION ASSOCIATION POLITICAL ACTION COMMITTEE (NCTAPAC)",
+   "connected_org": null,
+   "total": 10000.0
+  },
+  {
    "committee_id": "C00011114",
    "name": "AMERICAN FEDERATION OF STATE COUNTY & MUNICIPAL EMPLOYEES  P E O P L E",
    "connected_org": "AMERICAN FEDERATION OF STATE, COUNTY AND MUNICIPAL EMPLOYEES, AFL-CIO",
@@ -148,6 +148,12 @@
    "total": 10000.0
   },
   {
+   "committee_id": "C00517235",
+   "name": "TURQUOISE PAC",
+   "connected_org": null,
+   "total": 10000.0
+  },
+  {
    "committee_id": "C00460972",
    "name": "BLUE WAVE PROJECT",
    "connected_org": null,
@@ -156,12 +162,6 @@
   {
    "committee_id": "C00567693",
    "name": "HAWAII PAC",
-   "connected_org": null,
-   "total": 10000.0
-  },
-  {
-   "committee_id": "C00517235",
-   "name": "TURQUOISE PAC",
    "connected_org": null,
    "total": 10000.0
   },
@@ -196,12 +196,6 @@
    "total": 10000.0
   },
   {
-   "committee_id": "C00403592",
-   "name": "NARRAGANSETT BAY PAC",
-   "connected_org": null,
-   "total": 10000.0
-  },
-  {
    "committee_id": "C00422774",
    "name": "ADVANCING DEMOCRACY AND MOBILIZATION PAC",
    "connected_org": null,
@@ -210,6 +204,12 @@
   {
    "committee_id": "C00769109",
    "name": "HEALTH JOBS JUSTICE",
+   "connected_org": null,
+   "total": 10000.0
+  },
+  {
+   "committee_id": "C00403592",
+   "name": "NARRAGANSETT BAY PAC",
    "connected_org": null,
    "total": 10000.0
   },
@@ -370,15 +370,15 @@
    "total": 7500.0
   },
   {
-   "committee_id": "C00633248",
-   "name": "314 ACTION FUND",
-   "connected_org": "314 ACTION VICTORY FUND",
-   "total": 7500.0
-  },
-  {
    "committee_id": "C00767871",
    "name": "REV UP PAC",
    "connected_org": null,
+   "total": 7500.0
+  },
+  {
+   "committee_id": "C00633248",
+   "name": "314 ACTION FUND",
+   "connected_org": "314 ACTION VICTORY FUND",
    "total": 7500.0
   },
   {
@@ -820,14 +820,14 @@
    "total": 2500.0
   },
   {
-   "committee_id": "C00369090",
-   "name": "THE WENDYS COMPANY POLITICAL ACTION COMMITTEE",
+   "committee_id": "C00540443",
+   "name": "GIFFORDS PAC",
    "connected_org": null,
    "total": 2500.0
   },
   {
-   "committee_id": "C00540443",
-   "name": "GIFFORDS PAC",
+   "committee_id": "C00369090",
+   "name": "THE WENDYS COMPANY POLITICAL ACTION COMMITTEE",
    "connected_org": null,
    "total": 2500.0
   },
@@ -907,6 +907,12 @@
    "committee_id": "C00304634",
    "name": "MINEPAC, A POLITICAL ACTION COMMITTEE OF THE NATIONAL MINING ASSOCIATION",
    "connected_org": "COALPAC, A POLITICAL ACTION COMMITTEE OF THE NATIONAL MINING ASSOCIATION",
+   "total": 2500.0
+  },
+  {
+   "committee_id": "C00132282",
+   "name": "EQUIPMENT LEASING AND FINANCE ASSN PAC (LEASEPAC)",
+   "connected_org": "EQUIPMENT LEASING AND FINANCE ASSOCIATION",
    "total": 2500.0
   },
   {
@@ -1343,7 +1349,7 @@
   },
   {
    "type": "Trade association PACs",
-   "total": 293257.0
+   "total": 295757.0
   },
   {
    "type": "Labor union PACs",

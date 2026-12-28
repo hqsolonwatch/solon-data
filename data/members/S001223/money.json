@@ -34,6 +34,12 @@
    "total": 10000.0
   },
   {
+   "committee_id": "C00096156",
+   "name": "HONEYWELL INTERNATIONAL INC. TECHNOLOGIES PUBLIC AFFAIRS COUNCIL (HONPAC)",
+   "connected_org": "HONEYWELL INTERNATIONAL INC.",
+   "total": 10000.0
+  },
+  {
    "committee_id": "C00003251",
    "name": "NEA FUND FOR CHILDREN AND PUBLIC EDUCATION",
    "connected_org": "NATIONAL EDUCATION ASSOCIATION",
@@ -58,15 +64,15 @@
    "total": 10000.0
   },
   {
-   "committee_id": "C00284885",
-   "name": "THE HOME DEPOT INC. POLITICAL ACTION COMMITTEE",
-   "connected_org": "THE HOME DEPOT INC.",
+   "committee_id": "C00271338",
+   "name": "AMERIPAC: THE FUND FOR A GREATER AMERICA",
+   "connected_org": "HOYER",
    "total": 10000.0
   },
   {
-   "committee_id": "C00096156",
-   "name": "HONEYWELL INTERNATIONAL INC. TECHNOLOGIES PUBLIC AFFAIRS COUNCIL (HONPAC)",
-   "connected_org": "HONEYWELL INTERNATIONAL INC.",
+   "committee_id": "C00284885",
+   "name": "THE HOME DEPOT INC. POLITICAL ACTION COMMITTEE",
+   "connected_org": "THE HOME DEPOT INC.",
    "total": 10000.0
   },
   {
@@ -118,12 +124,6 @@
    "total": 10000.0
   },
   {
-   "committee_id": "C00271338",
-   "name": "AMERIPAC: THE FUND FOR A GREATER AMERICA",
-   "connected_org": "HOYER",
-   "total": 10000.0
-  },
-  {
    "committee_id": "C00002469",
    "name": "MACHINISTS NON PARTISAN POLITICAL LEAGUE OF THE INTERNATIONAL ASSOCIATION OF MACHINISTS & AEROSPACE WORKERS",
    "connected_org": "INTERNATIONAL ASSOCIATION OF MACHINISTS AND AEROSPACE WORKERS",
@@ -172,6 +172,12 @@
    "total": 10000.0
   },
   {
+   "committee_id": "C00495028",
+   "name": "HMP",
+   "connected_org": "MINNESOTA SECOND DISTRICT VICTORY COMMITTEE",
+   "total": 10000.0
+  },
+  {
    "committee_id": "C00035451",
    "name": "AIR LINE PILOTS ASSOCIATION PAC",
    "connected_org": "AIR LINE PILOTS ASSOCIATION",
@@ -211,12 +217,6 @@
    "committee_id": "C00027359",
    "name": "INT'L ASSOCIATION OF BRIDGE, STRUCTURAL, ORNAMENTAL AND REINFORCING IRON WORKERS (IPAL)",
    "connected_org": "INT'L ASSOCIATION OF BRIDGE, STRUCTURAL, ORNAMENTAL AND REINFORCING IRON WORKERS",
-   "total": 10000.0
-  },
-  {
-   "committee_id": "C00495028",
-   "name": "HMP",
-   "connected_org": "MINNESOTA SECOND DISTRICT VICTORY COMMITTEE",
    "total": 10000.0
   },
   {
@@ -298,6 +298,12 @@
    "total": 7500.0
   },
   {
+   "committee_id": "C00551168",
+   "name": "PUGET PAC",
+   "connected_org": null,
+   "total": 7500.0
+  },
+  {
    "committee_id": "C00400929",
    "name": "CENCORA, INC. PAC",
    "connected_org": "CENCORA, INC.",
@@ -343,12 +349,6 @@
    "committee_id": "C00197228",
    "name": "ELEVANCE HEALTH, INC. POLITICAL ACTION COMMITTEE (ELEVANCE HEALTH PAC)",
    "connected_org": "ELEVANCE HEALTH, INC.",
-   "total": 6500.0
-  },
-  {
-   "committee_id": "C00551168",
-   "name": "PUGET PAC",
-   "connected_org": null,
    "total": 6500.0
   },
   {
@@ -442,6 +442,12 @@
    "total": 5000.0
   },
   {
+   "committee_id": "C00573261",
+   "name": "END CITIZENS UNITED",
+   "connected_org": "LET AMERICA VOTE PAC",
+   "total": 5000.0
+  },
+  {
    "committee_id": "C00436188",
    "name": "ALLIANCE FOR RETIRED AMERICANS POLITICAL ACTION FUND",
    "connected_org": "ALLIANCE FOR RETIRED AMERICANS",
@@ -451,18 +457,6 @@
    "committee_id": "C00027342",
    "name": "INTERNATIONAL BROTHERHOOD OF ELECTRICAL WORKERS POLITICAL ACTION COMMITTEE",
    "connected_org": "INTERNATIONAL BROTHERHOOD OF ELECTRICAL WORKERS",
-   "total": 5000.0
-  },
-  {
-   "committee_id": "C00573261",
-   "name": "END CITIZENS UNITED",
-   "connected_org": "LET AMERICA VOTE PAC",
-   "total": 5000.0
-  },
-  {
-   "committee_id": "C00580068",
-   "name": "PROGRESSIVE TURNOUT PROJECT",
-   "connected_org": "STOP THESE OPPRESSIVE PEOPLE: TYRANTS RACISTS UNQUALIFIEDS MISOGYNISTS PROPAGANDISTS (STOP TRUMP)",
    "total": 5000.0
   },
   {
@@ -511,6 +505,12 @@
    "committee_id": "C00120030",
    "name": "SOCIETY OF INDEPENDENT GASOLINE MARKETERS OF AMERICA PAC (SIGMA: AMERICA'S LEADING FUEL MARKETERS PAC)",
    "connected_org": "SOCIETY OF INDEPENDENT GASOLINE MARKETERS OF AMERICA",
+   "total": 5000.0
+  },
+  {
+   "committee_id": "C00580068",
+   "name": "PROGRESSIVE TURNOUT PROJECT",
+   "connected_org": "STOP THESE OPPRESSIVE PEOPLE: TYRANTS RACISTS UNQUALIFIEDS MISOGYNISTS PROPAGANDISTS (STOP TRUMP)",
    "total": 5000.0
   },
   {
@@ -694,6 +694,12 @@
    "total": 4000.0
   },
   {
+   "committee_id": "C00213512",
+   "name": "NANCY PELOSI FOR CONGRESS",
+   "connected_org": "NONE",
+   "total": 4000.0
+  },
+  {
    "committee_id": "C00729277",
    "name": "DEBORAH ROSS FOR CONGRESS",
    "connected_org": null,
@@ -703,12 +709,6 @@
    "committee_id": "C00541888",
    "name": "KATHERINE CLARK FOR CONGRESS",
    "connected_org": null,
-   "total": 4000.0
-  },
-  {
-   "committee_id": "C00213512",
-   "name": "NANCY PELOSI FOR CONGRESS",
-   "connected_org": "NONE",
    "total": 4000.0
   },
   {
@@ -1138,15 +1138,15 @@
    "total": 2000.0
   },
   {
-   "committee_id": "C00813758",
-   "name": "TOKUDA FOR HAWAII",
-   "connected_org": "HIRONO TOKUDA VICTORY",
-   "total": 2000.0
-  },
-  {
    "committee_id": "C00786822",
    "name": "MAXWELL ALEJANDRO FROST FOR CONGRESS",
    "connected_org": "MADSOUL VICTORY FUND",
+   "total": 2000.0
+  },
+  {
+   "committee_id": "C00813758",
+   "name": "TOKUDA FOR HAWAII",
+   "connected_org": "HIRONO TOKUDA VICTORY",
    "total": 2000.0
   },
   {
@@ -1240,15 +1240,15 @@
    "total": 2000.0
   },
   {
-   "committee_id": "C00543116",
-   "name": "GOOD FRIENDS PAC",
-   "connected_org": "BONAMICI",
-   "total": 2000.0
-  },
-  {
    "committee_id": "C00529693",
    "name": "BLUE MAJORITY PAC",
    "connected_org": null,
+   "total": 2000.0
+  },
+  {
+   "committee_id": "C00543116",
+   "name": "GOOD FRIENDS PAC",
+   "connected_org": "BONAMICI",
    "total": 2000.0
   },
   {
@@ -1438,6 +1438,12 @@
    "total": 1500.0
   },
   {
+   "committee_id": "C00125641",
+   "name": "INTEL CORPORATION POLITICAL ACTION COMMITTEE",
+   "connected_org": "INTEL CORPORATION",
+   "total": 1500.0
+  },
+  {
    "committee_id": "C00893883",
    "name": "AMERICANS FOR RESPONSIBLE INNOVATION LTD. POLITICAL ACTION COMMITTEE (ARI PAC)",
    "connected_org": null,
@@ -1498,15 +1504,15 @@
    "total": 1000.0
   },
   {
-   "committee_id": "C00855353",
-   "name": "ELFRETH FOR MARYLAND",
-   "connected_org": "NONE",
-   "total": 1000.0
-  },
-  {
    "committee_id": "C00286807",
    "name": "PROFESSIONAL AVIATION SAFETY SPECIALISTS PAC",
    "connected_org": "PROFESSIONAL AVIATION SAFETY SPECIALISTS",
+   "total": 1000.0
+  },
+  {
+   "committee_id": "C00855353",
+   "name": "ELFRETH FOR MARYLAND",
+   "connected_org": "NONE",
    "total": 1000.0
   },
   {
@@ -1522,15 +1528,15 @@
    "total": 1000.0
   },
   {
-   "committee_id": "C00350744",
-   "name": "THE GOLDMAN SACHS GROUP, INC. POLITICAL ACTION COMMITTEE",
-   "connected_org": "THE GOLDMAN SACHS GROUP INC",
-   "total": 1000.0
-  },
-  {
    "committee_id": "C00557793",
    "name": "BLUE ORIGIN LLC POLITICAL ACTION COMMITTEE (BLUE ORIGIN PAC)",
    "connected_org": "BLUE ORIGIN, LLC",
+   "total": 1000.0
+  },
+  {
+   "committee_id": "C00350744",
+   "name": "THE GOLDMAN SACHS GROUP, INC. POLITICAL ACTION COMMITTEE",
+   "connected_org": "THE GOLDMAN SACHS GROUP INC",
    "total": 1000.0
   },
   {
@@ -1606,15 +1612,15 @@
    "total": 1000.0
   },
   {
-   "committee_id": "C00104802",
-   "name": "DELTA AIR LINES PAC",
-   "connected_org": "DELTA AIRLINES",
-   "total": 1000.0
-  },
-  {
    "committee_id": "C00228379",
    "name": "ROETZEL & ANDRESS CO, LPA FSL PAC",
    "connected_org": "ROETZEL & ANDRESS CO, LPA FSL PAC",
+   "total": 1000.0
+  },
+  {
+   "committee_id": "C00104802",
+   "name": "DELTA AIR LINES PAC",
+   "connected_org": "DELTA AIRLINES",
    "total": 1000.0
   },
   {
@@ -1702,12 +1708,6 @@
    "total": 1000.0
   },
   {
-   "committee_id": "C00886978",
-   "name": "FREEDOM DEMOCRATS",
-   "connected_org": null,
-   "total": 1000.0
-  },
-  {
    "committee_id": "C00526301",
    "name": "ATHENA PAC",
    "connected_org": null,
@@ -1720,9 +1720,27 @@
    "total": 1000.0
   },
   {
+   "committee_id": "C00886978",
+   "name": "FREEDOM DEMOCRATS",
+   "connected_org": null,
+   "total": 1000.0
+  },
+  {
+   "committee_id": "C00913012",
+   "name": "DEMOCRATIC ACTION NETWORK",
+   "connected_org": "NONE",
+   "total": 1000.0
+  },
+  {
    "committee_id": "C00032979",
    "name": "D.R.I.V.E. - DEM, REP, IND VOTER ED (THE PAC OF THE INT'L BRHD OF TEAMSTERS)",
    "connected_org": "INTERNATIONAL BROTHERHOOD OF TEAMSTERS",
+   "total": 1000.0
+  },
+  {
+   "committee_id": "C00085316",
+   "name": "THE CIGNA GROUP EMPLOYEE POLITICAL ACTION COMMITTEE",
+   "connected_org": "THE CIGNA GROUP",
    "total": 1000.0
   },
   {
@@ -1741,18 +1759,6 @@
    "committee_id": "C00652628",
    "name": "DR KIM SCHRIER FOR CONGRESS",
    "connected_org": "SWING LEFT",
-   "total": 1000.0
-  },
-  {
-   "committee_id": "C00913012",
-   "name": "DEMOCRATIC ACTION NETWORK",
-   "connected_org": "NONE",
-   "total": 1000.0
-  },
-  {
-   "committee_id": "C00085316",
-   "name": "THE CIGNA GROUP EMPLOYEE POLITICAL ACTION COMMITTEE",
-   "connected_org": "THE CIGNA GROUP",
    "total": 1000.0
   },
   {
@@ -1984,6 +1990,12 @@
    "total": 1000.0
   },
   {
+   "committee_id": "C00946822",
+   "name": "STOP KINGS",
+   "connected_org": "THE NO KINGS PAC",
+   "total": 1000.0
+  },
+  {
    "committee_id": "C00003160",
    "name": "NORTH AMERICA'S BUILDING TRADES UNIONS POLITICAL EDUCATIONAL FUND",
    "connected_org": "NORTH AMERICA'S BUILDING TRADES UNIONS POLITICAL EDUCATIONAL FUND",
@@ -2177,15 +2189,15 @@
   },
   {
    "type": "Corporate PACs",
-   "total": 251750.0
+   "total": 253250.0
   },
   {
    "type": "Leadership PACs (run by other politicians)",
-   "total": 230000.0
+   "total": 231000.0
   },
   {
    "type": "Other PACs",
-   "total": 208949.0
+   "total": 209949.0
   },
   {
    "type": "Membership group PACs",

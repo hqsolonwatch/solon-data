@@ -16,12 +16,6 @@
  },
  "pac_contributions": [
   {
-   "committee_id": "C00024521",
-   "name": "AMERICAN ASSOCIATION FOR JUSTICE POLITICAL ACTION COMMITTEE (AAJ PAC)",
-   "connected_org": "AMERICAN ASSOCIATION FOR JUSTICE (AAJ)",
-   "total": 20000.0
-  },
-  {
    "committee_id": "C00342907",
    "name": "MIDWEST REGION LABORERS' POLITICAL LEAGUE",
    "connected_org": "LABORERS' INTERNATIONAL UNION, MIDWEST REGION",
@@ -32,6 +26,12 @@
    "name": "JANE FONDA CLIMATE PAC",
    "connected_org": "KEEP THE 49TH CLIMATE ACTION FUND",
    "total": 20000.0
+  },
+  {
+   "committee_id": "C00024521",
+   "name": "AMERICAN ASSOCIATION FOR JUSTICE POLITICAL ACTION COMMITTEE (AAJ PAC)",
+   "connected_org": "AMERICAN ASSOCIATION FOR JUSTICE (AAJ)",
+   "total": 18500.0
   },
   {
    "committee_id": "C00685552",
@@ -142,6 +142,12 @@
    "total": 5000.0
   },
   {
+   "committee_id": "C00035451",
+   "name": "AIR LINE PILOTS ASSOCIATION PAC",
+   "connected_org": "AIR LINE PILOTS ASSOCIATION",
+   "total": 5000.0
+  },
+  {
    "committee_id": "C00911321",
    "name": "MD PAC",
    "connected_org": null,
@@ -163,12 +169,6 @@
    "committee_id": "C00004036",
    "name": "SEIU COPE (SERVICE EMPLOYEES INTERNATIONAL UNION COMMITTEE ON POLITICAL EDUCATION)",
    "connected_org": "SERVICE EMPLOYEES INTERNATIONAL UNION",
-   "total": 5000.0
-  },
-  {
-   "committee_id": "C00035451",
-   "name": "AIR LINE PILOTS ASSOCIATION PAC",
-   "connected_org": "AIR LINE PILOTS ASSOCIATION",
    "total": 5000.0
   },
   {
@@ -385,7 +385,7 @@
   },
   {
    "type": "Membership group PACs",
-   "total": 31750.0
+   "total": 30250.0
   },
   {
    "type": "Trade association PACs",

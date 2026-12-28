@@ -64,16 +64,16 @@
    "total": 10000.0
   },
   {
+   "committee_id": "C00024521",
+   "name": "AMERICAN ASSOCIATION FOR JUSTICE POLITICAL ACTION COMMITTEE (AAJ PAC)",
+   "connected_org": "AMERICAN ASSOCIATION FOR JUSTICE (AAJ)",
+   "total": 10000.0
+  },
+  {
    "committee_id": "C00007922",
    "name": "LABORERS' INTERNATIONAL UNION OF NORTH AMERICA (LIUNA) PAC",
    "connected_org": "LABORERS' INTERNATIONAL UNION OF NORTH AMERICA",
    "total": 9000.0
-  },
-  {
-   "committee_id": "C00024521",
-   "name": "AMERICAN ASSOCIATION FOR JUSTICE POLITICAL ACTION COMMITTEE (AAJ PAC)",
-   "connected_org": "AMERICAN ASSOCIATION FOR JUSTICE (AAJ)",
-   "total": 8500.0
   },
   {
    "committee_id": "C00011262",
@@ -100,15 +100,15 @@
    "total": 5000.0
   },
   {
-   "committee_id": "C00664318",
-   "name": "DEMOCRACY SUMMER LEADERSHIP PAC",
-   "connected_org": "RASKIN",
-   "total": 5000.0
-  },
-  {
    "committee_id": "C00007542",
    "name": "INTERNATIONAL ASSOCIATION OF SHEET METAL, AIR, RAIL AND TRANSPORTATION WORKERS POLITICAL ACTION LEAGUE",
    "connected_org": "INTERNATIONAL ASSOCIATION OF SHEET METAL, AIR, RAIL AND TRANSPORTATION WORKERS",
+   "total": 5000.0
+  },
+  {
+   "committee_id": "C00664318",
+   "name": "DEMOCRACY SUMMER LEADERSHIP PAC",
+   "connected_org": "RASKIN",
    "total": 5000.0
   },
   {
@@ -355,6 +355,12 @@
    "committee_id": "C00892752",
    "name": "JUNTOS PAC",
    "connected_org": "GALLEGO",
+   "total": 2500.0
+  },
+  {
+   "committee_id": "C00501163",
+   "name": "SEAWORLD PARKS & ENTERTAINMENT INC. PAC",
+   "connected_org": "SEAWORLD PARKS & ENTERTAINMENT INC.",
    "total": 2500.0
   },
   {
@@ -625,7 +631,7 @@
   },
   {
    "type": "Membership group PACs",
-   "total": 35000.0
+   "total": 36500.0
   },
   {
    "type": "Trade association PACs",
@@ -637,7 +643,7 @@
   },
   {
    "type": "Corporate PACs",
-   "total": -1000.0
+   "total": 1500.0
   }
  ],
  "outside_spending": {

@@ -100,6 +100,12 @@
    "total": 7500.0
   },
   {
+   "committee_id": "C00171330",
+   "name": "HOLLAND & KNIGHT COMMITTEE FOR EFFECTIVE GOVERNMENT",
+   "connected_org": "NONE",
+   "total": 7500.0
+  },
+  {
    "committee_id": "C00339499",
    "name": "PITNEY BOWES INC. POLITICAL ACTION COMMITTEE",
    "connected_org": "PITNEY BOWES INC.",
@@ -154,15 +160,15 @@
    "total": 5000.0
   },
   {
-   "committee_id": "C00228106",
-   "name": "PPL CORPORATION PEOPLE FOR GOOD GOVERNMENT",
-   "connected_org": "LG&E - KU POLITICAL ACTION COMMITTEE",
-   "total": 5000.0
-  },
-  {
    "committee_id": "C00034678",
    "name": "AMERICAN WATERWAYS OPERATORS-PAC",
    "connected_org": "THE AMERICAN WATERWAYS OPERATORS",
+   "total": 5000.0
+  },
+  {
+   "committee_id": "C00228106",
+   "name": "PPL CORPORATION PEOPLE FOR GOOD GOVERNMENT",
+   "connected_org": "LG&E - KU POLITICAL ACTION COMMITTEE",
    "total": 5000.0
   },
   {
@@ -172,21 +178,27 @@
    "total": 5000.0
   },
   {
-   "committee_id": "C00121368",
-   "name": "EXXON MOBIL CORPORATION POLITICAL ACTION COMMITTEE (EXXONMOBIL PAC)",
-   "connected_org": "EXXON MOBIL CORPORATION",
-   "total": 5000.0
-  },
-  {
    "committee_id": "C00416636",
    "name": "AUCTANE, INC. D/B/A SHIPSTATION GLOBAL PAC",
    "connected_org": "AUCTANE, INC. D/B/A SHIPSTATION GLOBAL",
    "total": 5000.0
   },
   {
+   "committee_id": "C00121368",
+   "name": "EXXON MOBIL CORPORATION POLITICAL ACTION COMMITTEE (EXXONMOBIL PAC)",
+   "connected_org": "EXXON MOBIL CORPORATION",
+   "total": 5000.0
+  },
+  {
    "committee_id": "C00536573",
    "name": "ABBVIE POLITICAL ACTION COMMITTEE",
    "connected_org": "ABBVIE",
+   "total": 5000.0
+  },
+  {
+   "committee_id": "C00502906",
+   "name": "META PLATFORMS, INC. PAC",
+   "connected_org": "META PLATFORMS, INC.",
    "total": 5000.0
   },
   {
@@ -244,12 +256,6 @@
    "total": 5000.0
   },
   {
-   "committee_id": "C00171330",
-   "name": "HOLLAND & KNIGHT COMMITTEE FOR EFFECTIVE GOVERNMENT",
-   "connected_org": "NONE",
-   "total": 5000.0
-  },
-  {
    "committee_id": "C00100404",
    "name": "UNITED POSTMASTERS AND MANAGERS OF AMERICA POLITICAL FUND",
    "connected_org": "NATIONAL ASSOCIATION OF POSTMASTERS OF THE UNITED STATES",
@@ -298,12 +304,6 @@
    "total": 5000.0
   },
   {
-   "committee_id": "C00623512",
-   "name": "IN THE ARENA PAC",
-   "connected_org": "TEAM HILL",
-   "total": 5000.0
-  },
-  {
    "committee_id": "C00383976",
    "name": "FRIENDS OF COMMUNITY ONCOLOGY PAC",
    "connected_org": "NONE",
@@ -319,6 +319,12 @@
    "committee_id": "C00351197",
    "name": "AMERICAN SOCIETY OF INTERVENTIONAL PAIN PHYSICIAN PAC",
    "connected_org": null,
+   "total": 5000.0
+  },
+  {
+   "committee_id": "C00623512",
+   "name": "IN THE ARENA PAC",
+   "connected_org": "TEAM HILL",
    "total": 5000.0
   },
   {
@@ -463,12 +469,6 @@
    "committee_id": "C00451153",
    "name": "GRIDIRON-PAC",
    "connected_org": "NONE",
-   "total": 2500.0
-  },
-  {
-   "committee_id": "C00502906",
-   "name": "META PLATFORMS, INC. PAC",
-   "connected_org": "META PLATFORMS, INC.",
    "total": 2500.0
   },
   {
@@ -796,15 +796,15 @@
    "total": 1000.0
   },
   {
-   "committee_id": "C00021295",
-   "name": "BRACEPAC",
-   "connected_org": "NONE",
-   "total": 1000.0
-  },
-  {
    "committee_id": "C00563841",
    "name": "CGB ENTERPRISES INC PAC (CGB PAC)",
    "connected_org": "CGB ENTERPRISES, INC.",
+   "total": 1000.0
+  },
+  {
+   "committee_id": "C00021295",
+   "name": "BRACEPAC",
+   "connected_org": "NONE",
    "total": 1000.0
   },
   {
@@ -880,12 +880,6 @@
    "total": 1000.0
   },
   {
-   "committee_id": "C00035675",
-   "name": "BRISTOL-MYERS SQUIBB COMPANY POLITICAL ACTION COMMITTEE",
-   "connected_org": "BRISTOL-MYERS SQUIBB COMPANY",
-   "total": 1000.0
-  },
-  {
    "committee_id": "C00430256",
    "name": "MOLINA HEALTHCARE, INC. PAC",
    "connected_org": "MOLINA HEALTHCARE INC",
@@ -952,6 +946,12 @@
    "total": 1000.0
   },
   {
+   "committee_id": "C00035675",
+   "name": "BRISTOL-MYERS SQUIBB COMPANY POLITICAL ACTION COMMITTEE",
+   "connected_org": "BRISTOL-MYERS SQUIBB COMPANY",
+   "total": 1000.0
+  },
+  {
    "committee_id": "C00254656",
    "name": "SUGAR CANE GROWERS COOPERATIVE OF FLORIDA (PAC)",
    "connected_org": "SUGAR CANE GROWERS COOPERATIVE OF FLORIDA (PAC)",
@@ -979,7 +979,7 @@
  "pac_by_type": [
   {
    "type": "Corporate PACs",
-   "total": 261500.0
+   "total": 264000.0
   },
   {
    "type": "Trade association PACs",
@@ -991,7 +991,7 @@
   },
   {
    "type": "Other PACs",
-   "total": 53425.0
+   "total": 55925.0
   },
   {
    "type": "Labor union PACs",

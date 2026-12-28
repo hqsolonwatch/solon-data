@@ -58,15 +58,15 @@
    "total": 10000.0
   },
   {
-   "committee_id": "C00889568",
-   "name": "COUPANG, INC. COMPANY PAC (COUPAC)",
-   "connected_org": "COUPANG, INC.",
-   "total": 10000.0
-  },
-  {
    "committee_id": "C00335091",
    "name": "TRANSPORTATION INTERMEDIARIES ASSOCIATION'S TIAPAC",
    "connected_org": "TRANSPORTATION INTERMEDIARIES ASSOCIATION",
+   "total": 10000.0
+  },
+  {
+   "committee_id": "C00889568",
+   "name": "COUPANG, INC. COMPANY PAC (COUPAC)",
+   "connected_org": "COUPANG, INC.",
    "total": 10000.0
   },
   {
@@ -166,15 +166,15 @@
    "total": 5000.0
   },
   {
-   "committee_id": "C00040394",
-   "name": "THE WILLIAMS COMPANIES, INC. POLITICAL ACTION COMMITTEE",
-   "connected_org": "THE WILLIAMS COMPANIES, INC.",
-   "total": 5000.0
-  },
-  {
    "committee_id": "C00341800",
    "name": "AIRPORTS COUNCIL INTERNATIONAL-NORTH AMERICA PAC",
    "connected_org": "AIRPORTS COUNCIL INTERNATIONAL-NORTH AMERICA",
+   "total": 5000.0
+  },
+  {
+   "committee_id": "C00040394",
+   "name": "THE WILLIAMS COMPANIES, INC. POLITICAL ACTION COMMITTEE",
+   "connected_org": "THE WILLIAMS COMPANIES, INC.",
    "total": 5000.0
   },
   {
@@ -214,15 +214,15 @@
    "total": 5000.0
   },
   {
-   "committee_id": "C00693002",
-   "name": "FOX CORPORATION POLITICAL ACTION COMMITTEE (FOX PAC)",
-   "connected_org": null,
-   "total": 5000.0
-  },
-  {
    "committee_id": "C00308478",
    "name": "USA RICE FEDERATION PAC",
    "connected_org": "USA RICE FEDERATION",
+   "total": 5000.0
+  },
+  {
+   "committee_id": "C00693002",
+   "name": "FOX CORPORATION POLITICAL ACTION COMMITTEE (FOX PAC)",
+   "connected_org": null,
    "total": 5000.0
   },
   {
@@ -256,15 +256,15 @@
    "total": 5000.0
   },
   {
-   "committee_id": "C00142711",
-   "name": "THE BOEING COMPANY PAC",
-   "connected_org": "THE BOEING COMPANY",
-   "total": 5000.0
-  },
-  {
    "committee_id": "C00240093",
    "name": "TEXAS RICE PRODUCERS' LEGISLATIVE GROUP POLITICAL ACTION COMMITTEE",
    "connected_org": null,
+   "total": 5000.0
+  },
+  {
+   "committee_id": "C00142711",
+   "name": "THE BOEING COMPANY PAC",
+   "connected_org": "THE BOEING COMPANY",
    "total": 5000.0
   },
   {
@@ -346,12 +346,6 @@
    "total": 5000.0
   },
   {
-   "committee_id": "C00623512",
-   "name": "IN THE ARENA PAC",
-   "connected_org": "TEAM HILL",
-   "total": 5000.0
-  },
-  {
    "committee_id": "C00571125",
    "name": "EMPOWER RETIREMENT LLC POLITICAL ACTION COMMITTEE ('EMPOWER PAC')",
    "connected_org": null,
@@ -391,6 +385,12 @@
    "committee_id": "C00680504",
    "name": "BROADCOM INC. POLITICAL ACTION COMMITTEE (BROADCOM PAC)",
    "connected_org": "BROADCOM INC.",
+   "total": 5000.0
+  },
+  {
+   "committee_id": "C00623512",
+   "name": "IN THE ARENA PAC",
+   "connected_org": "TEAM HILL",
    "total": 5000.0
   },
   {
@@ -598,15 +598,15 @@
    "total": 2500.0
   },
   {
-   "committee_id": "C00146605",
-   "name": "FARMERS' RICE COOPERATIVE FUND",
-   "connected_org": "FARMERS' RICE COOPERATIVE FUND",
-   "total": 2500.0
-  },
-  {
    "committee_id": "C00076810",
    "name": "GENERAL MOTORS COMPANY POLITICAL ACTION COMMITTEE (GM PAC)",
    "connected_org": "GENERAL MOTORS COMPANY",
+   "total": 2500.0
+  },
+  {
+   "committee_id": "C00146605",
+   "name": "FARMERS' RICE COOPERATIVE FUND",
+   "connected_org": "FARMERS' RICE COOPERATIVE FUND",
    "total": 2500.0
   },
   {
@@ -868,6 +868,12 @@
    "total": 1000.0
   },
   {
+   "committee_id": "C00377952",
+   "name": "CUMMINS INC. POLITICAL ACTION COMMITTEE (CIPAC)",
+   "connected_org": "CUMMINS INC.",
+   "total": 1000.0
+  },
+  {
    "committee_id": "C00450239",
    "name": "PREMIUM CIGAR ASSOCIATION POLITICAL ACTION COMMITTEE (PREMIUM CIGAR PAC)",
    "connected_org": "NONE",
@@ -907,7 +913,7 @@
  "pac_by_type": [
   {
    "type": "Corporate PACs",
-   "total": 372000.0
+   "total": 373000.0
   },
   {
    "type": "Trade association PACs",

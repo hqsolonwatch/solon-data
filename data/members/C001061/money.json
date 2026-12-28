@@ -292,6 +292,12 @@
    "total": 7500.0
   },
   {
+   "committee_id": "C00029504",
+   "name": "ENGINEERS POLITICAL EDUCATION COMMITTEE (EPEC)/INTERNATIONAL UNION OF OPERATING ENGINEERS",
+   "connected_org": "INTERNATIONAL UNION OF OPERATING ENGINEERS LOCAL 965 PEF",
+   "total": 7500.0
+  },
+  {
    "committee_id": "C00488882",
    "name": "U.S. BANCORP FEDERAL POLITICAL ACTION COMMITTEE",
    "connected_org": "U.S. BANCORP",
@@ -718,15 +724,15 @@
    "total": 3500.0
   },
   {
-   "committee_id": "C00789602",
-   "name": "SYLVAMO CORPORATION PAC",
-   "connected_org": "SYLVAMO CORPORATION",
-   "total": 3500.0
-  },
-  {
    "committee_id": "C00046474",
    "name": "FORD MOTOR COMPANY CIVIC ACTION FUND",
    "connected_org": "FORD MOTOR COMPANY",
+   "total": 3500.0
+  },
+  {
+   "committee_id": "C00789602",
+   "name": "SYLVAMO CORPORATION PAC",
+   "connected_org": "SYLVAMO CORPORATION",
    "total": 3500.0
   },
   {
@@ -868,15 +874,15 @@
    "total": 2500.0
   },
   {
-   "committee_id": "C00286807",
-   "name": "PROFESSIONAL AVIATION SAFETY SPECIALISTS PAC",
-   "connected_org": "PROFESSIONAL AVIATION SAFETY SPECIALISTS",
-   "total": 2500.0
-  },
-  {
    "committee_id": "C00589119",
    "name": "SYNCHRONY FINANCIAL EMPLOYEES POLITICAL ACTION COMMITTEE (SYNCPAC)",
    "connected_org": "SYNCHRONY FINANCIAL",
+   "total": 2500.0
+  },
+  {
+   "committee_id": "C00286807",
+   "name": "PROFESSIONAL AVIATION SAFETY SPECIALISTS PAC",
+   "connected_org": "PROFESSIONAL AVIATION SAFETY SPECIALISTS",
    "total": 2500.0
   },
   {
@@ -919,12 +925,6 @@
    "committee_id": "C00581785",
    "name": "SUSTAINABLE ENERGY AND ENVIRONMENT COALITION PAC (SEEC PAC)",
    "connected_org": null,
-   "total": 2500.0
-  },
-  {
-   "committee_id": "C00029504",
-   "name": "ENGINEERS POLITICAL EDUCATION COMMITTEE (EPEC)/INTERNATIONAL UNION OF OPERATING ENGINEERS",
-   "connected_org": "INTERNATIONAL UNION OF OPERATING ENGINEERS LOCAL 965 PEF",
    "total": 2500.0
   },
   {
@@ -1174,6 +1174,12 @@
    "total": 1500.0
   },
   {
+   "committee_id": "C00302166",
+   "name": "RADIAN GROUP, INC. POLITICAL ACTION COMMITTEE (RAD PAC)",
+   "connected_org": null,
+   "total": 1500.0
+  },
+  {
    "committee_id": "C00432757",
    "name": "NATIONAL ASSOCIATION OF DISABILITY REPRESENTATIVES PAC (NADR PAC)",
    "connected_org": "NATIONAL ASSOCIATION OF DISABILITY REPRESENTATIVES",
@@ -1234,15 +1240,15 @@
    "total": 1000.0
   },
   {
-   "committee_id": "C00411611",
-   "name": "SECURE PAC",
-   "connected_org": "THOMPSON",
-   "total": 1000.0
-  },
-  {
    "committee_id": "C00467837",
    "name": "EDPAC",
    "connected_org": null,
+   "total": 1000.0
+  },
+  {
+   "committee_id": "C00411611",
+   "name": "SECURE PAC",
+   "connected_org": "THOMPSON",
    "total": 1000.0
   },
   {
@@ -1537,7 +1543,7 @@
  "pac_by_type": [
   {
    "type": "Corporate PACs",
-   "total": 430500.0
+   "total": 432000.0
   },
   {
    "type": "Trade association PACs",
@@ -1545,7 +1551,7 @@
   },
   {
    "type": "Labor union PACs",
-   "total": 148000.0
+   "total": 153000.0
   },
   {
    "type": "Leadership PACs (run by other politicians)",

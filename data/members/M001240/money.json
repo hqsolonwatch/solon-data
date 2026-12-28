@@ -598,6 +598,12 @@
    "total": 2500.0
   },
   {
+   "committee_id": "C00400705",
+   "name": "PUBLIX SUPER MARKETS, INC. ASSOCIATES POLITICAL ACTION COMMITTEE",
+   "connected_org": "PUBLIX SUPER MARKETS, INC.",
+   "total": 2500.0
+  },
+  {
    "committee_id": "C00028787",
    "name": "NATIONAL CATTLEMEN'S BEEF ASSOCIATION POLITICAL ACTION COMMITTEE (NCBA-PAC)",
    "connected_org": "NATIONAL CATTLEMEN'S BEEF ASSOCIATION",
@@ -646,15 +652,15 @@
    "total": 2000.0
   },
   {
-   "committee_id": "C00652701",
-   "name": "VNA HOLDING INC. POLITICAL ACTION COMMITTEE (VG PAC)",
-   "connected_org": "VNA HOLDING INC.",
-   "total": 2000.0
-  },
-  {
    "committee_id": "C00068692",
    "name": "FEDEX CORPORATION POLITICAL ACTION COMMITTEE",
    "connected_org": "FEDEX CORPORATION",
+   "total": 2000.0
+  },
+  {
+   "committee_id": "C00652701",
+   "name": "VNA HOLDING INC. POLITICAL ACTION COMMITTEE (VG PAC)",
+   "connected_org": "VNA HOLDING INC.",
    "total": 2000.0
   },
   {
@@ -712,6 +718,12 @@
    "total": 2000.0
   },
   {
+   "committee_id": "C00053553",
+   "name": "NATIONAL RIFLE ASSOCIATION OF AMERICA POLITICAL VICTORY FUND",
+   "connected_org": null,
+   "total": 2000.0
+  },
+  {
    "committee_id": "C00588657",
    "name": "TEXANS FOR JODEY ARRINGTON",
    "connected_org": "ARRINGTON VICTORY COMMITTEE",
@@ -720,12 +732,6 @@
   {
    "committee_id": "C00816389",
    "name": "ELECTING REPUBLICANS INDIANA PAC",
-   "connected_org": null,
-   "total": 2000.0
-  },
-  {
-   "committee_id": "C00053553",
-   "name": "NATIONAL RIFLE ASSOCIATION OF AMERICA POLITICAL VICTORY FUND",
    "connected_org": null,
    "total": 2000.0
   },
@@ -952,15 +958,15 @@
    "total": 1000.0
   },
   {
-   "committee_id": "C00197228",
-   "name": "ELEVANCE HEALTH, INC. POLITICAL ACTION COMMITTEE (ELEVANCE HEALTH PAC)",
-   "connected_org": "ELEVANCE HEALTH, INC.",
-   "total": 1000.0
-  },
-  {
    "committee_id": "C00308478",
    "name": "USA RICE FEDERATION PAC",
    "connected_org": "USA RICE FEDERATION",
+   "total": 1000.0
+  },
+  {
+   "committee_id": "C00197228",
+   "name": "ELEVANCE HEALTH, INC. POLITICAL ACTION COMMITTEE (ELEVANCE HEALTH PAC)",
+   "connected_org": "ELEVANCE HEALTH, INC.",
    "total": 1000.0
   },
   {
@@ -1240,15 +1246,15 @@
    "total": 1000.0
   },
   {
-   "committee_id": "C00035675",
-   "name": "BRISTOL-MYERS SQUIBB COMPANY POLITICAL ACTION COMMITTEE",
-   "connected_org": "BRISTOL-MYERS SQUIBB COMPANY",
-   "total": 1000.0
-  },
-  {
    "committee_id": "C00147066",
    "name": "AMERICAN COUNCIL OF LIFE INSURERS POLITICAL ACTION COMMITTEE",
    "connected_org": "AMERICAN COUNCIL OF LIFE INSURERS",
+   "total": 1000.0
+  },
+  {
+   "committee_id": "C00544817",
+   "name": "STATE FARM MUTUAL AUTOMOBILE INSURANCE COMPANY FEDERAL POLITICAL ACTION COMMITTEE (STATE FARM FEDERAL PAC)",
+   "connected_org": "STATE FARM MUTUAL AUTOMOBILE INSURANCE COMPANY",
    "total": 1000.0
   },
   {
@@ -1282,12 +1288,6 @@
    "total": 1000.0
   },
   {
-   "committee_id": "C00544817",
-   "name": "STATE FARM MUTUAL AUTOMOBILE INSURANCE COMPANY FEDERAL POLITICAL ACTION COMMITTEE (STATE FARM FEDERAL PAC)",
-   "connected_org": "STATE FARM MUTUAL AUTOMOBILE INSURANCE COMPANY",
-   "total": 1000.0
-  },
-  {
    "committee_id": "C00536573",
    "name": "ABBVIE POLITICAL ACTION COMMITTEE",
    "connected_org": "ABBVIE",
@@ -1309,6 +1309,12 @@
    "committee_id": "C00034157",
    "name": "AFLAC POLITICAL ACTION COMMITTEE (AFLAC PAC)",
    "connected_org": null,
+   "total": 1000.0
+  },
+  {
+   "committee_id": "C00035675",
+   "name": "BRISTOL-MYERS SQUIBB COMPANY POLITICAL ACTION COMMITTEE",
+   "connected_org": "BRISTOL-MYERS SQUIBB COMPANY",
    "total": 1000.0
   },
   {
@@ -1339,7 +1345,7 @@
  "pac_by_type": [
   {
    "type": "Corporate PACs",
-   "total": 232000.0
+   "total": 234500.0
   },
   {
    "type": "Trade association PACs",

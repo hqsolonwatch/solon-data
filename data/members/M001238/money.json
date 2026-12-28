@@ -250,6 +250,12 @@
    "total": 5000.0
   },
   {
+   "committee_id": "C00029504",
+   "name": "ENGINEERS POLITICAL EDUCATION COMMITTEE (EPEC)/INTERNATIONAL UNION OF OPERATING ENGINEERS",
+   "connected_org": "INTERNATIONAL UNION OF OPERATING ENGINEERS LOCAL 965 PEF",
+   "total": 5000.0
+  },
+  {
    "committee_id": "C00002469",
    "name": "MACHINISTS NON PARTISAN POLITICAL LEAGUE OF THE INTERNATIONAL ASSOCIATION OF MACHINISTS & AEROSPACE WORKERS",
    "connected_org": "INTERNATIONAL ASSOCIATION OF MACHINISTS AND AEROSPACE WORKERS",
@@ -514,12 +520,6 @@
    "total": 2500.0
   },
   {
-   "committee_id": "C00029504",
-   "name": "ENGINEERS POLITICAL EDUCATION COMMITTEE (EPEC)/INTERNATIONAL UNION OF OPERATING ENGINEERS",
-   "connected_org": "INTERNATIONAL UNION OF OPERATING ENGINEERS LOCAL 965 PEF",
-   "total": 2500.0
-  },
-  {
    "committee_id": "C00032979",
    "name": "D.R.I.V.E. - DEM, REP, IND VOTER ED (THE PAC OF THE INT'L BRHD OF TEAMSTERS)",
    "connected_org": "INTERNATIONAL BROTHERHOOD OF TEAMSTERS",
@@ -562,6 +562,12 @@
    "total": 2500.0
   },
   {
+   "committee_id": "C00010983",
+   "name": "JOHNSON & JOHNSON POLITICAL ACTION COMMITTEE",
+   "connected_org": null,
+   "total": 2500.0
+  },
+  {
    "committee_id": "C00012245",
    "name": "UBS AMERICAS INC. POLITICAL ACTION COMMITTEE (UBS PAC)",
    "connected_org": "UBS AMERICAS INC.",
@@ -576,12 +582,6 @@
   {
    "committee_id": "C00337626",
    "name": "MORGAN STANLEY POLITICAL ACTION COMMITTEE",
-   "connected_org": null,
-   "total": 2500.0
-  },
-  {
-   "committee_id": "C00010983",
-   "name": "JOHNSON & JOHNSON POLITICAL ACTION COMMITTEE",
    "connected_org": null,
    "total": 2500.0
   },
@@ -832,15 +832,15 @@
    "total": 1000.0
   },
   {
-   "committee_id": "C00032698",
-   "name": "INDEPENDENT COMMUNITY BANKERS OF AMERICA POLITICAL ACTION COMMITTEE (ICBA PAC)",
-   "connected_org": "INDEPENDENT COMMUNITY BANKERS OF AMERICA",
-   "total": 1000.0
-  },
-  {
    "committee_id": "C00508770",
    "name": "NATIONAL GROCERS ASSOCIATION GROCERS POLITICAL ACTION COMMITTEE",
    "connected_org": "NATIONAL GROCERS ASSOCIATION",
+   "total": 1000.0
+  },
+  {
+   "committee_id": "C00032698",
+   "name": "INDEPENDENT COMMUNITY BANKERS OF AMERICA POLITICAL ACTION COMMITTEE (ICBA PAC)",
+   "connected_org": "INDEPENDENT COMMUNITY BANKERS OF AMERICA",
    "total": 1000.0
   },
   {
@@ -856,15 +856,15 @@
    "total": 1000.0
   },
   {
-   "committee_id": "C00084491",
-   "name": "INTERNATIONAL FRANCHISE ASSOCIATION FRANCHISING POLITICAL ACTION COMMITTEE INC",
-   "connected_org": null,
-   "total": 1000.0
-  },
-  {
    "committee_id": "C00589119",
    "name": "SYNCHRONY FINANCIAL EMPLOYEES POLITICAL ACTION COMMITTEE (SYNCPAC)",
    "connected_org": "SYNCHRONY FINANCIAL",
+   "total": 1000.0
+  },
+  {
+   "committee_id": "C00084491",
+   "name": "INTERNATIONAL FRANCHISE ASSOCIATION FRANCHISING POLITICAL ACTION COMMITTEE INC",
+   "connected_org": null,
    "total": 1000.0
   },
   {
@@ -1089,7 +1089,7 @@
   },
   {
    "type": "Labor union PACs",
-   "total": 78500.0
+   "total": 81000.0
   },
   {
    "type": "Other PACs",

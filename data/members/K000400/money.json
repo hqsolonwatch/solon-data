@@ -364,15 +364,15 @@
    "total": 2500.0
   },
   {
-   "committee_id": "C00636753",
-   "name": "ACADEMY OF RAIL LABOR ATTORNEYS POLITICAL ACTION COMMITTEE",
-   "connected_org": null,
-   "total": 2500.0
-  },
-  {
    "committee_id": "C00007542",
    "name": "INTERNATIONAL ASSOCIATION OF SHEET METAL, AIR, RAIL AND TRANSPORTATION WORKERS POLITICAL ACTION LEAGUE",
    "connected_org": "INTERNATIONAL ASSOCIATION OF SHEET METAL, AIR, RAIL AND TRANSPORTATION WORKERS",
+   "total": 2500.0
+  },
+  {
+   "committee_id": "C00636753",
+   "name": "ACADEMY OF RAIL LABOR ATTORNEYS POLITICAL ACTION COMMITTEE",
+   "connected_org": null,
    "total": 2500.0
   },
   {
@@ -550,15 +550,15 @@
    "total": 2000.0
   },
   {
-   "committee_id": "C00392464",
-   "name": "UNIVERSAL MUSIC GROUP EMPLOYEE ACTION FUND",
-   "connected_org": "UNIVERSAL MUSIC GROUP",
-   "total": 2000.0
-  },
-  {
    "committee_id": "C00462630",
    "name": "COVINGTON AND BURLING LLP PAC",
    "connected_org": null,
+   "total": 2000.0
+  },
+  {
+   "committee_id": "C00392464",
+   "name": "UNIVERSAL MUSIC GROUP EMPLOYEE ACTION FUND",
+   "connected_org": "UNIVERSAL MUSIC GROUP",
    "total": 2000.0
   },
   {
@@ -760,12 +760,6 @@
    "total": 1000.0
   },
   {
-   "committee_id": "C00894881",
-   "name": "DEMOCRATS WIN FUND",
-   "connected_org": "DEMOCRATS WIN FUND ACTION",
-   "total": 1000.0
-  },
-  {
    "committee_id": "C00384354",
    "name": "MICHIGAN SUGAR COMPANY GROWERS POLITICAL ACTION COMMITTEE",
    "connected_org": "MICHIGAN SUGAR COMPANY GROWERS ASSOCIATION",
@@ -775,6 +769,12 @@
    "committee_id": "C00164939",
    "name": "MINN-DAK FARMERS COOPERATIVE SUGAR PAC (MDSPAC)",
    "connected_org": "MINN-DAK FARMERS COOPERATIVE",
+   "total": 1000.0
+  },
+  {
+   "committee_id": "C00894881",
+   "name": "DEMOCRATS WIN FUND",
+   "connected_org": "DEMOCRATS WIN FUND ACTION",
    "total": 1000.0
   },
   {
@@ -865,6 +865,12 @@
    "committee_id": "C00085316",
    "name": "THE CIGNA GROUP EMPLOYEE POLITICAL ACTION COMMITTEE",
    "connected_org": "THE CIGNA GROUP",
+   "total": 1000.0
+  },
+  {
+   "committee_id": "C00502906",
+   "name": "META PLATFORMS, INC. PAC",
+   "connected_org": "META PLATFORMS, INC.",
    "total": 1000.0
   },
   {
@@ -971,7 +977,7 @@
   },
   {
    "type": "Corporate PACs",
-   "total": 146999.0
+   "total": 147999.0
   },
   {
    "type": "Trade association PACs",

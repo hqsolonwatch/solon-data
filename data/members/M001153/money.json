@@ -280,14 +280,14 @@
    "total": 3000.0
   },
   {
-   "committee_id": "C00512327",
-   "name": "NANA REGIONAL CORPORATION PAC (NANAPAC)",
+   "committee_id": "C00450916",
+   "name": "ASURION LLC POLITICAL ACTION COMMITTEE (ASURION PAC)",
    "connected_org": null,
    "total": 3000.0
   },
   {
-   "committee_id": "C00450916",
-   "name": "ASURION LLC POLITICAL ACTION COMMITTEE (ASURION PAC)",
+   "committee_id": "C00512327",
+   "name": "NANA REGIONAL CORPORATION PAC (NANAPAC)",
    "connected_org": null,
    "total": 3000.0
   },
@@ -556,15 +556,15 @@
    "total": 1500.0
   },
   {
-   "committee_id": "C00431072",
-   "name": "BAKER DONELSON BEARMAN CALDWELL & BERKOWITZ PC PAC",
-   "connected_org": null,
-   "total": 1500.0
-  },
-  {
    "committee_id": "C00345306",
    "name": "NATIONAL POSTAL MAIL HANDLERS UNION - DIVISION OF LABORERS' INT'L UNION OF NORTH AMERICA",
    "connected_org": "LABORERS' INTERNATIONAL UNION OF NORTH AMERICA",
+   "total": 1500.0
+  },
+  {
+   "committee_id": "C00431072",
+   "name": "BAKER DONELSON BEARMAN CALDWELL & BERKOWITZ PC PAC",
+   "connected_org": null,
    "total": 1500.0
   },
   {
@@ -640,15 +640,15 @@
    "total": 1000.0
   },
   {
-   "committee_id": "C00199547",
-   "name": "AMERICAN SOCIETY OF CONSULTANT PHARMACISTS POLITICAL ACTION COMMITTEE (ASCP PAC)",
-   "connected_org": "AMERICAN SOCIETY OF CONSULTANT PHARMACISTS POLITICAL ACTION COMMITTEE (ASCP PAC)",
-   "total": 1000.0
-  },
-  {
    "committee_id": "C00003251",
    "name": "NEA FUND FOR CHILDREN AND PUBLIC EDUCATION",
    "connected_org": "NATIONAL EDUCATION ASSOCIATION",
+   "total": 1000.0
+  },
+  {
+   "committee_id": "C00199547",
+   "name": "AMERICAN SOCIETY OF CONSULTANT PHARMACISTS POLITICAL ACTION COMMITTEE (ASCP PAC)",
+   "connected_org": "AMERICAN SOCIETY OF CONSULTANT PHARMACISTS POLITICAL ACTION COMMITTEE (ASCP PAC)",
    "total": 1000.0
   },
   {
@@ -706,6 +706,12 @@
    "total": 1000.0
   },
   {
+   "committee_id": "C00874297",
+   "name": "CLEANCAPITAL HOLDINGS LLC PAC",
+   "connected_org": null,
+   "total": 1000.0
+  },
+  {
    "committee_id": "C00104901",
    "name": "AKIN GUMP STRAUSS HAUER & FELD LLP CIVIC ACTION COMMITTEE (AKA AKIN GUMP PAC)",
    "connected_org": "NONE",
@@ -715,12 +721,6 @@
    "committee_id": "C00141218",
    "name": "EXELON CORPORATION POLITICAL ACTION COMMITTEE",
    "connected_org": "EXELON CORPORATION",
-   "total": 1000.0
-  },
-  {
-   "committee_id": "C00874297",
-   "name": "CLEANCAPITAL HOLDINGS LLC PAC",
-   "connected_org": null,
    "total": 1000.0
   },
   {
@@ -802,15 +802,15 @@
    "total": 1000.0
   },
   {
-   "committee_id": "C00008748",
-   "name": "SEMPRA ENERGY EMPLOYEES POLITICAL ACTION COMMITTEE- FEDERAL",
-   "connected_org": null,
-   "total": 1000.0
-  },
-  {
    "committee_id": "C00206136",
    "name": "AMEREN CORPORATION FEDERAL POLITICAL ACTION COMMITTEE (AMEREN FEDPAC)",
    "connected_org": "AMEREN CORPORATION",
+   "total": 1000.0
+  },
+  {
+   "committee_id": "C00008748",
+   "name": "SEMPRA ENERGY EMPLOYEES POLITICAL ACTION COMMITTEE- FEDERAL",
+   "connected_org": null,
    "total": 1000.0
   },
   {
@@ -880,14 +880,14 @@
    "total": 1000.0
   },
   {
-   "committee_id": "C00577155",
-   "name": "APEX CLEAN ENERGY INC PAC",
+   "committee_id": "C00835637",
+   "name": "AREVON ENERGY INC. POLITICAL ACTION COMMITTEE",
    "connected_org": null,
    "total": 1000.0
   },
   {
-   "committee_id": "C00835637",
-   "name": "AREVON ENERGY INC. POLITICAL ACTION COMMITTEE",
+   "committee_id": "C00577155",
+   "name": "APEX CLEAN ENERGY INC PAC",
    "connected_org": null,
    "total": 1000.0
   },
@@ -937,6 +937,12 @@
    "committee_id": "C00718056",
    "name": "TENABLE, INC. POLITICAL ACTION COMMITTEE (TENABLE PAC)",
    "connected_org": "TENABLE, INC.",
+   "total": 1000.0
+  },
+  {
+   "committee_id": "C00377952",
+   "name": "CUMMINS INC. POLITICAL ACTION COMMITTEE (CIPAC)",
+   "connected_org": "CUMMINS INC.",
    "total": 1000.0
   },
   {
@@ -1015,7 +1021,7 @@
  "pac_by_type": [
   {
    "type": "Corporate PACs",
-   "total": 224500.0
+   "total": 225500.0
   },
   {
    "type": "Trade association PACs",

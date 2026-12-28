@@ -46,15 +46,21 @@
    "total": 10000.0
   },
   {
+   "committee_id": "C00030718",
+   "name": "NATIONAL ASSOCIATION OF REALTORS POLITICAL ACTION COMMITTEE",
+   "connected_org": "NATIONAL ASSOCIATION OF REALTORS",
+   "total": 10000.0
+  },
+  {
    "committee_id": "C00540146",
    "name": "FIRST IN FREEDOM PAC",
    "connected_org": null,
    "total": 10000.0
   },
   {
-   "committee_id": "C00030718",
-   "name": "NATIONAL ASSOCIATION OF REALTORS POLITICAL ACTION COMMITTEE",
-   "connected_org": "NATIONAL ASSOCIATION OF REALTORS",
+   "committee_id": "C00075820",
+   "name": "NRCC",
+   "connected_org": "COLE COMBINED COMMITTEE",
    "total": 10000.0
   },
   {
@@ -85,12 +91,6 @@
    "committee_id": "C00526715",
    "name": "GREATER TOMORROW POLITICAL ACTION COMMITTEE",
    "connected_org": null,
-   "total": 10000.0
-  },
-  {
-   "committee_id": "C00075820",
-   "name": "NRCC",
-   "connected_org": "COLE COMBINED COMMITTEE",
    "total": 10000.0
   },
   {
@@ -130,12 +130,6 @@
    "total": 10000.0
   },
   {
-   "committee_id": "C00524314",
-   "name": "AMERICA'S FIRST PAC",
-   "connected_org": "WITTMAN",
-   "total": 10000.0
-  },
-  {
    "committee_id": "C00028787",
    "name": "NATIONAL CATTLEMEN'S BEEF ASSOCIATION POLITICAL ACTION COMMITTEE (NCBA-PAC)",
    "connected_org": "NATIONAL CATTLEMEN'S BEEF ASSOCIATION",
@@ -145,6 +139,12 @@
    "committee_id": "C00022343",
    "name": "INDEPENDENT INSURANCE AGENTS & BROKERS OF AMERICA, INC. POLITICAL ACTION COMMITTEE (INSURPAC)",
    "connected_org": "INDEPENDENT INSURANCE AGENTS & BROKERS OF AMERICA, INC.",
+   "total": 10000.0
+  },
+  {
+   "committee_id": "C00524314",
+   "name": "AMERICA'S FIRST PAC",
+   "connected_org": "WITTMAN",
    "total": 10000.0
   },
   {
@@ -454,15 +454,15 @@
    "total": 5000.0
   },
   {
-   "committee_id": "C00592089",
-   "name": "ELECTING MAJORITY MAKING EFFECTIVE REPUBLICANS PAC",
-   "connected_org": "EMMER VICTORY COMMITTEE",
-   "total": 5000.0
-  },
-  {
    "committee_id": "C00749481",
    "name": "RAPTOR PAC",
    "connected_org": "PFLUGER VICTORY FUND",
+   "total": 5000.0
+  },
+  {
+   "committee_id": "C00592089",
+   "name": "ELECTING MAJORITY MAKING EFFECTIVE REPUBLICANS PAC",
+   "connected_org": "EMMER VICTORY COMMITTEE",
    "total": 5000.0
   },
   {
@@ -730,6 +730,12 @@
    "total": 4000.0
   },
   {
+   "committee_id": "C00394957",
+   "name": "SCALISE FOR CONGRESS",
+   "connected_org": "SCALISE LEADERSHIP FUND",
+   "total": 4000.0
+  },
+  {
    "committee_id": "C00812586",
    "name": "FIRST IN TEXAS PAC",
    "connected_org": null,
@@ -787,12 +793,6 @@
    "committee_id": "C00078451",
    "name": "GENERAL DYNAMICS CORPORATION POLITICAL ACTION COMMITTEE (GENERAL DYNAMICS EMPLOYEE PAC)",
    "connected_org": "GENERAL DYNAMICS CORPORATION",
-   "total": 4000.0
-  },
-  {
-   "committee_id": "C00394957",
-   "name": "SCALISE FOR CONGRESS",
-   "connected_org": "SCALISE LEADERSHIP FUND",
    "total": 4000.0
   },
   {
@@ -1594,12 +1594,6 @@
    "total": 1000.0
   },
   {
-   "committee_id": "C00831560",
-   "name": "ENDEAVOR PAC",
-   "connected_org": "SMILEY VICTORY FUND",
-   "total": 1000.0
-  },
-  {
    "committee_id": "C00099945",
    "name": "WEC ENERGY GROUP POLITICAL ACTION COMMITTEE",
    "connected_org": "WEC ENERGY GROUP, INC.",
@@ -1609,6 +1603,12 @@
    "committee_id": "C00683334",
    "name": "DOCUMENT STORAGE SYSTEMS, INC. (DSS PAC)",
    "connected_org": "DOCUMENT STORAGE SYSTEMS, INC.",
+   "total": 1000.0
+  },
+  {
+   "committee_id": "C00831560",
+   "name": "ENDEAVOR PAC",
+   "connected_org": "SMILEY VICTORY FUND",
    "total": 1000.0
   },
   {

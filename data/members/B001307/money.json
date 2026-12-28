@@ -310,15 +310,15 @@
    "total": 2000.0
   },
   {
-   "committee_id": "C00758813",
-   "name": "MNM PAC",
-   "connected_org": "FISCHBACH",
-   "total": 2000.0
-  },
-  {
    "committee_id": "C00385039",
    "name": "NUTRIEN AG SOLUTIONS EMPLOYEE CITIZENSHIP FUND POLITICAL ACTION COMMITTEE  ('NUTRIEN CITIZENSHIP FUND PAC')",
    "connected_org": "NUTRIEN AG SOLUTIONS",
+   "total": 2000.0
+  },
+  {
+   "committee_id": "C00758813",
+   "name": "MNM PAC",
+   "connected_org": "FISCHBACH",
    "total": 2000.0
   },
   {
@@ -442,15 +442,15 @@
    "total": 1000.0
   },
   {
-   "committee_id": "C00001388",
-   "name": "DAIRY FARMERS OF AMERICA, INC. POLITICAL ACTION COMMITTEE; AKA DFA-PAC",
-   "connected_org": "DAIRY FARMERS OF AMERICA, INC.",
-   "total": 1000.0
-  },
-  {
    "committee_id": "C00480863",
    "name": "NATIONAL SHOOTING SPORTS FOUNDATION, INC. POLITICAL ACTION COMMITTEE (NSSF PAC)",
    "connected_org": "NATIONAL SHOOTING SPORTS FOUNDATION, INC.",
+   "total": 1000.0
+  },
+  {
+   "committee_id": "C00001388",
+   "name": "DAIRY FARMERS OF AMERICA, INC. POLITICAL ACTION COMMITTEE; AKA DFA-PAC",
+   "connected_org": "DAIRY FARMERS OF AMERICA, INC.",
    "total": 1000.0
   },
   {
@@ -538,6 +538,12 @@
    "total": 1000.0
   },
   {
+   "committee_id": "C00325324",
+   "name": "NATIONAL MILK PRODUCERS FEDERATION PAC (NMPF PAC)",
+   "connected_org": "NATIONAL MILK PRODUCERS FEDERATION",
+   "total": 1000.0
+  },
+  {
    "committee_id": "C00243659",
    "name": "HY-VEE INC EMPLOYEES' POLITICAL ACTION COMMITTEE",
    "connected_org": null,
@@ -591,7 +597,7 @@
   },
   {
    "type": "Membership group PACs",
-   "total": 37494.0
+   "total": 38494.0
   },
   {
    "type": "Leadership PACs (run by other politicians)",

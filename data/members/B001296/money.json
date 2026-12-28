@@ -562,15 +562,15 @@
    "total": 5000.0
   },
   {
-   "committee_id": "C00303024",
-   "name": "LOCKHEED MARTIN CORPORATION EMPLOYEES' POLITICAL ACTION COMMITTEE",
-   "connected_org": "LOCKHEED MARTIN CORPORATION",
-   "total": 5000.0
-  },
-  {
    "committee_id": "C00162818",
    "name": "INTERNATIONAL BROTHERHOOD OF ELECTRICAL WORKERS LOCAL 98 COMMITTEE ON POLITICAL EDUCATION",
    "connected_org": "LOCAL 98 IBEW",
+   "total": 5000.0
+  },
+  {
+   "committee_id": "C00303024",
+   "name": "LOCKHEED MARTIN CORPORATION EMPLOYEES' POLITICAL ACTION COMMITTEE",
+   "connected_org": "LOCKHEED MARTIN CORPORATION",
    "total": 5000.0
   },
   {
@@ -856,15 +856,15 @@
    "total": 3500.0
   },
   {
-   "committee_id": "C00245548",
-   "name": "NATIONAL MARINE MANUFACTURERS ASSOCIATION AND MARINE RETAILERS ASSOCIATION BOAT PAC",
-   "connected_org": "NATIONAL MARINE MANUFACTURERS ASSOCIATION",
-   "total": 3500.0
-  },
-  {
    "committee_id": "C00109017",
    "name": "AT&T INC. EMPLOYEE FEDERAL POLITICAL ACTION COMMITTEE (AT&T EMPLOYEE FEDERAL PAC)",
    "connected_org": "AT&T INC.",
+   "total": 3500.0
+  },
+  {
+   "committee_id": "C00245548",
+   "name": "NATIONAL MARINE MANUFACTURERS ASSOCIATION AND MARINE RETAILERS ASSOCIATION BOAT PAC",
+   "connected_org": "NATIONAL MARINE MANUFACTURERS ASSOCIATION",
    "total": 3500.0
   },
   {
@@ -1510,15 +1510,15 @@
    "total": 1000.0
   },
   {
-   "committee_id": "C00105338",
-   "name": "FOLEY & LARDNER POLITICAL FUND, INC.",
-   "connected_org": "NONE",
-   "total": 1000.0
-  },
-  {
    "committee_id": "C00344697",
    "name": "LANGEVIN FOR CONGRESS",
    "connected_org": "OCEAN STATE POLITICAL ACTION COMMITTEE",
+   "total": 1000.0
+  },
+  {
+   "committee_id": "C00105338",
+   "name": "FOLEY & LARDNER POLITICAL FUND, INC.",
+   "connected_org": "NONE",
    "total": 1000.0
   },
   {
@@ -1534,15 +1534,15 @@
    "total": 1000.0
   },
   {
-   "committee_id": "C00402107",
-   "name": "CUNA MUTUAL HOLDING COMPANY POLITICAL ACTION COMMITTEE/TRUSTAGE PAC",
-   "connected_org": "CUNA MUTUAL HOLDING COMPANY",
-   "total": 1000.0
-  },
-  {
    "committee_id": "C00508770",
    "name": "NATIONAL GROCERS ASSOCIATION GROCERS POLITICAL ACTION COMMITTEE",
    "connected_org": "NATIONAL GROCERS ASSOCIATION",
+   "total": 1000.0
+  },
+  {
+   "committee_id": "C00402107",
+   "name": "CUNA MUTUAL HOLDING COMPANY POLITICAL ACTION COMMITTEE/TRUSTAGE PAC",
+   "connected_org": "CUNA MUTUAL HOLDING COMPANY",
    "total": 1000.0
   },
   {
@@ -1558,15 +1558,15 @@
    "total": 1000.0
   },
   {
-   "committee_id": "C00320432",
-   "name": "IRISH AMERICAN DEMOCRATS",
-   "connected_org": "NONE",
-   "total": 1000.0
-  },
-  {
    "committee_id": "C00344234",
    "name": "PAC TO THE FUTURE",
    "connected_org": "PELOSI",
+   "total": 1000.0
+  },
+  {
+   "committee_id": "C00320432",
+   "name": "IRISH AMERICAN DEMOCRATS",
+   "connected_org": "NONE",
    "total": 1000.0
   },
   {
@@ -1756,6 +1756,12 @@
    "total": 1000.0
   },
   {
+   "committee_id": "C00377952",
+   "name": "CUMMINS INC. POLITICAL ACTION COMMITTEE (CIPAC)",
+   "connected_org": "CUMMINS INC.",
+   "total": 1000.0
+  },
+  {
    "committee_id": "C00442020",
    "name": "ENVIRONMENT AMERICA INC. VOTER ACTION (ABBV. 'ENVIRONMENT AMERICA VOTER ACTION')",
    "connected_org": "ENVIRONMENT AMERICA, INC.",
@@ -1885,7 +1891,7 @@
  "pac_by_type": [
   {
    "type": "Corporate PACs",
-   "total": 492086.0
+   "total": 493086.0
   },
   {
    "type": "Trade association PACs",

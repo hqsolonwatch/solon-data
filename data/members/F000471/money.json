@@ -112,15 +112,15 @@
    "total": 10000.0
   },
   {
-   "committee_id": "C00830208",
-   "name": "GE HEALTHCARE TECHNOLOGIES INC. PAC",
-   "connected_org": "GE HEALTHCARE TECHNOLOGIES INC.",
-   "total": 10000.0
-  },
-  {
    "committee_id": "C00038604",
    "name": "AMERICAN FINANCIAL SERVICES ASSOCIATION PAC",
    "connected_org": "AMERICAN FINANCIAL SERVICES ASSOCIATION",
+   "total": 10000.0
+  },
+  {
+   "committee_id": "C00830208",
+   "name": "GE HEALTHCARE TECHNOLOGIES INC. PAC",
+   "connected_org": "GE HEALTHCARE TECHNOLOGIES INC.",
    "total": 10000.0
   },
   {
@@ -310,15 +310,15 @@
    "total": 7500.0
   },
   {
-   "committee_id": "C00130773",
-   "name": "NATIONAL MULTIFAMILY HOUSING COUNCIL AND REAL ESTATE TECHNOLOGY AND TRANSFORMATION CENTER POLITICAL ACTION COMMITTEE (NMHC PAC)",
-   "connected_org": "NATIONAL MULTIFAMILY HOUSING COUNCIL",
-   "total": 7000.0
-  },
-  {
    "committee_id": "C00040535",
    "name": "AMERICAN EXPRESS COMPANY POLITICAL ACTION COMMITTEE (AXPPAC)",
    "connected_org": "AMERICAN EXPRESS COMPANY",
+   "total": 7000.0
+  },
+  {
+   "committee_id": "C00130773",
+   "name": "NATIONAL MULTIFAMILY HOUSING COUNCIL AND REAL ESTATE TECHNOLOGY AND TRANSFORMATION CENTER POLITICAL ACTION COMMITTEE (NMHC PAC)",
+   "connected_org": "NATIONAL MULTIFAMILY HOUSING COUNCIL",
    "total": 7000.0
   },
   {
@@ -598,15 +598,15 @@
    "total": 5000.0
   },
   {
-   "committee_id": "C00592089",
-   "name": "ELECTING MAJORITY MAKING EFFECTIVE REPUBLICANS PAC",
-   "connected_org": "EMMER VICTORY COMMITTEE",
-   "total": 5000.0
-  },
-  {
    "committee_id": "C00236489",
    "name": "KOCH, INC. POLITICAL ACTION COMMITTEE (KOCHPAC)",
    "connected_org": "KOCH, INC.",
+   "total": 5000.0
+  },
+  {
+   "committee_id": "C00592089",
+   "name": "ELECTING MAJORITY MAKING EFFECTIVE REPUBLICANS PAC",
+   "connected_org": "EMMER VICTORY COMMITTEE",
    "total": 5000.0
   },
   {
@@ -775,6 +775,12 @@
    "committee_id": "C00410274",
    "name": "MASTERCARD INTERNATIONAL INC. EMPLOYEE PAC (MASTERCARD PAC) OR (MASTERCARD EMPLOYEE PAC)",
    "connected_org": "MASTERCARD INTERNATIONAL INC.",
+   "total": 3000.0
+  },
+  {
+   "committee_id": "C00502906",
+   "name": "META PLATFORMS, INC. PAC",
+   "connected_org": "META PLATFORMS, INC.",
    "total": 3000.0
   },
   {
@@ -1024,6 +1030,12 @@
    "total": 2000.0
   },
   {
+   "committee_id": "C00681437",
+   "name": "HSBC TECHNOLOGY AND SERVICES USA INC. FEDERAL PAC (HSBC FEDERAL PAC)",
+   "connected_org": null,
+   "total": 2000.0
+  },
+  {
    "committee_id": "C00556431",
    "name": "ASSOCIATION OF AMERICAN PUBLISHERS PAC (AAP PAC)",
    "connected_org": null,
@@ -1162,12 +1174,6 @@
    "total": 1000.0
   },
   {
-   "committee_id": "C00502906",
-   "name": "META PLATFORMS, INC. PAC",
-   "connected_org": "META PLATFORMS, INC.",
-   "total": 1000.0
-  },
-  {
    "committee_id": "C00491951",
    "name": "NOMURA HOLDING AMERICA INC. POLITICAL ACTION COMMITTEE (NOMURAPAC)",
    "connected_org": "NOMURA HOLDING AMERICA INC.",
@@ -1294,12 +1300,6 @@
    "total": 1000.0
   },
   {
-   "committee_id": "C00681437",
-   "name": "HSBC TECHNOLOGY AND SERVICES USA INC. FEDERAL PAC (HSBC FEDERAL PAC)",
-   "connected_org": null,
-   "total": 1000.0
-  },
-  {
    "committee_id": "C00411173",
    "name": "COMMERCIAL REAL ESTATE FINANCE COUNCIL PAC",
    "connected_org": "COMMERCIAL REAL ESTATE FINANCE COUNCIL",
@@ -1390,12 +1390,6 @@
    "total": 1000.0
   },
   {
-   "committee_id": "C00197228",
-   "name": "ELEVANCE HEALTH, INC. POLITICAL ACTION COMMITTEE (ELEVANCE HEALTH PAC)",
-   "connected_org": "ELEVANCE HEALTH, INC.",
-   "total": 1000.0
-  },
-  {
    "committee_id": "C00823351",
    "name": "REPUBLICANS UNITED TO DEFEND YOU PAC",
    "connected_org": "YAKYM",
@@ -1468,6 +1462,12 @@
    "total": 1000.0
   },
   {
+   "committee_id": "C00197228",
+   "name": "ELEVANCE HEALTH, INC. POLITICAL ACTION COMMITTEE (ELEVANCE HEALTH PAC)",
+   "connected_org": "ELEVANCE HEALTH, INC.",
+   "total": 1000.0
+  },
+  {
    "committee_id": "C00459453",
    "name": "MARINETTE MARINE CORPORATION PAC FINCUSA PAC",
    "connected_org": "MARINETTE MARINE CORPORATION",
@@ -1495,7 +1495,7 @@
  "pac_by_type": [
   {
    "type": "Corporate PACs",
-   "total": 497500.0
+   "total": 500500.0
   },
   {
    "type": "Trade association PACs",

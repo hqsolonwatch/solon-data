@@ -370,6 +370,12 @@
    "total": 3500.0
   },
   {
+   "committee_id": "C00122101",
+   "name": "SAFARI CLUB INTERNATIONAL PAC (SCI-PAC)",
+   "connected_org": "SAFARI CLUB INTERNATIONAL",
+   "total": 3500.0
+  },
+  {
    "committee_id": "C00326389",
    "name": "AMALGAMATED SUGAR COMPANY POLITICAL ACTION COMMITTEE",
    "connected_org": "AMALGAMATED SUGAR COMPANY",
@@ -532,12 +538,6 @@
    "total": 2500.0
   },
   {
-   "committee_id": "C00122101",
-   "name": "SAFARI CLUB INTERNATIONAL PAC (SCI-PAC)",
-   "connected_org": "SAFARI CLUB INTERNATIONAL",
-   "total": 2500.0
-  },
-  {
    "committee_id": "C00631051",
    "name": "ABRAHAM LINCOLN PAC",
    "connected_org": null,
@@ -580,15 +580,15 @@
    "total": 2000.0
   },
   {
-   "committee_id": "C00588657",
-   "name": "TEXANS FOR JODEY ARRINGTON",
-   "connected_org": "ARRINGTON VICTORY COMMITTEE",
-   "total": 2000.0
-  },
-  {
    "committee_id": "C00053553",
    "name": "NATIONAL RIFLE ASSOCIATION OF AMERICA POLITICAL VICTORY FUND",
    "connected_org": null,
+   "total": 2000.0
+  },
+  {
+   "committee_id": "C00588657",
+   "name": "TEXANS FOR JODEY ARRINGTON",
+   "connected_org": "ARRINGTON VICTORY COMMITTEE",
    "total": 2000.0
   },
   {
@@ -733,12 +733,6 @@
    "committee_id": "C00676544",
    "name": "STARKEY PAC",
    "connected_org": "NONE",
-   "total": 1500.0
-  },
-  {
-   "committee_id": "C00226548",
-   "name": "VISTRA EMPLOYEE POLITICAL ACTION COMMITTEE OF VISTRA CORP.",
-   "connected_org": "VISTRA CORP.",
    "total": 1500.0
   },
   {
@@ -1024,6 +1018,12 @@
    "total": 0.0
   },
   {
+   "committee_id": "C00226548",
+   "name": "VISTRA EMPLOYEE POLITICAL ACTION COMMITTEE OF VISTRA CORP.",
+   "connected_org": "VISTRA CORP.",
+   "total": 0.0
+  },
+  {
    "committee_id": "C00493270",
    "name": "HEIDELBERG MATERIALS US, INC. POLITICAL ACTION COMMITTEE",
    "connected_org": "HEIDELBERG MATERIALS US, INC.",
@@ -1045,7 +1045,7 @@
  "pac_by_type": [
   {
    "type": "Corporate PACs",
-   "total": 246750.0
+   "total": 245250.0
   },
   {
    "type": "Leadership PACs (run by other politicians)",
@@ -1057,7 +1057,7 @@
   },
   {
    "type": "Membership group PACs",
-   "total": 75380.0
+   "total": 76380.0
   },
   {
    "type": "Other candidates’ campaigns",

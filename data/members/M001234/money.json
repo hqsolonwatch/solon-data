@@ -172,6 +172,12 @@
    "total": 5000.0
   },
   {
+   "committee_id": "C00029504",
+   "name": "ENGINEERS POLITICAL EDUCATION COMMITTEE (EPEC)/INTERNATIONAL UNION OF OPERATING ENGINEERS",
+   "connected_org": "INTERNATIONAL UNION OF OPERATING ENGINEERS LOCAL 965 PEF",
+   "total": 5000.0
+  },
+  {
    "committee_id": "C00027342",
    "name": "INTERNATIONAL BROTHERHOOD OF ELECTRICAL WORKERS POLITICAL ACTION COMMITTEE",
    "connected_org": "INTERNATIONAL BROTHERHOOD OF ELECTRICAL WORKERS",
@@ -310,12 +316,6 @@
    "total": 2500.0
   },
   {
-   "committee_id": "C00029504",
-   "name": "ENGINEERS POLITICAL EDUCATION COMMITTEE (EPEC)/INTERNATIONAL UNION OF OPERATING ENGINEERS",
-   "connected_org": "INTERNATIONAL UNION OF OPERATING ENGINEERS LOCAL 965 PEF",
-   "total": 2500.0
-  },
-  {
    "committee_id": "C00024968",
    "name": "AMERICAN OPTOMETRIC ASSOCIATION POLITICAL ACTION COMMITTEE",
    "connected_org": "AMERICAN OPTOMETRIC ASSOCIATION",
@@ -325,6 +325,12 @@
    "committee_id": "C00785014",
    "name": "CONQUERING CANCER PAC",
    "connected_org": "NONE",
+   "total": 2500.0
+  },
+  {
+   "committee_id": "C00475665",
+   "name": "GROWTH ENERGY PAC",
+   "connected_org": null,
    "total": 2500.0
   },
   {
@@ -523,19 +529,19 @@
  "pac_by_type": [
   {
    "type": "Labor union PACs",
-   "total": 82500.0
+   "total": 85000.0
   },
   {
    "type": "Membership group PACs",
    "total": 77050.0
   },
   {
-   "type": "Other PACs",
-   "total": 62000.0
+   "type": "Trade association PACs",
+   "total": 63500.0
   },
   {
-   "type": "Trade association PACs",
-   "total": 61000.0
+   "type": "Other PACs",
+   "total": 62000.0
   },
   {
    "type": "Leadership PACs (run by other politicians)",

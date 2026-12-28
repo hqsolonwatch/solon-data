@@ -154,6 +154,12 @@
    "total": 3000.0
   },
   {
+   "committee_id": "C00377952",
+   "name": "CUMMINS INC. POLITICAL ACTION COMMITTEE (CIPAC)",
+   "connected_org": "CUMMINS INC.",
+   "total": 3000.0
+  },
+  {
    "committee_id": "C00243659",
    "name": "HY-VEE INC EMPLOYEES' POLITICAL ACTION COMMITTEE",
    "connected_org": null,
@@ -172,15 +178,15 @@
    "total": 2500.0
   },
   {
-   "committee_id": "C00421230",
-   "name": "AIRBUS AMERICAS, INC. POLITICAL ACTION COMMITTEE",
-   "connected_org": "AIRBUS AMERICAS, INC.",
-   "total": 2500.0
-  },
-  {
    "committee_id": "C00777458",
    "name": "DARLING INGREDIENTS INC POLITICAL ACTION COMMITTEE (DARPAC)",
    "connected_org": "DARLING INGREDIENTS INC.",
+   "total": 2500.0
+  },
+  {
+   "committee_id": "C00421230",
+   "name": "AIRBUS AMERICAS, INC. POLITICAL ACTION COMMITTEE",
+   "connected_org": "AIRBUS AMERICAS, INC.",
    "total": 2500.0
   },
   {
@@ -484,6 +490,12 @@
    "total": 1000.0
   },
   {
+   "committee_id": "C00861161",
+   "name": "GE VERNOVA INC. POLITICAL ACTION COMMITTEE",
+   "connected_org": null,
+   "total": 1000.0
+  },
+  {
    "committee_id": "C00241380",
    "name": "ARENTFOX SCHIFF CIVIC PARTICIPATION FUND (AFSPAC)",
    "connected_org": "NONE",
@@ -547,7 +559,7 @@
  "pac_by_type": [
   {
    "type": "Corporate PACs",
-   "total": 125800.0
+   "total": 129800.0
   },
   {
    "type": "Labor union PACs",

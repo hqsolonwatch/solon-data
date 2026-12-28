@@ -100,21 +100,27 @@
    "total": 10000.0
   },
   {
-   "committee_id": "C00546234",
-   "name": "LEIDOS INC. POLITICAL ACTION COMMITTEE",
-   "connected_org": "LEIDOS, INC.",
-   "total": 10000.0
-  },
-  {
    "committee_id": "C00238725",
    "name": "NATIONAL AIR TRAFFIC CONTROLLERS ASSOCIATION PAC",
    "connected_org": "NATIONAL AIR TRAFFIC CONTROLLERS ASSOCIATION",
    "total": 10000.0
   },
   {
+   "committee_id": "C00546234",
+   "name": "LEIDOS INC. POLITICAL ACTION COMMITTEE",
+   "connected_org": "LEIDOS, INC.",
+   "total": 10000.0
+  },
+  {
    "committee_id": "C00215285",
    "name": "GENERAL ATOMICS POLITICAL ACTION COMMITTEE",
    "connected_org": "GENERAL ATOMICS",
+   "total": 10000.0
+  },
+  {
+   "committee_id": "C00096156",
+   "name": "HONEYWELL INTERNATIONAL INC. TECHNOLOGIES PUBLIC AFFAIRS COUNCIL (HONPAC)",
+   "connected_org": "HONEYWELL INTERNATIONAL INC.",
    "total": 10000.0
   },
   {
@@ -154,12 +160,6 @@
    "total": 10000.0
   },
   {
-   "committee_id": "C00088591",
-   "name": "EMPLOYEES OF NORTHROP GRUMMAN CORPORATION PAC",
-   "connected_org": "NORTHROP GRUMMAN CORPORATION",
-   "total": 10000.0
-  },
-  {
    "committee_id": "C00496307",
    "name": "MARATHON PETROLEUM CORPORATION EMPLOYEES POLITICAL ACTION COMMITTEE (MPAC)",
    "connected_org": "MARATHON PETROLEUM CORPORATION",
@@ -172,6 +172,12 @@
    "total": 10000.0
   },
   {
+   "committee_id": "C00088591",
+   "name": "EMPLOYEES OF NORTHROP GRUMMAN CORPORATION PAC",
+   "connected_org": "NORTHROP GRUMMAN CORPORATION",
+   "total": 10000.0
+  },
+  {
    "committee_id": "C00486928",
    "name": "ALZHEIMERS IMPACT MOVEMENT POLITICAL ACTION COMMITTEE",
    "connected_org": "ALZHEIMER'S IMPACT MOVEMENT",
@@ -181,12 +187,6 @@
    "committee_id": "C00370015",
    "name": "NELNET INC PAC (NELNET PAC)",
    "connected_org": "NELNET, INC.",
-   "total": 10000.0
-  },
-  {
-   "committee_id": "C00096156",
-   "name": "HONEYWELL INTERNATIONAL INC. TECHNOLOGIES PUBLIC AFFAIRS COUNCIL (HONPAC)",
-   "connected_org": "HONEYWELL INTERNATIONAL INC.",
    "total": 10000.0
   },
   {
@@ -262,9 +262,9 @@
    "total": 10000.0
   },
   {
-   "committee_id": "C00411116",
-   "name": "SPACE EXPLORATION TECHNOLOGIES CORP. PAC",
-   "connected_org": "SPACE EXPLORATION TECHNOLOGIES CORP.",
+   "committee_id": "C00097568",
+   "name": "EMPLOYEES OF RTX CORPORATION POLITICAL ACTION COMMITTEE",
+   "connected_org": "RTX CORPORATION",
    "total": 10000.0
   },
   {
@@ -274,21 +274,21 @@
    "total": 10000.0
   },
   {
-   "committee_id": "C00097568",
-   "name": "EMPLOYEES OF RTX CORPORATION POLITICAL ACTION COMMITTEE",
-   "connected_org": "RTX CORPORATION",
-   "total": 10000.0
-  },
-  {
-   "committee_id": "C00100321",
-   "name": "L3HARRIS TECHNOLOGIES, INC. PAC",
-   "connected_org": "L3HARRIS TECHNOLOGIES, INC.",
+   "committee_id": "C00411116",
+   "name": "SPACE EXPLORATION TECHNOLOGIES CORP. PAC",
+   "connected_org": "SPACE EXPLORATION TECHNOLOGIES CORP.",
    "total": 10000.0
   },
   {
    "committee_id": "C00144766",
    "name": "NATIONAL BEER WHOLESALERS ASSOCIATION POLITICAL ACTION COMMITTEE",
    "connected_org": "NATIONAL BEER WHOLESALERS ASSOCIATION",
+   "total": 10000.0
+  },
+  {
+   "committee_id": "C00100321",
+   "name": "L3HARRIS TECHNOLOGIES, INC. PAC",
+   "connected_org": "L3HARRIS TECHNOLOGIES, INC.",
    "total": 10000.0
   },
   {
@@ -1312,6 +1312,12 @@
    "total": 3500.0
   },
   {
+   "committee_id": "C00226548",
+   "name": "VISTRA EMPLOYEE POLITICAL ACTION COMMITTEE OF VISTRA CORP.",
+   "connected_org": "VISTRA CORP.",
+   "total": 3500.0
+  },
+  {
    "committee_id": "C00081547",
    "name": "DTE ENERGY COMPANY POLITICAL ACTION COMMITTEE",
    "connected_org": "DTE ENERGY CO.",
@@ -1321,12 +1327,6 @@
    "committee_id": "C00132092",
    "name": "ALLIANT ENERGY CORPORATION EMPLOYEE'S POLITICAL ACTION COMM",
    "connected_org": "NONE",
-   "total": 3500.0
-  },
-  {
-   "committee_id": "C00226548",
-   "name": "VISTRA EMPLOYEE POLITICAL ACTION COMMITTEE OF VISTRA CORP.",
-   "connected_org": "VISTRA CORP.",
    "total": 3500.0
   },
   {
@@ -1852,12 +1852,6 @@
    "total": 2000.0
   },
   {
-   "committee_id": "C00075473",
-   "name": "CMS ENERGY CORPORATION EMPLOYEES FOR BETTER GOVERNMENT- FEDERAL",
-   "connected_org": "CMS ENERGY CORPORATION",
-   "total": 2000.0
-  },
-  {
    "committee_id": "C00206136",
    "name": "AMEREN CORPORATION FEDERAL POLITICAL ACTION COMMITTEE (AMEREN FEDPAC)",
    "connected_org": "AMEREN CORPORATION",
@@ -1867,6 +1861,12 @@
    "committee_id": "C00384602",
    "name": "AMERICAN SOCIETY FOR RADIATION ONCOLOGY PAC (''ASTRO-PAC'')",
    "connected_org": null,
+   "total": 2000.0
+  },
+  {
+   "committee_id": "C00075473",
+   "name": "CMS ENERGY CORPORATION EMPLOYEES FOR BETTER GOVERNMENT- FEDERAL",
+   "connected_org": "CMS ENERGY CORPORATION",
    "total": 2000.0
   },
   {
@@ -2002,6 +2002,12 @@
    "total": 2000.0
   },
   {
+   "committee_id": "C00473652",
+   "name": "NOSSAMAN LLP POLITICAL ACTION COMMITTEE (NOSSAMAN PAC)",
+   "connected_org": null,
+   "total": 2000.0
+  },
+  {
    "committee_id": "C00895235",
    "name": "SOLSTICE ADVANCED MATERIALS INC. POLITICAL ACTION COMMITTEE",
    "connected_org": null,
@@ -2026,15 +2032,15 @@
    "total": 2000.0
   },
   {
-   "committee_id": "C00150797",
-   "name": "BLANK  ROME PAC",
-   "connected_org": "NONE",
-   "total": 1500.0
-  },
-  {
    "committee_id": "C00563015",
    "name": "AMERICAN SUNTANNING ASSOCIATION PAC",
    "connected_org": "AMERICAN SUNTANNING ASOCIATION",
+   "total": 1500.0
+  },
+  {
+   "committee_id": "C00150797",
+   "name": "BLANK  ROME PAC",
+   "connected_org": "NONE",
    "total": 1500.0
   },
   {
@@ -2128,14 +2134,14 @@
    "total": 1000.0
   },
   {
-   "committee_id": "C00842096",
-   "name": "VOYAGER SPACE PAC (VOYAGER PAC)",
+   "committee_id": "C00272153",
+   "name": "AMERICAN VICTORY COMMITTEE",
    "connected_org": null,
    "total": 1000.0
   },
   {
-   "committee_id": "C00272153",
-   "name": "AMERICAN VICTORY COMMITTEE",
+   "committee_id": "C00842096",
+   "name": "VOYAGER SPACE PAC (VOYAGER PAC)",
    "connected_org": null,
    "total": 1000.0
   },
@@ -2176,15 +2182,15 @@
    "total": 1000.0
   },
   {
-   "committee_id": "C00127779",
-   "name": "PRUDENTIAL FINANCIAL INC. FEDERAL POLITICAL ACTION COMMITTEE (AKA - PRUDENTIAL FEDERAL PAC)",
-   "connected_org": "PRUDENTIAL FINANCIAL, INC.",
-   "total": 1000.0
-  },
-  {
    "committee_id": "C00462630",
    "name": "COVINGTON AND BURLING LLP PAC",
    "connected_org": null,
+   "total": 1000.0
+  },
+  {
+   "committee_id": "C00127779",
+   "name": "PRUDENTIAL FINANCIAL INC. FEDERAL POLITICAL ACTION COMMITTEE (AKA - PRUDENTIAL FEDERAL PAC)",
+   "connected_org": "PRUDENTIAL FINANCIAL, INC.",
    "total": 1000.0
   },
   {
@@ -2317,12 +2323,6 @@
    "committee_id": "C00132456",
    "name": "PROFESSIONAL SERVICES COUNCIL POLITICAL ACTION COMMITTEE",
    "connected_org": "PROFESSIONAL SERVICES COUNCIL",
-   "total": 1000.0
-  },
-  {
-   "committee_id": "C00473652",
-   "name": "NOSSAMAN LLP POLITICAL ACTION COMMITTEE (NOSSAMAN PAC)",
-   "connected_org": null,
    "total": 1000.0
   },
   {
@@ -2487,7 +2487,7 @@
   },
   {
    "type": "Other PACs",
-   "total": 180750.0
+   "total": 181750.0
   },
   {
    "type": "Membership group PACs",

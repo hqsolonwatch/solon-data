@@ -52,15 +52,15 @@
    "total": 10000.0
   },
   {
-   "committee_id": "C00046474",
-   "name": "FORD MOTOR COMPANY CIVIC ACTION FUND",
-   "connected_org": "FORD MOTOR COMPANY",
-   "total": 10000.0
-  },
-  {
    "committee_id": "C00035451",
    "name": "AIR LINE PILOTS ASSOCIATION PAC",
    "connected_org": "AIR LINE PILOTS ASSOCIATION",
+   "total": 10000.0
+  },
+  {
+   "committee_id": "C00046474",
+   "name": "FORD MOTOR COMPANY CIVIC ACTION FUND",
+   "connected_org": "FORD MOTOR COMPANY",
    "total": 10000.0
   },
   {
@@ -73,12 +73,6 @@
    "committee_id": "C00007542",
    "name": "INTERNATIONAL ASSOCIATION OF SHEET METAL, AIR, RAIL AND TRANSPORTATION WORKERS POLITICAL ACTION LEAGUE",
    "connected_org": "INTERNATIONAL ASSOCIATION OF SHEET METAL, AIR, RAIL AND TRANSPORTATION WORKERS",
-   "total": 10000.0
-  },
-  {
-   "committee_id": "C00779538",
-   "name": "UNITED WHOLESALE MORTGAGE PAC (UWM PAC)",
-   "connected_org": "UNITED WHOLESALE MORTGAGE",
    "total": 10000.0
   },
   {
@@ -136,15 +130,21 @@
    "total": 5000.0
   },
   {
-   "committee_id": "C00346353",
-   "name": "CRH AMERICAS, INC. PAC",
-   "connected_org": "CRH AMERICAS, INC.",
+   "committee_id": "C00797670",
+   "name": "AMERICAN ISRAEL PUBLIC AFFAIRS COMMITTEE POLITICAL ACTION COMMITTEE",
+   "connected_org": null,
    "total": 5000.0
   },
   {
-   "committee_id": "C00093054",
-   "name": "WALMART INC. PAC FOR RESPONSIBLE GOVERNMENT",
-   "connected_org": "WALMART INC.",
+   "committee_id": "C00007880",
+   "name": "AMERICA'S CREDIT UNIONS PAC",
+   "connected_org": "AMERICA'S CREDIT UNIONS",
+   "total": 5000.0
+  },
+  {
+   "committee_id": "C00346353",
+   "name": "CRH AMERICAS, INC. PAC",
+   "connected_org": "CRH AMERICAS, INC.",
    "total": 5000.0
   },
   {
@@ -154,9 +154,9 @@
    "total": 5000.0
   },
   {
-   "committee_id": "C00007880",
-   "name": "AMERICA'S CREDIT UNIONS PAC",
-   "connected_org": "AMERICA'S CREDIT UNIONS",
+   "committee_id": "C00093054",
+   "name": "WALMART INC. PAC FOR RESPONSIBLE GOVERNMENT",
+   "connected_org": "WALMART INC.",
    "total": 5000.0
   },
   {
@@ -181,12 +181,6 @@
    "committee_id": "C00388827",
    "name": "ROCKET LIMITED PARTNERSHIP PAC (ROCKET PAC)",
    "connected_org": "ROCKET LIMITED PARTNERSHIP",
-   "total": 5000.0
-  },
-  {
-   "committee_id": "C00797670",
-   "name": "AMERICAN ISRAEL PUBLIC AFFAIRS COMMITTEE POLITICAL ACTION COMMITTEE",
-   "connected_org": null,
    "total": 5000.0
   },
   {
@@ -274,6 +268,12 @@
    "total": 5000.0
   },
   {
+   "committee_id": "C00779538",
+   "name": "UNITED WHOLESALE MORTGAGE PAC (UWM PAC)",
+   "connected_org": "UNITED WHOLESALE MORTGAGE",
+   "total": 5000.0
+  },
+  {
    "committee_id": "C00541169",
    "name": "NATIONAL ASSOCIATION OF MANUFACTURERS PAC (NAM-PAC)",
    "connected_org": "NATIONAL ASSOCIATION OF MANUFACTURERS",
@@ -286,12 +286,6 @@
    "total": 5000.0
   },
   {
-   "committee_id": "C00431361",
-   "name": "TEACHERS INSURANCE ANNUITY ASSOCIATION OF AMERICA PAC (TIAA PAC)",
-   "connected_org": null,
-   "total": 5000.0
-  },
-  {
    "committee_id": "C00085316",
    "name": "THE CIGNA GROUP EMPLOYEE POLITICAL ACTION COMMITTEE",
    "connected_org": "THE CIGNA GROUP",
@@ -301,6 +295,12 @@
    "committee_id": "C00140061",
    "name": "NATIONAL EMERGENCY MEDICINE POLITICAL ACTION COMMITTEE / AMERICAN COLLEGE OF EMERGENCY PHYSICIANS",
    "connected_org": "AMERICAN COLLEGE OF EMERGENCY PHYSICIANS",
+   "total": 5000.0
+  },
+  {
+   "committee_id": "C00431361",
+   "name": "TEACHERS INSURANCE ANNUITY ASSOCIATION OF AMERICA PAC (TIAA PAC)",
+   "connected_org": null,
    "total": 5000.0
   },
   {
@@ -442,15 +442,15 @@
    "total": 2500.0
   },
   {
-   "committee_id": "C00060087",
-   "name": "STANLEY BLACK & DECKER, INC. POLITICAL ACTION COMMITTEE",
-   "connected_org": "STANLEY BLACK & DECKER, INC.",
-   "total": 2500.0
-  },
-  {
    "committee_id": "C00764233",
    "name": "DEFEND THE VOTE",
    "connected_org": "DEFEND THE VOTE LEADERSHIP FUND",
+   "total": 2500.0
+  },
+  {
+   "committee_id": "C00060087",
+   "name": "STANLEY BLACK & DECKER, INC. POLITICAL ACTION COMMITTEE",
+   "connected_org": "STANLEY BLACK & DECKER, INC.",
    "total": 2500.0
   },
   {
@@ -484,15 +484,15 @@
    "total": 2500.0
   },
   {
-   "committee_id": "C00084871",
-   "name": "CELANESE CORPORATION POLITICAL ACTION COMMITTEE",
-   "connected_org": "CELANESE CORPORATION",
-   "total": 2500.0
-  },
-  {
    "committee_id": "C00022343",
    "name": "INDEPENDENT INSURANCE AGENTS & BROKERS OF AMERICA, INC. POLITICAL ACTION COMMITTEE (INSURPAC)",
    "connected_org": "INDEPENDENT INSURANCE AGENTS & BROKERS OF AMERICA, INC.",
+   "total": 2500.0
+  },
+  {
+   "committee_id": "C00084871",
+   "name": "CELANESE CORPORATION POLITICAL ACTION COMMITTEE",
+   "connected_org": "CELANESE CORPORATION",
    "total": 2500.0
   },
   {
@@ -700,12 +700,6 @@
    "total": 1000.0
   },
   {
-   "committee_id": "C00361758",
-   "name": "T-MOBILE US, INC.  POLITICAL ACTION COMMITTEE (T-PAC)",
-   "connected_org": "T-MOBILE US, INC.  POLITICAL ACTION COMMITTEE (T-PAC)",
-   "total": 1000.0
-  },
-  {
    "committee_id": "C00029348",
    "name": "AMERICAN FOREST & PAPER ASSOCIATION POLITICAL ACTION COMMITTEE",
    "connected_org": null,
@@ -715,6 +709,12 @@
    "committee_id": "C00034405",
    "name": "INTERNATIONAL PAPER POLITICAL ACTION COMMITTEE (IP-PAC)",
    "connected_org": "INTERNATIONAL PAPER",
+   "total": 1000.0
+  },
+  {
+   "committee_id": "C00361758",
+   "name": "T-MOBILE US, INC.  POLITICAL ACTION COMMITTEE (T-PAC)",
+   "connected_org": "T-MOBILE US, INC.  POLITICAL ACTION COMMITTEE (T-PAC)",
    "total": 1000.0
   },
   {
@@ -796,15 +796,15 @@
    "total": 1000.0
   },
   {
-   "committee_id": "C00343137",
-   "name": "POLITICAL ACTION COMMITTEE OF THE AMERICAN ASSOCIATION OF ORTHOPAEDIC SURGEONS--PAC OF AAOS",
-   "connected_org": "AMERICAN ASSOCIATION OF ORTHOPAEDIC SURGEONS",
-   "total": 1000.0
-  },
-  {
    "committee_id": "C00431858",
    "name": "STEPTOE LLP POLITICAL ACTION COMMITTEE",
    "connected_org": "NONE",
+   "total": 1000.0
+  },
+  {
+   "committee_id": "C00343137",
+   "name": "POLITICAL ACTION COMMITTEE OF THE AMERICAN ASSOCIATION OF ORTHOPAEDIC SURGEONS--PAC OF AAOS",
+   "connected_org": "AMERICAN ASSOCIATION OF ORTHOPAEDIC SURGEONS",
    "total": 1000.0
   },
   {
@@ -947,7 +947,7 @@
   },
   {
    "type": "Corporate PACs",
-   "total": 237000.0
+   "total": 232000.0
   },
   {
    "type": "Trade association PACs",

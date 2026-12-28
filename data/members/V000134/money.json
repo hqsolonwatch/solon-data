@@ -40,15 +40,15 @@
    "total": 10000.0
   },
   {
-   "committee_id": "C00255877",
-   "name": "THE OPTIONS CLEARING CORPORATION PAC",
-   "connected_org": "THE OPTIONS CLEARING CORPORATION",
-   "total": 10000.0
-  },
-  {
    "committee_id": "C00199711",
    "name": "HEALTH CARE SERVICE CORPORATION EMPLOYEES' POLITICAL ACTION COMMITTEE",
    "connected_org": "HEALTH CARE SERVICE CORPORATION",
+   "total": 10000.0
+  },
+  {
+   "committee_id": "C00255877",
+   "name": "THE OPTIONS CLEARING CORPORATION PAC",
+   "connected_org": "THE OPTIONS CLEARING CORPORATION",
    "total": 10000.0
   },
   {
@@ -142,15 +142,15 @@
    "total": 10000.0
   },
   {
-   "committee_id": "C00110338",
-   "name": "AMERICAN CRYSTAL SUGAR COMPANY POLITICAL ACTION COMMITTEE",
-   "connected_org": "AMERICAN CRYSTAL SUGAR COMPAY",
-   "total": 10000.0
-  },
-  {
    "committee_id": "C00109546",
    "name": "VALERO ENERGY CORPORATION POLITICAL ACTION COMMITTEE",
    "connected_org": "VALERO ENERGY CORPORATION",
+   "total": 10000.0
+  },
+  {
+   "committee_id": "C00110338",
+   "name": "AMERICAN CRYSTAL SUGAR COMPANY POLITICAL ACTION COMMITTEE",
+   "connected_org": "AMERICAN CRYSTAL SUGAR COMPAY",
    "total": 10000.0
   },
   {
@@ -508,15 +508,15 @@
    "total": 5000.0
   },
   {
-   "committee_id": "C00336743",
-   "name": "ASIAN AMERICAN HOTEL OWNERS ASSOCIATION PAC (AAHOA PAC)",
-   "connected_org": "ASIAN AMERICAN HOTEL OWNERS ASSOCIATION",
-   "total": 5000.0
-  },
-  {
    "committee_id": "C00485979",
    "name": "COGNIZANT TECHNOLOGY SOLUTIONS CORPORATION POLITICAL ACTION COMMITTEE (COGNIZANT PAC)",
    "connected_org": "COGNIZANT TECHNOLOGY SOLUTIONS CORPORATION",
+   "total": 5000.0
+  },
+  {
+   "committee_id": "C00336743",
+   "name": "ASIAN AMERICAN HOTEL OWNERS ASSOCIATION PAC (AAHOA PAC)",
+   "connected_org": "ASIAN AMERICAN HOTEL OWNERS ASSOCIATION",
    "total": 5000.0
   },
   {
@@ -940,15 +940,15 @@
    "total": 3500.0
   },
   {
-   "committee_id": "C00382424",
-   "name": "AMERICAN COLLEGE OF SURGEONS PROFESSIONAL ASSOCIATION PAC",
-   "connected_org": "AMERICAN COLLEGE OF SURGEONS PROFESSIONAL ASSOCIATION",
-   "total": 3500.0
-  },
-  {
    "committee_id": "C00109991",
    "name": "SMALL BUSINESS INVESTOR ALLIANCE PAC",
    "connected_org": null,
+   "total": 3500.0
+  },
+  {
+   "committee_id": "C00382424",
+   "name": "AMERICAN COLLEGE OF SURGEONS PROFESSIONAL ASSOCIATION PAC",
+   "connected_org": "AMERICAN COLLEGE OF SURGEONS PROFESSIONAL ASSOCIATION",
    "total": 3500.0
   },
   {
@@ -1027,6 +1027,12 @@
    "committee_id": "C00546234",
    "name": "LEIDOS INC. POLITICAL ACTION COMMITTEE",
    "connected_org": "LEIDOS, INC.",
+   "total": 3000.0
+  },
+  {
+   "committee_id": "C00300178",
+   "name": "WELLS FARGO AND COMPANY EMPLOYEES GOOD GOVERNMENT FEDERAL FUND II",
+   "connected_org": "WELLS FARGO AND COMPANY",
    "total": 3000.0
   },
   {
@@ -1126,15 +1132,15 @@
    "total": 2500.0
   },
   {
-   "committee_id": "C00366559",
-   "name": "NRG ENERGY INC POLITICAL ACTION COMMITTEE",
-   "connected_org": "NRG ENERGY, INC.",
-   "total": 2500.0
-  },
-  {
    "committee_id": "C00577155",
    "name": "APEX CLEAN ENERGY INC PAC",
    "connected_org": null,
+   "total": 2500.0
+  },
+  {
+   "committee_id": "C00366559",
+   "name": "NRG ENERGY INC POLITICAL ACTION COMMITTEE",
+   "connected_org": "NRG ENERGY, INC.",
    "total": 2500.0
   },
   {
@@ -1426,12 +1432,6 @@
    "total": 2000.0
   },
   {
-   "committee_id": "C00300178",
-   "name": "WELLS FARGO AND COMPANY EMPLOYEES GOOD GOVERNMENT FEDERAL FUND II",
-   "connected_org": "WELLS FARGO AND COMPANY",
-   "total": 2000.0
-  },
-  {
    "committee_id": "C00066472",
    "name": "AMERICAN PROPERTY CASUALTY INSURANCE ASSOCIATION POLITICAL ACTION COMMITTEE (INSURING AMERICA PAC)",
    "connected_org": "AMERICAN PROPERTY CASUALTY INSURANCE ASSOCIATION",
@@ -1690,15 +1690,15 @@
    "total": 1000.0
   },
   {
-   "committee_id": "C00254847",
-   "name": "WESTERN PEANUT GROWERS ASSOCIATION, INC. POLITICAL ACTION COMMITTEE",
-   "connected_org": null,
-   "total": 1000.0
-  },
-  {
    "committee_id": "C00565614",
    "name": "CONCRETE REINFORCING STEEL INSTITUTE PAC (REBAR PAC)",
    "connected_org": "CONCRETE REINFORCING STEEL INSTITUTE",
+   "total": 1000.0
+  },
+  {
+   "committee_id": "C00254847",
+   "name": "WESTERN PEANUT GROWERS ASSOCIATION, INC. POLITICAL ACTION COMMITTEE",
+   "connected_org": null,
    "total": 1000.0
   },
   {
@@ -2002,12 +2002,6 @@
    "total": 1000.0
   },
   {
-   "committee_id": "C00035675",
-   "name": "BRISTOL-MYERS SQUIBB COMPANY POLITICAL ACTION COMMITTEE",
-   "connected_org": "BRISTOL-MYERS SQUIBB COMPANY",
-   "total": 1000.0
-  },
-  {
    "committee_id": "C00388777",
    "name": "SAMMONS ENTERPRISES INC. POLITICAL ACTION COMMITTEE",
    "connected_org": "SAMMONS ENTERPRISES, INC.",
@@ -2104,6 +2098,12 @@
    "total": 1000.0
   },
   {
+   "committee_id": "C00035675",
+   "name": "BRISTOL-MYERS SQUIBB COMPANY POLITICAL ACTION COMMITTEE",
+   "connected_org": "BRISTOL-MYERS SQUIBB COMPANY",
+   "total": 1000.0
+  },
+  {
    "committee_id": "C00151340",
    "name": "DLA PIPER LLP (US) POLITICAL ACTION COMMITTEE (DLA PIPER PAC)",
    "connected_org": null,
@@ -2149,7 +2149,7 @@
  "pac_by_type": [
   {
    "type": "Corporate PACs",
-   "total": 678000.0
+   "total": 679000.0
   },
   {
    "type": "Trade association PACs",

@@ -292,6 +292,12 @@
    "total": 5000.0
   },
   {
+   "committee_id": "C00073056",
+   "name": "MASTERS, MATES AND PILOTS POLITICAL CONTRIBUTION FUND",
+   "connected_org": "MASTERS, MATES AND PILOTS POLITICAL CONTRIBUTION FUND",
+   "total": 5000.0
+  },
+  {
    "committee_id": "C00173153",
    "name": "AMERICAN ASSOCIATION OF NURSE ANESTHETISTS SEPARATE SEGREGATED FUND (CRNA-PAC)",
    "connected_org": "AMERICAN ASSOCIATION OF NURSE ANESTHETISTS",
@@ -397,6 +403,12 @@
    "committee_id": "C00363879",
    "name": "ENTERGY CORPORATION EMPLOYEE POLITICAL ACTION COMMITTEE (ENPAC)",
    "connected_org": "ENTERGY CORPORATION",
+   "total": 5000.0
+  },
+  {
+   "committee_id": "C00004325",
+   "name": "SEAFARERS POLITICAL ACTIVITY DONATION - SEAFARERS INTERNATIONAL UNION OF NA-AGLIW",
+   "connected_org": "SEAFARERS INTERNATIONAL UNION OF NA-AGLIW",
    "total": 5000.0
   },
   {
@@ -658,12 +670,6 @@
    "total": 2500.0
   },
   {
-   "committee_id": "C00073056",
-   "name": "MASTERS, MATES AND PILOTS POLITICAL CONTRIBUTION FUND",
-   "connected_org": "MASTERS, MATES AND PILOTS POLITICAL CONTRIBUTION FUND",
-   "total": 2500.0
-  },
-  {
    "committee_id": "C00017525",
    "name": "AMERICAN NURSES ASSOCIATION PAC",
    "connected_org": "AMERICAN NURSES ASSOCIATION",
@@ -688,15 +694,15 @@
    "total": 2500.0
   },
   {
-   "committee_id": "C00002881",
-   "name": "TRUCKING POLITICAL ACTION COMMITTEE OF THE AMERICAN TRUCKING ASSOCIATIONS INC.",
-   "connected_org": "AMERICAN TRUCKING ASSOCIATIONS INC.",
-   "total": 2500.0
-  },
-  {
    "committee_id": "C00022343",
    "name": "INDEPENDENT INSURANCE AGENTS & BROKERS OF AMERICA, INC. POLITICAL ACTION COMMITTEE (INSURPAC)",
    "connected_org": "INDEPENDENT INSURANCE AGENTS & BROKERS OF AMERICA, INC.",
+   "total": 2500.0
+  },
+  {
+   "committee_id": "C00002881",
+   "name": "TRUCKING POLITICAL ACTION COMMITTEE OF THE AMERICAN TRUCKING ASSOCIATIONS INC.",
+   "connected_org": "AMERICAN TRUCKING ASSOCIATIONS INC.",
    "total": 2500.0
   },
   {
@@ -724,15 +730,15 @@
    "total": 2500.0
   },
   {
-   "committee_id": "C00100404",
-   "name": "UNITED POSTMASTERS AND MANAGERS OF AMERICA POLITICAL FUND",
-   "connected_org": "NATIONAL ASSOCIATION OF POSTMASTERS OF THE UNITED STATES",
-   "total": 2500.0
-  },
-  {
    "committee_id": "C00085316",
    "name": "THE CIGNA GROUP EMPLOYEE POLITICAL ACTION COMMITTEE",
    "connected_org": "THE CIGNA GROUP",
+   "total": 2500.0
+  },
+  {
+   "committee_id": "C00100404",
+   "name": "UNITED POSTMASTERS AND MANAGERS OF AMERICA POLITICAL FUND",
+   "connected_org": "NATIONAL ASSOCIATION OF POSTMASTERS OF THE UNITED STATES",
    "total": 2500.0
   },
   {
@@ -751,12 +757,6 @@
    "committee_id": "C00636753",
    "name": "ACADEMY OF RAIL LABOR ATTORNEYS POLITICAL ACTION COMMITTEE",
    "connected_org": null,
-   "total": 2500.0
-  },
-  {
-   "committee_id": "C00004325",
-   "name": "SEAFARERS POLITICAL ACTIVITY DONATION - SEAFARERS INTERNATIONAL UNION OF NA-AGLIW",
-   "connected_org": "SEAFARERS INTERNATIONAL UNION OF NA-AGLIW",
    "total": 2500.0
   },
   {
@@ -1457,7 +1457,7 @@
   },
   {
    "type": "Labor union PACs",
-   "total": 173000.0
+   "total": 178000.0
   },
   {
    "type": "Trade association PACs",

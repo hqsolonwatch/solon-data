@@ -34,15 +34,15 @@
    "total": 10000.0
   },
   {
-   "committee_id": "C00064774",
-   "name": "NEXTERA ENERGY, INC. POLITICAL ACTION COMMITTEE",
-   "connected_org": "NEXTERA ENERGY, INC",
-   "total": 10000.0
-  },
-  {
    "committee_id": "C00039578",
    "name": "THE COUNCIL OF INSURANCE AGENTS & BROKERS POLITICAL ACTION COMMITTEE",
    "connected_org": "COUNCIL OF INSURANCE AGENTS & BROKERS",
+   "total": 10000.0
+  },
+  {
+   "committee_id": "C00064774",
+   "name": "NEXTERA ENERGY, INC. POLITICAL ACTION COMMITTEE",
+   "connected_org": "NEXTERA ENERGY, INC",
    "total": 10000.0
   },
   {
@@ -100,15 +100,15 @@
    "total": 10000.0
   },
   {
-   "committee_id": "C00105981",
-   "name": "INVESTMENT COMPANY INSTITUTE POLITICAL ACTION COMMITTEE (ICI PAC)",
-   "connected_org": "INVESTMENT COMPANY INSTITUTE",
-   "total": 10000.0
-  },
-  {
    "committee_id": "C00040535",
    "name": "AMERICAN EXPRESS COMPANY POLITICAL ACTION COMMITTEE (AXPPAC)",
    "connected_org": "AMERICAN EXPRESS COMPANY",
+   "total": 10000.0
+  },
+  {
+   "committee_id": "C00105981",
+   "name": "INVESTMENT COMPANY INSTITUTE POLITICAL ACTION COMMITTEE (ICI PAC)",
+   "connected_org": "INVESTMENT COMPANY INSTITUTE",
    "total": 10000.0
   },
   {
@@ -142,15 +142,21 @@
    "total": 10000.0
   },
   {
+   "committee_id": "C00634774",
+   "name": "COMMON SENSE FOR AMERICA PAC",
+   "connected_org": "KENNEDY",
+   "total": 10000.0
+  },
+  {
    "committee_id": "C00567545",
    "name": "BOOTS POLITICAL ACTION COMMITTEE",
    "connected_org": "MULLIN VICTORY FUND",
    "total": 10000.0
   },
   {
-   "committee_id": "C00634774",
-   "name": "COMMON SENSE FOR AMERICA PAC",
-   "connected_org": "KENNEDY",
+   "committee_id": "C00490474",
+   "name": "INSURED RETIREMENT INSTITUTE POLITICAL ACTION COMMITTEE (IRI PAC)",
+   "connected_org": "INSURED RETIREMENT INSTITUTE",
    "total": 10000.0
   },
   {
@@ -190,15 +196,15 @@
    "total": 10000.0
   },
   {
-   "committee_id": "C00250399",
-   "name": "AUTOMOTIVE FREE INTERNATIONAL TRADE PAC",
-   "connected_org": "NONE",
-   "total": 10000.0
-  },
-  {
    "committee_id": "C00227744",
    "name": "ERNST & YOUNG POLITICAL ACTION COMMITTEE",
    "connected_org": null,
+   "total": 10000.0
+  },
+  {
+   "committee_id": "C00250399",
+   "name": "AUTOMOTIVE FREE INTERNATIONAL TRADE PAC",
+   "connected_org": "NONE",
    "total": 10000.0
   },
   {
@@ -427,12 +433,6 @@
    "committee_id": "C00002972",
    "name": "NATIONAL RURAL ELECTRIC COOPERATIVE ASSOCIATION AMERICA'S ELECTRIC COOPERATIVES PAC",
    "connected_org": "NATIONAL RURAL ELECTRIC COOPERATIVE ASSOCIATION (NRECA)",
-   "total": 8000.0
-  },
-  {
-   "committee_id": "C00490474",
-   "name": "INSURED RETIREMENT INSTITUTE POLITICAL ACTION COMMITTEE (IRI PAC)",
-   "connected_org": "INSURED RETIREMENT INSTITUTE",
    "total": 8000.0
   },
   {
@@ -760,15 +760,15 @@
    "total": 5000.0
   },
   {
-   "committee_id": "C00035535",
-   "name": "CONSUMER BANKERS ASSOCIATION PAC",
-   "connected_org": "CONSUMER BANKERS ASSOCIATION",
-   "total": 5000.0
-  },
-  {
    "committee_id": "C00253369",
    "name": "INVESCO HOLDING COMPANY (US), INC. EMPLOYEE POLITICAL ACTION COMMITTEE",
    "connected_org": "INVESCO HOLDING COMPANY (US), INC.",
+   "total": 5000.0
+  },
+  {
+   "committee_id": "C00035535",
+   "name": "CONSUMER BANKERS ASSOCIATION PAC",
+   "connected_org": "CONSUMER BANKERS ASSOCIATION",
    "total": 5000.0
   },
   {
@@ -1060,12 +1060,6 @@
    "total": 5000.0
   },
   {
-   "committee_id": "C00623512",
-   "name": "IN THE ARENA PAC",
-   "connected_org": "TEAM HILL",
-   "total": 5000.0
-  },
-  {
    "committee_id": "C00692327",
    "name": "LETS GET TO WORK PAC",
    "connected_org": "SCOTT",
@@ -1183,6 +1177,12 @@
    "committee_id": "C00103903",
    "name": "HDR, INC. EMPLOYEE OWNERS PAC",
    "connected_org": "HDR, INC.",
+   "total": 5000.0
+  },
+  {
+   "committee_id": "C00623512",
+   "name": "IN THE ARENA PAC",
+   "connected_org": "TEAM HILL",
    "total": 5000.0
   },
   {
@@ -1444,15 +1444,15 @@
    "total": 2500.0
   },
   {
-   "committee_id": "C00241851",
-   "name": "BRINKER INTERNATIONAL INC. POLITICAL ACTION COMMITTEE",
-   "connected_org": "BRINKER INTERNATIONAL INC.",
-   "total": 2500.0
-  },
-  {
    "committee_id": "C00337626",
    "name": "MORGAN STANLEY POLITICAL ACTION COMMITTEE",
    "connected_org": null,
+   "total": 2500.0
+  },
+  {
+   "committee_id": "C00241851",
+   "name": "BRINKER INTERNATIONAL INC. POLITICAL ACTION COMMITTEE",
+   "connected_org": "BRINKER INTERNATIONAL INC.",
    "total": 2500.0
   },
   {
@@ -1660,6 +1660,12 @@
    "total": 2500.0
   },
   {
+   "committee_id": "C00068528",
+   "name": "PACIFIC LIFE INSURANCE COMPANY POLITICAL ACTION COMMITTEE",
+   "connected_org": "PACIFIC LIFE INSURANCE COMPANY",
+   "total": 2500.0
+  },
+  {
    "committee_id": "C00279497",
    "name": "POLARIS INDUSTRIES POLITICAL PARTICIPATION PROGRAM",
    "connected_org": "POLARIS INDUSTRIES INC",
@@ -1831,6 +1837,12 @@
    "committee_id": "C00930727",
    "name": "Y COMBINATOR MANAGEMENT, LLC POLITICAL COMMITTEE (LITTLE TECH PAC)",
    "connected_org": "Y COMBINATOR MANAGEMENT, LLC",
+   "total": 2000.0
+  },
+  {
+   "committee_id": "C00122101",
+   "name": "SAFARI CLUB INTERNATIONAL PAC (SCI-PAC)",
+   "connected_org": "SAFARI CLUB INTERNATIONAL",
    "total": 2000.0
   },
   {
@@ -2140,12 +2152,6 @@
    "total": 1000.0
   },
   {
-   "committee_id": "C00035675",
-   "name": "BRISTOL-MYERS SQUIBB COMPANY POLITICAL ACTION COMMITTEE",
-   "connected_org": "BRISTOL-MYERS SQUIBB COMPANY",
-   "total": 1000.0
-  },
-  {
    "committee_id": "C00391219",
    "name": "INFINEON TECHNOLOGIES AMERICAS CORP. POLITICAL ACTION COMMITTEE (IFAM PAC)",
    "connected_org": "INFINEON TECHNOLOGIES AMERICAS CORP.",
@@ -2209,6 +2215,12 @@
    "committee_id": "C00878199",
    "name": "MIZUHO AMERICAS GOOD GOVERNMENT FUND (MIZUHO AMERICAS PAC)",
    "connected_org": "MIZUHO AMERICAS",
+   "total": 1000.0
+  },
+  {
+   "committee_id": "C00035675",
+   "name": "BRISTOL-MYERS SQUIBB COMPANY POLITICAL ACTION COMMITTEE",
+   "connected_org": "BRISTOL-MYERS SQUIBB COMPANY",
    "total": 1000.0
   },
   {
@@ -2281,7 +2293,7 @@
  "pac_by_type": [
   {
    "type": "Corporate PACs",
-   "total": 895350.0
+   "total": 897850.0
   },
   {
    "type": "Trade association PACs",
@@ -2293,7 +2305,7 @@
   },
   {
    "type": "Membership group PACs",
-   "total": 137615.0
+   "total": 141615.0
   },
   {
    "type": "Other PACs",

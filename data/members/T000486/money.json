@@ -418,12 +418,6 @@
    "total": 5000.0
   },
   {
-   "committee_id": "C00757419",
-   "name": "SD PAC",
-   "connected_org": "CRUSH MAGA PAC",
-   "total": 5000.0
-  },
-  {
    "committee_id": "C00105981",
    "name": "INVESTMENT COMPANY INSTITUTE POLITICAL ACTION COMMITTEE (ICI PAC)",
    "connected_org": "INVESTMENT COMPANY INSTITUTE",
@@ -454,9 +448,21 @@
    "total": 5000.0
   },
   {
+   "committee_id": "C00792127",
+   "name": "FAIR ISAAC CORPORATION POLITICAL ACTION COMMITTEE (FICO PAC)",
+   "connected_org": null,
+   "total": 5000.0
+  },
+  {
    "committee_id": "C00525600",
    "name": "OFF THE SIDELINES PAC",
    "connected_org": "GILLIBRAND",
+   "total": 5000.0
+  },
+  {
+   "committee_id": "C00757419",
+   "name": "SD PAC",
+   "connected_org": "CRUSH MAGA PAC",
    "total": 5000.0
   },
   {
@@ -736,6 +742,12 @@
    "total": 3000.0
   },
   {
+   "committee_id": "C00490474",
+   "name": "INSURED RETIREMENT INSTITUTE POLITICAL ACTION COMMITTEE (IRI PAC)",
+   "connected_org": "INSURED RETIREMENT INSTITUTE",
+   "total": 3000.0
+  },
+  {
    "committee_id": "C00414474",
    "name": "AMERIPRISE FINANCIAL INC. POLITICAL ACTION COMMITTEE (AMERIPRISEPAC)",
    "connected_org": "AMERIPRISE FINANCIAL INC.",
@@ -772,6 +784,12 @@
    "total": 2500.0
   },
   {
+   "committee_id": "C00137273",
+   "name": "M&T BANK AND WILMINGTON TRUST POLITICAL ACTION COMMITTEE",
+   "connected_org": "M&T BANK",
+   "total": 2500.0
+  },
+  {
    "committee_id": "C00284885",
    "name": "THE HOME DEPOT INC. POLITICAL ACTION COMMITTEE",
    "connected_org": "THE HOME DEPOT INC.",
@@ -781,12 +799,6 @@
    "committee_id": "C00511444",
    "name": "THE HARTFORD INSURANCE GROUP, INC. FEDERAL PAC (AKA HARTFORD ADVOCATES FEDERAL FUND)",
    "connected_org": "THE HARTFORD INSURANCE GROUP, INC.",
-   "total": 2500.0
-  },
-  {
-   "committee_id": "C00137273",
-   "name": "M&T BANK AND WILMINGTON TRUST POLITICAL ACTION COMMITTEE",
-   "connected_org": "M&T BANK",
    "total": 2500.0
   },
   {
@@ -841,12 +853,6 @@
    "committee_id": "C00671693",
    "name": "INSTITUTE FOR PORTFOLIO ALTERNATIVES POLITICAL ACTION COMMITTEE (IPA PAC)",
    "connected_org": "INSTITUTE FOR PORTFOLIO ALTERNATIVES",
-   "total": 2500.0
-  },
-  {
-   "committee_id": "C00792127",
-   "name": "FAIR ISAAC CORPORATION POLITICAL ACTION COMMITTEE (FICO PAC)",
-   "connected_org": null,
    "total": 2500.0
   },
   {
@@ -922,6 +928,12 @@
    "total": 2500.0
   },
   {
+   "committee_id": "C00681437",
+   "name": "HSBC TECHNOLOGY AND SERVICES USA INC. FEDERAL PAC (HSBC FEDERAL PAC)",
+   "connected_org": null,
+   "total": 2500.0
+  },
+  {
    "committee_id": "C00821744",
    "name": "ENACT HOLDINGS, INC. POLITICAL ACTION COMMITTEE (ENACT PAC)",
    "connected_org": null,
@@ -949,12 +961,6 @@
    "committee_id": "C00137265",
    "name": "JOHN HANCOCK LIFE INSURANCE COMPANY (USA) FEDERAL POLITICAL ACTION COMMITTEE",
    "connected_org": "JOHN HANCOCK LIFE INSURANCE COMPANY (USA)",
-   "total": 2000.0
-  },
-  {
-   "committee_id": "C00490474",
-   "name": "INSURED RETIREMENT INSTITUTE POLITICAL ACTION COMMITTEE (IRI PAC)",
-   "connected_org": "INSURED RETIREMENT INSTITUTE",
    "total": 2000.0
   },
   {
@@ -1132,6 +1138,12 @@
    "total": 1000.0
   },
   {
+   "committee_id": "C00502906",
+   "name": "META PLATFORMS, INC. PAC",
+   "connected_org": "META PLATFORMS, INC.",
+   "total": 1000.0
+  },
+  {
    "committee_id": "C00023580",
    "name": "NATIONAL ASSOCIATION OF LETTER CARRIERS OF U.S.A. POLITICAL FUND (LETTER CARRIER POLITICAL FUND)",
    "connected_org": "BRANCH 193 NATIONAL ASSOCIATION OF LETTER CARRIERS POLITICAL ACTION COMMITTEE",
@@ -1207,7 +1219,7 @@
  "pac_by_type": [
   {
    "type": "Corporate PACs",
-   "total": 417000.0
+   "total": 423000.0
   },
   {
    "type": "Trade association PACs",
@@ -1219,7 +1231,7 @@
   },
   {
    "type": "Membership group PACs",
-   "total": 97994.0
+   "total": 98994.0
   },
   {
    "type": "Labor union PACs",

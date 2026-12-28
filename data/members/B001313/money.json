@@ -82,14 +82,14 @@
    "total": 10000.0
   },
   {
-   "committee_id": "C00235036",
-   "name": "ZURICH HOLDING COMPANY OF AMERICA, INC. COMMITTEE FOR GOOD GOVERNMENT (Z-PAC, ZURICH PAC)",
+   "committee_id": "C00279505",
+   "name": "RAIN AND HAIL INSURANCE SOCIETY POLITICAL ACTION COMMITTEE",
    "connected_org": null,
    "total": 10000.0
   },
   {
-   "committee_id": "C00279505",
-   "name": "RAIN AND HAIL INSURANCE SOCIETY POLITICAL ACTION COMMITTEE",
+   "committee_id": "C00235036",
+   "name": "ZURICH HOLDING COMPANY OF AMERICA, INC. COMMITTEE FOR GOOD GOVERNMENT (Z-PAC, ZURICH PAC)",
    "connected_org": null,
    "total": 10000.0
   },
@@ -124,15 +124,15 @@
    "total": 10000.0
   },
   {
-   "committee_id": "C00030718",
-   "name": "NATIONAL ASSOCIATION OF REALTORS POLITICAL ACTION COMMITTEE",
-   "connected_org": "NATIONAL ASSOCIATION OF REALTORS",
-   "total": 10000.0
-  },
-  {
    "committee_id": "C00002840",
    "name": "UAW - V - CAP (UAW VOLUNTARY COMMUNITY ACTION PROGRAM) 'INT'L UNION UNITED AUTOMOBILE AEROSPACE & AGRICULTURAL IMPLEMENT WORKERS OF AMERICA UAW",
    "connected_org": "INT'L UNION UNITED AUTOMOBILE AEROSPACE & AGRICULTURAL IMPLEMENT WORKERS OF AMERICA UAW",
+   "total": 10000.0
+  },
+  {
+   "committee_id": "C00030718",
+   "name": "NATIONAL ASSOCIATION OF REALTORS POLITICAL ACTION COMMITTEE",
+   "connected_org": "NATIONAL ASSOCIATION OF REALTORS",
    "total": 10000.0
   },
   {
@@ -736,21 +736,27 @@
    "total": 3000.0
   },
   {
+   "committee_id": "C00002089",
+   "name": "COMMUNICATIONS WORKERS OF AMERICA - COPE POLITICAL CONTRIBUTIONS COMMITTEE",
+   "connected_org": "COMMUNICATIONS WORKERS OF AMERICA",
+   "total": 3000.0
+  },
+  {
    "committee_id": "C00336743",
    "name": "ASIAN AMERICAN HOTEL OWNERS ASSOCIATION PAC (AAHOA PAC)",
    "connected_org": "ASIAN AMERICAN HOTEL OWNERS ASSOCIATION",
    "total": 2500.0
   },
   {
-   "committee_id": "C00010322",
-   "name": "AMERICAN POSTAL WORKERS UNION COMMITTEE ON POLITICAL ACTION",
-   "connected_org": "AMERICAN POSTAL WORKERS UNION",
-   "total": 2500.0
-  },
-  {
    "committee_id": "C00386524",
    "name": "TRUIST FINANCIAL CORPORATION FEDERAL PAC",
    "connected_org": "TRUIST FINANCIAL CORPORATION",
+   "total": 2500.0
+  },
+  {
+   "committee_id": "C00010322",
+   "name": "AMERICAN POSTAL WORKERS UNION COMMITTEE ON POLITICAL ACTION",
+   "connected_org": "AMERICAN POSTAL WORKERS UNION",
    "total": 2500.0
   },
   {
@@ -1066,15 +1072,15 @@
    "total": 1500.0
   },
   {
-   "committee_id": "C00451153",
-   "name": "GRIDIRON-PAC",
-   "connected_org": "NONE",
-   "total": 1500.0
-  },
-  {
    "committee_id": "C00068692",
    "name": "FEDEX CORPORATION POLITICAL ACTION COMMITTEE",
    "connected_org": "FEDEX CORPORATION",
+   "total": 1500.0
+  },
+  {
+   "committee_id": "C00451153",
+   "name": "GRIDIRON-PAC",
+   "connected_org": "NONE",
    "total": 1500.0
   },
   {
@@ -1180,15 +1186,15 @@
    "total": 1000.0
   },
   {
-   "committee_id": "C00397851",
-   "name": "CENTENE CORPORATION POLITICAL ACTION COMMITTEE (CENTENE PAC)",
-   "connected_org": "CENTENE CORPORATION POLITICAL ACTION COMMITTEE (CENTENE PAC)",
-   "total": 1000.0
-  },
-  {
    "committee_id": "C00274431",
    "name": "UNITEDHEALTH GROUP INCORPORATED PAC (UNITEDHEALTH GROUP PAC)",
    "connected_org": "UNITEDHEALTH GROUP INCORPORATED",
+   "total": 1000.0
+  },
+  {
+   "committee_id": "C00397851",
+   "name": "CENTENE CORPORATION POLITICAL ACTION COMMITTEE (CENTENE PAC)",
+   "connected_org": "CENTENE CORPORATION POLITICAL ACTION COMMITTEE (CENTENE PAC)",
    "total": 1000.0
   },
   {
@@ -1284,6 +1290,12 @@
   {
    "committee_id": "C00523936",
    "name": "IRON MOUNTAIN INCORPORATED EMPLOYEES PAC (IMPAC)",
+   "connected_org": null,
+   "total": 1000.0
+  },
+  {
+   "committee_id": "C00442996",
+   "name": "ASSOCIATION OF EQUIPMENT MANUFACTURERS PAC",
    "connected_org": null,
    "total": 1000.0
   },
@@ -1427,11 +1439,11 @@
   },
   {
    "type": "Trade association PACs",
-   "total": 258791.0
+   "total": 259791.0
   },
   {
    "type": "Labor union PACs",
-   "total": 211000.0
+   "total": 214000.0
   },
   {
    "type": "Other PACs",

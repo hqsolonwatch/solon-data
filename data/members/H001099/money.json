@@ -88,15 +88,15 @@
    "total": 10000.0
   },
   {
-   "committee_id": "C00077321",
-   "name": "AMERICAN INSTITUTE OF CERTIFIED PUBLIC ACCOUNTANTS POLITICAL ACTION COMMITTEE",
-   "connected_org": "AMERICAN INSTITUTE OF CERTIFIED PUBLIC ACCOUNTANTS",
-   "total": 10000.0
-  },
-  {
    "committee_id": "C00096156",
    "name": "HONEYWELL INTERNATIONAL INC. TECHNOLOGIES PUBLIC AFFAIRS COUNCIL (HONPAC)",
    "connected_org": "HONEYWELL INTERNATIONAL INC.",
+   "total": 10000.0
+  },
+  {
+   "committee_id": "C00077321",
+   "name": "AMERICAN INSTITUTE OF CERTIFIED PUBLIC ACCOUNTANTS POLITICAL ACTION COMMITTEE",
+   "connected_org": "AMERICAN INSTITUTE OF CERTIFIED PUBLIC ACCOUNTANTS",
    "total": 10000.0
   },
   {
@@ -718,12 +718,6 @@
    "total": 2500.0
   },
   {
-   "committee_id": "C00847897",
-   "name": "GOD, FAMILY, & COUNTRY PAC",
-   "connected_org": "FAITH, HONOR, & COURAGE",
-   "total": 2500.0
-  },
-  {
    "committee_id": "C00393173",
    "name": "FIFTH THIRD BANCORP COMERICA INC. POLITICAL ACTION COMMITTEE",
    "connected_org": null,
@@ -733,6 +727,12 @@
    "committee_id": "C00708966",
    "name": "ACORN GROWTH COMPANIES, LLC PAC",
    "connected_org": "ACORN GROWTH COMPANIES, LLC",
+   "total": 2500.0
+  },
+  {
+   "committee_id": "C00847897",
+   "name": "GOD, FAMILY, & COUNTRY PAC",
+   "connected_org": "FAITH, HONOR, & COURAGE",
    "total": 2500.0
   },
   {
@@ -868,6 +868,12 @@
    "total": 2500.0
   },
   {
+   "committee_id": "C00411553",
+   "name": "AMERICAN ACADEMY OF FAMILY PHYSICIANS POLITICAL ACTION COMMITTEE (FAMMEDPAC)",
+   "connected_org": "AMERICAN ACADEMY OF FAMILY PHYSICIANS",
+   "total": 2500.0
+  },
+  {
    "committee_id": "C00544908",
    "name": "BRIGHTLINE HOLDINGS LLC PAC (BRIGHTLINE PAC)",
    "connected_org": null,
@@ -928,15 +934,15 @@
    "total": 2000.0
   },
   {
-   "committee_id": "C00411173",
-   "name": "COMMERCIAL REAL ESTATE FINANCE COUNCIL PAC",
-   "connected_org": "COMMERCIAL REAL ESTATE FINANCE COUNCIL",
-   "total": 2000.0
-  },
-  {
    "committee_id": "C00359539",
    "name": "AMERICAN ACADEMY OF DERMATOLOGY ASSOCIATION POLITICAL ACTION COMMITTEE (SKINPAC)",
    "connected_org": "AMERICAN ACADEMY OF DERMATOLOGY ASSOCIATION",
+   "total": 2000.0
+  },
+  {
+   "committee_id": "C00411173",
+   "name": "COMMERCIAL REAL ESTATE FINANCE COUNCIL PAC",
+   "connected_org": "COMMERCIAL REAL ESTATE FINANCE COUNCIL",
    "total": 2000.0
   },
   {
@@ -1018,15 +1024,15 @@
    "total": 2000.0
   },
   {
-   "committee_id": "C00588657",
-   "name": "TEXANS FOR JODEY ARRINGTON",
-   "connected_org": "ARRINGTON VICTORY COMMITTEE",
-   "total": 2000.0
-  },
-  {
    "committee_id": "C00053553",
    "name": "NATIONAL RIFLE ASSOCIATION OF AMERICA POLITICAL VICTORY FUND",
    "connected_org": null,
+   "total": 2000.0
+  },
+  {
+   "committee_id": "C00588657",
+   "name": "TEXANS FOR JODEY ARRINGTON",
+   "connected_org": "ARRINGTON VICTORY COMMITTEE",
    "total": 2000.0
   },
   {
@@ -1159,6 +1165,12 @@
    "committee_id": "C00072751",
    "name": "STATE STREET BANK AND TRUST COMPANY VOLUNTARY POLITICAL ACTION COMMITTEE",
    "connected_org": "STATE STREET BANK AND TRUST COMPANY",
+   "total": 1500.0
+  },
+  {
+   "committee_id": "C00490474",
+   "name": "INSURED RETIREMENT INSTITUTE POLITICAL ACTION COMMITTEE (IRI PAC)",
+   "connected_org": "INSURED RETIREMENT INSTITUTE",
    "total": 1500.0
   },
   {
@@ -1549,11 +1561,11 @@
   },
   {
    "type": "Other PACs",
-   "total": 73750.0
+   "total": 76250.0
   },
   {
    "type": "Membership group PACs",
-   "total": 58994.0
+   "total": 60494.0
   },
   {
    "type": "Other candidates’ campaigns",

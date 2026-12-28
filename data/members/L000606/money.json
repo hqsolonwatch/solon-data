@@ -52,6 +52,12 @@
    "total": 10000.0
   },
   {
+   "committee_id": "C00029504",
+   "name": "ENGINEERS POLITICAL EDUCATION COMMITTEE (EPEC)/INTERNATIONAL UNION OF OPERATING ENGINEERS",
+   "connected_org": "INTERNATIONAL UNION OF OPERATING ENGINEERS LOCAL 965 PEF",
+   "total": 10000.0
+  },
+  {
    "committee_id": "C00797670",
    "name": "AMERICAN ISRAEL PUBLIC AFFAIRS COMMITTEE POLITICAL ACTION COMMITTEE",
    "connected_org": null,
@@ -133,12 +139,6 @@
    "committee_id": "C00029447",
    "name": "INTERNATIONAL ASSOCIATION OF FIREFIGHTERS INTERESTED IN REGISTRATION AND EDUCATION PAC",
    "connected_org": "INTERNATIONAL ASSOCIATION OF FIRE FIGHTERS",
-   "total": 5000.0
-  },
-  {
-   "committee_id": "C00029504",
-   "name": "ENGINEERS POLITICAL EDUCATION COMMITTEE (EPEC)/INTERNATIONAL UNION OF OPERATING ENGINEERS",
-   "connected_org": "INTERNATIONAL UNION OF OPERATING ENGINEERS LOCAL 965 PEF",
    "total": 5000.0
   },
   {
@@ -286,15 +286,15 @@
    "total": 2000.0
   },
   {
-   "committee_id": "C00008474",
-   "name": "CITIGROUP INC. PAC - FEDERAL (CITI PAC - FEDERAL)",
-   "connected_org": "CITIGROUP INC.",
-   "total": 2000.0
-  },
-  {
    "committee_id": "C00096156",
    "name": "HONEYWELL INTERNATIONAL INC. TECHNOLOGIES PUBLIC AFFAIRS COUNCIL (HONPAC)",
    "connected_org": "HONEYWELL INTERNATIONAL INC.",
+   "total": 2000.0
+  },
+  {
+   "committee_id": "C00008474",
+   "name": "CITIGROUP INC. PAC - FEDERAL (CITI PAC - FEDERAL)",
+   "connected_org": "CITIGROUP INC.",
    "total": 2000.0
   },
   {
@@ -364,9 +364,9 @@
    "total": 1000.0
   },
   {
-   "committee_id": "C00481309",
-   "name": "NETJETS INC. PAC",
-   "connected_org": "BNSF RAILWAY COMPANY RAILPAC (BNSF RAILPAC)",
+   "committee_id": "C00238725",
+   "name": "NATIONAL AIR TRAFFIC CONTROLLERS ASSOCIATION PAC",
+   "connected_org": "NATIONAL AIR TRAFFIC CONTROLLERS ASSOCIATION",
    "total": 1000.0
   },
   {
@@ -376,9 +376,9 @@
    "total": 1000.0
   },
   {
-   "committee_id": "C00238725",
-   "name": "NATIONAL AIR TRAFFIC CONTROLLERS ASSOCIATION PAC",
-   "connected_org": "NATIONAL AIR TRAFFIC CONTROLLERS ASSOCIATION",
+   "committee_id": "C00481309",
+   "name": "NETJETS INC. PAC",
+   "connected_org": "BNSF RAILWAY COMPANY RAILPAC (BNSF RAILPAC)",
    "total": 1000.0
   },
   {
@@ -517,7 +517,7 @@
  "pac_by_type": [
   {
    "type": "Labor union PACs",
-   "total": 94341.0
+   "total": 99341.0
   },
   {
    "type": "Corporate PACs",

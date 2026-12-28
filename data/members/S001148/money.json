@@ -184,6 +184,12 @@
    "total": 7500.0
   },
   {
+   "committee_id": "C00122101",
+   "name": "SAFARI CLUB INTERNATIONAL PAC (SCI-PAC)",
+   "connected_org": "SAFARI CLUB INTERNATIONAL",
+   "total": 7500.0
+  },
+  {
    "committee_id": "C00793711",
    "name": "CONSTELLATION ENERGY CORPORATION EMPLOYEE POLITICAL ACTION COMMITTEE (CEPAC)",
    "connected_org": "CONSTELLATION ENERGY CORPORATION",
@@ -358,21 +364,15 @@
    "total": 5000.0
   },
   {
-   "committee_id": "C00122101",
-   "name": "SAFARI CLUB INTERNATIONAL PAC (SCI-PAC)",
-   "connected_org": "SAFARI CLUB INTERNATIONAL",
+   "committee_id": "C00007922",
+   "name": "LABORERS' INTERNATIONAL UNION OF NORTH AMERICA (LIUNA) PAC",
+   "connected_org": "LABORERS' INTERNATIONAL UNION OF NORTH AMERICA",
    "total": 5000.0
   },
   {
    "committee_id": "C00592089",
    "name": "ELECTING MAJORITY MAKING EFFECTIVE REPUBLICANS PAC",
    "connected_org": "EMMER VICTORY COMMITTEE",
-   "total": 5000.0
-  },
-  {
-   "committee_id": "C00007922",
-   "name": "LABORERS' INTERNATIONAL UNION OF NORTH AMERICA (LIUNA) PAC",
-   "connected_org": "LABORERS' INTERNATIONAL UNION OF NORTH AMERICA",
    "total": 5000.0
   },
   {
@@ -490,15 +490,15 @@
    "total": 4000.0
   },
   {
-   "committee_id": "C00281162",
-   "name": "BAYER US LLC EMPLOYEE POLITICAL ACTION COMMITTEE (BAYERPAC)",
-   "connected_org": "BAYER US LLC",
-   "total": 3500.0
-  },
-  {
    "committee_id": "C00383992",
    "name": "PERATON CORP. POLITICAL ACTION COMMITTEE (A.K.A. 'PERATON PAC')",
    "connected_org": "PERATON CORP.",
+   "total": 3500.0
+  },
+  {
+   "committee_id": "C00281162",
+   "name": "BAYER US LLC EMPLOYEE POLITICAL ACTION COMMITTEE (BAYERPAC)",
+   "connected_org": "BAYER US LLC",
    "total": 3500.0
   },
   {
@@ -940,6 +940,12 @@
    "total": 1500.0
   },
   {
+   "committee_id": "C00411694",
+   "name": "SALTCHUK RESOURCES, INC. PAC",
+   "connected_org": "SALTCHUK RESOURCES, INC. PAC",
+   "total": 1500.0
+  },
+  {
    "committee_id": "C00692806",
    "name": "AMERICAN PROPERTY CASUALTY INSURANCE ASSOCIATION FEDERAL ONLY POLITICAL ACTION COMMITTEE (INSURING AMERICA FOPAC)",
    "connected_org": "AMERICAN PROPERTY CASUALTY INSURANCE ASSOCIATION",
@@ -1321,7 +1327,7 @@
  "pac_by_type": [
   {
    "type": "Corporate PACs",
-   "total": 301000.0
+   "total": 302500.0
   },
   {
    "type": "Trade association PACs",
@@ -1333,7 +1339,7 @@
   },
   {
    "type": "Membership group PACs",
-   "total": 63494.0
+   "total": 65994.0
   },
   {
    "type": "Labor union PACs",

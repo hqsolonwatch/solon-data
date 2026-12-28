@@ -40,6 +40,12 @@
    "total": 10000.0
   },
   {
+   "committee_id": "C00271338",
+   "name": "AMERIPAC: THE FUND FOR A GREATER AMERICA",
+   "connected_org": "HOYER",
+   "total": 10000.0
+  },
+  {
    "committee_id": "C00029504",
    "name": "ENGINEERS POLITICAL EDUCATION COMMITTEE (EPEC)/INTERNATIONAL UNION OF OPERATING ENGINEERS",
    "connected_org": "INTERNATIONAL UNION OF OPERATING ENGINEERS LOCAL 965 PEF",
@@ -73,12 +79,6 @@
    "committee_id": "C00305318",
    "name": "BLUE DOG POLITICAL ACTION COMMITTEE",
    "connected_org": "NONE",
-   "total": 10000.0
-  },
-  {
-   "committee_id": "C00271338",
-   "name": "AMERIPAC: THE FUND FOR A GREATER AMERICA",
-   "connected_org": "HOYER",
    "total": 10000.0
   },
   {
@@ -280,6 +280,12 @@
    "total": 5000.0
   },
   {
+   "committee_id": "C00495028",
+   "name": "HMP",
+   "connected_org": "MINNESOTA SECOND DISTRICT VICTORY COMMITTEE",
+   "total": 5000.0
+  },
+  {
    "committee_id": "C00000729",
    "name": "AMERICAN DENTAL ASSOCIATION POLITICAL ACTION COMMITTEE",
    "connected_org": "INDIANA DENTAL PAC",
@@ -301,12 +307,6 @@
    "committee_id": "C00035451",
    "name": "AIR LINE PILOTS ASSOCIATION PAC",
    "connected_org": "AIR LINE PILOTS ASSOCIATION",
-   "total": 5000.0
-  },
-  {
-   "committee_id": "C00495028",
-   "name": "HMP",
-   "connected_org": "MINNESOTA SECOND DISTRICT VICTORY COMMITTEE",
    "total": 5000.0
   },
   {
@@ -349,6 +349,12 @@
    "committee_id": "C00248716",
    "name": "COMCAST CORPORATION & NBCUNIVERSAL POLITICAL ACTION COMMITTEE - FEDERAL",
    "connected_org": "COMCAST CORPORATION",
+   "total": 5000.0
+  },
+  {
+   "committee_id": "C00496307",
+   "name": "MARATHON PETROLEUM CORPORATION EMPLOYEES POLITICAL ACTION COMMITTEE (MPAC)",
+   "connected_org": "MARATHON PETROLEUM CORPORATION",
    "total": 5000.0
   },
   {
@@ -772,12 +778,6 @@
    "total": 2500.0
   },
   {
-   "committee_id": "C00496307",
-   "name": "MARATHON PETROLEUM CORPORATION EMPLOYEES POLITICAL ACTION COMMITTEE (MPAC)",
-   "connected_org": "MARATHON PETROLEUM CORPORATION",
-   "total": 2500.0
-  },
-  {
    "committee_id": "C00424143",
    "name": "ALLIANCE FOR PHARMACY COMPOUNDING PAC (COMP PAC)",
    "connected_org": null,
@@ -877,6 +877,12 @@
    "committee_id": "C00170258",
    "name": "NATIONAL ASSOCIATION OF MUTUAL INSURANCE COMPANIES PAC",
    "connected_org": "NATIONAL ASSOCIATION OF MUTUAL INSURANCE COMPANIES",
+   "total": 2500.0
+  },
+  {
+   "committee_id": "C00501163",
+   "name": "SEAWORLD PARKS & ENTERTAINMENT INC. PAC",
+   "connected_org": "SEAWORLD PARKS & ENTERTAINMENT INC.",
    "total": 2500.0
   },
   {
@@ -1468,9 +1474,27 @@
    "total": 1000.0
   },
   {
+   "committee_id": "C00393728",
+   "name": "TEXAS ASSOCIATION FOR HOME CARE & HOSPICE, INC. TEXAS HOME CARE & HOSPICE PAC- FEDERAL",
+   "connected_org": "TEXAS ASSOCIATION FOR HOME CARE & HOSPICE, INC. TEXAS HOME CARE & HOSPICE PAC- FEDERAL",
+   "total": 1000.0
+  },
+  {
+   "committee_id": "C00473652",
+   "name": "NOSSAMAN LLP POLITICAL ACTION COMMITTEE (NOSSAMAN PAC)",
+   "connected_org": null,
+   "total": 1000.0
+  },
+  {
    "committee_id": "C00213348",
    "name": "AMRIZE NORTH AMERICA INC. EMPLOYEES PAC (AKA AMRIZE US EMPLOYEES PAC)",
    "connected_org": "AMRIZE NORTH AMERICA INC.",
+   "total": 1000.0
+  },
+  {
+   "committee_id": "C00946822",
+   "name": "STOP KINGS",
+   "connected_org": "THE NO KINGS PAC",
    "total": 1000.0
   },
   {
@@ -1627,15 +1651,15 @@
  "pac_by_type": [
   {
    "type": "Trade association PACs",
-   "total": 228000.0
+   "total": 229000.0
   },
   {
    "type": "Corporate PACs",
-   "total": 221250.0
+   "total": 226250.0
   },
   {
    "type": "Other PACs",
-   "total": 124833.0
+   "total": 126833.0
   },
   {
    "type": "Leadership PACs (run by other politicians)",

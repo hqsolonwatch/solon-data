@@ -190,12 +190,6 @@
    "total": 7500.0
   },
   {
-   "committee_id": "C00431361",
-   "name": "TEACHERS INSURANCE ANNUITY ASSOCIATION OF AMERICA PAC (TIAA PAC)",
-   "connected_org": null,
-   "total": 7500.0
-  },
-  {
    "committee_id": "C00027342",
    "name": "INTERNATIONAL BROTHERHOOD OF ELECTRICAL WORKERS POLITICAL ACTION COMMITTEE",
    "connected_org": "INTERNATIONAL BROTHERHOOD OF ELECTRICAL WORKERS",
@@ -204,6 +198,12 @@
   {
    "committee_id": "C00388462",
    "name": "ITC HOLDINGS CORP. PAC (ITC PAC)",
+   "connected_org": null,
+   "total": 7500.0
+  },
+  {
+   "committee_id": "C00431361",
+   "name": "TEACHERS INSURANCE ANNUITY ASSOCIATION OF AMERICA PAC (TIAA PAC)",
    "connected_org": null,
    "total": 7500.0
   },
@@ -220,15 +220,15 @@
    "total": 7500.0
   },
   {
-   "committee_id": "C00002089",
-   "name": "COMMUNICATIONS WORKERS OF AMERICA - COPE POLITICAL CONTRIBUTIONS COMMITTEE",
-   "connected_org": "COMMUNICATIONS WORKERS OF AMERICA",
-   "total": 7500.0
-  },
-  {
    "committee_id": "C00096156",
    "name": "HONEYWELL INTERNATIONAL INC. TECHNOLOGIES PUBLIC AFFAIRS COUNCIL (HONPAC)",
    "connected_org": "HONEYWELL INTERNATIONAL INC.",
+   "total": 7500.0
+  },
+  {
+   "committee_id": "C00002089",
+   "name": "COMMUNICATIONS WORKERS OF AMERICA - COPE POLITICAL CONTRIBUTIONS COMMITTEE",
+   "connected_org": "COMMUNICATIONS WORKERS OF AMERICA",
    "total": 7500.0
   },
   {
@@ -733,6 +733,12 @@
    "committee_id": "C00339655",
    "name": "US ONCOLOGY INC. NETWORK POLITICAL ACTION COMMITTEE",
    "connected_org": "US ONCOLOGY, INC.",
+   "total": 2500.0
+  },
+  {
+   "committee_id": "C00475665",
+   "name": "GROWTH ENERGY PAC",
+   "connected_org": null,
    "total": 2500.0
   },
   {
@@ -1343,7 +1349,7 @@
   },
   {
    "type": "Trade association PACs",
-   "total": 201000.0
+   "total": 203500.0
   },
   {
    "type": "Membership group PACs",

@@ -466,6 +466,12 @@
    "total": 4000.0
   },
   {
+   "committee_id": "C00394957",
+   "name": "SCALISE FOR CONGRESS",
+   "connected_org": "SCALISE LEADERSHIP FUND",
+   "total": 4000.0
+  },
+  {
    "committee_id": "C00217638",
    "name": "INTERNATIONAL COUNCIL OF SHOPPING CENTERS INC POLITICAL ACTION COMMITTEE (ICSC PAC)",
    "connected_org": null,
@@ -475,12 +481,6 @@
    "committee_id": "C00416594",
    "name": "JIM JORDAN FOR CONGRESS",
    "connected_org": "BUCKEYE VICTORY FUND",
-   "total": 4000.0
-  },
-  {
-   "committee_id": "C00394957",
-   "name": "SCALISE FOR CONGRESS",
-   "connected_org": "SCALISE LEADERSHIP FUND",
    "total": 4000.0
   },
   {
@@ -520,14 +520,14 @@
    "total": 3500.0
   },
   {
-   "committee_id": "C00371229",
-   "name": "UNAKA COMPANY POLITICAL ACTION COMMITTEE, INC.",
-   "connected_org": null,
+   "committee_id": "C00024521",
+   "name": "AMERICAN ASSOCIATION FOR JUSTICE POLITICAL ACTION COMMITTEE (AAJ PAC)",
+   "connected_org": "AMERICAN ASSOCIATION FOR JUSTICE (AAJ)",
    "total": 3500.0
   },
   {
-   "committee_id": "C00477653",
-   "name": "COX ENTERPRISES PAC (COXPAC) INC.",
+   "committee_id": "C00371229",
+   "name": "UNAKA COMPANY POLITICAL ACTION COMMITTEE, INC.",
    "connected_org": null,
    "total": 3500.0
   },
@@ -538,8 +538,8 @@
    "total": 3500.0
   },
   {
-   "committee_id": "C00010082",
-   "name": "NCTA - THE INTERNET & TELEVISION ASSOCIATION POLITICAL ACTION COMMITTEE (NCTAPAC)",
+   "committee_id": "C00477653",
+   "name": "COX ENTERPRISES PAC (COXPAC) INC.",
    "connected_org": null,
    "total": 3500.0
   },
@@ -547,6 +547,12 @@
    "committee_id": "C00451153",
    "name": "GRIDIRON-PAC",
    "connected_org": "NONE",
+   "total": 3500.0
+  },
+  {
+   "committee_id": "C00010082",
+   "name": "NCTA - THE INTERNET & TELEVISION ASSOCIATION POLITICAL ACTION COMMITTEE (NCTAPAC)",
+   "connected_org": null,
    "total": 3500.0
   },
   {
@@ -799,6 +805,12 @@
    "committee_id": "C00109546",
    "name": "VALERO ENERGY CORPORATION POLITICAL ACTION COMMITTEE",
    "connected_org": "VALERO ENERGY CORPORATION",
+   "total": 2500.0
+  },
+  {
+   "committee_id": "C00400705",
+   "name": "PUBLIX SUPER MARKETS, INC. ASSOCIATES POLITICAL ACTION COMMITTEE",
+   "connected_org": "PUBLIX SUPER MARKETS, INC.",
    "total": 2500.0
   },
   {
@@ -1090,12 +1102,6 @@
    "total": 1000.0
   },
   {
-   "committee_id": "C00024521",
-   "name": "AMERICAN ASSOCIATION FOR JUSTICE POLITICAL ACTION COMMITTEE (AAJ PAC)",
-   "connected_org": "AMERICAN ASSOCIATION FOR JUSTICE (AAJ)",
-   "total": 1000.0
-  },
-  {
    "committee_id": "C00196246",
    "name": "AMERICAN ACADEMY OF OPHTHALMOLOGY INC POLITICAL COMMITTEE (OPHTHPAC)",
    "connected_org": "AMERICAN ACADEMY OF OPHTHALMOLOGY",
@@ -1108,9 +1114,9 @@
    "total": 1000.0
   },
   {
-   "committee_id": "C00340943",
-   "name": "DAVITA INC. POLITICAL ACTION COMMITTEE (DAPAC)",
-   "connected_org": "DAVITA INC.",
+   "committee_id": "C00068692",
+   "name": "FEDEX CORPORATION POLITICAL ACTION COMMITTEE",
+   "connected_org": "FEDEX CORPORATION",
    "total": 1000.0
   },
   {
@@ -1120,9 +1126,9 @@
    "total": 1000.0
   },
   {
-   "committee_id": "C00068692",
-   "name": "FEDEX CORPORATION POLITICAL ACTION COMMITTEE",
-   "connected_org": "FEDEX CORPORATION",
+   "committee_id": "C00340943",
+   "name": "DAVITA INC. POLITICAL ACTION COMMITTEE (DAPAC)",
+   "connected_org": "DAVITA INC.",
    "total": 1000.0
   },
   {
@@ -1138,15 +1144,15 @@
    "total": 1000.0
   },
   {
-   "committee_id": "C00672733",
-   "name": "BULLDOG PAC",
-   "connected_org": null,
-   "total": 1000.0
-  },
-  {
    "committee_id": "C00213173",
    "name": "K&L GATES LLP POLITICAL ACTION COMMITTEE (DC)",
    "connected_org": "NONE",
+   "total": 1000.0
+  },
+  {
+   "committee_id": "C00672733",
+   "name": "BULLDOG PAC",
+   "connected_org": null,
    "total": 1000.0
   },
   {
@@ -1483,7 +1489,7 @@
  "pac_by_type": [
   {
    "type": "Corporate PACs",
-   "total": 354000.0
+   "total": 356500.0
   },
   {
    "type": "Trade association PACs",
@@ -1499,7 +1505,7 @@
   },
   {
    "type": "Membership group PACs",
-   "total": 70994.0
+   "total": 73494.0
   },
   {
    "type": "Other candidates’ campaigns",

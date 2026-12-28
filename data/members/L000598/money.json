@@ -52,6 +52,12 @@
    "total": 10000.0
   },
   {
+   "committee_id": "C00008268",
+   "name": "TRANSPORT WORKERS UNION OF AMERICA POLITICAL CONTRIBUTIONS COMMITTEE",
+   "connected_org": "TRANSPORT WORKERS UNION OF AMERICA",
+   "total": 10000.0
+  },
+  {
    "committee_id": "C00010322",
    "name": "AMERICAN POSTAL WORKERS UNION COMMITTEE ON POLITICAL ACTION",
    "connected_org": "AMERICAN POSTAL WORKERS UNION",
@@ -64,21 +70,9 @@
    "total": 10000.0
   },
   {
-   "committee_id": "C00008268",
-   "name": "TRANSPORT WORKERS UNION OF AMERICA POLITICAL CONTRIBUTIONS COMMITTEE",
-   "connected_org": "TRANSPORT WORKERS UNION OF AMERICA",
-   "total": 10000.0
-  },
-  {
    "committee_id": "C00022343",
    "name": "INDEPENDENT INSURANCE AGENTS & BROKERS OF AMERICA, INC. POLITICAL ACTION COMMITTEE (INSURPAC)",
    "connected_org": "INDEPENDENT INSURANCE AGENTS & BROKERS OF AMERICA, INC.",
-   "total": 10000.0
-  },
-  {
-   "committee_id": "C00088591",
-   "name": "EMPLOYEES OF NORTHROP GRUMMAN CORPORATION PAC",
-   "connected_org": "NORTHROP GRUMMAN CORPORATION",
    "total": 10000.0
   },
   {
@@ -88,21 +82,27 @@
    "total": 10000.0
   },
   {
+   "committee_id": "C00088591",
+   "name": "EMPLOYEES OF NORTHROP GRUMMAN CORPORATION PAC",
+   "connected_org": "NORTHROP GRUMMAN CORPORATION",
+   "total": 10000.0
+  },
+  {
    "committee_id": "C00433060",
    "name": "REPUBLICAN GOVERNANCE GROUP/TUESDAY GROUP PAC",
    "connected_org": "NONE",
    "total": 10000.0
   },
   {
-   "committee_id": "C00032995",
-   "name": "AMALGAMATED TRANSIT UNION - COPE",
-   "connected_org": "AMALGAMATED TRANSIT UNION",
-   "total": 10000.0
-  },
-  {
    "committee_id": "C00238725",
    "name": "NATIONAL AIR TRAFFIC CONTROLLERS ASSOCIATION PAC",
    "connected_org": "NATIONAL AIR TRAFFIC CONTROLLERS ASSOCIATION",
+   "total": 10000.0
+  },
+  {
+   "committee_id": "C00032995",
+   "name": "AMALGAMATED TRANSIT UNION - COPE",
+   "connected_org": "AMALGAMATED TRANSIT UNION",
    "total": 10000.0
   },
   {
@@ -178,15 +178,15 @@
    "total": 10000.0
   },
   {
-   "committee_id": "C00503151",
-   "name": "UPPER HAND FUND",
-   "connected_org": null,
-   "total": 10000.0
-  },
-  {
    "committee_id": "C00072025",
    "name": "NATIONAL RURAL LETTER CARRIERS' ASSOCIATION POLITICAL ACTION COMMITTEE",
    "connected_org": "NATIONAL RURAL LETTER CARRIERS' ASSOCIATION",
+   "total": 10000.0
+  },
+  {
+   "committee_id": "C00503151",
+   "name": "UPPER HAND FUND",
+   "connected_org": null,
    "total": 10000.0
   },
   {
@@ -466,6 +466,12 @@
    "total": 5000.0
   },
   {
+   "committee_id": "C00473652",
+   "name": "NOSSAMAN LLP POLITICAL ACTION COMMITTEE (NOSSAMAN PAC)",
+   "connected_org": null,
+   "total": 5000.0
+  },
+  {
    "committee_id": "C00629709",
    "name": "NO LABELS PAC",
    "connected_org": null,
@@ -642,12 +648,6 @@
   {
    "committee_id": "C00001198",
    "name": "AMERICAN HOTEL AND LODGING ASSOCIATION POLITICAL ACTION COMMITTEE ('HOTELPAC')",
-   "connected_org": null,
-   "total": 4000.0
-  },
-  {
-   "committee_id": "C00473652",
-   "name": "NOSSAMAN LLP POLITICAL ACTION COMMITTEE (NOSSAMAN PAC)",
    "connected_org": null,
    "total": 4000.0
   },
@@ -1330,6 +1330,12 @@
    "total": 1000.0
   },
   {
+   "committee_id": "C00932871",
+   "name": "HONEYWELL AEROSPACE US LLC PUBLIC AFFAIRS COUNCIL (HONA PAC)",
+   "connected_org": null,
+   "total": 1000.0
+  },
+  {
    "committee_id": "C00692806",
    "name": "AMERICAN PROPERTY CASUALTY INSURANCE ASSOCIATION FEDERAL ONLY POLITICAL ACTION COMMITTEE (INSURING AMERICA FOPAC)",
    "connected_org": "AMERICAN PROPERTY CASUALTY INSURANCE ASSOCIATION",
@@ -1368,12 +1374,6 @@
   {
    "committee_id": "C00207795",
    "name": "NBT PAC FEDERAL FUND",
-   "connected_org": null,
-   "total": 1000.0
-  },
-  {
-   "committee_id": "C00932871",
-   "name": "HONEYWELL AEROSPACE US LLC PUBLIC AFFAIRS COUNCIL (HONA PAC)",
    "connected_org": null,
    "total": 1000.0
   },
@@ -1457,7 +1457,7 @@
   },
   {
    "type": "Other PACs",
-   "total": 135500.0
+   "total": 136500.0
   },
   {
    "type": "Membership group PACs",

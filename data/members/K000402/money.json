@@ -118,15 +118,15 @@
    "total": 10000.0
   },
   {
-   "committee_id": "C00383950",
-   "name": "NATIONAL ELEVATOR CONSTRUCTORS PAC/ INTN'L  UNION OF ELEVATOR CONSTRUCTORS (NEC PAC)",
-   "connected_org": "INT'L UNION OF ELEVATOR CONSTRUCTORS",
-   "total": 10000.0
-  },
-  {
    "committee_id": "C00001016",
    "name": "CARPENTERS LEGISLATIVE IMPROVEMENT COMMITTEE UNITED BROTHERHOOD OF CARPENTERS AND JOINERS",
    "connected_org": "UNITED BROTHERHOOD OF CARPENTERS AND JOINERS OF AMERICA",
+   "total": 10000.0
+  },
+  {
+   "committee_id": "C00383950",
+   "name": "NATIONAL ELEVATOR CONSTRUCTORS PAC/ INTN'L  UNION OF ELEVATOR CONSTRUCTORS (NEC PAC)",
+   "connected_org": "INT'L UNION OF ELEVATOR CONSTRUCTORS",
    "total": 10000.0
   },
   {
@@ -172,14 +172,14 @@
    "total": 7500.0
   },
   {
-   "committee_id": "C00235036",
-   "name": "ZURICH HOLDING COMPANY OF AMERICA, INC. COMMITTEE FOR GOOD GOVERNMENT (Z-PAC, ZURICH PAC)",
+   "committee_id": "C00089086",
+   "name": "THE AMERICAN OCCUPATIONAL THERAPY ASSOCIATION, INC. POLITICAL ACTION COMMITTEE (AOTPAC)",
    "connected_org": null,
    "total": 7500.0
   },
   {
-   "committee_id": "C00089086",
-   "name": "THE AMERICAN OCCUPATIONAL THERAPY ASSOCIATION, INC. POLITICAL ACTION COMMITTEE (AOTPAC)",
+   "committee_id": "C00235036",
+   "name": "ZURICH HOLDING COMPANY OF AMERICA, INC. COMMITTEE FOR GOOD GOVERNMENT (Z-PAC, ZURICH PAC)",
    "connected_org": null,
    "total": 7500.0
   },
@@ -289,6 +289,12 @@
    "committee_id": "C00640243",
    "name": "LSEG US HOLDCO INC. PAC",
    "connected_org": "LSEG US HOLDCO INC.",
+   "total": 5000.0
+  },
+  {
+   "committee_id": "C00681437",
+   "name": "HSBC TECHNOLOGY AND SERVICES USA INC. FEDERAL PAC (HSBC FEDERAL PAC)",
+   "connected_org": null,
    "total": 5000.0
   },
   {
@@ -466,15 +472,15 @@
    "total": 3000.0
   },
   {
-   "committee_id": "C00252338",
-   "name": "AMERICAN CHEMISTRY COUNCIL PAC",
-   "connected_org": "AMERICAN CHEMISTRY COUNCIL",
-   "total": 3000.0
-  },
-  {
    "committee_id": "C00097568",
    "name": "EMPLOYEES OF RTX CORPORATION POLITICAL ACTION COMMITTEE",
    "connected_org": "RTX CORPORATION",
+   "total": 3000.0
+  },
+  {
+   "committee_id": "C00252338",
+   "name": "AMERICAN CHEMISTRY COUNCIL PAC",
+   "connected_org": "AMERICAN CHEMISTRY COUNCIL",
    "total": 3000.0
   },
   {
@@ -516,12 +522,6 @@
   {
    "committee_id": "C00153577",
    "name": "ERIE INDEMNITY COMPANY PAC - FEDERAL",
-   "connected_org": null,
-   "total": 2500.0
-  },
-  {
-   "committee_id": "C00681437",
-   "name": "HSBC TECHNOLOGY AND SERVICES USA INC. FEDERAL PAC (HSBC FEDERAL PAC)",
    "connected_org": null,
    "total": 2500.0
   },
@@ -724,15 +724,15 @@
    "total": 2000.0
   },
   {
-   "committee_id": "C00894881",
-   "name": "DEMOCRATS WIN FUND",
-   "connected_org": "DEMOCRATS WIN FUND ACTION",
-   "total": 2000.0
-  },
-  {
    "committee_id": "C00033969",
    "name": "NOVARTIS CORPORATION POLITICAL ACTION COMMITTEE",
    "connected_org": "NOVARTIS CORPORATION",
+   "total": 2000.0
+  },
+  {
+   "committee_id": "C00894881",
+   "name": "DEMOCRATS WIN FUND",
+   "connected_org": "DEMOCRATS WIN FUND ACTION",
    "total": 2000.0
   },
   {
@@ -1012,15 +1012,15 @@
    "total": 1000.0
   },
   {
-   "committee_id": "C00255752",
-   "name": "AMERICAN SOCIETY OF ANESTHESIOLOGISTS POLITICAL ACTION COMMITTEE (ASA PAC)",
-   "connected_org": "AMERICAN SOCIETY OF ANESTHESIOLOGISTS",
-   "total": 1000.0
-  },
-  {
    "committee_id": "C00479998",
    "name": "TENASKA INC EMPLOYEES POLITICAL ACTION COMMITTEE",
    "connected_org": null,
+   "total": 1000.0
+  },
+  {
+   "committee_id": "C00255752",
+   "name": "AMERICAN SOCIETY OF ANESTHESIOLOGISTS POLITICAL ACTION COMMITTEE (ASA PAC)",
+   "connected_org": "AMERICAN SOCIETY OF ANESTHESIOLOGISTS",
    "total": 1000.0
   },
   {
@@ -1042,15 +1042,15 @@
    "total": 1000.0
   },
   {
-   "committee_id": "C00532887",
-   "name": "DELAWARE NORTH COMPANIES, INC. POLITICAL ACTION COMMITTEE",
-   "connected_org": null,
-   "total": 1000.0
-  },
-  {
    "committee_id": "C00085316",
    "name": "THE CIGNA GROUP EMPLOYEE POLITICAL ACTION COMMITTEE",
    "connected_org": "THE CIGNA GROUP",
+   "total": 1000.0
+  },
+  {
+   "committee_id": "C00532887",
+   "name": "DELAWARE NORTH COMPANIES, INC. POLITICAL ACTION COMMITTEE",
+   "connected_org": null,
    "total": 1000.0
   },
   {
@@ -1156,12 +1156,6 @@
    "total": 1000.0
   },
   {
-   "committee_id": "C00035675",
-   "name": "BRISTOL-MYERS SQUIBB COMPANY POLITICAL ACTION COMMITTEE",
-   "connected_org": "BRISTOL-MYERS SQUIBB COMPANY",
-   "total": 1000.0
-  },
-  {
    "committee_id": "C00021972",
    "name": "PHARMACEUTICAL RESEARCH & MANUFACTURERS OF AMERICA BETTER GOVERNMENT COMMITTEE",
    "connected_org": "PHARMACEUTICAL RESEARCH & MANUFACTURERS OF AMERICA",
@@ -1228,6 +1222,12 @@
    "total": 1000.0
   },
   {
+   "committee_id": "C00035675",
+   "name": "BRISTOL-MYERS SQUIBB COMPANY POLITICAL ACTION COMMITTEE",
+   "connected_org": "BRISTOL-MYERS SQUIBB COMPANY",
+   "total": 1000.0
+  },
+  {
    "committee_id": "C00104901",
    "name": "AKIN GUMP STRAUSS HAUER & FELD LLP CIVIC ACTION COMMITTEE (AKA AKIN GUMP PAC)",
    "connected_org": "NONE",
@@ -1255,7 +1255,7 @@
  "pac_by_type": [
   {
    "type": "Corporate PACs",
-   "total": 249000.0
+   "total": 251500.0
   },
   {
    "type": "Labor union PACs",

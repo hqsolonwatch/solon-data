@@ -28,15 +28,15 @@
    "total": 10000.0
   },
   {
-   "committee_id": "C00030718",
-   "name": "NATIONAL ASSOCIATION OF REALTORS POLITICAL ACTION COMMITTEE",
-   "connected_org": "NATIONAL ASSOCIATION OF REALTORS",
-   "total": 10000.0
-  },
-  {
    "committee_id": "C00007880",
    "name": "AMERICA'S CREDIT UNIONS PAC",
    "connected_org": "AMERICA'S CREDIT UNIONS",
+   "total": 10000.0
+  },
+  {
+   "committee_id": "C00030718",
+   "name": "NATIONAL ASSOCIATION OF REALTORS POLITICAL ACTION COMMITTEE",
+   "connected_org": "NATIONAL ASSOCIATION OF REALTORS",
    "total": 10000.0
   },
   {
@@ -184,15 +184,15 @@
    "total": 5000.0
   },
   {
-   "committee_id": "C00336743",
-   "name": "ASIAN AMERICAN HOTEL OWNERS ASSOCIATION PAC (AAHOA PAC)",
-   "connected_org": "ASIAN AMERICAN HOTEL OWNERS ASSOCIATION",
-   "total": 5000.0
-  },
-  {
    "committee_id": "C00455584",
    "name": "OFFSHORE MARINE SERVICE ASSOCIATION PAC",
    "connected_org": "OFFSHORE MARINE SERVICE ASSOCIATION",
+   "total": 5000.0
+  },
+  {
+   "committee_id": "C00336743",
+   "name": "ASIAN AMERICAN HOTEL OWNERS ASSOCIATION PAC (AAHOA PAC)",
+   "connected_org": "ASIAN AMERICAN HOTEL OWNERS ASSOCIATION",
    "total": 5000.0
   },
   {
@@ -211,6 +211,12 @@
    "committee_id": "C00402669",
    "name": "SERCO INC. POLITICAL ACTION COMMITTEE (SERCO PAC)",
    "connected_org": "SERCO INC.",
+   "total": 5000.0
+  },
+  {
+   "committee_id": "C00411694",
+   "name": "SALTCHUK RESOURCES, INC. PAC",
+   "connected_org": "SALTCHUK RESOURCES, INC. PAC",
    "total": 5000.0
   },
   {
@@ -316,15 +322,15 @@
    "total": 4000.0
   },
   {
-   "committee_id": "C00255752",
-   "name": "AMERICAN SOCIETY OF ANESTHESIOLOGISTS POLITICAL ACTION COMMITTEE (ASA PAC)",
-   "connected_org": "AMERICAN SOCIETY OF ANESTHESIOLOGISTS",
-   "total": 4000.0
-  },
-  {
    "committee_id": "C00608695",
    "name": "MIKE JOHNSON FOR LOUISIANA",
    "connected_org": "JOHNSON LEADERSHIP FUND",
+   "total": 4000.0
+  },
+  {
+   "committee_id": "C00255752",
+   "name": "AMERICAN SOCIETY OF ANESTHESIOLOGISTS POLITICAL ACTION COMMITTEE (ASA PAC)",
+   "connected_org": "AMERICAN SOCIETY OF ANESTHESIOLOGISTS",
    "total": 4000.0
   },
   {
@@ -433,12 +439,6 @@
    "committee_id": "C00250027",
    "name": "KIRBY CORPORATION POLITICAL ACTION COMMITTEE",
    "connected_org": "KIRBY CORPORATION",
-   "total": 2500.0
-  },
-  {
-   "committee_id": "C00411694",
-   "name": "SALTCHUK RESOURCES, INC. PAC",
-   "connected_org": "SALTCHUK RESOURCES, INC. PAC",
    "total": 2500.0
   },
   {
@@ -760,21 +760,27 @@
    "total": 1500.0
   },
   {
+   "committee_id": "C00122101",
+   "name": "SAFARI CLUB INTERNATIONAL PAC (SCI-PAC)",
+   "connected_org": "SAFARI CLUB INTERNATIONAL",
+   "total": 1500.0
+  },
+  {
    "committee_id": "C00381954",
    "name": "ATMOS ENERGY CORPORATION PAC",
    "connected_org": "ATMOS ENERGY CORPORATION",
    "total": 1000.0
   },
   {
-   "committee_id": "C00249532",
-   "name": "AMERICAN SPORTFISHING ASSOCIATION POLITICAL ACTION COMMITTEE",
-   "connected_org": "AMERICAN SPORTFISHING ASSOCIATION",
-   "total": 1000.0
-  },
-  {
    "committee_id": "C00477109",
    "name": "MORAN TOWING CORPORATION POLITICAL ACTION COMMITTEE",
    "connected_org": "MORAN TOWING CORPORATION",
+   "total": 1000.0
+  },
+  {
+   "committee_id": "C00249532",
+   "name": "AMERICAN SPORTFISHING ASSOCIATION POLITICAL ACTION COMMITTEE",
+   "connected_org": "AMERICAN SPORTFISHING ASSOCIATION",
    "total": 1000.0
   },
   {
@@ -844,15 +850,15 @@
    "total": 1000.0
   },
   {
-   "committee_id": "C00513861",
-   "name": "SSAB AMERICAS PAC SSAB ENTERPRISES LLC",
-   "connected_org": null,
-   "total": 1000.0
-  },
-  {
    "committee_id": "C00397893",
    "name": "SSA MARINE INC. GOOD GOVERNMENT FUND",
    "connected_org": "NONE",
+   "total": 1000.0
+  },
+  {
+   "committee_id": "C00513861",
+   "name": "SSAB AMERICAS PAC SSAB ENTERPRISES LLC",
+   "connected_org": null,
    "total": 1000.0
   },
   {
@@ -1093,7 +1099,7 @@
  "pac_by_type": [
   {
    "type": "Corporate PACs",
-   "total": 202500.0
+   "total": 205000.0
   },
   {
    "type": "Trade association PACs",
@@ -1105,7 +1111,7 @@
   },
   {
    "type": "Membership group PACs",
-   "total": 44994.0
+   "total": 46494.0
   },
   {
    "type": "Other PACs",

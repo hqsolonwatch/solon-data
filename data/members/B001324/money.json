@@ -136,15 +136,15 @@
    "total": 7500.0
   },
   {
-   "committee_id": "C00764233",
-   "name": "DEFEND THE VOTE",
-   "connected_org": "DEFEND THE VOTE LEADERSHIP FUND",
-   "total": 7500.0
-  },
-  {
    "committee_id": "C00188177",
    "name": "H&R BLOCK INC. POLITICAL ACTION COMMITTEE (BLOCKPAC)",
    "connected_org": "H&R BLOCK INC.",
+   "total": 7500.0
+  },
+  {
+   "committee_id": "C00764233",
+   "name": "DEFEND THE VOTE",
+   "connected_org": "DEFEND THE VOTE LEADERSHIP FUND",
    "total": 7500.0
   },
   {
@@ -250,15 +250,15 @@
    "total": 5000.0
   },
   {
-   "committee_id": "C00685552",
-   "name": "MEDICARE FOR ALL",
-   "connected_org": "JAYAPAL",
-   "total": 5000.0
-  },
-  {
    "committee_id": "C00401687",
    "name": "BUNGE NORTH AMERICA INC POLITICAL ACTION COMMITTEE",
    "connected_org": null,
+   "total": 5000.0
+  },
+  {
+   "committee_id": "C00685552",
+   "name": "MEDICARE FOR ALL",
+   "connected_org": "JAYAPAL",
    "total": 5000.0
   },
   {
@@ -361,6 +361,12 @@
    "committee_id": "C00072025",
    "name": "NATIONAL RURAL LETTER CARRIERS' ASSOCIATION POLITICAL ACTION COMMITTEE",
    "connected_org": "NATIONAL RURAL LETTER CARRIERS' ASSOCIATION",
+   "total": 5000.0
+  },
+  {
+   "committee_id": "C00110338",
+   "name": "AMERICAN CRYSTAL SUGAR COMPANY POLITICAL ACTION COMMITTEE",
+   "connected_org": "AMERICAN CRYSTAL SUGAR COMPAY",
    "total": 5000.0
   },
   {
@@ -712,15 +718,15 @@
    "total": 2000.0
   },
   {
-   "committee_id": "C00100321",
-   "name": "L3HARRIS TECHNOLOGIES, INC. PAC",
-   "connected_org": "L3HARRIS TECHNOLOGIES, INC.",
-   "total": 2000.0
-  },
-  {
    "committee_id": "C00904508",
    "name": "HB STRATEGIES PAC",
    "connected_org": null,
+   "total": 2000.0
+  },
+  {
+   "committee_id": "C00100321",
+   "name": "L3HARRIS TECHNOLOGIES, INC. PAC",
+   "connected_org": "L3HARRIS TECHNOLOGIES, INC.",
    "total": 2000.0
   },
   {
@@ -1042,12 +1048,6 @@
    "total": 1000.0
   },
   {
-   "committee_id": "C00938571",
-   "name": "FIGHT FOR FAIR LINES PAC",
-   "connected_org": "NONE",
-   "total": 1000.0
-  },
-  {
    "committee_id": "C00003160",
    "name": "NORTH AMERICA'S BUILDING TRADES UNIONS POLITICAL EDUCATIONAL FUND",
    "connected_org": "NORTH AMERICA'S BUILDING TRADES UNIONS POLITICAL EDUCATIONAL FUND",
@@ -1099,6 +1099,12 @@
    "committee_id": "C00215285",
    "name": "GENERAL ATOMICS POLITICAL ACTION COMMITTEE",
    "connected_org": "GENERAL ATOMICS",
+   "total": 1000.0
+  },
+  {
+   "committee_id": "C00938571",
+   "name": "FIGHT FOR FAIR LINES PAC",
+   "connected_org": "NONE",
    "total": 1000.0
   },
   {
@@ -1154,12 +1160,6 @@
    "name": "AMERICAN ASSOCIATION FOR JUSTICE POLITICAL ACTION COMMITTEE (AAJ PAC)",
    "connected_org": "AMERICAN ASSOCIATION FOR JUSTICE (AAJ)",
    "total": 0.0
-  },
-  {
-   "committee_id": "C00110338",
-   "name": "AMERICAN CRYSTAL SUGAR COMPANY POLITICAL ACTION COMMITTEE",
-   "connected_org": "AMERICAN CRYSTAL SUGAR COMPAY",
-   "total": 0.0
   }
  ],
  "pac_by_type": [
@@ -1193,7 +1193,7 @@
   },
   {
    "type": "Cooperative PACs",
-   "total": 2000.0
+   "total": 7000.0
   }
  ],
  "outside_spending": {

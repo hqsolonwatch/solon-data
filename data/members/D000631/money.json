@@ -64,27 +64,27 @@
    "total": 10000.0
   },
   {
-   "committee_id": "C00343137",
-   "name": "POLITICAL ACTION COMMITTEE OF THE AMERICAN ASSOCIATION OF ORTHOPAEDIC SURGEONS--PAC OF AAOS",
-   "connected_org": "AMERICAN ASSOCIATION OF ORTHOPAEDIC SURGEONS",
-   "total": 10000.0
-  },
-  {
    "committee_id": "C00077321",
    "name": "AMERICAN INSTITUTE OF CERTIFIED PUBLIC ACCOUNTANTS POLITICAL ACTION COMMITTEE",
    "connected_org": "AMERICAN INSTITUTE OF CERTIFIED PUBLIC ACCOUNTANTS",
    "total": 10000.0
   },
   {
-   "committee_id": "C00267849",
-   "name": "ALLIED PILOTS ASSOCIATION POLITICAL ACTION COMMITTEE",
-   "connected_org": "ALLIED PILOTS ASSOCIATION",
+   "committee_id": "C00343137",
+   "name": "POLITICAL ACTION COMMITTEE OF THE AMERICAN ASSOCIATION OF ORTHOPAEDIC SURGEONS--PAC OF AAOS",
+   "connected_org": "AMERICAN ASSOCIATION OF ORTHOPAEDIC SURGEONS",
    "total": 10000.0
   },
   {
    "committee_id": "C00007542",
    "name": "INTERNATIONAL ASSOCIATION OF SHEET METAL, AIR, RAIL AND TRANSPORTATION WORKERS POLITICAL ACTION LEAGUE",
    "connected_org": "INTERNATIONAL ASSOCIATION OF SHEET METAL, AIR, RAIL AND TRANSPORTATION WORKERS",
+   "total": 10000.0
+  },
+  {
+   "committee_id": "C00267849",
+   "name": "ALLIED PILOTS ASSOCIATION POLITICAL ACTION COMMITTEE",
+   "connected_org": "ALLIED PILOTS ASSOCIATION",
    "total": 10000.0
   },
   {
@@ -370,6 +370,12 @@
    "total": 5000.0
   },
   {
+   "committee_id": "C00162818",
+   "name": "INTERNATIONAL BROTHERHOOD OF ELECTRICAL WORKERS LOCAL 98 COMMITTEE ON POLITICAL EDUCATION",
+   "connected_org": "LOCAL 98 IBEW",
+   "total": 5000.0
+  },
+  {
    "committee_id": "C00248716",
    "name": "COMCAST CORPORATION & NBCUNIVERSAL POLITICAL ACTION COMMITTEE - FEDERAL",
    "connected_org": "COMCAST CORPORATION",
@@ -379,12 +385,6 @@
    "committee_id": "C00097485",
    "name": "MERCK & CO., INC., EMPLOYEES POLITICAL ACTION COMMITTEE (MERCK PAC)",
    "connected_org": "MERCK & CO., INC.",
-   "total": 5000.0
-  },
-  {
-   "committee_id": "C00162818",
-   "name": "INTERNATIONAL BROTHERHOOD OF ELECTRICAL WORKERS LOCAL 98 COMMITTEE ON POLITICAL EDUCATION",
-   "connected_org": "LOCAL 98 IBEW",
    "total": 5000.0
   },
   {
@@ -400,15 +400,15 @@
    "total": 5000.0
   },
   {
-   "committee_id": "C00136739",
-   "name": "IUOE OPERATING ENGINEERS",
-   "connected_org": "IUOE OPERATING ENGINEERS",
-   "total": 5000.0
-  },
-  {
    "committee_id": "C00001198",
    "name": "AMERICAN HOTEL AND LODGING ASSOCIATION POLITICAL ACTION COMMITTEE ('HOTELPAC')",
    "connected_org": null,
+   "total": 5000.0
+  },
+  {
+   "committee_id": "C00136739",
+   "name": "IUOE OPERATING ENGINEERS",
+   "connected_org": "IUOE OPERATING ENGINEERS",
    "total": 5000.0
   },
   {
@@ -688,14 +688,14 @@
    "total": 2500.0
   },
   {
-   "committee_id": "C00501429",
-   "name": "TD BANK US HOLDING COMPANY POLITICAL ACTION COMMITTEE (TD BANK PAC)",
+   "committee_id": "C00693002",
+   "name": "FOX CORPORATION POLITICAL ACTION COMMITTEE (FOX PAC)",
    "connected_org": null,
    "total": 2500.0
   },
   {
-   "committee_id": "C00693002",
-   "name": "FOX CORPORATION POLITICAL ACTION COMMITTEE (FOX PAC)",
+   "committee_id": "C00501429",
+   "name": "TD BANK US HOLDING COMPANY POLITICAL ACTION COMMITTEE (TD BANK PAC)",
    "connected_org": null,
    "total": 2500.0
   },
@@ -856,6 +856,18 @@
    "total": 2500.0
   },
   {
+   "committee_id": "C00932871",
+   "name": "HONEYWELL AEROSPACE US LLC PUBLIC AFFAIRS COUNCIL (HONA PAC)",
+   "connected_org": null,
+   "total": 2500.0
+  },
+  {
+   "committee_id": "C00307249",
+   "name": "CITIZENS FINANCIAL GROUP, INC. POLITICAL ACTION COMMITTEE (CITIZENS PAC)",
+   "connected_org": "CITIZENS FINANCIAL GROUP, INC.",
+   "total": 2500.0
+  },
+  {
    "committee_id": "C00451153",
    "name": "GRIDIRON-PAC",
    "connected_org": "NONE",
@@ -871,12 +883,6 @@
    "committee_id": "C00493270",
    "name": "HEIDELBERG MATERIALS US, INC. POLITICAL ACTION COMMITTEE",
    "connected_org": "HEIDELBERG MATERIALS US, INC.",
-   "total": 2500.0
-  },
-  {
-   "committee_id": "C00932871",
-   "name": "HONEYWELL AEROSPACE US LLC PUBLIC AFFAIRS COUNCIL (HONA PAC)",
-   "connected_org": null,
    "total": 2500.0
   },
   {
@@ -991,6 +997,12 @@
    "committee_id": "C00426775",
    "name": "CHARTER COMMUNICATIONS INC. POLITICAL ACTION COMMITTEE",
    "connected_org": "CHARTER COMMUNICATIONS INC.",
+   "total": 2000.0
+  },
+  {
+   "committee_id": "C00300178",
+   "name": "WELLS FARGO AND COMPANY EMPLOYEES GOOD GOVERNMENT FEDERAL FUND II",
+   "connected_org": "WELLS FARGO AND COMPANY",
    "total": 2000.0
   },
   {
@@ -1240,12 +1252,6 @@
    "total": 1000.0
   },
   {
-   "committee_id": "C00300178",
-   "name": "WELLS FARGO AND COMPANY EMPLOYEES GOOD GOVERNMENT FEDERAL FUND II",
-   "connected_org": "WELLS FARGO AND COMPANY",
-   "total": 1000.0
-  },
-  {
    "committee_id": "C00763664",
    "name": "TRACTOR SUPPLY COMPANY POLITICAL ACTION COMMITTEE",
    "connected_org": "TRACTOR SUPPLY COMPANY",
@@ -1396,9 +1402,15 @@
    "total": 1000.0
   },
   {
-   "committee_id": "C00035675",
-   "name": "BRISTOL-MYERS SQUIBB COMPANY POLITICAL ACTION COMMITTEE",
-   "connected_org": "BRISTOL-MYERS SQUIBB COMPANY",
+   "committee_id": "C00825653",
+   "name": "TOTAL HEALTH AND WELLNESS PAC BY NEUROFLOW, INC.",
+   "connected_org": null,
+   "total": 1000.0
+  },
+  {
+   "committee_id": "C00411553",
+   "name": "AMERICAN ACADEMY OF FAMILY PHYSICIANS POLITICAL ACTION COMMITTEE (FAMMEDPAC)",
+   "connected_org": "AMERICAN ACADEMY OF FAMILY PHYSICIANS",
    "total": 1000.0
   },
   {
@@ -1456,6 +1468,12 @@
    "total": 1000.0
   },
   {
+   "committee_id": "C00035675",
+   "name": "BRISTOL-MYERS SQUIBB COMPANY POLITICAL ACTION COMMITTEE",
+   "connected_org": "BRISTOL-MYERS SQUIBB COMPANY",
+   "total": 1000.0
+  },
+  {
    "committee_id": "C00731414",
    "name": "AMENTUM HOLDINGS, INC. PAC (AMENTUM PAC)",
    "connected_org": "AMENTUM HOLDINGS, INC.",
@@ -1496,18 +1514,12 @@
    "name": "HUNTINGTON BANCSHARES INC. POLITICAL ACTION COMMITTEE  (HBI-PAC)",
    "connected_org": "HUNTINGTON BANCSHARES INC.",
    "total": 0.0
-  },
-  {
-   "committee_id": "C00825653",
-   "name": "TOTAL HEALTH AND WELLNESS PAC BY NEUROFLOW, INC.",
-   "connected_org": null,
-   "total": 0.0
   }
  ],
  "pac_by_type": [
   {
    "type": "Corporate PACs",
-   "total": 400500.0
+   "total": 405000.0
   },
   {
    "type": "Labor union PACs",
@@ -1523,7 +1535,7 @@
   },
   {
    "type": "Other PACs",
-   "total": 46750.0
+   "total": 47750.0
   },
   {
    "type": "Cooperative PACs",

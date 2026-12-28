@@ -286,6 +286,12 @@
    "total": 2500.0
   },
   {
+   "committee_id": "C00450965",
+   "name": "SIEMENS HEALTHINEERS PAC (THE EMPLOYEE FUNDED POLITICAL ACTION COMMITTEE OF SIEMENS MEDICAL SOLUTIONS USA, INC.)",
+   "connected_org": "SIEMENS MEDICAL SOLUTIONS USA INC.",
+   "total": 2500.0
+  },
+  {
    "committee_id": "C00337394",
    "name": "GRANITE CONSTRUCTION INC. EMPLOYEE PAC - GRANITEPAC",
    "connected_org": null,
@@ -313,12 +319,6 @@
    "committee_id": "C00431858",
    "name": "STEPTOE LLP POLITICAL ACTION COMMITTEE",
    "connected_org": "NONE",
-   "total": 2500.0
-  },
-  {
-   "committee_id": "C00450965",
-   "name": "SIEMENS HEALTHINEERS PAC (THE EMPLOYEE FUNDED POLITICAL ACTION COMMITTEE OF SIEMENS MEDICAL SOLUTIONS USA, INC.)",
-   "connected_org": "SIEMENS MEDICAL SOLUTIONS USA INC.",
    "total": 2500.0
   },
   {
@@ -376,14 +376,14 @@
    "total": 2000.0
   },
   {
-   "committee_id": "C00546101",
-   "name": "NEWS CORPORATION POLITICAL ACTION COMMITTEE (NEWS CORP PAC)",
+   "committee_id": "C00186288",
+   "name": "VERIZON COMMUNICATIONS, INC. POLITICAL ACTION COMMITTEE (VERIZON PAC)",
    "connected_org": null,
    "total": 2000.0
   },
   {
-   "committee_id": "C00186288",
-   "name": "VERIZON COMMUNICATIONS, INC. POLITICAL ACTION COMMITTEE (VERIZON PAC)",
+   "committee_id": "C00546101",
+   "name": "NEWS CORPORATION POLITICAL ACTION COMMITTEE (NEWS CORP PAC)",
    "connected_org": null,
    "total": 2000.0
   },
@@ -415,6 +415,12 @@
    "committee_id": "C00241000",
    "name": "NATIONAL ASSOCIATION OF GOVERNMENT GUARANTEED LENDERS INC PAC",
    "connected_org": null,
+   "total": 2000.0
+  },
+  {
+   "committee_id": "C00377952",
+   "name": "CUMMINS INC. POLITICAL ACTION COMMITTEE (CIPAC)",
+   "connected_org": "CUMMINS INC.",
    "total": 2000.0
   },
   {
@@ -514,15 +520,15 @@
    "total": 1000.0
   },
   {
-   "committee_id": "C00364778",
-   "name": "BANK OF AMERICA CORPORATION FEDERAL PAC",
-   "connected_org": "BANK OF AMERICA CORPORATION",
-   "total": 1000.0
-  },
-  {
    "committee_id": "C00286807",
    "name": "PROFESSIONAL AVIATION SAFETY SPECIALISTS PAC",
    "connected_org": "PROFESSIONAL AVIATION SAFETY SPECIALISTS",
+   "total": 1000.0
+  },
+  {
+   "committee_id": "C00364778",
+   "name": "BANK OF AMERICA CORPORATION FEDERAL PAC",
+   "connected_org": "BANK OF AMERICA CORPORATION",
    "total": 1000.0
   },
   {
@@ -598,12 +604,6 @@
    "total": 1000.0
   },
   {
-   "committee_id": "C00035675",
-   "name": "BRISTOL-MYERS SQUIBB COMPANY POLITICAL ACTION COMMITTEE",
-   "connected_org": "BRISTOL-MYERS SQUIBB COMPANY",
-   "total": 1000.0
-  },
-  {
    "committee_id": "C00150367",
    "name": "NATIONAL VENTURE CAPITAL ASSOCIATION VENTUREPAC",
    "connected_org": null,
@@ -649,6 +649,12 @@
    "committee_id": "C00830208",
    "name": "GE HEALTHCARE TECHNOLOGIES INC. PAC",
    "connected_org": "GE HEALTHCARE TECHNOLOGIES INC.",
+   "total": 1000.0
+  },
+  {
+   "committee_id": "C00311878",
+   "name": "MEDTRONIC INC. PAC",
+   "connected_org": null,
    "total": 1000.0
   },
   {
@@ -706,6 +712,12 @@
    "total": 1000.0
   },
   {
+   "committee_id": "C00035675",
+   "name": "BRISTOL-MYERS SQUIBB COMPANY POLITICAL ACTION COMMITTEE",
+   "connected_org": "BRISTOL-MYERS SQUIBB COMPANY",
+   "total": 1000.0
+  },
+  {
    "committee_id": "C00213173",
    "name": "K&L GATES LLP POLITICAL ACTION COMMITTEE (DC)",
    "connected_org": "NONE",
@@ -751,7 +763,7 @@
  "pac_by_type": [
   {
    "type": "Corporate PACs",
-   "total": 160500.0
+   "total": 163500.0
   },
   {
    "type": "Trade association PACs",

@@ -64,15 +64,15 @@
    "total": 5000.0
   },
   {
-   "committee_id": "C00426775",
-   "name": "CHARTER COMMUNICATIONS INC. POLITICAL ACTION COMMITTEE",
-   "connected_org": "CHARTER COMMUNICATIONS INC.",
-   "total": 5000.0
-  },
-  {
    "committee_id": "C00894881",
    "name": "DEMOCRATS WIN FUND",
    "connected_org": "DEMOCRATS WIN FUND ACTION",
+   "total": 5000.0
+  },
+  {
+   "committee_id": "C00426775",
+   "name": "CHARTER COMMUNICATIONS INC. POLITICAL ACTION COMMITTEE",
+   "connected_org": "CHARTER COMMUNICATIONS INC.",
    "total": 5000.0
   },
   {
@@ -448,6 +448,12 @@
    "total": 1000.0
   },
   {
+   "committee_id": "C00861161",
+   "name": "GE VERNOVA INC. POLITICAL ACTION COMMITTEE",
+   "connected_org": null,
+   "total": 1000.0
+  },
+  {
    "committee_id": "C00094185",
    "name": "COMPUTER AND COMMUNICATIONS INDUSTRY ASSOCIATION PAC",
    "connected_org": "NONE",
@@ -493,7 +499,7 @@
  "pac_by_type": [
   {
    "type": "Corporate PACs",
-   "total": 104500.0
+   "total": 105500.0
   },
   {
    "type": "Trade association PACs",

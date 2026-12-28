@@ -118,6 +118,12 @@
    "total": 10000.0
   },
   {
+   "committee_id": "C00271338",
+   "name": "AMERIPAC: THE FUND FOR A GREATER AMERICA",
+   "connected_org": "HOYER",
+   "total": 10000.0
+  },
+  {
    "committee_id": "C00029504",
    "name": "ENGINEERS POLITICAL EDUCATION COMMITTEE (EPEC)/INTERNATIONAL UNION OF OPERATING ENGINEERS",
    "connected_org": "INTERNATIONAL UNION OF OPERATING ENGINEERS LOCAL 965 PEF",
@@ -142,21 +148,15 @@
    "total": 10000.0
   },
   {
-   "committee_id": "C00477653",
-   "name": "COX ENTERPRISES PAC (COXPAC) INC.",
-   "connected_org": null,
-   "total": 10000.0
-  },
-  {
    "committee_id": "C00147173",
    "name": "WINE AND SPIRITS WHOLESALERS OF AMERICA, INC. POLITICAL ACTION COMMITTEE",
    "connected_org": "WINE & SPIRITS WHOLESALERS OF AMERICA",
    "total": 10000.0
   },
   {
-   "committee_id": "C00344234",
-   "name": "PAC TO THE FUTURE",
-   "connected_org": "PELOSI",
+   "committee_id": "C00477653",
+   "name": "COX ENTERPRISES PAC (COXPAC) INC.",
+   "connected_org": null,
    "total": 10000.0
   },
   {
@@ -166,9 +166,9 @@
    "total": 10000.0
   },
   {
-   "committee_id": "C00271338",
-   "name": "AMERIPAC: THE FUND FOR A GREATER AMERICA",
-   "connected_org": "HOYER",
+   "committee_id": "C00344234",
+   "name": "PAC TO THE FUTURE",
+   "connected_org": "PELOSI",
    "total": 10000.0
   },
   {
@@ -208,15 +208,15 @@
    "total": 10000.0
   },
   {
-   "committee_id": "C00011114",
-   "name": "AMERICAN FEDERATION OF STATE COUNTY & MUNICIPAL EMPLOYEES  P E O P L E",
-   "connected_org": "AMERICAN FEDERATION OF STATE, COUNTY AND MUNICIPAL EMPLOYEES, AFL-CIO",
-   "total": 10000.0
-  },
-  {
    "committee_id": "C00077321",
    "name": "AMERICAN INSTITUTE OF CERTIFIED PUBLIC ACCOUNTANTS POLITICAL ACTION COMMITTEE",
    "connected_org": "AMERICAN INSTITUTE OF CERTIFIED PUBLIC ACCOUNTANTS",
+   "total": 10000.0
+  },
+  {
+   "committee_id": "C00011114",
+   "name": "AMERICAN FEDERATION OF STATE COUNTY & MUNICIPAL EMPLOYEES  P E O P L E",
+   "connected_org": "AMERICAN FEDERATION OF STATE, COUNTY AND MUNICIPAL EMPLOYEES, AFL-CIO",
    "total": 10000.0
   },
   {
@@ -406,6 +406,12 @@
    "total": 7550.0
   },
   {
+   "committee_id": "C00551168",
+   "name": "PUGET PAC",
+   "connected_org": null,
+   "total": 7500.0
+  },
+  {
    "committee_id": "C00372979",
    "name": "RADIANCE TECHNOLOGIES, INC. POLITICAL ACTION COMMITTEE",
    "connected_org": "RADIANCE TECHNOLOGIES, INC. POLITICAL ACTION COMMITTEE",
@@ -458,12 +464,6 @@
    "name": "BELLPAC",
    "connected_org": null,
    "total": 7000.0
-  },
-  {
-   "committee_id": "C00551168",
-   "name": "PUGET PAC",
-   "connected_org": null,
-   "total": 6500.0
   },
   {
    "committee_id": "C00238725",
@@ -604,6 +604,12 @@
    "total": 5000.0
   },
   {
+   "committee_id": "C00495028",
+   "name": "HMP",
+   "connected_org": "MINNESOTA SECOND DISTRICT VICTORY COMMITTEE",
+   "total": 5000.0
+  },
+  {
    "committee_id": "C00010868",
    "name": "AMERICAN COUNCIL OF ENGINEERING COMPANIES (ACEC/PAC)",
    "connected_org": "AMERICAN COUNCIL OF ENGINEERING COMPANIES",
@@ -649,12 +655,6 @@
    "committee_id": "C00760843",
    "name": "MODERN TECHNOLOGY SOLUTIONS, INC. (MTSI) LEADERS FOR ENDURING SOLUTIONS",
    "connected_org": "MODERN TECHNOLOGY SOLUTIONS, INC. (MTSI)",
-   "total": 5000.0
-  },
-  {
-   "committee_id": "C00495028",
-   "name": "HMP",
-   "connected_org": "MINNESOTA SECOND DISTRICT VICTORY COMMITTEE",
    "total": 5000.0
   },
   {
@@ -733,6 +733,12 @@
    "committee_id": "C00629212",
    "name": "ALL FOR OUR COUNTRY LEADERSHIP PAC",
    "connected_org": "CORTEZ MASTO",
+   "total": 5000.0
+  },
+  {
+   "committee_id": "C00927764",
+   "name": "NORMAL PAC",
+   "connected_org": null,
    "total": 5000.0
   },
   {
@@ -868,9 +874,9 @@
    "total": 4000.0
   },
   {
-   "committee_id": "C00763623",
-   "name": "ANDURIL INDUSTRIES, INC. POLITICAL ACTION COMMITTEE (ANDURIL PAC)",
-   "connected_org": "ANDURIL INDUSTRIES, INC.",
+   "committee_id": "C00213512",
+   "name": "NANCY PELOSI FOR CONGRESS",
+   "connected_org": "NONE",
    "total": 4000.0
   },
   {
@@ -880,9 +886,9 @@
    "total": 4000.0
   },
   {
-   "committee_id": "C00213512",
-   "name": "NANCY PELOSI FOR CONGRESS",
-   "connected_org": "NONE",
+   "committee_id": "C00763623",
+   "name": "ANDURIL INDUSTRIES, INC. POLITICAL ACTION COMMITTEE (ANDURIL PAC)",
+   "connected_org": "ANDURIL INDUSTRIES, INC.",
    "total": 4000.0
   },
   {
@@ -1114,15 +1120,15 @@
    "total": 2500.0
   },
   {
-   "committee_id": "C00186288",
-   "name": "VERIZON COMMUNICATIONS, INC. POLITICAL ACTION COMMITTEE (VERIZON PAC)",
-   "connected_org": null,
-   "total": 2500.0
-  },
-  {
    "committee_id": "C00830901",
    "name": "IGNITE FUELING INNOVATION, INC. FEDERAL POLITICAL ACTION COMMITTEE (IGNITE PAC)",
    "connected_org": "IGNITE FUELING INNOVATION, INC.",
+   "total": 2500.0
+  },
+  {
+   "committee_id": "C00186288",
+   "name": "VERIZON COMMUNICATIONS, INC. POLITICAL ACTION COMMITTEE (VERIZON PAC)",
+   "connected_org": null,
    "total": 2500.0
   },
   {
@@ -1156,15 +1162,15 @@
    "total": 2500.0
   },
   {
-   "committee_id": "C00194746",
-   "name": "BLUEPAC - BLUE CROSS BLUE SHIELD ASSOCIATION PAC",
-   "connected_org": "BLUE CROSS BLUE SHIELD ASSOCIATION",
-   "total": 2500.0
-  },
-  {
    "committee_id": "C00414474",
    "name": "AMERIPRISE FINANCIAL INC. POLITICAL ACTION COMMITTEE (AMERIPRISEPAC)",
    "connected_org": "AMERIPRISE FINANCIAL INC.",
+   "total": 2500.0
+  },
+  {
+   "committee_id": "C00194746",
+   "name": "BLUEPAC - BLUE CROSS BLUE SHIELD ASSOCIATION PAC",
+   "connected_org": "BLUE CROSS BLUE SHIELD ASSOCIATION",
    "total": 2500.0
   },
   {
@@ -1174,15 +1180,15 @@
    "total": 2500.0
   },
   {
-   "committee_id": "C00251009",
-   "name": "UNITED PILOTS PAC/UNITED AIRLINES MASTER EXECUTIVE COUNCIL",
-   "connected_org": "UNITED AIRLINES MASTER EXECUTIVE COUNCIL (UALMEC)",
-   "total": 2500.0
-  },
-  {
    "committee_id": "C00171330",
    "name": "HOLLAND & KNIGHT COMMITTEE FOR EFFECTIVE GOVERNMENT",
    "connected_org": "NONE",
+   "total": 2500.0
+  },
+  {
+   "committee_id": "C00251009",
+   "name": "UNITED PILOTS PAC/UNITED AIRLINES MASTER EXECUTIVE COUNCIL",
+   "connected_org": "UNITED AIRLINES MASTER EXECUTIVE COUNCIL (UALMEC)",
    "total": 2500.0
   },
   {
@@ -1510,15 +1516,15 @@
    "total": 2000.0
   },
   {
-   "committee_id": "C00000422",
-   "name": "AMERICAN MEDICAL ASSOCIATION POLITICAL ACTION COMMITTEE",
-   "connected_org": "AMERICAN MEDICAL ASSOCIATION",
+   "committee_id": "C00311878",
+   "name": "MEDTRONIC INC. PAC",
+   "connected_org": null,
    "total": 2000.0
   },
   {
-   "committee_id": "C00927764",
-   "name": "NORMAL PAC",
-   "connected_org": null,
+   "committee_id": "C00000422",
+   "name": "AMERICAN MEDICAL ASSOCIATION POLITICAL ACTION COMMITTEE",
+   "connected_org": "AMERICAN MEDICAL ASSOCIATION",
    "total": 2000.0
   },
   {
@@ -1798,8 +1804,20 @@
    "total": 1000.0
   },
   {
+   "committee_id": "C00540443",
+   "name": "GIFFORDS PAC",
+   "connected_org": null,
+   "total": 1000.0
+  },
+  {
    "committee_id": "C00848648",
    "name": "DEMOCRACY MOBILIZATION PROJECT PAC (DMP)",
+   "connected_org": null,
+   "total": 1000.0
+  },
+  {
+   "committee_id": "C00526301",
+   "name": "ATHENA PAC",
    "connected_org": null,
    "total": 1000.0
   },
@@ -1810,33 +1828,21 @@
    "total": 1000.0
   },
   {
+   "committee_id": "C00085316",
+   "name": "THE CIGNA GROUP EMPLOYEE POLITICAL ACTION COMMITTEE",
+   "connected_org": "THE CIGNA GROUP",
+   "total": 1000.0
+  },
+  {
    "committee_id": "C00035451",
    "name": "AIR LINE PILOTS ASSOCIATION PAC",
    "connected_org": "AIR LINE PILOTS ASSOCIATION",
    "total": 1000.0
   },
   {
-   "committee_id": "C00526301",
-   "name": "ATHENA PAC",
-   "connected_org": null,
-   "total": 1000.0
-  },
-  {
    "committee_id": "C00659771",
    "name": "WIN THE HOUSE NOW PAC",
    "connected_org": null,
-   "total": 1000.0
-  },
-  {
-   "committee_id": "C00540443",
-   "name": "GIFFORDS PAC",
-   "connected_org": null,
-   "total": 1000.0
-  },
-  {
-   "committee_id": "C00085316",
-   "name": "THE CIGNA GROUP EMPLOYEE POLITICAL ACTION COMMITTEE",
-   "connected_org": "THE CIGNA GROUP",
    "total": 1000.0
   },
   {
@@ -1942,12 +1948,6 @@
    "total": 1000.0
   },
   {
-   "committee_id": "C00311878",
-   "name": "MEDTRONIC INC. PAC",
-   "connected_org": null,
-   "total": 1000.0
-  },
-  {
    "committee_id": "C00160770",
    "name": "WALGREEN CO PAC (WALGREENSPAC)",
    "connected_org": "WALGREEN CO",
@@ -2038,6 +2038,18 @@
    "total": 1000.0
   },
   {
+   "committee_id": "C00259572",
+   "name": "AMERICAN CLEAN POWER ASSOCIATION CLEANPOWER PAC",
+   "connected_org": "AMERICAN CLEAN POWER ASSOCIATION",
+   "total": 1000.0
+  },
+  {
+   "committee_id": "C00946822",
+   "name": "STOP KINGS",
+   "connected_org": "THE NO KINGS PAC",
+   "total": 1000.0
+  },
+  {
    "committee_id": "C00235739",
    "name": "BNSF RAILWAY COMPANY RAILPAC (BNSF RAILPAC)",
    "connected_org": "BNSF RAILWAY COMPANY",
@@ -2089,12 +2101,6 @@
    "committee_id": "C00961243",
    "name": "DO THE WORK PAC",
    "connected_org": "KOH",
-   "total": 1000.0
-  },
-  {
-   "committee_id": "C00259572",
-   "name": "AMERICAN CLEAN POWER ASSOCIATION CLEANPOWER PAC",
-   "connected_org": "AMERICAN CLEAN POWER ASSOCIATION",
    "total": 1000.0
   },
   {
@@ -2227,15 +2233,15 @@
  "pac_by_type": [
   {
    "type": "Corporate PACs",
-   "total": 451500.0
+   "total": 452500.0
   },
   {
    "type": "Leadership PACs (run by other politicians)",
-   "total": 329500.0
+   "total": 333500.0
   },
   {
    "type": "Other PACs",
-   "total": 238473.0
+   "total": 239473.0
   },
   {
    "type": "Trade association PACs",

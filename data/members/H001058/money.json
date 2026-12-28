@@ -46,15 +46,15 @@
    "total": 10000.0
   },
   {
-   "committee_id": "C00633354",
-   "name": "STRUCTURED FINANCE COALITION, INC. POLITICAL ACTION COMMITTEE (STRUCTURED FINANCE PAC)",
-   "connected_org": "STRUCTURED FINANCE COALITION, INC.",
-   "total": 10000.0
-  },
-  {
    "committee_id": "C00089458",
    "name": "NATIONAL STONE, SAND & GRAVEL ASSOCIATION ROCKPAC",
    "connected_org": "NATIONAL STONE, SAND AND GRAVEL ASSOCIATION",
+   "total": 10000.0
+  },
+  {
+   "committee_id": "C00633354",
+   "name": "STRUCTURED FINANCE COALITION, INC. POLITICAL ACTION COMMITTEE (STRUCTURED FINANCE PAC)",
+   "connected_org": "STRUCTURED FINANCE COALITION, INC.",
    "total": 10000.0
   },
   {
@@ -100,6 +100,12 @@
    "total": 10000.0
   },
   {
+   "committee_id": "C00007880",
+   "name": "AMERICA'S CREDIT UNIONS PAC",
+   "connected_org": "AMERICA'S CREDIT UNIONS",
+   "total": 10000.0
+  },
+  {
    "committee_id": "C00432252",
    "name": "REGIONS FINANCIAL CORPORATION POLITICAL ACTION COMMITTEE",
    "connected_org": "REGIONS FINANCIAL CORPORATION",
@@ -115,12 +121,6 @@
    "committee_id": "C00303339",
    "name": "NATIONAL ASSOCIATION OF REAL ESTATE INVESTMENT TRUSTS, INC. POLITICAL ACTION COMMITTEE",
    "connected_org": "NATIONAL ASSOCIATION OF REAL ESTATE INVESTMENT TRUSTS, INC.",
-   "total": 10000.0
-  },
-  {
-   "committee_id": "C00007880",
-   "name": "AMERICA'S CREDIT UNIONS PAC",
-   "connected_org": "AMERICA'S CREDIT UNIONS",
    "total": 10000.0
   },
   {
@@ -148,27 +148,15 @@
    "total": 10000.0
   },
   {
-   "committee_id": "C00683508",
-   "name": "FOREVER YOUTH ORGANIZATION UTILIZING A NEW GENERATION PAC",
-   "connected_org": "KIM VICTORY FUND",
-   "total": 10000.0
-  },
-  {
    "committee_id": "C00253369",
    "name": "INVESCO HOLDING COMPANY (US), INC. EMPLOYEE POLITICAL ACTION COMMITTEE",
    "connected_org": "INVESCO HOLDING COMPANY (US), INC.",
    "total": 10000.0
   },
   {
-   "committee_id": "C00388827",
-   "name": "ROCKET LIMITED PARTNERSHIP PAC (ROCKET PAC)",
-   "connected_org": "ROCKET LIMITED PARTNERSHIP",
-   "total": 10000.0
-  },
-  {
-   "committee_id": "C00104299",
-   "name": "JPMORGAN CHASE & CO. FEDERAL POLITICAL ACTION COMMITTEE",
-   "connected_org": "JPMORGAN CHASE & CO.",
+   "committee_id": "C00683508",
+   "name": "FOREVER YOUTH ORGANIZATION UTILIZING A NEW GENERATION PAC",
+   "connected_org": "KIM VICTORY FUND",
    "total": 10000.0
   },
   {
@@ -178,21 +166,33 @@
    "total": 10000.0
   },
   {
-   "committee_id": "C00389429",
-   "name": "CALPORTLAND COMPANY POLITICAL ACTION COMMITTEE (CALPORTLANDPAC)",
-   "connected_org": "CALPORTLAND COMPANY",
-   "total": 10000.0
-  },
-  {
    "committee_id": "C00326595",
    "name": "CAPITAL ONE FINANCIAL CORP. ASSOC. POLITICAL FUND",
    "connected_org": "CAPITAL ONE FINANCIAL CORP.",
    "total": 10000.0
   },
   {
+   "committee_id": "C00389429",
+   "name": "CALPORTLAND COMPANY POLITICAL ACTION COMMITTEE (CALPORTLANDPAC)",
+   "connected_org": "CALPORTLAND COMPANY",
+   "total": 10000.0
+  },
+  {
+   "committee_id": "C00388827",
+   "name": "ROCKET LIMITED PARTNERSHIP PAC (ROCKET PAC)",
+   "connected_org": "ROCKET LIMITED PARTNERSHIP",
+   "total": 10000.0
+  },
+  {
    "committee_id": "C00300178",
    "name": "WELLS FARGO AND COMPANY EMPLOYEES GOOD GOVERNMENT FEDERAL FUND II",
    "connected_org": "WELLS FARGO AND COMPANY",
+   "total": 10000.0
+  },
+  {
+   "committee_id": "C00104299",
+   "name": "JPMORGAN CHASE & CO. FEDERAL POLITICAL ACTION COMMITTEE",
+   "connected_org": "JPMORGAN CHASE & CO.",
    "total": 10000.0
   },
   {
@@ -268,15 +268,15 @@
    "total": 10000.0
   },
   {
-   "committee_id": "C00346353",
-   "name": "CRH AMERICAS, INC. PAC",
-   "connected_org": "CRH AMERICAS, INC.",
-   "total": 10000.0
-  },
-  {
    "committee_id": "C00358663",
    "name": "AMERICAN RESORT DEVELOPMENT ASSOCIATION RESORT OWNERS COALITION PAC (ARDA-ROC PAC)",
    "connected_org": "AMERICAN RESORT DEVELOPMENT ASSOCIATION",
+   "total": 10000.0
+  },
+  {
+   "committee_id": "C00346353",
+   "name": "CRH AMERICAS, INC. PAC",
+   "connected_org": "CRH AMERICAS, INC.",
    "total": 10000.0
   },
   {
@@ -322,12 +322,6 @@
    "total": 10000.0
   },
   {
-   "committee_id": "C00431361",
-   "name": "TEACHERS INSURANCE ANNUITY ASSOCIATION OF AMERICA PAC (TIAA PAC)",
-   "connected_org": null,
-   "total": 10000.0
-  },
-  {
    "committee_id": "C00280222",
    "name": "KPMG PARTNERS/PRINCIPALS AND EMPLOYEES PAC",
    "connected_org": "NONE",
@@ -340,21 +334,27 @@
    "total": 10000.0
   },
   {
+   "committee_id": "C00431361",
+   "name": "TEACHERS INSURANCE ANNUITY ASSOCIATION OF AMERICA PAC (TIAA PAC)",
+   "connected_org": null,
+   "total": 10000.0
+  },
+  {
    "committee_id": "C00236489",
    "name": "KOCH, INC. POLITICAL ACTION COMMITTEE (KOCHPAC)",
    "connected_org": "KOCH, INC.",
    "total": 10000.0
   },
   {
-   "committee_id": "C00034157",
-   "name": "AFLAC POLITICAL ACTION COMMITTEE (AFLAC PAC)",
-   "connected_org": null,
-   "total": 10000.0
-  },
-  {
    "committee_id": "C00193631",
    "name": "THE FARM CREDIT COUNCIL POLITICAL ACTION COMMITTEE",
    "connected_org": "THE FARM CREDIT COUNCIL",
+   "total": 10000.0
+  },
+  {
+   "committee_id": "C00034157",
+   "name": "AFLAC POLITICAL ACTION COMMITTEE (AFLAC PAC)",
+   "connected_org": null,
    "total": 10000.0
   },
   {
@@ -466,15 +466,15 @@
    "total": 10000.0
   },
   {
-   "committee_id": "C00551812",
-   "name": "BREAD FINANCIAL HOLDINGS, INC. PAC (AKA BREAD FINANCIAL PAC)",
-   "connected_org": "BREAD FINANCIAL HOLDINGS, INC.",
-   "total": 10000.0
-  },
-  {
    "committee_id": "C00076299",
    "name": "CME GROUP INC. PAC",
    "connected_org": null,
+   "total": 10000.0
+  },
+  {
+   "committee_id": "C00551812",
+   "name": "BREAD FINANCIAL HOLDINGS, INC. PAC (AKA BREAD FINANCIAL PAC)",
+   "connected_org": "BREAD FINANCIAL HOLDINGS, INC.",
    "total": 10000.0
   },
   {
@@ -640,6 +640,12 @@
    "total": 8500.0
   },
   {
+   "committee_id": "C00882134",
+   "name": "THIN BLUE LINE PAC",
+   "connected_org": null,
+   "total": 8500.0
+  },
+  {
    "committee_id": "C00885921",
    "name": "NC2DC LEADERSHIP PAC",
    "connected_org": "MOORE VICTORY COMMITTEE",
@@ -694,15 +700,15 @@
    "total": 7500.0
   },
   {
-   "committee_id": "C00081547",
-   "name": "DTE ENERGY COMPANY POLITICAL ACTION COMMITTEE",
-   "connected_org": "DTE ENERGY CO.",
-   "total": 7500.0
-  },
-  {
    "committee_id": "C00012914",
    "name": "AMERICAN LAND TITLE ASSOCIATION TITLE INDUSTRY PAC (TIPAC)",
    "connected_org": "AMERICAN LAND TITLE ASSOCIATION",
+   "total": 7500.0
+  },
+  {
+   "committee_id": "C00081547",
+   "name": "DTE ENERGY COMPANY POLITICAL ACTION COMMITTEE",
+   "connected_org": "DTE ENERGY CO.",
    "total": 7500.0
   },
   {
@@ -751,6 +757,12 @@
    "committee_id": "C00697326",
    "name": "ON WISCONSIN PAC, INC.",
    "connected_org": "STEIL VICTORY FUND",
+   "total": 7500.0
+  },
+  {
+   "committee_id": "C00631051",
+   "name": "ABRAHAM LINCOLN PAC",
+   "connected_org": null,
    "total": 7500.0
   },
   {
@@ -988,12 +1000,6 @@
    "total": 5000.0
   },
   {
-   "committee_id": "C00592089",
-   "name": "ELECTING MAJORITY MAKING EFFECTIVE REPUBLICANS PAC",
-   "connected_org": "EMMER VICTORY COMMITTEE",
-   "total": 5000.0
-  },
-  {
    "committee_id": "C00366013",
    "name": "NASDAQ, INC. PAC (NASDAQ PAC)",
    "connected_org": null,
@@ -1003,6 +1009,12 @@
    "committee_id": "C00571216",
    "name": "DEFENDING AMERICAN VALUES EVERYWHERE PAC",
    "connected_org": "JOYCE",
+   "total": 5000.0
+  },
+  {
+   "committee_id": "C00592089",
+   "name": "ELECTING MAJORITY MAKING EFFECTIVE REPUBLICANS PAC",
+   "connected_org": "EMMER VICTORY COMMITTEE",
    "total": 5000.0
   },
   {
@@ -1180,6 +1192,12 @@
    "total": 5000.0
   },
   {
+   "committee_id": "C00075820",
+   "name": "NRCC",
+   "connected_org": "COLE COMBINED COMMITTEE",
+   "total": 5000.0
+  },
+  {
    "committee_id": "C00692715",
    "name": "HELP ELECT REPUBLICANS NOW",
    "connected_org": "HERN VICTORY FUND",
@@ -1213,6 +1231,12 @@
    "committee_id": "C00481176",
    "name": "CONCERNED AMERICANS FOR FREEDOM & OPPORTUNITY PAC (CAFO PAC)",
    "connected_org": "SMITH",
+   "total": 5000.0
+  },
+  {
+   "committee_id": "C00787879",
+   "name": "CARRY ON PAC",
+   "connected_org": "CAREY",
    "total": 5000.0
   },
   {
@@ -1306,12 +1330,6 @@
    "total": 5000.0
   },
   {
-   "committee_id": "C00075820",
-   "name": "NRCC",
-   "connected_org": "COLE COMBINED COMMITTEE",
-   "total": 5000.0
-  },
-  {
    "committee_id": "C00009639",
    "name": "TRUIST FINANCIAL CORPORATION FEDERAL, STATE & LOCAL POLITICAL ACTION COMMITTEE",
    "connected_org": "TRUIST FINANCIAL CORPORATION",
@@ -1368,6 +1386,12 @@
   {
    "committee_id": "C00388462",
    "name": "ITC HOLDINGS CORP. PAC (ITC PAC)",
+   "connected_org": null,
+   "total": 4000.0
+  },
+  {
+   "committee_id": "C00681437",
+   "name": "HSBC TECHNOLOGY AND SERVICES USA INC. FEDERAL PAC (HSBC FEDERAL PAC)",
    "connected_org": null,
    "total": 4000.0
   },
@@ -1435,12 +1459,6 @@
    "committee_id": "C00528075",
    "name": "FIRST CAPITAL PAC",
    "connected_org": "PERRY",
-   "total": 3500.0
-  },
-  {
-   "committee_id": "C00882134",
-   "name": "THIN BLUE LINE PAC",
-   "connected_org": null,
    "total": 3500.0
   },
   {
@@ -1666,12 +1684,6 @@
    "total": 2500.0
   },
   {
-   "committee_id": "C00631051",
-   "name": "ABRAHAM LINCOLN PAC",
-   "connected_org": null,
-   "total": 2500.0
-  },
-  {
    "committee_id": "C00458158",
    "name": "LKQ CORPORATION EMPLOYEE GOOD GOVERNMENT FUND",
    "connected_org": "LKQ CORPORATION",
@@ -1735,6 +1747,12 @@
    "committee_id": "C00004473",
    "name": "NATIONAL TELECOMMUNICATIONS COOPERATIVE ASSOCIATION RURAL BROADBAND PAC",
    "connected_org": "NATIONAL TELECOMMUNICATIONS COOPERATIVE ASSOCIATION",
+   "total": 2500.0
+  },
+  {
+   "committee_id": "C00165282",
+   "name": "OLD NATIONAL BANK PAC",
+   "connected_org": "OLD NATIONAL BANK",
    "total": 2500.0
   },
   {
@@ -1840,15 +1858,15 @@
    "total": 2000.0
   },
   {
-   "committee_id": "C00326439",
-   "name": "HOUSE CONSERVATIVES FUND",
-   "connected_org": null,
-   "total": 2000.0
-  },
-  {
    "committee_id": "C00309146",
    "name": "AMERICAN GAMING ASSOCIATION POLITICAL ACTION COMMITTEE",
    "connected_org": "AMERICAN GAMING ASSOCIATION",
+   "total": 2000.0
+  },
+  {
+   "committee_id": "C00326439",
+   "name": "HOUSE CONSERVATIVES FUND",
+   "connected_org": null,
    "total": 2000.0
   },
   {
@@ -1975,12 +1993,6 @@
    "committee_id": "C00100321",
    "name": "L3HARRIS TECHNOLOGIES, INC. PAC",
    "connected_org": "L3HARRIS TECHNOLOGIES, INC.",
-   "total": 1500.0
-  },
-  {
-   "committee_id": "C00681437",
-   "name": "HSBC TECHNOLOGY AND SERVICES USA INC. FEDERAL PAC (HSBC FEDERAL PAC)",
-   "connected_org": null,
    "total": 1500.0
   },
   {
@@ -2191,11 +2203,11 @@
  "pac_by_type": [
   {
    "type": "Corporate PACs",
-   "total": 856200.0
+   "total": 861200.0
   },
   {
    "type": "Leadership PACs (run by other politicians)",
-   "total": 392000.0
+   "total": 407000.0
   },
   {
    "type": "Trade association PACs",
@@ -2218,11 +2230,11 @@
    "total": 6000.0
   },
   {
-   "type": "Cooperative PACs",
+   "type": "Party committees",
    "total": 5000.0
   },
   {
-   "type": "Party committees",
+   "type": "Cooperative PACs",
    "total": 5000.0
   }
  ],

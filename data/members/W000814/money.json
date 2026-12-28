@@ -190,6 +190,12 @@
    "total": 5000.0
   },
   {
+   "committee_id": "C00340075",
+   "name": "BASF CORPORATION EMPLOYEES POLITICAL ACTION COMMITTEE",
+   "connected_org": "BASF CORPORATION",
+   "total": 5000.0
+  },
+  {
    "committee_id": "C00426775",
    "name": "CHARTER COMMUNICATIONS INC. POLITICAL ACTION COMMITTEE",
    "connected_org": "CHARTER COMMUNICATIONS INC.",
@@ -250,12 +256,6 @@
    "total": 5000.0
   },
   {
-   "committee_id": "C00623512",
-   "name": "IN THE ARENA PAC",
-   "connected_org": "TEAM HILL",
-   "total": 5000.0
-  },
-  {
    "committee_id": "C00639229",
    "name": "AMERICAN REVIVAL PAC",
    "connected_org": null,
@@ -271,6 +271,12 @@
    "committee_id": "C00599084",
    "name": "PLAINS COTTON GROWERS INC. PAC",
    "connected_org": null,
+   "total": 5000.0
+  },
+  {
+   "committee_id": "C00623512",
+   "name": "IN THE ARENA PAC",
+   "connected_org": "TEAM HILL",
    "total": 5000.0
   },
   {
@@ -592,9 +598,9 @@
    "total": 2000.0
   },
   {
-   "committee_id": "C00340075",
-   "name": "BASF CORPORATION EMPLOYEES POLITICAL ACTION COMMITTEE",
-   "connected_org": "BASF CORPORATION",
+   "committee_id": "C00393728",
+   "name": "TEXAS ASSOCIATION FOR HOME CARE & HOSPICE, INC. TEXAS HOME CARE & HOSPICE PAC- FEDERAL",
+   "connected_org": "TEXAS ASSOCIATION FOR HOME CARE & HOSPICE, INC. TEXAS HOME CARE & HOSPICE PAC- FEDERAL",
    "total": 2000.0
   },
   {
@@ -658,15 +664,15 @@
    "total": 2000.0
   },
   {
-   "committee_id": "C00588657",
-   "name": "TEXANS FOR JODEY ARRINGTON",
-   "connected_org": "ARRINGTON VICTORY COMMITTEE",
-   "total": 2000.0
-  },
-  {
    "committee_id": "C00053553",
    "name": "NATIONAL RIFLE ASSOCIATION OF AMERICA POLITICAL VICTORY FUND",
    "connected_org": null,
+   "total": 2000.0
+  },
+  {
+   "committee_id": "C00588657",
+   "name": "TEXANS FOR JODEY ARRINGTON",
+   "connected_org": "ARRINGTON VICTORY COMMITTEE",
    "total": 2000.0
   },
   {
@@ -784,15 +790,15 @@
    "total": 1000.0
   },
   {
-   "committee_id": "C00362640",
-   "name": "CALPINE LLC PAC",
-   "connected_org": null,
-   "total": 1000.0
-  },
-  {
    "committee_id": "C00525071",
    "name": "COMMERCIAL METALS COMPANY PAC (CMC PAC)",
    "connected_org": "COMMERCIAL METALS COMPANY",
+   "total": 1000.0
+  },
+  {
+   "committee_id": "C00362640",
+   "name": "CALPINE LLC PAC",
+   "connected_org": null,
    "total": 1000.0
   },
   {
@@ -829,12 +835,6 @@
    "committee_id": "C00388751",
    "name": "HEADWATERS INCORPORATED PAC",
    "connected_org": null,
-   "total": 1000.0
-  },
-  {
-   "committee_id": "C00393728",
-   "name": "TEXAS ASSOCIATION FOR HOME CARE & HOSPICE, INC. TEXAS HOME CARE & HOSPICE PAC- FEDERAL",
-   "connected_org": "TEXAS ASSOCIATION FOR HOME CARE & HOSPICE, INC. TEXAS HOME CARE & HOSPICE PAC- FEDERAL",
    "total": 1000.0
   },
   {
@@ -1039,11 +1039,11 @@
  "pac_by_type": [
   {
    "type": "Corporate PACs",
-   "total": 301800.0
+   "total": 304800.0
   },
   {
    "type": "Trade association PACs",
-   "total": 123000.0
+   "total": 124000.0
   },
   {
    "type": "Membership group PACs",

@@ -16,6 +16,12 @@
  },
  "pac_contributions": [
   {
+   "committee_id": "C00340075",
+   "name": "BASF CORPORATION EMPLOYEES POLITICAL ACTION COMMITTEE",
+   "connected_org": "BASF CORPORATION",
+   "total": 10000.0
+  },
+  {
    "committee_id": "C00089136",
    "name": "ALTRIA GROUP,  INC. POLITICAL ACTION COMMITTEE (ALTRIAPAC)",
    "connected_org": "ALTRIA GROUP, INC.",
@@ -61,6 +67,12 @@
    "committee_id": "C00226472",
    "name": "ARPAC",
    "connected_org": "NONE",
+   "total": 10000.0
+  },
+  {
+   "committee_id": "C00024521",
+   "name": "AMERICAN ASSOCIATION FOR JUSTICE POLITICAL ACTION COMMITTEE (AAJ PAC)",
+   "connected_org": "AMERICAN ASSOCIATION FOR JUSTICE (AAJ)",
    "total": 10000.0
   },
   {
@@ -166,12 +178,6 @@
    "total": 9500.0
   },
   {
-   "committee_id": "C00340075",
-   "name": "BASF CORPORATION EMPLOYEES POLITICAL ACTION COMMITTEE",
-   "connected_org": "BASF CORPORATION",
-   "total": 9000.0
-  },
-  {
    "committee_id": "C00144774",
    "name": "SOUTHERN COMPANY EMPLOYEES PAC",
    "connected_org": null,
@@ -187,12 +193,6 @@
    "committee_id": "C00199257",
    "name": "GENENTECH INC. POLITICAL ACTION COMMITTEE (GENENPAC)",
    "connected_org": "GENENTECH INC.",
-   "total": 8500.0
-  },
-  {
-   "committee_id": "C00024521",
-   "name": "AMERICAN ASSOCIATION FOR JUSTICE POLITICAL ACTION COMMITTEE (AAJ PAC)",
-   "connected_org": "AMERICAN ASSOCIATION FOR JUSTICE (AAJ)",
    "total": 8500.0
   },
   {
@@ -230,6 +230,12 @@
    "name": "TEXTRON INC. POLITICAL ACTION COMMITTEE",
    "connected_org": "BEECHCRAFT INC. POLITICAL ACTION COMMITTEE (BEECHCRAFT PAC)",
    "total": 8000.0
+  },
+  {
+   "committee_id": "C00215053",
+   "name": "SWEDISH MATCH NORTH AMERICA LLC PAC",
+   "connected_org": "SWEDISH MATCH NORTH AMERICA LLC",
+   "total": 7500.0
   },
   {
    "committee_id": "C00763664",
@@ -280,15 +286,15 @@
    "total": 7500.0
   },
   {
-   "committee_id": "C00397851",
-   "name": "CENTENE CORPORATION POLITICAL ACTION COMMITTEE (CENTENE PAC)",
-   "connected_org": "CENTENE CORPORATION POLITICAL ACTION COMMITTEE (CENTENE PAC)",
-   "total": 7000.0
-  },
-  {
    "committee_id": "C00024968",
    "name": "AMERICAN OPTOMETRIC ASSOCIATION POLITICAL ACTION COMMITTEE",
    "connected_org": "AMERICAN OPTOMETRIC ASSOCIATION",
+   "total": 7000.0
+  },
+  {
+   "committee_id": "C00397851",
+   "name": "CENTENE CORPORATION POLITICAL ACTION COMMITTEE (CENTENE PAC)",
+   "connected_org": "CENTENE CORPORATION POLITICAL ACTION COMMITTEE (CENTENE PAC)",
    "total": 7000.0
   },
   {
@@ -307,6 +313,12 @@
    "committee_id": "C00039578",
    "name": "THE COUNCIL OF INSURANCE AGENTS & BROKERS POLITICAL ACTION COMMITTEE",
    "connected_org": "COUNCIL OF INSURANCE AGENTS & BROKERS",
+   "total": 7000.0
+  },
+  {
+   "committee_id": "C00502906",
+   "name": "META PLATFORMS, INC. PAC",
+   "connected_org": "META PLATFORMS, INC.",
    "total": 7000.0
   },
   {
@@ -400,12 +412,6 @@
    "total": 5500.0
   },
   {
-   "committee_id": "C00502906",
-   "name": "META PLATFORMS, INC. PAC",
-   "connected_org": "META PLATFORMS, INC.",
-   "total": 5500.0
-  },
-  {
    "committee_id": "C00093054",
    "name": "WALMART INC. PAC FOR RESPONSIBLE GOVERNMENT",
    "connected_org": "WALMART INC.",
@@ -421,12 +427,6 @@
    "committee_id": "C00110338",
    "name": "AMERICAN CRYSTAL SUGAR COMPANY POLITICAL ACTION COMMITTEE",
    "connected_org": "AMERICAN CRYSTAL SUGAR COMPAY",
-   "total": 5000.0
-  },
-  {
-   "committee_id": "C00215053",
-   "name": "SWEDISH MATCH NORTH AMERICA LLC PAC",
-   "connected_org": "SWEDISH MATCH NORTH AMERICA LLC",
    "total": 5000.0
   },
   {
@@ -448,15 +448,15 @@
    "total": 5000.0
   },
   {
-   "committee_id": "C00444539",
-   "name": "NATIONAL ASPHALT PAVEMENT ASSOCIATION POLITICAL ACTION COMMITTEE (NAPA-PAC)",
-   "connected_org": "NATIONAL ASPHALT PAVEMENT ASSOCIATION POLITICAL ACTION COMMITTEE (NAPA-PAC)",
-   "total": 5000.0
-  },
-  {
    "committee_id": "C00361758",
    "name": "T-MOBILE US, INC.  POLITICAL ACTION COMMITTEE (T-PAC)",
    "connected_org": "T-MOBILE US, INC.  POLITICAL ACTION COMMITTEE (T-PAC)",
+   "total": 5000.0
+  },
+  {
+   "committee_id": "C00444539",
+   "name": "NATIONAL ASPHALT PAVEMENT ASSOCIATION POLITICAL ACTION COMMITTEE (NAPA-PAC)",
+   "connected_org": "NATIONAL ASPHALT PAVEMENT ASSOCIATION POLITICAL ACTION COMMITTEE (NAPA-PAC)",
    "total": 5000.0
   },
   {
@@ -532,15 +532,15 @@
    "total": 5000.0
   },
   {
-   "committee_id": "C00064766",
-   "name": "UNITED PARCEL SERVICE, INC. PAC (UPSPAC)",
-   "connected_org": "UNITED PARCEL SERVICE, INC.",
-   "total": 5000.0
-  },
-  {
    "committee_id": "C00388827",
    "name": "ROCKET LIMITED PARTNERSHIP PAC (ROCKET PAC)",
    "connected_org": "ROCKET LIMITED PARTNERSHIP",
+   "total": 5000.0
+  },
+  {
+   "committee_id": "C00064766",
+   "name": "UNITED PARCEL SERVICE, INC. PAC (UPSPAC)",
+   "connected_org": "UNITED PARCEL SERVICE, INC.",
    "total": 5000.0
   },
   {
@@ -964,15 +964,15 @@
    "total": 2500.0
   },
   {
-   "committee_id": "C00383976",
-   "name": "FRIENDS OF COMMUNITY ONCOLOGY PAC",
-   "connected_org": "NONE",
-   "total": 2500.0
-  },
-  {
    "committee_id": "C00250027",
    "name": "KIRBY CORPORATION POLITICAL ACTION COMMITTEE",
    "connected_org": "KIRBY CORPORATION",
+   "total": 2500.0
+  },
+  {
+   "committee_id": "C00383976",
+   "name": "FRIENDS OF COMMUNITY ONCOLOGY PAC",
+   "connected_org": "NONE",
    "total": 2500.0
   },
   {
@@ -1462,6 +1462,12 @@
    "total": 1500.0
   },
   {
+   "committee_id": "C00323048",
+   "name": "ORACLE AMERICA, INC. POLITICAL ACTION COMMITTEE (ORACLE PAC)",
+   "connected_org": "ORACLE AMERICA, INC.",
+   "total": 1500.0
+  },
+  {
    "committee_id": "C00286807",
    "name": "PROFESSIONAL AVIATION SAFETY SPECIALISTS PAC",
    "connected_org": "PROFESSIONAL AVIATION SAFETY SPECIALISTS",
@@ -1528,21 +1534,15 @@
    "total": 1000.0
   },
   {
-   "committee_id": "C00400929",
-   "name": "CENCORA, INC. PAC",
-   "connected_org": "CENCORA, INC.",
-   "total": 1000.0
-  },
-  {
    "committee_id": "C00147066",
    "name": "AMERICAN COUNCIL OF LIFE INSURERS POLITICAL ACTION COMMITTEE",
    "connected_org": "AMERICAN COUNCIL OF LIFE INSURERS",
    "total": 1000.0
   },
   {
-   "committee_id": "C00009282",
-   "name": "NORFOLK SOUTHERN CORPORATION GOOD GOVERNMENT FUND",
-   "connected_org": "NORFOLK SOUTHERN CORPORATION",
+   "committee_id": "C00400929",
+   "name": "CENCORA, INC. PAC",
+   "connected_org": "CENCORA, INC.",
    "total": 1000.0
   },
   {
@@ -1555,6 +1555,12 @@
    "committee_id": "C00166348",
    "name": "SOUTHERN MINNESOTA BEET SUGAR COOPERATIVE POLITICAL ACTION COMMITTEE",
    "connected_org": "SOUTHERN MINNESOTA BEET SUGAR COOPERATIVE",
+   "total": 1000.0
+  },
+  {
+   "committee_id": "C00009282",
+   "name": "NORFOLK SOUTHERN CORPORATION GOOD GOVERNMENT FUND",
+   "connected_org": "NORFOLK SOUTHERN CORPORATION",
    "total": 1000.0
   },
   {
@@ -1624,15 +1630,15 @@
    "total": 1000.0
   },
   {
-   "committee_id": "C00621912",
-   "name": "1-800 CONTACTS, INC. PAC",
-   "connected_org": "1-800 CONTACTS, INC.",
-   "total": 1000.0
-  },
-  {
    "committee_id": "C00349373",
    "name": "GULF STATES TOYOTA INC FEDERAL POLITICAL ACTION COMMITTEE",
    "connected_org": "GULF STATES TOYOTA, INC.",
+   "total": 1000.0
+  },
+  {
+   "committee_id": "C00621912",
+   "name": "1-800 CONTACTS, INC. PAC",
+   "connected_org": "1-800 CONTACTS, INC.",
    "total": 1000.0
   },
   {
@@ -1936,6 +1942,18 @@
    "total": 1000.0
   },
   {
+   "committee_id": "C00213173",
+   "name": "K&L GATES LLP POLITICAL ACTION COMMITTEE (DC)",
+   "connected_org": "NONE",
+   "total": 1000.0
+  },
+  {
+   "committee_id": "C00861161",
+   "name": "GE VERNOVA INC. POLITICAL ACTION COMMITTEE",
+   "connected_org": null,
+   "total": 1000.0
+  },
+  {
    "committee_id": "C00353797",
    "name": "SIEMENS CORPORATION PAC",
    "connected_org": "SIEMENS CORPORATION",
@@ -2101,7 +2119,7 @@
  "pac_by_type": [
   {
    "type": "Corporate PACs",
-   "total": 656000.0
+   "total": 663500.0
   },
   {
    "type": "Trade association PACs",
@@ -2109,7 +2127,7 @@
   },
   {
    "type": "Other PACs",
-   "total": 100866.0
+   "total": 101866.0
   },
   {
    "type": "Labor union PACs",
@@ -2117,7 +2135,7 @@
   },
   {
    "type": "Membership group PACs",
-   "total": 78500.0
+   "total": 80000.0
   },
   {
    "type": "Leadership PACs (run by other politicians)",

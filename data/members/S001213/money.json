@@ -106,15 +106,15 @@
    "total": 10000.0
   },
   {
-   "committee_id": "C00361758",
-   "name": "T-MOBILE US, INC.  POLITICAL ACTION COMMITTEE (T-PAC)",
-   "connected_org": "T-MOBILE US, INC.  POLITICAL ACTION COMMITTEE (T-PAC)",
-   "total": 10000.0
-  },
-  {
    "committee_id": "C00130773",
    "name": "NATIONAL MULTIFAMILY HOUSING COUNCIL AND REAL ESTATE TECHNOLOGY AND TRANSFORMATION CENTER POLITICAL ACTION COMMITTEE (NMHC PAC)",
    "connected_org": "NATIONAL MULTIFAMILY HOUSING COUNCIL",
+   "total": 10000.0
+  },
+  {
+   "committee_id": "C00361758",
+   "name": "T-MOBILE US, INC.  POLITICAL ACTION COMMITTEE (T-PAC)",
+   "connected_org": "T-MOBILE US, INC.  POLITICAL ACTION COMMITTEE (T-PAC)",
    "total": 10000.0
   },
   {
@@ -142,27 +142,21 @@
    "total": 10000.0
   },
   {
-   "committee_id": "C00118943",
-   "name": "MASSACHUSETTS MUTUAL LIFE INSURANCE COMPANY POLITICAL ACTION COMMITTEE",
-   "connected_org": "MASSACHUSETTS MUTUAL LIFE INSURANCE COMPANY",
-   "total": 10000.0
-  },
-  {
    "committee_id": "C00253369",
    "name": "INVESCO HOLDING COMPANY (US), INC. EMPLOYEE POLITICAL ACTION COMMITTEE",
    "connected_org": "INVESCO HOLDING COMPANY (US), INC.",
    "total": 10000.0
   },
   {
-   "committee_id": "C00467431",
-   "name": "THE EYE OF THE TIGER POLITICAL ACTION COMMITTEE",
-   "connected_org": "SCALISE LEADERSHIP FUND",
+   "committee_id": "C00118943",
+   "name": "MASSACHUSETTS MUTUAL LIFE INSURANCE COMPANY POLITICAL ACTION COMMITTEE",
+   "connected_org": "MASSACHUSETTS MUTUAL LIFE INSURANCE COMPANY",
    "total": 10000.0
   },
   {
-   "committee_id": "C00388827",
-   "name": "ROCKET LIMITED PARTNERSHIP PAC (ROCKET PAC)",
-   "connected_org": "ROCKET LIMITED PARTNERSHIP",
+   "committee_id": "C00467431",
+   "name": "THE EYE OF THE TIGER POLITICAL ACTION COMMITTEE",
+   "connected_org": "SCALISE LEADERSHIP FUND",
    "total": 10000.0
   },
   {
@@ -178,9 +172,15 @@
    "total": 10000.0
   },
   {
-   "committee_id": "C00358663",
-   "name": "AMERICAN RESORT DEVELOPMENT ASSOCIATION RESORT OWNERS COALITION PAC (ARDA-ROC PAC)",
-   "connected_org": "AMERICAN RESORT DEVELOPMENT ASSOCIATION",
+   "committee_id": "C00388827",
+   "name": "ROCKET LIMITED PARTNERSHIP PAC (ROCKET PAC)",
+   "connected_org": "ROCKET LIMITED PARTNERSHIP",
+   "total": 10000.0
+  },
+  {
+   "committee_id": "C00040279",
+   "name": "ABBOTT LABORATORIES EMPLOYEE POLITICAL ACTION COMMITTEE",
+   "connected_org": "ABBOTT LABORATORIES",
    "total": 10000.0
   },
   {
@@ -190,9 +190,15 @@
    "total": 10000.0
   },
   {
-   "committee_id": "C00040279",
-   "name": "ABBOTT LABORATORIES EMPLOYEE POLITICAL ACTION COMMITTEE",
-   "connected_org": "ABBOTT LABORATORIES",
+   "committee_id": "C00030718",
+   "name": "NATIONAL ASSOCIATION OF REALTORS POLITICAL ACTION COMMITTEE",
+   "connected_org": "NATIONAL ASSOCIATION OF REALTORS",
+   "total": 10000.0
+  },
+  {
+   "committee_id": "C00358663",
+   "name": "AMERICAN RESORT DEVELOPMENT ASSOCIATION RESORT OWNERS COALITION PAC (ARDA-ROC PAC)",
+   "connected_org": "AMERICAN RESORT DEVELOPMENT ASSOCIATION",
    "total": 10000.0
   },
   {
@@ -211,12 +217,6 @@
    "committee_id": "C00488882",
    "name": "U.S. BANCORP FEDERAL POLITICAL ACTION COMMITTEE",
    "connected_org": "U.S. BANCORP",
-   "total": 10000.0
-  },
-  {
-   "committee_id": "C00030718",
-   "name": "NATIONAL ASSOCIATION OF REALTORS POLITICAL ACTION COMMITTEE",
-   "connected_org": "NATIONAL ASSOCIATION OF REALTORS",
    "total": 10000.0
   },
   {
@@ -250,6 +250,12 @@
    "total": 10000.0
   },
   {
+   "committee_id": "C00540518",
+   "name": "THE CAPITAL GROUP COMPANIES INC POLITICAL ACTION COMMITTEE",
+   "connected_org": "THE CAPITAL GROUP COMPANIES, INC.",
+   "total": 10000.0
+  },
+  {
    "committee_id": "C00227744",
    "name": "ERNST & YOUNG POLITICAL ACTION COMMITTEE",
    "connected_org": null,
@@ -259,12 +265,6 @@
    "committee_id": "C00770297",
    "name": "BAKER PAC",
    "connected_org": "GARBARINO VICTORY FUND",
-   "total": 10000.0
-  },
-  {
-   "committee_id": "C00540518",
-   "name": "THE CAPITAL GROUP COMPANIES INC POLITICAL ACTION COMMITTEE",
-   "connected_org": "THE CAPITAL GROUP COMPANIES, INC.",
    "total": 10000.0
   },
   {
@@ -322,15 +322,15 @@
    "total": 10000.0
   },
   {
-   "committee_id": "C00589119",
-   "name": "SYNCHRONY FINANCIAL EMPLOYEES POLITICAL ACTION COMMITTEE (SYNCPAC)",
-   "connected_org": "SYNCHRONY FINANCIAL",
-   "total": 10000.0
-  },
-  {
    "committee_id": "C00121319",
    "name": "THRIVENT FINANCIAL FOR LUTHERANS POLITICAL ACTION COMMITTEE",
    "connected_org": "THRIVENT FINANCIAL FOR LUTHERANS",
+   "total": 10000.0
+  },
+  {
+   "committee_id": "C00589119",
+   "name": "SYNCHRONY FINANCIAL EMPLOYEES POLITICAL ACTION COMMITTEE (SYNCPAC)",
+   "connected_org": "SYNCHRONY FINANCIAL",
    "total": 10000.0
   },
   {
@@ -442,14 +442,14 @@
    "total": 10000.0
   },
   {
-   "committee_id": "C00822833",
-   "name": "DEFENDING THE AMERICAN DREAM PAC",
+   "committee_id": "C00792127",
+   "name": "FAIR ISAAC CORPORATION POLITICAL ACTION COMMITTEE (FICO PAC)",
    "connected_org": null,
    "total": 10000.0
   },
   {
-   "committee_id": "C00792127",
-   "name": "FAIR ISAAC CORPORATION POLITICAL ACTION COMMITTEE (FICO PAC)",
+   "committee_id": "C00822833",
+   "name": "DEFENDING THE AMERICAN DREAM PAC",
    "connected_org": null,
    "total": 10000.0
   },
@@ -652,15 +652,15 @@
    "total": 7500.0
   },
   {
-   "committee_id": "C00431361",
-   "name": "TEACHERS INSURANCE ANNUITY ASSOCIATION OF AMERICA PAC (TIAA PAC)",
-   "connected_org": null,
-   "total": 7500.0
-  },
-  {
    "committee_id": "C00144766",
    "name": "NATIONAL BEER WHOLESALERS ASSOCIATION POLITICAL ACTION COMMITTEE",
    "connected_org": "NATIONAL BEER WHOLESALERS ASSOCIATION",
+   "total": 7500.0
+  },
+  {
+   "committee_id": "C00431361",
+   "name": "TEACHERS INSURANCE ANNUITY ASSOCIATION OF AMERICA PAC (TIAA PAC)",
+   "connected_org": null,
    "total": 7500.0
   },
   {
@@ -778,15 +778,15 @@
    "total": 6000.0
   },
   {
-   "committee_id": "C00491951",
-   "name": "NOMURA HOLDING AMERICA INC. POLITICAL ACTION COMMITTEE (NOMURAPAC)",
-   "connected_org": "NOMURA HOLDING AMERICA INC.",
-   "total": 6000.0
-  },
-  {
    "committee_id": "C00165589",
    "name": "HUNTINGTON BANCSHARES INC. POLITICAL ACTION COMMITTEE  (HBI-PAC)",
    "connected_org": "HUNTINGTON BANCSHARES INC.",
+   "total": 6000.0
+  },
+  {
+   "committee_id": "C00491951",
+   "name": "NOMURA HOLDING AMERICA INC. POLITICAL ACTION COMMITTEE (NOMURAPAC)",
+   "connected_org": "NOMURA HOLDING AMERICA INC.",
    "total": 6000.0
   },
   {
@@ -1162,6 +1162,12 @@
    "total": 4000.0
   },
   {
+   "committee_id": "C00394957",
+   "name": "SCALISE FOR CONGRESS",
+   "connected_org": "SCALISE LEADERSHIP FUND",
+   "total": 4000.0
+  },
+  {
    "committee_id": "C00197228",
    "name": "ELEVANCE HEALTH, INC. POLITICAL ACTION COMMITTEE (ELEVANCE HEALTH PAC)",
    "connected_org": "ELEVANCE HEALTH, INC.",
@@ -1201,12 +1207,6 @@
    "committee_id": "C00274431",
    "name": "UNITEDHEALTH GROUP INCORPORATED PAC (UNITEDHEALTH GROUP PAC)",
    "connected_org": "UNITEDHEALTH GROUP INCORPORATED",
-   "total": 4000.0
-  },
-  {
-   "committee_id": "C00394957",
-   "name": "SCALISE FOR CONGRESS",
-   "connected_org": "SCALISE LEADERSHIP FUND",
    "total": 4000.0
   },
   {
@@ -1300,12 +1300,6 @@
    "total": 3500.0
   },
   {
-   "committee_id": "C00235036",
-   "name": "ZURICH HOLDING COMPANY OF AMERICA, INC. COMMITTEE FOR GOOD GOVERNMENT (Z-PAC, ZURICH PAC)",
-   "connected_org": null,
-   "total": 3500.0
-  },
-  {
    "committee_id": "C00084491",
    "name": "INTERNATIONAL FRANCHISE ASSOCIATION FRANCHISING POLITICAL ACTION COMMITTEE INC",
    "connected_org": null,
@@ -1315,6 +1309,12 @@
    "committee_id": "C00104687",
    "name": "AO SMITH CORPORATION POLITICAL ACTION COMMITTEE (AOSPAC)",
    "connected_org": "A. O. SMITH CORPORATION",
+   "total": 3500.0
+  },
+  {
+   "committee_id": "C00235036",
+   "name": "ZURICH HOLDING COMPANY OF AMERICA, INC. COMMITTEE FOR GOOD GOVERNMENT (Z-PAC, ZURICH PAC)",
+   "connected_org": null,
    "total": 3500.0
   },
   {
@@ -1357,6 +1357,12 @@
    "committee_id": "C00387753",
    "name": "SECURITY FINANCE CORPORATION OF SPARTANBURG AND AFFILIATES POLITICAL ACTION COMMITTEE",
    "connected_org": "SECURITY FINANCE CORPORATION OF SPARTANBURG",
+   "total": 3000.0
+  },
+  {
+   "committee_id": "C00502906",
+   "name": "META PLATFORMS, INC. PAC",
+   "connected_org": "META PLATFORMS, INC.",
    "total": 3000.0
   },
   {
@@ -1744,12 +1750,6 @@
    "total": 2000.0
   },
   {
-   "committee_id": "C00502906",
-   "name": "META PLATFORMS, INC. PAC",
-   "connected_org": "META PLATFORMS, INC.",
-   "total": 2000.0
-  },
-  {
    "committee_id": "C00608695",
    "name": "MIKE JOHNSON FOR LOUISIANA",
    "connected_org": "JOHNSON LEADERSHIP FUND",
@@ -1798,9 +1798,9 @@
    "total": 2000.0
   },
   {
-   "committee_id": "C00588657",
-   "name": "TEXANS FOR JODEY ARRINGTON",
-   "connected_org": "ARRINGTON VICTORY COMMITTEE",
+   "committee_id": "C00053553",
+   "name": "NATIONAL RIFLE ASSOCIATION OF AMERICA POLITICAL VICTORY FUND",
+   "connected_org": null,
    "total": 2000.0
   },
   {
@@ -1810,9 +1810,9 @@
    "total": 2000.0
   },
   {
-   "committee_id": "C00053553",
-   "name": "NATIONAL RIFLE ASSOCIATION OF AMERICA POLITICAL VICTORY FUND",
-   "connected_org": null,
+   "committee_id": "C00588657",
+   "name": "TEXANS FOR JODEY ARRINGTON",
+   "connected_org": "ARRINGTON VICTORY COMMITTEE",
    "total": 2000.0
   },
   {
@@ -1942,15 +1942,15 @@
    "total": 1500.0
   },
   {
-   "committee_id": "C00228296",
-   "name": "THE ASCAP LEGISLATIVE FUND FOR THE ARTS",
-   "connected_org": "NONE",
-   "total": 1500.0
-  },
-  {
    "committee_id": "C00085316",
    "name": "THE CIGNA GROUP EMPLOYEE POLITICAL ACTION COMMITTEE",
    "connected_org": "THE CIGNA GROUP",
+   "total": 1500.0
+  },
+  {
+   "committee_id": "C00228296",
+   "name": "THE ASCAP LEGISLATIVE FUND FOR THE ARTS",
+   "connected_org": "NONE",
    "total": 1500.0
   },
   {
@@ -2242,6 +2242,12 @@
    "total": 1000.0
   },
   {
+   "committee_id": "C00144261",
+   "name": "APPRAISAL INSTITUTE PAC (AI PAC)",
+   "connected_org": null,
+   "total": 1000.0
+  },
+  {
    "committee_id": "C00089458",
    "name": "NATIONAL STONE, SAND & GRAVEL ASSOCIATION ROCKPAC",
    "connected_org": "NATIONAL STONE, SAND AND GRAVEL ASSOCIATION",
@@ -2353,11 +2359,11 @@
  "pac_by_type": [
   {
    "type": "Corporate PACs",
-   "total": 878500.0
+   "total": 879500.0
   },
   {
    "type": "Trade association PACs",
-   "total": 324500.0
+   "total": 325500.0
   },
   {
    "type": "Leadership PACs (run by other politicians)",

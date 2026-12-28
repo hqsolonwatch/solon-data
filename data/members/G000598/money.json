@@ -664,15 +664,15 @@
    "total": 2500.0
   },
   {
-   "committee_id": "C00107128",
-   "name": "NATIONAL TREASURY EMPLOYEES UNION POLITICAL ACTION COMMITTEE",
-   "connected_org": null,
-   "total": 2500.0
-  },
-  {
    "committee_id": "C00085316",
    "name": "THE CIGNA GROUP EMPLOYEE POLITICAL ACTION COMMITTEE",
    "connected_org": "THE CIGNA GROUP",
+   "total": 2500.0
+  },
+  {
+   "committee_id": "C00107128",
+   "name": "NATIONAL TREASURY EMPLOYEES UNION POLITICAL ACTION COMMITTEE",
+   "connected_org": null,
    "total": 2500.0
   },
   {
@@ -934,6 +934,12 @@
    "total": 2000.0
   },
   {
+   "committee_id": "C00323048",
+   "name": "ORACLE AMERICA, INC. POLITICAL ACTION COMMITTEE (ORACLE PAC)",
+   "connected_org": "ORACLE AMERICA, INC.",
+   "total": 2000.0
+  },
+  {
    "committee_id": "C00573261",
    "name": "END CITIZENS UNITED",
    "connected_org": "LET AMERICA VOTE PAC",
@@ -1072,12 +1078,6 @@
    "total": 1000.0
   },
   {
-   "committee_id": "C00235036",
-   "name": "ZURICH HOLDING COMPANY OF AMERICA, INC. COMMITTEE FOR GOOD GOVERNMENT (Z-PAC, ZURICH PAC)",
-   "connected_org": null,
-   "total": 1000.0
-  },
-  {
    "committee_id": "C00401299",
    "name": "FRESENIUS MEDICAL CARE HOLDINGS, INC. POLITICAL ACTION COMMITTEE",
    "connected_org": "FRESENIUS MEDICAL CARE HOLDINGS, INC.",
@@ -1093,6 +1093,12 @@
    "committee_id": "C00502906",
    "name": "META PLATFORMS, INC. PAC",
    "connected_org": "META PLATFORMS, INC.",
+   "total": 1000.0
+  },
+  {
+   "committee_id": "C00235036",
+   "name": "ZURICH HOLDING COMPANY OF AMERICA, INC. COMMITTEE FOR GOOD GOVERNMENT (Z-PAC, ZURICH PAC)",
+   "connected_org": null,
    "total": 1000.0
   },
   {
@@ -1297,7 +1303,7 @@
  "pac_by_type": [
   {
    "type": "Corporate PACs",
-   "total": 258999.0
+   "total": 260999.0
   },
   {
    "type": "Labor union PACs",

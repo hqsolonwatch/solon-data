@@ -22,15 +22,15 @@
    "total": 10000.0
   },
   {
-   "committee_id": "C00196246",
-   "name": "AMERICAN ACADEMY OF OPHTHALMOLOGY INC POLITICAL COMMITTEE (OPHTHPAC)",
-   "connected_org": "AMERICAN ACADEMY OF OPHTHALMOLOGY",
-   "total": 10000.0
-  },
-  {
    "committee_id": "C00403881",
    "name": "AMERICAN COLLEGE OF PHYSICIAN SERVICES INC PAC; AKA ACP SERVICES PAC",
    "connected_org": "AMERICAN COLLEGE OF PHYSICIAN SERVICES, INC",
+   "total": 10000.0
+  },
+  {
+   "committee_id": "C00196246",
+   "name": "AMERICAN ACADEMY OF OPHTHALMOLOGY INC POLITICAL COMMITTEE (OPHTHPAC)",
+   "connected_org": "AMERICAN ACADEMY OF OPHTHALMOLOGY",
    "total": 10000.0
   },
   {
@@ -40,15 +40,15 @@
    "total": 10000.0
   },
   {
-   "committee_id": "C00040998",
-   "name": "NATIONAL AUTOMOBILE DEALERS ASSOCIATION POLITICAL ACTION COMMITTEE",
-   "connected_org": "NATIONAL AUTOMOBILE DEALERS ASSOCIATION",
-   "total": 10000.0
-  },
-  {
    "committee_id": "C00226548",
    "name": "VISTRA EMPLOYEE POLITICAL ACTION COMMITTEE OF VISTRA CORP.",
    "connected_org": "VISTRA CORP.",
+   "total": 10000.0
+  },
+  {
+   "committee_id": "C00040998",
+   "name": "NATIONAL AUTOMOBILE DEALERS ASSOCIATION POLITICAL ACTION COMMITTEE",
+   "connected_org": "NATIONAL AUTOMOBILE DEALERS ASSOCIATION",
    "total": 10000.0
   },
   {
@@ -94,18 +94,6 @@
    "total": 10000.0
   },
   {
-   "committee_id": "C00248716",
-   "name": "COMCAST CORPORATION & NBCUNIVERSAL POLITICAL ACTION COMMITTEE - FEDERAL",
-   "connected_org": "COMCAST CORPORATION",
-   "total": 10000.0
-  },
-  {
-   "committee_id": "C00375360",
-   "name": "AMERICAN COLLEGE OF CARDIOLOGY PAC (HEARTPAC)",
-   "connected_org": "AMERICAN COLLEGE OF CARDIOLOGY",
-   "total": 10000.0
-  },
-  {
    "committee_id": "C00426775",
    "name": "CHARTER COMMUNICATIONS INC. POLITICAL ACTION COMMITTEE",
    "connected_org": "CHARTER COMMUNICATIONS INC.",
@@ -118,21 +106,33 @@
    "total": 10000.0
   },
   {
+   "committee_id": "C00248716",
+   "name": "COMCAST CORPORATION & NBCUNIVERSAL POLITICAL ACTION COMMITTEE - FEDERAL",
+   "connected_org": "COMCAST CORPORATION",
+   "total": 10000.0
+  },
+  {
+   "committee_id": "C00375360",
+   "name": "AMERICAN COLLEGE OF CARDIOLOGY PAC (HEARTPAC)",
+   "connected_org": "AMERICAN COLLEGE OF CARDIOLOGY",
+   "total": 10000.0
+  },
+  {
    "committee_id": "C00435933",
    "name": "AMERICAN ACADEMY OF NEUROLOGY BRAINPAC",
    "connected_org": "AMERICAN ACADEMY OF NEUROLOGY",
    "total": 10000.0
   },
   {
-   "committee_id": "C00083758",
-   "name": "NATIONAL FUEL GAS COMPANY FEDERAL POLITICAL ACTION COMMITTEE",
-   "connected_org": "NATIONAL FUEL GAS COMPANY",
-   "total": 10000.0
-  },
-  {
    "committee_id": "C00496307",
    "name": "MARATHON PETROLEUM CORPORATION EMPLOYEES POLITICAL ACTION COMMITTEE (MPAC)",
    "connected_org": "MARATHON PETROLEUM CORPORATION",
+   "total": 10000.0
+  },
+  {
+   "committee_id": "C00083758",
+   "name": "NATIONAL FUEL GAS COMPANY FEDERAL POLITICAL ACTION COMMITTEE",
+   "connected_org": "NATIONAL FUEL GAS COMPANY",
    "total": 10000.0
   },
   {
@@ -208,21 +208,15 @@
    "total": 10000.0
   },
   {
-   "committee_id": "C00144345",
-   "name": "SANOFI US SERVICES INC. EMPLOYEES' POLITICAL ACTION COMMITTEE",
-   "connected_org": null,
-   "total": 10000.0
-  },
-  {
    "committee_id": "C00140061",
    "name": "NATIONAL EMERGENCY MEDICINE POLITICAL ACTION COMMITTEE / AMERICAN COLLEGE OF EMERGENCY PHYSICIANS",
    "connected_org": "AMERICAN COLLEGE OF EMERGENCY PHYSICIANS",
    "total": 10000.0
   },
   {
-   "committee_id": "C00109017",
-   "name": "AT&T INC. EMPLOYEE FEDERAL POLITICAL ACTION COMMITTEE (AT&T EMPLOYEE FEDERAL PAC)",
-   "connected_org": "AT&T INC.",
+   "committee_id": "C00144345",
+   "name": "SANOFI US SERVICES INC. EMPLOYEES' POLITICAL ACTION COMMITTEE",
+   "connected_org": null,
    "total": 10000.0
   },
   {
@@ -232,21 +226,27 @@
    "total": 10000.0
   },
   {
+   "committee_id": "C00109017",
+   "name": "AT&T INC. EMPLOYEE FEDERAL POLITICAL ACTION COMMITTEE (AT&T EMPLOYEE FEDERAL PAC)",
+   "connected_org": "AT&T INC.",
+   "total": 10000.0
+  },
+  {
    "committee_id": "C00008839",
    "name": "AMERICAN PODIATRIC MEDICAL ASSOCIATION POLITICAL ACTION COMMITTEE",
    "connected_org": "AMERICAN PODIATRIC MEDICAL ASSOCIATION",
    "total": 10000.0
   },
   {
-   "committee_id": "C00030718",
-   "name": "NATIONAL ASSOCIATION OF REALTORS POLITICAL ACTION COMMITTEE",
-   "connected_org": "NATIONAL ASSOCIATION OF REALTORS",
-   "total": 10000.0
-  },
-  {
    "committee_id": "C00284885",
    "name": "THE HOME DEPOT INC. POLITICAL ACTION COMMITTEE",
    "connected_org": "THE HOME DEPOT INC.",
+   "total": 10000.0
+  },
+  {
+   "committee_id": "C00030718",
+   "name": "NATIONAL ASSOCIATION OF REALTORS POLITICAL ACTION COMMITTEE",
+   "connected_org": "NATIONAL ASSOCIATION OF REALTORS",
    "total": 10000.0
   },
   {
@@ -676,6 +676,12 @@
    "total": 5000.0
   },
   {
+   "committee_id": "C00258236",
+   "name": "EMD SERONO, INC. POLITICAL ACTION COMMITTEE",
+   "connected_org": "EMD SERONO, INC.",
+   "total": 5000.0
+  },
+  {
    "committee_id": "C00536573",
    "name": "ABBVIE POLITICAL ACTION COMMITTEE",
    "connected_org": "ABBVIE",
@@ -784,15 +790,15 @@
    "total": 5000.0
   },
   {
-   "committee_id": "C00034157",
-   "name": "AFLAC POLITICAL ACTION COMMITTEE (AFLAC PAC)",
-   "connected_org": null,
-   "total": 5000.0
-  },
-  {
    "committee_id": "C00000729",
    "name": "AMERICAN DENTAL ASSOCIATION POLITICAL ACTION COMMITTEE",
    "connected_org": "INDIANA DENTAL PAC",
+   "total": 5000.0
+  },
+  {
+   "committee_id": "C00034157",
+   "name": "AFLAC POLITICAL ACTION COMMITTEE (AFLAC PAC)",
+   "connected_org": null,
    "total": 5000.0
   },
   {
@@ -910,12 +916,6 @@
    "total": 5000.0
   },
   {
-   "committee_id": "C00623512",
-   "name": "IN THE ARENA PAC",
-   "connected_org": "TEAM HILL",
-   "total": 5000.0
-  },
-  {
    "committee_id": "C00693796",
    "name": "BUCKEYE LIBERTY POLITICAL ACTION COMMITTEE",
    "connected_org": "BUCKEYE VICTORY FUND",
@@ -943,6 +943,12 @@
    "committee_id": "C00006080",
    "name": "AMERICAN HEALTH CARE ASSOCIATION POLITICAL ACTION COMMITTEE",
    "connected_org": "AMERICAN HEALTH CARE ASSOCIATION",
+   "total": 5000.0
+  },
+  {
+   "committee_id": "C00623512",
+   "name": "IN THE ARENA PAC",
+   "connected_org": "TEAM HILL",
    "total": 5000.0
   },
   {
@@ -1222,12 +1228,6 @@
    "total": 3000.0
   },
   {
-   "committee_id": "C00258236",
-   "name": "EMD SERONO, INC. POLITICAL ACTION COMMITTEE",
-   "connected_org": "EMD SERONO, INC.",
-   "total": 2500.0
-  },
-  {
    "committee_id": "C00004473",
    "name": "NATIONAL TELECOMMUNICATIONS COOPERATIVE ASSOCIATION RURAL BROADBAND PAC",
    "connected_org": "NATIONAL TELECOMMUNICATIONS COOPERATIVE ASSOCIATION",
@@ -1480,6 +1480,12 @@
    "total": 2500.0
   },
   {
+   "committee_id": "C00442996",
+   "name": "ASSOCIATION OF EQUIPMENT MANUFACTURERS PAC",
+   "connected_org": null,
+   "total": 2500.0
+  },
+  {
    "committee_id": "C00023580",
    "name": "NATIONAL ASSOCIATION OF LETTER CARRIERS OF U.S.A. POLITICAL FUND (LETTER CARRIER POLITICAL FUND)",
    "connected_org": "BRANCH 193 NATIONAL ASSOCIATION OF LETTER CARRIERS POLITICAL ACTION COMMITTEE",
@@ -1564,15 +1570,15 @@
    "total": 2000.0
   },
   {
-   "committee_id": "C00431072",
-   "name": "BAKER DONELSON BEARMAN CALDWELL & BERKOWITZ PC PAC",
-   "connected_org": null,
-   "total": 2000.0
-  },
-  {
    "committee_id": "C00349225",
    "name": "SPINE PAC OF THE NATIONAL ASSOCIATION OF SPINE SPECIALISTS",
    "connected_org": "NATIONAL ASSOCIATION OF SPINE SPECIALISTS",
+   "total": 2000.0
+  },
+  {
+   "committee_id": "C00431072",
+   "name": "BAKER DONELSON BEARMAN CALDWELL & BERKOWITZ PC PAC",
+   "connected_org": null,
    "total": 2000.0
   },
   {
@@ -1630,15 +1636,15 @@
    "total": 2000.0
   },
   {
-   "committee_id": "C00588657",
-   "name": "TEXANS FOR JODEY ARRINGTON",
-   "connected_org": "ARRINGTON VICTORY COMMITTEE",
-   "total": 2000.0
-  },
-  {
    "committee_id": "C00053553",
    "name": "NATIONAL RIFLE ASSOCIATION OF AMERICA POLITICAL VICTORY FUND",
    "connected_org": null,
+   "total": 2000.0
+  },
+  {
+   "committee_id": "C00588657",
+   "name": "TEXANS FOR JODEY ARRINGTON",
+   "connected_org": "ARRINGTON VICTORY COMMITTEE",
    "total": 2000.0
   },
   {
@@ -2014,15 +2020,15 @@
    "total": 1000.0
   },
   {
-   "committee_id": "C00083535",
-   "name": "DUKE ENERGY CORPORATION EMPLOYEE POLITICAL ACTION COMMITTEE (DUKEPAC)",
-   "connected_org": "DUKE ENERGY CORPORATION",
-   "total": 1000.0
-  },
-  {
    "committee_id": "C00085316",
    "name": "THE CIGNA GROUP EMPLOYEE POLITICAL ACTION COMMITTEE",
    "connected_org": "THE CIGNA GROUP",
+   "total": 1000.0
+  },
+  {
+   "committee_id": "C00083535",
+   "name": "DUKE ENERGY CORPORATION EMPLOYEE POLITICAL ACTION COMMITTEE (DUKEPAC)",
+   "connected_org": "DUKE ENERGY CORPORATION",
    "total": 1000.0
   },
   {
@@ -2335,11 +2341,11 @@
  "pac_by_type": [
   {
    "type": "Corporate PACs",
-   "total": 818371.0
+   "total": 820871.0
   },
   {
    "type": "Trade association PACs",
-   "total": 352080.0
+   "total": 354580.0
   },
   {
    "type": "Membership group PACs",

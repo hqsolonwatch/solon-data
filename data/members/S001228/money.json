@@ -532,15 +532,15 @@
    "total": 2500.0
   },
   {
-   "committee_id": "C00204099",
-   "name": "DEERE & COMPANY PAC (AKA JOHN DEERE PAC)",
-   "connected_org": "DEERE & COMPANY",
-   "total": 2500.0
-  },
-  {
    "committee_id": "C00366468",
    "name": "CORECIVIC, INC. POLITICAL ACTION COMMITTEE (CORECIVIC PAC)",
    "connected_org": "CORECIVIC, INC.",
+   "total": 2500.0
+  },
+  {
+   "committee_id": "C00204099",
+   "name": "DEERE & COMPANY PAC (AKA JOHN DEERE PAC)",
+   "connected_org": "DEERE & COMPANY",
    "total": 2500.0
   },
   {
@@ -904,15 +904,15 @@
    "total": 1000.0
   },
   {
-   "committee_id": "C00009985",
-   "name": "NATIONAL ASSOCIATION OF BROADCASTERS POLITICAL ACTION COMMITTEE (NABPAC)",
-   "connected_org": "NATIONAL ASSOCIATION OF BROADCASTERS",
-   "total": 1000.0
-  },
-  {
    "committee_id": "C00607721",
    "name": "LAND OF OPPORTUNITY PAC",
    "connected_org": "WESTERMAN VICTORY FUND",
+   "total": 1000.0
+  },
+  {
+   "committee_id": "C00009985",
+   "name": "NATIONAL ASSOCIATION OF BROADCASTERS POLITICAL ACTION COMMITTEE (NABPAC)",
+   "connected_org": "NATIONAL ASSOCIATION OF BROADCASTERS",
    "total": 1000.0
   },
   {
@@ -1060,6 +1060,12 @@
    "total": 1000.0
   },
   {
+   "committee_id": "C00122101",
+   "name": "SAFARI CLUB INTERNATIONAL PAC (SCI-PAC)",
+   "connected_org": "SAFARI CLUB INTERNATIONAL",
+   "total": 1000.0
+  },
+  {
    "committee_id": "C00125732",
    "name": "BRIGHT HORIZON ENERGY CORPORATION PAC",
    "connected_org": "BRIGHT HORIZON ENERGY CORPORATION",
@@ -1159,7 +1165,7 @@
   },
   {
    "type": "Membership group PACs",
-   "total": 66994.0
+   "total": 67994.0
   },
   {
    "type": "Other PACs",

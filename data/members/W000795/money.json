@@ -256,6 +256,12 @@
    "total": 3000.0
   },
   {
+   "committee_id": "C00296822",
+   "name": "ROLLS-ROYCE NORTH AMERICA HOLDINGS INC. PAC (ROLLS-ROYCE NORTH AMERICA PAC)",
+   "connected_org": "ROLLS-ROYCE NORTH AMERICA HOLDINGS INC.",
+   "total": 3000.0
+  },
+  {
    "committee_id": "C00177436",
    "name": "UNUM GROUP POLITICAL ACTION COMMITTEE (UNUMPAC)",
    "connected_org": "UNUM GROUP",
@@ -373,12 +379,6 @@
    "committee_id": "C00053553",
    "name": "NATIONAL RIFLE ASSOCIATION OF AMERICA POLITICAL VICTORY FUND",
    "connected_org": null,
-   "total": 2000.0
-  },
-  {
-   "committee_id": "C00296822",
-   "name": "ROLLS-ROYCE NORTH AMERICA HOLDINGS INC. PAC (ROLLS-ROYCE NORTH AMERICA PAC)",
-   "connected_org": "ROLLS-ROYCE NORTH AMERICA HOLDINGS INC.",
    "total": 2000.0
   },
   {
@@ -703,7 +703,7 @@
  "pac_by_type": [
   {
    "type": "Corporate PACs",
-   "total": 139500.0
+   "total": 140500.0
   },
   {
    "type": "Trade association PACs",

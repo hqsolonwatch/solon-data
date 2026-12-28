@@ -22,21 +22,27 @@
    "total": 10000.0
   },
   {
-   "committee_id": "C00573261",
-   "name": "END CITIZENS UNITED",
-   "connected_org": "LET AMERICA VOTE PAC",
-   "total": 10000.0
-  },
-  {
    "committee_id": "C00238725",
    "name": "NATIONAL AIR TRAFFIC CONTROLLERS ASSOCIATION PAC",
    "connected_org": "NATIONAL AIR TRAFFIC CONTROLLERS ASSOCIATION",
    "total": 10000.0
   },
   {
+   "committee_id": "C00573261",
+   "name": "END CITIZENS UNITED",
+   "connected_org": "LET AMERICA VOTE PAC",
+   "total": 10000.0
+  },
+  {
    "committee_id": "C00008268",
    "name": "TRANSPORT WORKERS UNION OF AMERICA POLITICAL CONTRIBUTIONS COMMITTEE",
    "connected_org": "TRANSPORT WORKERS UNION OF AMERICA",
+   "total": 10000.0
+  },
+  {
+   "committee_id": "C00030718",
+   "name": "NATIONAL ASSOCIATION OF REALTORS POLITICAL ACTION COMMITTEE",
+   "connected_org": "NATIONAL ASSOCIATION OF REALTORS",
    "total": 10000.0
   },
   {
@@ -49,12 +55,6 @@
    "committee_id": "C00032995",
    "name": "AMALGAMATED TRANSIT UNION - COPE",
    "connected_org": "AMALGAMATED TRANSIT UNION",
-   "total": 10000.0
-  },
-  {
-   "committee_id": "C00030718",
-   "name": "NATIONAL ASSOCIATION OF REALTORS POLITICAL ACTION COMMITTEE",
-   "connected_org": "NATIONAL ASSOCIATION OF REALTORS",
    "total": 10000.0
   },
   {
@@ -118,6 +118,12 @@
    "total": 10000.0
   },
   {
+   "committee_id": "C00418897",
+   "name": "VOTEVETS",
+   "connected_org": "NONE",
+   "total": 10000.0
+  },
+  {
    "committee_id": "C00003590",
    "name": "UNITED STEELWORKERS POLITICAL ACTION FUND",
    "connected_org": "UNITED STEELWORKERS",
@@ -130,15 +136,15 @@
    "total": 10000.0
   },
   {
-   "committee_id": "C00418897",
-   "name": "VOTEVETS",
-   "connected_org": "NONE",
-   "total": 10000.0
-  },
-  {
    "committee_id": "C00035451",
    "name": "AIR LINE PILOTS ASSOCIATION PAC",
    "connected_org": "AIR LINE PILOTS ASSOCIATION",
+   "total": 10000.0
+  },
+  {
+   "committee_id": "C00005157",
+   "name": "INTERNATIONAL BROTHERHOOD OF BOILERMAKERS CAMPAIGN ASSISTANCE FUND",
+   "connected_org": "INTERNATIONAL BROTHERHOOD OF BOILERMAKERS, IRON SHIP BUILDERS, BLACKSMITH, FORGERS & HELPE",
    "total": 10000.0
   },
   {
@@ -343,12 +349,6 @@
    "committee_id": "C00625988",
    "name": "FUTURE FORUM PAC",
    "connected_org": "NONE",
-   "total": 5000.0
-  },
-  {
-   "committee_id": "C00005157",
-   "name": "INTERNATIONAL BROTHERHOOD OF BOILERMAKERS CAMPAIGN ASSISTANCE FUND",
-   "connected_org": "INTERNATIONAL BROTHERHOOD OF BOILERMAKERS, IRON SHIP BUILDERS, BLACKSMITH, FORGERS & HELPE",
    "total": 5000.0
   },
   {
@@ -751,7 +751,7 @@
  "pac_by_type": [
   {
    "type": "Labor union PACs",
-   "total": 341250.0
+   "total": 346250.0
   },
   {
    "type": "Other PACs",

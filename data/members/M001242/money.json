@@ -304,6 +304,12 @@
    "total": 2500.0
   },
   {
+   "committee_id": "C00502906",
+   "name": "META PLATFORMS, INC. PAC",
+   "connected_org": "META PLATFORMS, INC.",
+   "total": 2500.0
+  },
+  {
    "committee_id": "C00059238",
    "name": "THE KROGER CO. POLITICAL ACTION COMMITTEE",
    "connected_org": "THE KROGER CO.",
@@ -520,12 +526,6 @@
    "total": 1000.0
   },
   {
-   "committee_id": "C00391979",
-   "name": "HERZOG PAC",
-   "connected_org": "HERZOG",
-   "total": 1000.0
-  },
-  {
    "committee_id": "C00497305",
    "name": "YOPAC",
    "connected_org": "YODER KANSAS VICTORY FUND",
@@ -535,6 +535,12 @@
    "committee_id": "C00786764",
    "name": "SIDECAR HEALTH INC. POLITICAL ACTION COMMITTEE",
    "connected_org": null,
+   "total": 1000.0
+  },
+  {
+   "committee_id": "C00391979",
+   "name": "HERZOG PAC",
+   "connected_org": "HERZOG",
    "total": 1000.0
   },
   {
@@ -634,12 +640,6 @@
    "total": 0.0
   },
   {
-   "committee_id": "C00502906",
-   "name": "META PLATFORMS, INC. PAC",
-   "connected_org": "META PLATFORMS, INC.",
-   "total": 0.0
-  },
-  {
    "committee_id": "C00316455",
    "name": "OHIO GUN COLLECTORS ASSOCIATION POLITICAL ACTION COMMITTEE (SSF)",
    "connected_org": "OHIO GUN COLLECTORS ASSOCIATION",
@@ -667,7 +667,7 @@
  "pac_by_type": [
   {
    "type": "Corporate PACs",
-   "total": 173600.0
+   "total": 176100.0
   },
   {
    "type": "Trade association PACs",

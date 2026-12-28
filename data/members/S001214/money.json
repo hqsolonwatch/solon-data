@@ -880,14 +880,14 @@
    "total": 2000.0
   },
   {
-   "committee_id": "C00882068",
-   "name": "HIMS & HERS HEALTH, INC, PAC",
+   "committee_id": "C00053553",
+   "name": "NATIONAL RIFLE ASSOCIATION OF AMERICA POLITICAL VICTORY FUND",
    "connected_org": null,
    "total": 2000.0
   },
   {
-   "committee_id": "C00053553",
-   "name": "NATIONAL RIFLE ASSOCIATION OF AMERICA POLITICAL VICTORY FUND",
+   "committee_id": "C00882068",
+   "name": "HIMS & HERS HEALTH, INC, PAC",
    "connected_org": null,
    "total": 2000.0
   },
@@ -1009,6 +1009,12 @@
    "committee_id": "C00042002",
    "name": "REYNOLDS AMERICAN INC. POLITICAL ACTION COMMITTEE; RAI PAC",
    "connected_org": "REYNOLDS AMERICAN INC.",
+   "total": 1500.0
+  },
+  {
+   "committee_id": "C00411694",
+   "name": "SALTCHUK RESOURCES, INC. PAC",
+   "connected_org": "SALTCHUK RESOURCES, INC. PAC",
    "total": 1500.0
   },
   {
@@ -1216,12 +1222,6 @@
    "total": 1000.0
   },
   {
-   "committee_id": "C00380550",
-   "name": "FMR LLC POLITICAL ACTION COMMITTEE - FEDERAL (FIDELITY PAC)",
-   "connected_org": null,
-   "total": 1000.0
-  },
-  {
    "committee_id": "C00793711",
    "name": "CONSTELLATION ENERGY CORPORATION EMPLOYEE POLITICAL ACTION COMMITTEE (CEPAC)",
    "connected_org": "CONSTELLATION ENERGY CORPORATION",
@@ -1237,6 +1237,12 @@
    "committee_id": "C00171330",
    "name": "HOLLAND & KNIGHT COMMITTEE FOR EFFECTIVE GOVERNMENT",
    "connected_org": "NONE",
+   "total": 1000.0
+  },
+  {
+   "committee_id": "C00380550",
+   "name": "FMR LLC POLITICAL ACTION COMMITTEE - FEDERAL (FIDELITY PAC)",
+   "connected_org": null,
    "total": 1000.0
   },
   {
@@ -1555,7 +1561,7 @@
  "pac_by_type": [
   {
    "type": "Corporate PACs",
-   "total": 306000.0
+   "total": 307500.0
   },
   {
    "type": "Trade association PACs",

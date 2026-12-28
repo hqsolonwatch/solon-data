@@ -58,12 +58,6 @@
    "total": 5000.0
   },
   {
-   "committee_id": "C00661272",
-   "name": "WITH HONOR PAC",
-   "connected_org": null,
-   "total": 5000.0
-  },
-  {
    "committee_id": "C00077321",
    "name": "AMERICAN INSTITUTE OF CERTIFIED PUBLIC ACCOUNTANTS POLITICAL ACTION COMMITTEE",
    "connected_org": "AMERICAN INSTITUTE OF CERTIFIED PUBLIC ACCOUNTANTS",
@@ -142,15 +136,15 @@
    "total": 2500.0
   },
   {
-   "committee_id": "C00267849",
-   "name": "ALLIED PILOTS ASSOCIATION POLITICAL ACTION COMMITTEE",
-   "connected_org": "ALLIED PILOTS ASSOCIATION",
-   "total": 2500.0
-  },
-  {
    "committee_id": "C00227744",
    "name": "ERNST & YOUNG POLITICAL ACTION COMMITTEE",
    "connected_org": null,
+   "total": 2500.0
+  },
+  {
+   "committee_id": "C00267849",
+   "name": "ALLIED PILOTS ASSOCIATION POLITICAL ACTION COMMITTEE",
+   "connected_org": "ALLIED PILOTS ASSOCIATION",
    "total": 2500.0
   },
   {
@@ -436,6 +430,12 @@
    "total": 0.0
   },
   {
+   "committee_id": "C00661272",
+   "name": "WITH HONOR PAC",
+   "connected_org": null,
+   "total": 0.0
+  },
+  {
    "committee_id": "C00099234",
    "name": "BROTHERHOOD OF LOCOMOTIVE ENGINEERS & TRAINMEN PAC FUND",
    "connected_org": "INTERNATIONAL BROTHERHOOD OF TEAMSTERS - DRIVE",
@@ -476,12 +476,12 @@
    "total": 34000.0
   },
   {
-   "type": "Other PACs",
-   "total": 16600.0
-  },
-  {
    "type": "Trade association PACs",
    "total": 13500.0
+  },
+  {
+   "type": "Other PACs",
+   "total": 11600.0
   },
   {
    "type": "Leadership PACs (run by other politicians)",

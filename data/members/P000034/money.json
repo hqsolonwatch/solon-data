@@ -64,15 +64,15 @@
    "total": 10000.0
   },
   {
-   "committee_id": "C00109017",
-   "name": "AT&T INC. EMPLOYEE FEDERAL POLITICAL ACTION COMMITTEE (AT&T EMPLOYEE FEDERAL PAC)",
-   "connected_org": "AT&T INC.",
-   "total": 10000.0
-  },
-  {
    "committee_id": "C00106146",
    "name": "AMERICAN HOSPITAL ASSOCIATION PAC",
    "connected_org": "AMERICAN HOSPITAL ASSOCIATION",
+   "total": 10000.0
+  },
+  {
+   "committee_id": "C00109017",
+   "name": "AT&T INC. EMPLOYEE FEDERAL POLITICAL ACTION COMMITTEE (AT&T EMPLOYEE FEDERAL PAC)",
+   "connected_org": "AT&T INC.",
    "total": 10000.0
   },
   {
@@ -112,6 +112,12 @@
    "total": 10000.0
   },
   {
+   "committee_id": "C00426775",
+   "name": "CHARTER COMMUNICATIONS INC. POLITICAL ACTION COMMITTEE",
+   "connected_org": "CHARTER COMMUNICATIONS INC.",
+   "total": 10000.0
+  },
+  {
    "committee_id": "C00008839",
    "name": "AMERICAN PODIATRIC MEDICAL ASSOCIATION POLITICAL ACTION COMMITTEE",
    "connected_org": "AMERICAN PODIATRIC MEDICAL ASSOCIATION",
@@ -124,12 +130,6 @@
    "total": 10000.0
   },
   {
-   "committee_id": "C00426775",
-   "name": "CHARTER COMMUNICATIONS INC. POLITICAL ACTION COMMITTEE",
-   "connected_org": "CHARTER COMMUNICATIONS INC.",
-   "total": 10000.0
-  },
-  {
    "committee_id": "C00340943",
    "name": "DAVITA INC. POLITICAL ACTION COMMITTEE (DAPAC)",
    "connected_org": "DAVITA INC.",
@@ -139,6 +139,12 @@
    "committee_id": "C00096842",
    "name": "THE AMERICAN ELECTRIC POWER COMMITTEE FOR RESPONSIBLE GOVERNMENT",
    "connected_org": "AMERICAN ELECTRIC POWER",
+   "total": 10000.0
+  },
+  {
+   "committee_id": "C00030718",
+   "name": "NATIONAL ASSOCIATION OF REALTORS POLITICAL ACTION COMMITTEE",
+   "connected_org": "NATIONAL ASSOCIATION OF REALTORS",
    "total": 10000.0
   },
   {
@@ -160,24 +166,6 @@
    "total": 10000.0
   },
   {
-   "committee_id": "C00388827",
-   "name": "ROCKET LIMITED PARTNERSHIP PAC (ROCKET PAC)",
-   "connected_org": "ROCKET LIMITED PARTNERSHIP",
-   "total": 10000.0
-  },
-  {
-   "committee_id": "C00173153",
-   "name": "AMERICAN ASSOCIATION OF NURSE ANESTHETISTS SEPARATE SEGREGATED FUND (CRNA-PAC)",
-   "connected_org": "AMERICAN ASSOCIATION OF NURSE ANESTHETISTS",
-   "total": 10000.0
-  },
-  {
-   "committee_id": "C00030718",
-   "name": "NATIONAL ASSOCIATION OF REALTORS POLITICAL ACTION COMMITTEE",
-   "connected_org": "NATIONAL ASSOCIATION OF REALTORS",
-   "total": 10000.0
-  },
-  {
    "committee_id": "C00024521",
    "name": "AMERICAN ASSOCIATION FOR JUSTICE POLITICAL ACTION COMMITTEE (AAJ PAC)",
    "connected_org": "AMERICAN ASSOCIATION FOR JUSTICE (AAJ)",
@@ -187,6 +175,18 @@
    "committee_id": "C00359539",
    "name": "AMERICAN ACADEMY OF DERMATOLOGY ASSOCIATION POLITICAL ACTION COMMITTEE (SKINPAC)",
    "connected_org": "AMERICAN ACADEMY OF DERMATOLOGY ASSOCIATION",
+   "total": 10000.0
+  },
+  {
+   "committee_id": "C00388827",
+   "name": "ROCKET LIMITED PARTNERSHIP PAC (ROCKET PAC)",
+   "connected_org": "ROCKET LIMITED PARTNERSHIP",
+   "total": 10000.0
+  },
+  {
+   "committee_id": "C00173153",
+   "name": "AMERICAN ASSOCIATION OF NURSE ANESTHETISTS SEPARATE SEGREGATED FUND (CRNA-PAC)",
+   "connected_org": "AMERICAN ASSOCIATION OF NURSE ANESTHETISTS",
    "total": 10000.0
   },
   {
@@ -262,12 +262,6 @@
    "total": 10000.0
   },
   {
-   "committee_id": "C00010082",
-   "name": "NCTA - THE INTERNET & TELEVISION ASSOCIATION POLITICAL ACTION COMMITTEE (NCTAPAC)",
-   "connected_org": null,
-   "total": 10000.0
-  },
-  {
    "committee_id": "C00330647",
    "name": "ECHOSTAR CORPORATION AND DISH NETWORK CORPORATION PAC (ECHOSTAR DISH NETWORK PAC)",
    "connected_org": "DISH NETWORK CORPORATION",
@@ -280,15 +274,15 @@
    "total": 10000.0
   },
   {
-   "committee_id": "C00011114",
-   "name": "AMERICAN FEDERATION OF STATE COUNTY & MUNICIPAL EMPLOYEES  P E O P L E",
-   "connected_org": "AMERICAN FEDERATION OF STATE, COUNTY AND MUNICIPAL EMPLOYEES, AFL-CIO",
-   "total": 10000.0
-  },
-  {
    "committee_id": "C00030809",
    "name": "NATIONAL COMMUNITY PHARMACISTS ASSOCIATION - PAC",
    "connected_org": "NATIONAL COMMUNITY PHARMACISTS ASSOCIATION",
+   "total": 10000.0
+  },
+  {
+   "committee_id": "C00011114",
+   "name": "AMERICAN FEDERATION OF STATE COUNTY & MUNICIPAL EMPLOYEES  P E O P L E",
+   "connected_org": "AMERICAN FEDERATION OF STATE, COUNTY AND MUNICIPAL EMPLOYEES, AFL-CIO",
    "total": 10000.0
   },
   {
@@ -298,21 +292,27 @@
    "total": 10000.0
   },
   {
+   "committee_id": "C00010082",
+   "name": "NCTA - THE INTERNET & TELEVISION ASSOCIATION POLITICAL ACTION COMMITTEE (NCTAPAC)",
+   "connected_org": null,
+   "total": 10000.0
+  },
+  {
    "committee_id": "C00668384",
    "name": "OPTION CARE HEALTH, INC. PAC",
    "connected_org": "OPTION CARE HEALTH, INC.",
    "total": 10000.0
   },
   {
-   "committee_id": "C00197228",
-   "name": "ELEVANCE HEALTH, INC. POLITICAL ACTION COMMITTEE (ELEVANCE HEALTH PAC)",
-   "connected_org": "ELEVANCE HEALTH, INC.",
-   "total": 10000.0
-  },
-  {
    "committee_id": "C00186288",
    "name": "VERIZON COMMUNICATIONS, INC. POLITICAL ACTION COMMITTEE (VERIZON PAC)",
    "connected_org": null,
+   "total": 10000.0
+  },
+  {
+   "committee_id": "C00197228",
+   "name": "ELEVANCE HEALTH, INC. POLITICAL ACTION COMMITTEE (ELEVANCE HEALTH PAC)",
+   "connected_org": "ELEVANCE HEALTH, INC.",
    "total": 10000.0
   },
   {
@@ -334,15 +334,15 @@
    "total": 10000.0
   },
   {
-   "committee_id": "C00693002",
-   "name": "FOX CORPORATION POLITICAL ACTION COMMITTEE (FOX PAC)",
-   "connected_org": null,
-   "total": 10000.0
-  },
-  {
    "committee_id": "C00142158",
    "name": "REWORLD WASTE, LLC POLITICAL ACTION COMMITTEE (REWORLD WASTE PAC)",
    "connected_org": "REWORLD WASTE, LLC",
+   "total": 10000.0
+  },
+  {
+   "committee_id": "C00693002",
+   "name": "FOX CORPORATION POLITICAL ACTION COMMITTEE (FOX PAC)",
+   "connected_org": null,
    "total": 10000.0
   },
   {
@@ -376,27 +376,21 @@
    "total": 10000.0
   },
   {
-   "committee_id": "C00542365",
-   "name": "TOYOTA MOTOR NORTH AMERICA, INC POLITICAL ACTION COMMITTEE (TOYOTA/LEXUS PAC)",
-   "connected_org": "TOYOTA MOTOR NORTH AMERICA, INC",
-   "total": 10000.0
-  },
-  {
    "committee_id": "C00009985",
    "name": "NATIONAL ASSOCIATION OF BROADCASTERS POLITICAL ACTION COMMITTEE (NABPAC)",
    "connected_org": "NATIONAL ASSOCIATION OF BROADCASTERS",
    "total": 10000.0
   },
   {
-   "committee_id": "C00306175",
-   "name": "LYONDELL CHEMICAL COMPANY PAC",
-   "connected_org": "LYONDELL CHEMICAL COMPANY",
+   "committee_id": "C00542365",
+   "name": "TOYOTA MOTOR NORTH AMERICA, INC POLITICAL ACTION COMMITTEE (TOYOTA/LEXUS PAC)",
+   "connected_org": "TOYOTA MOTOR NORTH AMERICA, INC",
    "total": 10000.0
   },
   {
-   "committee_id": "C00010983",
-   "name": "JOHNSON & JOHNSON POLITICAL ACTION COMMITTEE",
-   "connected_org": null,
+   "committee_id": "C00306175",
+   "name": "LYONDELL CHEMICAL COMPANY PAC",
+   "connected_org": "LYONDELL CHEMICAL COMPANY",
    "total": 10000.0
   },
   {
@@ -409,6 +403,12 @@
    "committee_id": "C00158881",
    "name": "NEW YORK LIFE INSURANCE COMPANY POLITICAL ACTION COMMITTEE",
    "connected_org": "NEW YORK LIFE INSURANCE COMPANY",
+   "total": 10000.0
+  },
+  {
+   "committee_id": "C00010983",
+   "name": "JOHNSON & JOHNSON POLITICAL ACTION COMMITTEE",
+   "connected_org": null,
    "total": 10000.0
   },
   {
@@ -442,15 +442,15 @@
    "total": 10000.0
   },
   {
-   "committee_id": "C00579359",
-   "name": "TELADOC HEALTH, INC. POLITICAL ACTION COMMITTEE",
-   "connected_org": "TELADOC HEALTH, INC.",
-   "total": 10000.0
-  },
-  {
    "committee_id": "C00401299",
    "name": "FRESENIUS MEDICAL CARE HOLDINGS, INC. POLITICAL ACTION COMMITTEE",
    "connected_org": "FRESENIUS MEDICAL CARE HOLDINGS, INC.",
+   "total": 10000.0
+  },
+  {
+   "committee_id": "C00579359",
+   "name": "TELADOC HEALTH, INC. POLITICAL ACTION COMMITTEE",
+   "connected_org": "TELADOC HEALTH, INC.",
    "total": 10000.0
   },
   {
@@ -484,15 +484,15 @@
    "total": 10000.0
   },
   {
-   "committee_id": "C00095869",
-   "name": "POWERPAC OF THE EDISON ELECTRIC INSTITUTE",
-   "connected_org": "EDISON ELECTRIC INSTITUTE",
-   "total": 10000.0
-  },
-  {
    "committee_id": "C00342394",
    "name": "EBAY INC-COMMITTEE FOR RESPONSIBLE INTERNET COMMERCE, (EBAY PAC)",
    "connected_org": null,
+   "total": 10000.0
+  },
+  {
+   "committee_id": "C00095869",
+   "name": "POWERPAC OF THE EDISON ELECTRIC INSTITUTE",
+   "connected_org": "EDISON ELECTRIC INSTITUTE",
    "total": 10000.0
   },
   {
@@ -730,21 +730,27 @@
    "total": 6000.0
   },
   {
+   "committee_id": "C00029504",
+   "name": "ENGINEERS POLITICAL EDUCATION COMMITTEE (EPEC)/INTERNATIONAL UNION OF OPERATING ENGINEERS",
+   "connected_org": "INTERNATIONAL UNION OF OPERATING ENGINEERS LOCAL 965 PEF",
+   "total": 5500.0
+  },
+  {
    "committee_id": "C00692921",
    "name": "ENERGY INNOVATION POLITICAL ACTION COMMITTEE",
    "connected_org": "NONE",
    "total": 5000.0
   },
   {
-   "committee_id": "C00355677",
-   "name": "BIOTECHNOLOGY INNOVATION ORGANIZATION PAC (BIO PAC)",
-   "connected_org": "BIOTECHNOLOGY INNOVATION ORGANIZATION",
-   "total": 5000.0
-  },
-  {
    "committee_id": "C00574368",
    "name": "CROWELL & MORING LLP POLITICAL ACTION COMMITTEE (C&M PAC)",
    "connected_org": null,
+   "total": 5000.0
+  },
+  {
+   "committee_id": "C00355677",
+   "name": "BIOTECHNOLOGY INNOVATION ORGANIZATION PAC (BIO PAC)",
+   "connected_org": "BIOTECHNOLOGY INNOVATION ORGANIZATION",
    "total": 5000.0
   },
   {
@@ -802,15 +808,15 @@
    "total": 5000.0
   },
   {
-   "committee_id": "C00397851",
-   "name": "CENTENE CORPORATION POLITICAL ACTION COMMITTEE (CENTENE PAC)",
-   "connected_org": "CENTENE CORPORATION POLITICAL ACTION COMMITTEE (CENTENE PAC)",
-   "total": 5000.0
-  },
-  {
    "committee_id": "C00390583",
    "name": "BHFS-E, PC PAC (BROWNSTEIN HYATT FARBER SCHRECK POLITICAL ACTION COMMITTEE)",
    "connected_org": "BHFS-E, PC",
+   "total": 5000.0
+  },
+  {
+   "committee_id": "C00397851",
+   "name": "CENTENE CORPORATION POLITICAL ACTION COMMITTEE (CENTENE PAC)",
+   "connected_org": "CENTENE CORPORATION POLITICAL ACTION COMMITTEE (CENTENE PAC)",
    "total": 5000.0
   },
   {
@@ -898,15 +904,15 @@
    "total": 5000.0
   },
   {
-   "committee_id": "C00721811",
-   "name": "JAZZ PHARMACEUTICALS, INC. POLITICAL ACTION COMMITTEE",
-   "connected_org": "JAZZ PHARMACEUTICALS, INC.",
-   "total": 5000.0
-  },
-  {
    "committee_id": "C00001198",
    "name": "AMERICAN HOTEL AND LODGING ASSOCIATION POLITICAL ACTION COMMITTEE ('HOTELPAC')",
    "connected_org": null,
+   "total": 5000.0
+  },
+  {
+   "committee_id": "C00721811",
+   "name": "JAZZ PHARMACEUTICALS, INC. POLITICAL ACTION COMMITTEE",
+   "connected_org": "JAZZ PHARMACEUTICALS, INC.",
    "total": 5000.0
   },
   {
@@ -934,15 +940,15 @@
    "total": 5000.0
   },
   {
-   "committee_id": "C00336743",
-   "name": "ASIAN AMERICAN HOTEL OWNERS ASSOCIATION PAC (AAHOA PAC)",
-   "connected_org": "ASIAN AMERICAN HOTEL OWNERS ASSOCIATION",
-   "total": 5000.0
-  },
-  {
    "committee_id": "C00410084",
    "name": "AMERICAN CLINICAL LABORATORY ASSOCIATON PAC (LABPAC)",
    "connected_org": null,
+   "total": 5000.0
+  },
+  {
+   "committee_id": "C00336743",
+   "name": "ASIAN AMERICAN HOTEL OWNERS ASSOCIATION PAC (AAHOA PAC)",
+   "connected_org": "ASIAN AMERICAN HOTEL OWNERS ASSOCIATION",
    "total": 5000.0
   },
   {
@@ -952,15 +958,15 @@
    "total": 5000.0
   },
   {
-   "committee_id": "C00161141",
-   "name": "GUIDEWELL MUTUAL HOLDING CORPORATION POLITICAL ACTION COMMITTEE (GUIDEWELL PAC)",
-   "connected_org": "GUIDEWELL MUTUAL HOLDING CORPORATION",
-   "total": 5000.0
-  },
-  {
    "committee_id": "C00365965",
    "name": "AMERICAN ACADEMY OF PEDIATRIC DENTISTRY POLITICAL ACTION COMMITTEE",
    "connected_org": "AMERICAN ACADEMY OF PEDIATRIC DENTISTRY",
+   "total": 5000.0
+  },
+  {
+   "committee_id": "C00161141",
+   "name": "GUIDEWELL MUTUAL HOLDING CORPORATION POLITICAL ACTION COMMITTEE (GUIDEWELL PAC)",
+   "connected_org": "GUIDEWELL MUTUAL HOLDING CORPORATION",
    "total": 5000.0
   },
   {
@@ -1210,6 +1216,12 @@
    "total": 3500.0
   },
   {
+   "committee_id": "C00002089",
+   "name": "COMMUNICATIONS WORKERS OF AMERICA - COPE POLITICAL CONTRIBUTIONS COMMITTEE",
+   "connected_org": "COMMUNICATIONS WORKERS OF AMERICA",
+   "total": 3500.0
+  },
+  {
    "committee_id": "C00915330",
    "name": "HEALTHCARE INSTITUTE OF NEW JERSEY (HINJ) FEDERAL PAC INC",
    "connected_org": "HEALTHCARE INSTITUTE OF NEW JERSEY (HINJ)",
@@ -1267,12 +1279,6 @@
    "committee_id": "C00142711",
    "name": "THE BOEING COMPANY PAC",
    "connected_org": "THE BOEING COMPANY",
-   "total": 3000.0
-  },
-  {
-   "committee_id": "C00029504",
-   "name": "ENGINEERS POLITICAL EDUCATION COMMITTEE (EPEC)/INTERNATIONAL UNION OF OPERATING ENGINEERS",
-   "connected_org": "INTERNATIONAL UNION OF OPERATING ENGINEERS LOCAL 965 PEF",
    "total": 3000.0
   },
   {
@@ -1378,12 +1384,6 @@
    "total": 2500.0
   },
   {
-   "committee_id": "C00284885",
-   "name": "THE HOME DEPOT INC. POLITICAL ACTION COMMITTEE",
-   "connected_org": "THE HOME DEPOT INC.",
-   "total": 2500.0
-  },
-  {
    "committee_id": "C00430397",
    "name": "HANGER INC. PAC",
    "connected_org": "HANGER, INC.",
@@ -1393,6 +1393,12 @@
    "committee_id": "C00490698",
    "name": "COMPETITIVE CARRIERS ASSOCIATION PAC (CCA PAC)",
    "connected_org": "RURAL CELLULAR ASSOCIATION DBA COMPETITIVE CARRIERS ASSOCIATION",
+   "total": 2500.0
+  },
+  {
+   "committee_id": "C00284885",
+   "name": "THE HOME DEPOT INC. POLITICAL ACTION COMMITTEE",
+   "connected_org": "THE HOME DEPOT INC.",
    "total": 2500.0
   },
   {
@@ -1447,12 +1453,6 @@
    "committee_id": "C00907683",
    "name": "UBER TECHNOLOGIES, INC. SEPARATE SEGREGATED FUND",
    "connected_org": null,
-   "total": 2500.0
-  },
-  {
-   "committee_id": "C00002089",
-   "name": "COMMUNICATIONS WORKERS OF AMERICA - COPE POLITICAL CONTRIBUTIONS COMMITTEE",
-   "connected_org": "COMMUNICATIONS WORKERS OF AMERICA",
    "total": 2500.0
   },
   {
@@ -1636,6 +1636,12 @@
    "total": 2500.0
   },
   {
+   "committee_id": "C00048579",
+   "name": "SALT RIVER VALLEY WATER USERS' ASSOCIATION POLITICAL INVOLVEMENT COMMITTEE ( SRPPIC)",
+   "connected_org": "SALT RIVER VALLEY WATER USERS' ASSOCIATION POLITICAL INVOLVEMENT COMMITTEE ( SRPPIC)",
+   "total": 2500.0
+  },
+  {
    "committee_id": "C00557793",
    "name": "BLUE ORIGIN LLC POLITICAL ACTION COMMITTEE (BLUE ORIGIN PAC)",
    "connected_org": "BLUE ORIGIN, LLC",
@@ -1678,6 +1684,12 @@
    "total": 2500.0
   },
   {
+   "committee_id": "C00238725",
+   "name": "NATIONAL AIR TRAFFIC CONTROLLERS ASSOCIATION PAC",
+   "connected_org": "NATIONAL AIR TRAFFIC CONTROLLERS ASSOCIATION",
+   "total": 2000.0
+  },
+  {
    "committee_id": "C00027359",
    "name": "INT'L ASSOCIATION OF BRIDGE, STRUCTURAL, ORNAMENTAL AND REINFORCING IRON WORKERS (IPAL)",
    "connected_org": "INT'L ASSOCIATION OF BRIDGE, STRUCTURAL, ORNAMENTAL AND REINFORCING IRON WORKERS",
@@ -1687,12 +1699,6 @@
    "committee_id": "C00072769",
    "name": "ROCHE DIAGNOSTICS CORPORATION PAC (ROCHE DXPAC)",
    "connected_org": "ROCHE DIAGNOSTICS CORPORATION",
-   "total": 2000.0
-  },
-  {
-   "committee_id": "C00238725",
-   "name": "NATIONAL AIR TRAFFIC CONTROLLERS ASSOCIATION PAC",
-   "connected_org": "NATIONAL AIR TRAFFIC CONTROLLERS ASSOCIATION",
    "total": 2000.0
   },
   {
@@ -1714,14 +1720,14 @@
    "total": 2000.0
   },
   {
-   "committee_id": "C00197863",
-   "name": "OPTIMUM COMMUNICATIONS, INC. PAC",
+   "committee_id": "C00874297",
+   "name": "CLEANCAPITAL HOLDINGS LLC PAC",
    "connected_org": null,
    "total": 2000.0
   },
   {
-   "committee_id": "C00874297",
-   "name": "CLEANCAPITAL HOLDINGS LLC PAC",
+   "committee_id": "C00197863",
+   "name": "OPTIMUM COMMUNICATIONS, INC. PAC",
    "connected_org": null,
    "total": 2000.0
   },
@@ -1792,15 +1798,15 @@
    "total": 2000.0
   },
   {
-   "committee_id": "C00861161",
-   "name": "GE VERNOVA INC. POLITICAL ACTION COMMITTEE",
-   "connected_org": null,
-   "total": 2000.0
-  },
-  {
    "committee_id": "C00048702",
    "name": "NATIONAL GRID USA POLITICAL ACTION COMMITTEE",
    "connected_org": "NATIONAL GRID USA",
+   "total": 2000.0
+  },
+  {
+   "committee_id": "C00861161",
+   "name": "GE VERNOVA INC. POLITICAL ACTION COMMITTEE",
+   "connected_org": null,
    "total": 2000.0
   },
   {
@@ -2254,6 +2260,12 @@
    "total": 1000.0
   },
   {
+   "committee_id": "C00377952",
+   "name": "CUMMINS INC. POLITICAL ACTION COMMITTEE (CIPAC)",
+   "connected_org": "CUMMINS INC.",
+   "total": 1000.0
+  },
+  {
    "committee_id": "C00364133",
    "name": "DUANE MORRIS GOVERNMENT COMMITTEE",
    "connected_org": null,
@@ -2341,7 +2353,7 @@
  "pac_by_type": [
   {
    "type": "Corporate PACs",
-   "total": 948999.0
+   "total": 952499.0
   },
   {
    "type": "Trade association PACs",
@@ -2353,7 +2365,7 @@
   },
   {
    "type": "Labor union PACs",
-   "total": 149000.0
+   "total": 152500.0
   },
   {
    "type": "Other PACs",

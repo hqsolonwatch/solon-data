@@ -16,6 +16,12 @@
  },
  "pac_contributions": [
   {
+   "committee_id": "C00226472",
+   "name": "ARPAC",
+   "connected_org": "NONE",
+   "total": 15000.0
+  },
+  {
    "committee_id": "C00300426",
    "name": "SOUTHEAST COTTON COMMITTEE (SECC) SOUTHERN COTTONGROWERS INC/SE COTTON GINNERS ASSN",
    "connected_org": "SOUTHERN COTTON GROWERS, INC.",
@@ -32,12 +38,6 @@
    "name": "THE FARM CREDIT COUNCIL POLITICAL ACTION COMMITTEE",
    "connected_org": "THE FARM CREDIT COUNCIL",
    "total": 10500.0
-  },
-  {
-   "committee_id": "C00226472",
-   "name": "ARPAC",
-   "connected_org": "NONE",
-   "total": 10000.0
   },
   {
    "committee_id": "C00432252",
@@ -415,7 +415,7 @@
   },
   {
    "type": "Membership group PACs",
-   "total": 20000.0
+   "total": 25000.0
   },
   {
    "type": "Leadership PACs (run by other politicians)",

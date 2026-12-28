@@ -214,6 +214,12 @@
    "total": 3500.0
   },
   {
+   "committee_id": "C00502906",
+   "name": "META PLATFORMS, INC. PAC",
+   "connected_org": "META PLATFORMS, INC.",
+   "total": 3500.0
+  },
+  {
    "committee_id": "C00849323",
    "name": "INDEPENDENT PILOTS ASSOCIATION POLITICAL ACTION COMMITTEE (IPAC)",
    "connected_org": "INDEPENDENT PILOTS ASSOCIATION",
@@ -352,6 +358,12 @@
    "total": 2000.0
   },
   {
+   "committee_id": "C00394957",
+   "name": "SCALISE FOR CONGRESS",
+   "connected_org": "SCALISE LEADERSHIP FUND",
+   "total": 2000.0
+  },
+  {
    "committee_id": "C00326389",
    "name": "AMALGAMATED SUGAR COMPANY POLITICAL ACTION COMMITTEE",
    "connected_org": "AMALGAMATED SUGAR COMPANY",
@@ -367,18 +379,6 @@
    "committee_id": "C00850099",
    "name": "COMPETITIVE MARKETS PAC",
    "connected_org": null,
-   "total": 2000.0
-  },
-  {
-   "committee_id": "C00502906",
-   "name": "META PLATFORMS, INC. PAC",
-   "connected_org": "META PLATFORMS, INC.",
-   "total": 2000.0
-  },
-  {
-   "committee_id": "C00394957",
-   "name": "SCALISE FOR CONGRESS",
-   "connected_org": "SCALISE LEADERSHIP FUND",
    "total": 2000.0
   },
   {
@@ -643,7 +643,7 @@
  "pac_by_type": [
   {
    "type": "Corporate PACs",
-   "total": 141000.0
+   "total": 142500.0
   },
   {
    "type": "Trade association PACs",

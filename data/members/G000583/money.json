@@ -160,21 +160,27 @@
    "total": 10000.0
   },
   {
+   "committee_id": "C00497917",
+   "name": "DEPOSITORY TRUST AND CLEARING CORPORATION PAC - DTCC PAC; THE",
+   "connected_org": "THE DEPOSITORY TRUST AND CLEARING CORPORATION",
+   "total": 10000.0
+  },
+  {
    "committee_id": "C00227744",
    "name": "ERNST & YOUNG POLITICAL ACTION COMMITTEE",
    "connected_org": null,
    "total": 10000.0
   },
   {
-   "committee_id": "C00284885",
-   "name": "THE HOME DEPOT INC. POLITICAL ACTION COMMITTEE",
-   "connected_org": "THE HOME DEPOT INC.",
-   "total": 10000.0
-  },
-  {
    "committee_id": "C00513549",
    "name": "PHILLIPS 66 PAC",
    "connected_org": "PHILLIPS 66",
+   "total": 10000.0
+  },
+  {
+   "committee_id": "C00284885",
+   "name": "THE HOME DEPOT INC. POLITICAL ACTION COMMITTEE",
+   "connected_org": "THE HOME DEPOT INC.",
    "total": 10000.0
   },
   {
@@ -268,12 +274,6 @@
    "total": 9000.0
   },
   {
-   "committee_id": "C00497917",
-   "name": "DEPOSITORY TRUST AND CLEARING CORPORATION PAC - DTCC PAC; THE",
-   "connected_org": "THE DEPOSITORY TRUST AND CLEARING CORPORATION",
-   "total": 8500.0
-  },
-  {
    "committee_id": "C00147066",
    "name": "AMERICAN COUNCIL OF LIFE INSURERS POLITICAL ACTION COMMITTEE",
    "connected_org": "AMERICAN COUNCIL OF LIFE INSURERS",
@@ -304,6 +304,12 @@
    "total": 7500.0
   },
   {
+   "committee_id": "C00490474",
+   "name": "INSURED RETIREMENT INSTITUTE POLITICAL ACTION COMMITTEE (IRI PAC)",
+   "connected_org": "INSURED RETIREMENT INSTITUTE",
+   "total": 7500.0
+  },
+  {
    "committee_id": "C00196725",
    "name": "HEWLETT PACKARD ENTERPRISE COMPANY PAC",
    "connected_org": "HEWLETT PACKARD ENTERPRISE COMPANY",
@@ -322,6 +328,12 @@
    "total": 7500.0
   },
   {
+   "committee_id": "C00024521",
+   "name": "AMERICAN ASSOCIATION FOR JUSTICE POLITICAL ACTION COMMITTEE (AAJ PAC)",
+   "connected_org": "AMERICAN ASSOCIATION FOR JUSTICE (AAJ)",
+   "total": 7500.0
+  },
+  {
    "committee_id": "C00034785",
    "name": "ACPAC ACA INTERNATIONAL POLITICAL ACTION COMMITTEE",
    "connected_org": "ACA INTERNATIONAL",
@@ -331,6 +343,12 @@
    "committee_id": "C00040535",
    "name": "AMERICAN EXPRESS COMPANY POLITICAL ACTION COMMITTEE (AXPPAC)",
    "connected_org": "AMERICAN EXPRESS COMPANY",
+   "total": 7500.0
+  },
+  {
+   "committee_id": "C00792127",
+   "name": "FAIR ISAAC CORPORATION POLITICAL ACTION COMMITTEE (FICO PAC)",
+   "connected_org": null,
    "total": 7500.0
   },
   {
@@ -358,15 +376,15 @@
    "total": 6000.0
   },
   {
-   "committee_id": "C00404194",
-   "name": "GENWORTH FINANCIAL, INC. POLITICAL ACTION COMMITTEE (GENWORTH PAC)",
-   "connected_org": null,
-   "total": 6000.0
-  },
-  {
    "committee_id": "C00115527",
    "name": "INTERNATIONAL ASSOCIATION OF HEAT AND FROST INSULATORS AND ALLIED WORKERS POLITICAL ACTION COMMITTEE",
    "connected_org": "INTERNATIONAL ASSOCIATION OF HEAT & FROST INSULATORS AND ALLIED WORKERS",
+   "total": 6000.0
+  },
+  {
+   "committee_id": "C00404194",
+   "name": "GENWORTH FINANCIAL, INC. POLITICAL ACTION COMMITTEE (GENWORTH PAC)",
+   "connected_org": null,
    "total": 6000.0
   },
   {
@@ -418,15 +436,15 @@
    "total": 5000.0
   },
   {
-   "committee_id": "C00501429",
-   "name": "TD BANK US HOLDING COMPANY POLITICAL ACTION COMMITTEE (TD BANK PAC)",
-   "connected_org": null,
-   "total": 5000.0
-  },
-  {
    "committee_id": "C00128918",
    "name": "PRINCIPAL LIFE INSURANCE COMPANY POLITICAL ACTION COMMITTEE",
    "connected_org": "PRINCIPAL LIFE INSURANCE COMPANY",
+   "total": 5000.0
+  },
+  {
+   "committee_id": "C00501429",
+   "name": "TD BANK US HOLDING COMPANY POLITICAL ACTION COMMITTEE (TD BANK PAC)",
+   "connected_org": null,
    "total": 5000.0
   },
   {
@@ -444,6 +462,12 @@
   {
    "committee_id": "C00558718",
    "name": "GENIE ENERGY POLITICAL ACTION COMMITTEE",
+   "connected_org": null,
+   "total": 5000.0
+  },
+  {
+   "committee_id": "C00681437",
+   "name": "HSBC TECHNOLOGY AND SERVICES USA INC. FEDERAL PAC (HSBC FEDERAL PAC)",
    "connected_org": null,
    "total": 5000.0
   },
@@ -490,12 +514,6 @@
    "total": 5000.0
   },
   {
-   "committee_id": "C00490474",
-   "name": "INSURED RETIREMENT INSTITUTE POLITICAL ACTION COMMITTEE (IRI PAC)",
-   "connected_org": "INSURED RETIREMENT INSTITUTE",
-   "total": 5000.0
-  },
-  {
    "committee_id": "C00082040",
    "name": "CHAMBER OF COMMERCE OF THE UNITED STATES OF AMERICA PAC (US CHAMBER PAC)",
    "connected_org": "CHAMBER OF COMMERCE OF THE UNITED STATES OF AMERICA",
@@ -535,12 +553,6 @@
    "committee_id": "C00010082",
    "name": "NCTA - THE INTERNET & TELEVISION ASSOCIATION POLITICAL ACTION COMMITTEE (NCTAPAC)",
    "connected_org": null,
-   "total": 5000.0
-  },
-  {
-   "committee_id": "C00024521",
-   "name": "AMERICAN ASSOCIATION FOR JUSTICE POLITICAL ACTION COMMITTEE (AAJ PAC)",
-   "connected_org": "AMERICAN ASSOCIATION FOR JUSTICE (AAJ)",
    "total": 5000.0
   },
   {
@@ -637,12 +649,6 @@
    "committee_id": "C00024968",
    "name": "AMERICAN OPTOMETRIC ASSOCIATION POLITICAL ACTION COMMITTEE",
    "connected_org": "AMERICAN OPTOMETRIC ASSOCIATION",
-   "total": 5000.0
-  },
-  {
-   "committee_id": "C00792127",
-   "name": "FAIR ISAAC CORPORATION POLITICAL ACTION COMMITTEE (FICO PAC)",
-   "connected_org": null,
    "total": 5000.0
   },
   {
@@ -817,12 +823,6 @@
    "committee_id": "C00874982",
    "name": "FRANKLIN TEMPLETON INC. POLITICAL ACTION COMMITTEE (FRANKLIN TEMPLETON PAC",
    "connected_org": "FRANKLIN TEMPLETON INC.",
-   "total": 3500.0
-  },
-  {
-   "committee_id": "C00681437",
-   "name": "HSBC TECHNOLOGY AND SERVICES USA INC. FEDERAL PAC (HSBC FEDERAL PAC)",
-   "connected_org": null,
    "total": 3500.0
   },
   {
@@ -1474,15 +1474,15 @@
    "total": 1000.0
   },
   {
-   "committee_id": "C00253369",
-   "name": "INVESCO HOLDING COMPANY (US), INC. EMPLOYEE POLITICAL ACTION COMMITTEE",
-   "connected_org": "INVESCO HOLDING COMPANY (US), INC.",
-   "total": 1000.0
-  },
-  {
    "committee_id": "C00093054",
    "name": "WALMART INC. PAC FOR RESPONSIBLE GOVERNMENT",
    "connected_org": "WALMART INC.",
+   "total": 1000.0
+  },
+  {
+   "committee_id": "C00253369",
+   "name": "INVESCO HOLDING COMPANY (US), INC. EMPLOYEE POLITICAL ACTION COMMITTEE",
+   "connected_org": "INVESCO HOLDING COMPANY (US), INC.",
    "total": 1000.0
   },
   {
@@ -1807,7 +1807,7 @@
  "pac_by_type": [
   {
    "type": "Corporate PACs",
-   "total": 665000.0
+   "total": 670500.0
   },
   {
    "type": "Trade association PACs",
@@ -1815,7 +1815,7 @@
   },
   {
    "type": "Membership group PACs",
-   "total": 172274.0
+   "total": 177274.0
   },
   {
    "type": "Labor union PACs",

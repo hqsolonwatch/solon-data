@@ -208,6 +208,12 @@
    "total": 6000.0
   },
   {
+   "committee_id": "C00400705",
+   "name": "PUBLIX SUPER MARKETS, INC. ASSOCIATES POLITICAL ACTION COMMITTEE",
+   "connected_org": "PUBLIX SUPER MARKETS, INC.",
+   "total": 6000.0
+  },
+  {
    "committee_id": "C00008474",
    "name": "CITIGROUP INC. PAC - FEDERAL (CITI PAC - FEDERAL)",
    "connected_org": "CITIGROUP INC.",
@@ -226,27 +232,27 @@
    "total": 5000.0
   },
   {
-   "committee_id": "C00365122",
-   "name": "VISA, INC. POLITICAL ACTION COMMITTEE",
-   "connected_org": "VISA INC",
-   "total": 5000.0
-  },
-  {
    "committee_id": "C00030718",
    "name": "NATIONAL ASSOCIATION OF REALTORS POLITICAL ACTION COMMITTEE",
    "connected_org": "NATIONAL ASSOCIATION OF REALTORS",
    "total": 5000.0
   },
   {
-   "committee_id": "C00417634",
-   "name": "WHOLESALE & SPECIALTY INSURANCE ASSOCIATION (WSIA) PAC",
-   "connected_org": null,
+   "committee_id": "C00365122",
+   "name": "VISA, INC. POLITICAL ACTION COMMITTEE",
+   "connected_org": "VISA INC",
    "total": 5000.0
   },
   {
    "committee_id": "C00364778",
    "name": "BANK OF AMERICA CORPORATION FEDERAL PAC",
    "connected_org": "BANK OF AMERICA CORPORATION",
+   "total": 5000.0
+  },
+  {
+   "committee_id": "C00417634",
+   "name": "WHOLESALE & SPECIALTY INSURANCE ASSOCIATION (WSIA) PAC",
+   "connected_org": null,
    "total": 5000.0
   },
   {
@@ -610,15 +616,15 @@
    "total": 2500.0
   },
   {
-   "committee_id": "C00023580",
-   "name": "NATIONAL ASSOCIATION OF LETTER CARRIERS OF U.S.A. POLITICAL FUND (LETTER CARRIER POLITICAL FUND)",
-   "connected_org": "BRANCH 193 NATIONAL ASSOCIATION OF LETTER CARRIERS POLITICAL ACTION COMMITTEE",
-   "total": 2500.0
-  },
-  {
    "committee_id": "C00386524",
    "name": "TRUIST FINANCIAL CORPORATION FEDERAL PAC",
    "connected_org": "TRUIST FINANCIAL CORPORATION",
+   "total": 2500.0
+  },
+  {
+   "committee_id": "C00023580",
+   "name": "NATIONAL ASSOCIATION OF LETTER CARRIERS OF U.S.A. POLITICAL FUND (LETTER CARRIER POLITICAL FUND)",
+   "connected_org": "BRANCH 193 NATIONAL ASSOCIATION OF LETTER CARRIERS POLITICAL ACTION COMMITTEE",
    "total": 2500.0
   },
   {
@@ -784,15 +790,15 @@
    "total": 2000.0
   },
   {
-   "committee_id": "C00488882",
-   "name": "U.S. BANCORP FEDERAL POLITICAL ACTION COMMITTEE",
-   "connected_org": "U.S. BANCORP",
-   "total": 2000.0
-  },
-  {
    "committee_id": "C00567792",
    "name": "NATIONAL ASSOCIATION OF RESIDENTIAL PROPERTY MANGERS, INC. POLITICAL ACTION COMMITTEE (NARPM PAC)",
    "connected_org": "NATIONAL ASSOCIATION OF RESIDENTIAL PROPERTY MANGERS, INC. POLITICAL ACTION COMMITTEE (NARPM PAC)",
+   "total": 2000.0
+  },
+  {
+   "committee_id": "C00488882",
+   "name": "U.S. BANCORP FEDERAL POLITICAL ACTION COMMITTEE",
+   "connected_org": "U.S. BANCORP",
    "total": 2000.0
   },
   {
@@ -817,6 +823,12 @@
    "committee_id": "C00480863",
    "name": "NATIONAL SHOOTING SPORTS FOUNDATION, INC. POLITICAL ACTION COMMITTEE (NSSF PAC)",
    "connected_org": "NATIONAL SHOOTING SPORTS FOUNDATION, INC.",
+   "total": 2000.0
+  },
+  {
+   "committee_id": "C00681437",
+   "name": "HSBC TECHNOLOGY AND SERVICES USA INC. FEDERAL PAC (HSBC FEDERAL PAC)",
+   "connected_org": null,
    "total": 2000.0
   },
   {
@@ -910,12 +922,6 @@
    "total": 1000.0
   },
   {
-   "committee_id": "C00400705",
-   "name": "PUBLIX SUPER MARKETS, INC. ASSOCIATES POLITICAL ACTION COMMITTEE",
-   "connected_org": "PUBLIX SUPER MARKETS, INC.",
-   "total": 1000.0
-  },
-  {
    "committee_id": "C00001198",
    "name": "AMERICAN HOTEL AND LODGING ASSOCIATION POLITICAL ACTION COMMITTEE ('HOTELPAC')",
    "connected_org": null,
@@ -940,21 +946,15 @@
    "total": 1000.0
   },
   {
-   "committee_id": "C00001636",
-   "name": "SMART TD PAC",
-   "connected_org": "SMART TD",
-   "total": 1000.0
-  },
-  {
    "committee_id": "C00101105",
    "name": "NATIONAL FEDERATION OF INDEPENDENT BUSINESS FEDERAL POLITICAL ACTION COMMITTEE",
    "connected_org": "NATIONAL FEDERATION OF INDEPENDENT BUSINESS",
    "total": 1000.0
   },
   {
-   "committee_id": "C00681437",
-   "name": "HSBC TECHNOLOGY AND SERVICES USA INC. FEDERAL PAC (HSBC FEDERAL PAC)",
-   "connected_org": null,
+   "committee_id": "C00001636",
+   "name": "SMART TD PAC",
+   "connected_org": "SMART TD",
    "total": 1000.0
   },
   {
@@ -1147,7 +1147,7 @@
  "pac_by_type": [
   {
    "type": "Corporate PACs",
-   "total": 189598.0
+   "total": 195598.0
   },
   {
    "type": "Trade association PACs",

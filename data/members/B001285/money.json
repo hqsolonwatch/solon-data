@@ -64,12 +64,6 @@
    "total": 5000.0
   },
   {
-   "committee_id": "C00267849",
-   "name": "ALLIED PILOTS ASSOCIATION POLITICAL ACTION COMMITTEE",
-   "connected_org": "ALLIED PILOTS ASSOCIATION",
-   "total": 5000.0
-  },
-  {
    "committee_id": "C00227744",
    "name": "ERNST & YOUNG POLITICAL ACTION COMMITTEE",
    "connected_org": null,
@@ -82,15 +76,21 @@
    "total": 5000.0
   },
   {
-   "committee_id": "C00197228",
-   "name": "ELEVANCE HEALTH, INC. POLITICAL ACTION COMMITTEE (ELEVANCE HEALTH PAC)",
-   "connected_org": "ELEVANCE HEALTH, INC.",
+   "committee_id": "C00267849",
+   "name": "ALLIED PILOTS ASSOCIATION POLITICAL ACTION COMMITTEE",
+   "connected_org": "ALLIED PILOTS ASSOCIATION",
    "total": 5000.0
   },
   {
    "committee_id": "C00011114",
    "name": "AMERICAN FEDERATION OF STATE COUNTY & MUNICIPAL EMPLOYEES  P E O P L E",
    "connected_org": "AMERICAN FEDERATION OF STATE, COUNTY AND MUNICIPAL EMPLOYEES, AFL-CIO",
+   "total": 5000.0
+  },
+  {
+   "committee_id": "C00197228",
+   "name": "ELEVANCE HEALTH, INC. POLITICAL ACTION COMMITTEE (ELEVANCE HEALTH PAC)",
+   "connected_org": "ELEVANCE HEALTH, INC.",
    "total": 5000.0
   },
   {
@@ -472,21 +472,27 @@
    "total": 1000.0
   },
   {
-   "committee_id": "C00258236",
-   "name": "EMD SERONO, INC. POLITICAL ACTION COMMITTEE",
-   "connected_org": "EMD SERONO, INC.",
-   "total": 1000.0
-  },
-  {
    "committee_id": "C00444539",
    "name": "NATIONAL ASPHALT PAVEMENT ASSOCIATION POLITICAL ACTION COMMITTEE (NAPA-PAC)",
    "connected_org": "NATIONAL ASPHALT PAVEMENT ASSOCIATION POLITICAL ACTION COMMITTEE (NAPA-PAC)",
    "total": 1000.0
   },
   {
+   "committee_id": "C00258236",
+   "name": "EMD SERONO, INC. POLITICAL ACTION COMMITTEE",
+   "connected_org": "EMD SERONO, INC.",
+   "total": 1000.0
+  },
+  {
    "committee_id": "C00343137",
    "name": "POLITICAL ACTION COMMITTEE OF THE AMERICAN ASSOCIATION OF ORTHOPAEDIC SURGEONS--PAC OF AAOS",
    "connected_org": "AMERICAN ASSOCIATION OF ORTHOPAEDIC SURGEONS",
+   "total": 1000.0
+  },
+  {
+   "committee_id": "C00237065",
+   "name": "AMERICAN CEMENT ASSOCIATION (CEMENT PAC)",
+   "connected_org": "AMERICAN CEMENT ASSOCIATION",
    "total": 1000.0
   },
   {
@@ -502,27 +508,21 @@
    "total": 1000.0
   },
   {
-   "committee_id": "C00237065",
-   "name": "AMERICAN CEMENT ASSOCIATION (CEMENT PAC)",
-   "connected_org": "AMERICAN CEMENT ASSOCIATION",
-   "total": 1000.0
-  },
-  {
    "committee_id": "C00109017",
    "name": "AT&T INC. EMPLOYEE FEDERAL POLITICAL ACTION COMMITTEE (AT&T EMPLOYEE FEDERAL PAC)",
    "connected_org": "AT&T INC.",
    "total": 1000.0
   },
   {
-   "committee_id": "C00830208",
-   "name": "GE HEALTHCARE TECHNOLOGIES INC. PAC",
-   "connected_org": "GE HEALTHCARE TECHNOLOGIES INC.",
-   "total": 1000.0
-  },
-  {
    "committee_id": "C00817585",
    "name": "WESTERN ALLIANCE BANCORPORATION POLITICAL ACTION COMMITTEE (WABPAC)",
    "connected_org": "WESTERN ALLIANCE BANCORPORATION",
+   "total": 1000.0
+  },
+  {
+   "committee_id": "C00830208",
+   "name": "GE HEALTHCARE TECHNOLOGIES INC. PAC",
+   "connected_org": "GE HEALTHCARE TECHNOLOGIES INC.",
    "total": 1000.0
   },
   {
@@ -658,21 +658,15 @@
    "total": 1000.0
   },
   {
-   "committee_id": "C00000729",
-   "name": "AMERICAN DENTAL ASSOCIATION POLITICAL ACTION COMMITTEE",
-   "connected_org": "INDIANA DENTAL PAC",
-   "total": 1000.0
-  },
-  {
    "committee_id": "C00782326",
    "name": "AIRCRAFT MECHANICS FRATERNAL ASSOCIATION PAC (AMFA PAC)",
    "connected_org": "AIRCRAFT MECHANICS FRATERNAL ASSOCIATION",
    "total": 1000.0
   },
   {
-   "committee_id": "C00894881",
-   "name": "DEMOCRATS WIN FUND",
-   "connected_org": "DEMOCRATS WIN FUND ACTION",
+   "committee_id": "C00000729",
+   "name": "AMERICAN DENTAL ASSOCIATION POLITICAL ACTION COMMITTEE",
+   "connected_org": "INDIANA DENTAL PAC",
    "total": 1000.0
   },
   {
@@ -697,6 +691,12 @@
    "committee_id": "C00679860",
    "name": "ANIMAL WELLNESS ACTION PAC",
    "connected_org": "NONE",
+   "total": 1000.0
+  },
+  {
+   "committee_id": "C00894881",
+   "name": "DEMOCRATS WIN FUND",
+   "connected_org": "DEMOCRATS WIN FUND ACTION",
    "total": 1000.0
   },
   {

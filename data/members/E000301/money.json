@@ -76,6 +76,12 @@
    "total": 8500.0
   },
   {
+   "committee_id": "C00828905",
+   "name": "THALES USA, INC. POLITICAL ACTION COMMITTEE (THALES USA PAC)",
+   "connected_org": "THALES USA, INC",
+   "total": 8500.0
+  },
+  {
    "committee_id": "C00709816",
    "name": "BOOZ ALLEN HAMILTON INC. PAC (BOOZ ALLEN PAC)",
    "connected_org": null,
@@ -109,12 +115,6 @@
    "committee_id": "C00144766",
    "name": "NATIONAL BEER WHOLESALERS ASSOCIATION POLITICAL ACTION COMMITTEE",
    "connected_org": "NATIONAL BEER WHOLESALERS ASSOCIATION",
-   "total": 7500.0
-  },
-  {
-   "committee_id": "C00828905",
-   "name": "THALES USA, INC. POLITICAL ACTION COMMITTEE (THALES USA PAC)",
-   "connected_org": "THALES USA, INC",
    "total": 7500.0
   },
   {
@@ -364,15 +364,15 @@
    "total": 4000.0
   },
   {
-   "committee_id": "C00279380",
-   "name": "DISTRICT NO. 1-PCD, MARINE ENGINEERS' BENEFICIAL ASSOC. - POLITICAL ACTION FUND (MEBA-PAF)",
-   "connected_org": "DISTRICT NO.1-PCD, MEBA (MARINE ENGINEERS' BENEFICIAL ASSOCIATION)",
-   "total": 3500.0
-  },
-  {
    "committee_id": "C00035451",
    "name": "AIR LINE PILOTS ASSOCIATION PAC",
    "connected_org": "AIR LINE PILOTS ASSOCIATION",
+   "total": 3500.0
+  },
+  {
+   "committee_id": "C00279380",
+   "name": "DISTRICT NO. 1-PCD, MARINE ENGINEERS' BENEFICIAL ASSOC. - POLITICAL ACTION FUND (MEBA-PAF)",
+   "connected_org": "DISTRICT NO.1-PCD, MEBA (MARINE ENGINEERS' BENEFICIAL ASSOCIATION)",
    "total": 3500.0
   },
   {
@@ -658,14 +658,14 @@
    "total": 2000.0
   },
   {
-   "committee_id": "C00888743",
-   "name": "TOMORROW PAC",
+   "committee_id": "C00932871",
+   "name": "HONEYWELL AEROSPACE US LLC PUBLIC AFFAIRS COUNCIL (HONA PAC)",
    "connected_org": null,
    "total": 2000.0
   },
   {
-   "committee_id": "C00932871",
-   "name": "HONEYWELL AEROSPACE US LLC PUBLIC AFFAIRS COUNCIL (HONA PAC)",
+   "committee_id": "C00888743",
+   "name": "TOMORROW PAC",
    "connected_org": null,
    "total": 2000.0
   },
@@ -826,15 +826,15 @@
    "total": 1000.0
   },
   {
-   "committee_id": "C00286922",
-   "name": "CAREFIRST BLUECROSS BLUESHIELD ASSOCIATES FEDERAL PAC",
-   "connected_org": "CAREFIRST BLUECROSS BLUESHIELD ASSOCIATES",
-   "total": 1000.0
-  },
-  {
    "committee_id": "C00913012",
    "name": "DEMOCRATIC ACTION NETWORK",
    "connected_org": "NONE",
+   "total": 1000.0
+  },
+  {
+   "committee_id": "C00286922",
+   "name": "CAREFIRST BLUECROSS BLUESHIELD ASSOCIATES FEDERAL PAC",
+   "connected_org": "CAREFIRST BLUECROSS BLUESHIELD ASSOCIATES",
    "total": 1000.0
   },
   {
@@ -1069,7 +1069,7 @@
  "pac_by_type": [
   {
    "type": "Corporate PACs",
-   "total": 237500.0
+   "total": 238500.0
   },
   {
    "type": "Labor union PACs",

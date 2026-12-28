@@ -1,5 +1,5 @@
 {
- "started": "2026-12-27 17:26:59 UTC",
+ "started": "2026-12-28 21:35:29 UTC",
  "run": "daily",
  "steps": {
   "members": {
@@ -8,40 +8,40 @@
   },
   "votes": {
    "ok": true,
-   "seconds": 8
+   "seconds": 11
   },
   "upcoming": {
    "ok": true,
-   "seconds": 77
+   "seconds": 35
   },
   "money": {
    "ok": true,
-   "seconds": 639
+   "seconds": 5
   },
   "bills": {
    "ok": true,
-   "seconds": 87
+   "seconds": 199
   },
   "lobbying": {
    "ok": true,
-   "seconds": 1227
+   "seconds": 1467
   },
   "landing": {
    "ok": true,
-   "seconds": 0
+   "seconds": 1
   },
   "plain": {
    "ok": true,
-   "seconds": 8
+   "seconds": 16
   },
   "app": {
    "ok": true,
-   "seconds": 8
+   "seconds": 13
   },
   "app_map_detail": {
    "ok": false,
    "error": "404 Client Error: Not Found for url: https://www2.census.gov/geo/tiger/TIGER2025/CD/tl_2025_us_cd119.zip",
-   "seconds": 1
+   "seconds": 0
   }
  },
  "api_keys": {
@@ -53,11 +53,11 @@
   "clerk.house.gov": 6,
   "www.senate.gov": 3,
   "docs.house.gov": 4,
-  "api.congress.gov": 9,
+  "api.congress.gov": 132,
   "www.fec.gov": 3,
-  "api.open.fec.gov": 512,
+  "api.open.fec.gov": 5,
   "lda.gov": 900,
   "www2.census.gov": 1
  },
- "finished": "2026-12-27 18:01:14 UTC"
+ "finished": "2026-12-28 22:04:35 UTC"
 }

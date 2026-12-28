@@ -28,6 +28,12 @@
    "total": 20000.0
   },
   {
+   "committee_id": "C00002089",
+   "name": "COMMUNICATIONS WORKERS OF AMERICA - COPE POLITICAL CONTRIBUTIONS COMMITTEE",
+   "connected_org": "COMMUNICATIONS WORKERS OF AMERICA",
+   "total": 20000.0
+  },
+  {
    "committee_id": "C00606962",
    "name": "WORKING FAMILIES PARTY PAC",
    "connected_org": "NONE",
@@ -37,12 +43,6 @@
    "committee_id": "C00685552",
    "name": "MEDICARE FOR ALL",
    "connected_org": "JAYAPAL",
-   "total": 15000.0
-  },
-  {
-   "committee_id": "C00002089",
-   "name": "COMMUNICATIONS WORKERS OF AMERICA - COPE POLITICAL CONTRIBUTIONS COMMITTEE",
-   "connected_org": "COMMUNICATIONS WORKERS OF AMERICA",
    "total": 15000.0
   },
   {
@@ -594,11 +594,11 @@
  ],
  "pac_by_type": [
   {
-   "type": "Leadership PACs (run by other politicians)",
-   "total": 128500.0
+   "type": "Labor union PACs",
+   "total": 133500.0
   },
   {
-   "type": "Labor union PACs",
+   "type": "Leadership PACs (run by other politicians)",
    "total": 128500.0
   },
   {

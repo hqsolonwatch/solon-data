@@ -40,6 +40,12 @@
    "total": 10000.0
   },
   {
+   "committee_id": "C00024521",
+   "name": "AMERICAN ASSOCIATION FOR JUSTICE POLITICAL ACTION COMMITTEE (AAJ PAC)",
+   "connected_org": "AMERICAN ASSOCIATION FOR JUSTICE (AAJ)",
+   "total": 10000.0
+  },
+  {
    "committee_id": "C00428623",
    "name": "GOOGLE LLC NETPAC",
    "connected_org": "GOOGLE LLC",
@@ -178,12 +184,6 @@
    "total": 7500.0
   },
   {
-   "committee_id": "C00024521",
-   "name": "AMERICAN ASSOCIATION FOR JUSTICE POLITICAL ACTION COMMITTEE (AAJ PAC)",
-   "connected_org": "AMERICAN ASSOCIATION FOR JUSTICE (AAJ)",
-   "total": 7500.0
-  },
-  {
    "committee_id": "C00007542",
    "name": "INTERNATIONAL ASSOCIATION OF SHEET METAL, AIR, RAIL AND TRANSPORTATION WORKERS POLITICAL ACTION LEAGUE",
    "connected_org": "INTERNATIONAL ASSOCIATION OF SHEET METAL, AIR, RAIL AND TRANSPORTATION WORKERS",
@@ -200,6 +200,12 @@
    "name": "COMCAST CORPORATION & NBCUNIVERSAL POLITICAL ACTION COMMITTEE - FEDERAL",
    "connected_org": "COMCAST CORPORATION",
    "total": 7500.0
+  },
+  {
+   "committee_id": "C00300178",
+   "name": "WELLS FARGO AND COMPANY EMPLOYEES GOOD GOVERNMENT FEDERAL FUND II",
+   "connected_org": "WELLS FARGO AND COMPANY",
+   "total": 6500.0
   },
   {
    "committee_id": "C00000901",
@@ -283,12 +289,6 @@
    "committee_id": "C00664318",
    "name": "DEMOCRACY SUMMER LEADERSHIP PAC",
    "connected_org": "RASKIN",
-   "total": 5000.0
-  },
-  {
-   "committee_id": "C00300178",
-   "name": "WELLS FARGO AND COMPANY EMPLOYEES GOOD GOVERNMENT FEDERAL FUND II",
-   "connected_org": "WELLS FARGO AND COMPANY",
    "total": 5000.0
   },
   {
@@ -628,21 +628,27 @@
    "total": 2500.0
   },
   {
-   "committee_id": "C00693002",
-   "name": "FOX CORPORATION POLITICAL ACTION COMMITTEE (FOX PAC)",
-   "connected_org": null,
-   "total": 2500.0
-  },
-  {
    "committee_id": "C00375360",
    "name": "AMERICAN COLLEGE OF CARDIOLOGY PAC (HEARTPAC)",
    "connected_org": "AMERICAN COLLEGE OF CARDIOLOGY",
    "total": 2500.0
   },
   {
+   "committee_id": "C00693002",
+   "name": "FOX CORPORATION POLITICAL ACTION COMMITTEE (FOX PAC)",
+   "connected_org": null,
+   "total": 2500.0
+  },
+  {
    "committee_id": "C00914929",
    "name": "CHAOS INDUSTRIES INC POLITICAL ACTION COMMITTEE (CHAOS PAC)",
    "connected_org": "CHAOS INDUSTRIES INC",
+   "total": 2500.0
+  },
+  {
+   "committee_id": "C00085316",
+   "name": "THE CIGNA GROUP EMPLOYEE POLITICAL ACTION COMMITTEE",
+   "connected_org": "THE CIGNA GROUP",
    "total": 2500.0
   },
   {
@@ -655,12 +661,6 @@
    "committee_id": "C00196725",
    "name": "HEWLETT PACKARD ENTERPRISE COMPANY PAC",
    "connected_org": "HEWLETT PACKARD ENTERPRISE COMPANY",
-   "total": 2500.0
-  },
-  {
-   "committee_id": "C00085316",
-   "name": "THE CIGNA GROUP EMPLOYEE POLITICAL ACTION COMMITTEE",
-   "connected_org": "THE CIGNA GROUP",
    "total": 2500.0
   },
   {
@@ -808,15 +808,15 @@
    "total": 2000.0
   },
   {
-   "committee_id": "C00894881",
-   "name": "DEMOCRATS WIN FUND",
-   "connected_org": "DEMOCRATS WIN FUND ACTION",
-   "total": 2000.0
-  },
-  {
    "committee_id": "C00679860",
    "name": "ANIMAL WELLNESS ACTION PAC",
    "connected_org": "NONE",
+   "total": 2000.0
+  },
+  {
+   "committee_id": "C00894881",
+   "name": "DEMOCRATS WIN FUND",
+   "connected_org": "DEMOCRATS WIN FUND ACTION",
    "total": 2000.0
   },
   {
@@ -1183,7 +1183,7 @@
  "pac_by_type": [
   {
    "type": "Corporate PACs",
-   "total": 340000.0
+   "total": 341500.0
   },
   {
    "type": "Labor union PACs",
@@ -1195,7 +1195,7 @@
   },
   {
    "type": "Membership group PACs",
-   "total": 83896.0
+   "total": 86396.0
   },
   {
    "type": "Trade association PACs",

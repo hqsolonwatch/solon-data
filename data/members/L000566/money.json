@@ -1030,15 +1030,15 @@
    "total": 2000.0
   },
   {
-   "committee_id": "C00390583",
-   "name": "BHFS-E, PC PAC (BROWNSTEIN HYATT FARBER SCHRECK POLITICAL ACTION COMMITTEE)",
-   "connected_org": "BHFS-E, PC",
-   "total": 2000.0
-  },
-  {
    "committee_id": "C00365122",
    "name": "VISA, INC. POLITICAL ACTION COMMITTEE",
    "connected_org": "VISA INC",
+   "total": 2000.0
+  },
+  {
+   "committee_id": "C00390583",
+   "name": "BHFS-E, PC PAC (BROWNSTEIN HYATT FARBER SCHRECK POLITICAL ACTION COMMITTEE)",
+   "connected_org": "BHFS-E, PC",
    "total": 2000.0
   },
   {
@@ -1099,6 +1099,12 @@
    "committee_id": "C00536573",
    "name": "ABBVIE POLITICAL ACTION COMMITTEE",
    "connected_org": "ABBVIE",
+   "total": 2000.0
+  },
+  {
+   "committee_id": "C00122101",
+   "name": "SAFARI CLUB INTERNATIONAL PAC (SCI-PAC)",
+   "connected_org": "SAFARI CLUB INTERNATIONAL",
    "total": 2000.0
   },
   {
@@ -1270,15 +1276,15 @@
    "total": 1000.0
   },
   {
-   "committee_id": "C00824631",
-   "name": "HALEON US HOLDINGS LLC PAC",
-   "connected_org": null,
-   "total": 1000.0
-  },
-  {
    "committee_id": "C00312785",
    "name": "SWISHER INTERNATIONAL INC PAC FUND",
    "connected_org": "SWISHER INTERNATIONAL INC",
+   "total": 1000.0
+  },
+  {
+   "committee_id": "C00824631",
+   "name": "HALEON US HOLDINGS LLC PAC",
+   "connected_org": null,
    "total": 1000.0
   },
   {
@@ -1417,12 +1423,6 @@
    "committee_id": "C00408435",
    "name": "SOCIETY OF INTERVENTIONAL RADIOLOGY POLITICAL ACTION COMMITTEE",
    "connected_org": null,
-   "total": 1000.0
-  },
-  {
-   "committee_id": "C00122101",
-   "name": "SAFARI CLUB INTERNATIONAL PAC (SCI-PAC)",
-   "connected_org": "SAFARI CLUB INTERNATIONAL",
    "total": 1000.0
   },
   {
@@ -1755,7 +1755,7 @@
   },
   {
    "type": "Membership group PACs",
-   "total": 107494.0
+   "total": 108494.0
   },
   {
    "type": "Leadership PACs (run by other politicians)",
