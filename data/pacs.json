@@ -28349,7 +28349,7 @@
   {
    "id": "C00623173",
    "name": "KAREM AIRCRAFT INC. FEDERAL PAC",
-   "connected_org": "KAREM AIRCRAFT",
+   "connected_org": null,
    "org_type": "C",
    "type": "N",
    "designation": "U"
@@ -43595,6 +43595,22 @@
    "designation": "J"
   },
   {
+   "id": "C00800223",
+   "name": "NATIONAL RURAL LENDERS ASSOCIATION INC. POLITICAL ACTION COMMITTEE (NRLA PAC)",
+   "connected_org": "ONERD POLITICAL ACTION COMMITTEE",
+   "org_type": "T",
+   "type": "N",
+   "designation": "B"
+  },
+  {
+   "id": "C00800224",
+   "name": "SISTER SENATORS FUND",
+   "connected_org": "NONE",
+   "org_type": null,
+   "type": "N",
+   "designation": "J"
+  },
+  {
    "id": "C00800227",
    "name": "DC STATEHOOD PAC",
    "connected_org": null,
@@ -57589,10 +57605,10 @@
   {
    "id": "C00878918",
    "name": "WOMEN'S HEALTH PAC",
-   "connected_org": null,
+   "connected_org": "NONE",
    "org_type": null,
-   "type": "Q",
-   "designation": "U"
+   "type": "V",
+   "designation": "B"
   },
   {
    "id": "C00878926",
@@ -65909,7 +65925,7 @@
   {
    "id": "C00898981",
    "name": "ELECT DEMOCRATS PAC",
-   "connected_org": "NONE",
+   "connected_org": null,
    "org_type": null,
    "type": "O",
    "designation": "U"
@@ -70605,7 +70621,7 @@
   {
    "id": "C00916395",
    "name": "ELECTING ETHICAL DEMOCRATS",
-   "connected_org": null,
+   "connected_org": "DEMOCRATIC MAJORITY FOR AMERICA",
    "org_type": null,
    "type": "N",
    "designation": "U"
@@ -70708,8 +70724,8 @@
   },
   {
    "id": "C00916825",
-   "name": "BECAUSE REAL AMERICANS NEVER DOUBT OUR NATION (BRANDON PAC)",
-   "connected_org": null,
+   "name": "BECAUSE REAL AMERICANS NEVER DOUBT OUR NATION",
+   "connected_org": "BRANDON HERRERA VICTORY COMMITTEE",
    "org_type": null,
    "type": "Q",
    "designation": "U"
@@ -72293,7 +72309,7 @@
   {
    "id": "C00922971",
    "name": "ONERD POLITICAL ACTION COMMITTEE",
-   "connected_org": null,
+   "connected_org": "NATIONAL RURAL LENDERS ASSOCIATION POLITICAL ACTION COMMITTEE (NRLA PAC)",
    "org_type": null,
    "type": "N",
    "designation": "U"
@@ -81501,7 +81517,7 @@
   {
    "id": "C00953844",
    "name": "DEFENDING AMERICAS VALUES EVERYWHERE PAC",
-   "connected_org": null,
+   "connected_org": "FLIPPO VICTORY FUND",
    "org_type": null,
    "type": "N",
    "designation": "D"

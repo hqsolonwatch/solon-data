@@ -549,7 +549,7 @@ var ROLLCALLS = {
 };
 
 var SCHEDULE = {
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "house": null,
   "senate": [],
   "senate_recent": [
