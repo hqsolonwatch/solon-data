@@ -2549,70 +2549,70 @@
    ]
   ],
   "donor_states": {
-   "itemized_total": 3390610.72,
+   "itemized_total": 3446144.6,
    "home_state": "IN",
-   "home_state_total": 1198232.42,
+   "home_state_total": 1204970.16,
    "home_state_share": 35,
    "top": [
     {
      "state": "IN",
      "state_full": "Indiana",
-     "total": 1198232.42,
-     "count": 1980
+     "total": 1204970.16,
+     "count": 2012
     },
     {
      "state": "TX",
      "state_full": "Texas",
-     "total": 219151.68,
-     "count": 9420
+     "total": 225814.53,
+     "count": 9723
     },
     {
      "state": "FL",
      "state_full": "Florida",
-     "total": 214177.81,
-     "count": 9511
+     "total": 218625.38,
+     "count": 9758
     },
     {
      "state": "CA",
      "state_full": "California",
-     "total": 187781.6,
-     "count": 6421
+     "total": 192658.9,
+     "count": 6641
     },
     {
      "state": "IL",
      "state_full": "Illinois",
-     "total": 166257.37,
-     "count": 2898
+     "total": 167811.72,
+     "count": 2974
     },
     {
      "state": "NY",
      "state_full": "New York",
-     "total": 165564.6,
-     "count": 2462
+     "total": 166910.45,
+     "count": 2499
     },
     {
      "state": "VA",
      "state_full": "Virginia",
-     "total": 145623.47,
-     "count": 3523
+     "total": 149085.23,
+     "count": 3624
     },
     {
      "state": "MI",
      "state_full": "Michigan",
-     "total": 137475.27,
-     "count": 1646
+     "total": 138746.2,
+     "count": 1719
     },
     {
      "state": "NC",
      "state_full": "North Carolina",
-     "total": 62173.8,
-     "count": 2464
+     "total": 63216.01,
+     "count": 2503
     },
     {
      "state": "OH",
      "state_full": "Ohio",
-     "total": 58932.68,
-     "count": 1903
+     "total": 60642.34,
+     "count": 1971
     }
    ],
    "note": "Itemized donations from individuals (over $200), by the donor's state."
@@ -2660,20 +2660,20 @@
      "count": 8
     },
     {
+     "employer": "TRANSDIGM",
+     "total": 10500.0,
+     "count": 4
+    },
+    {
      "employer": "BARCA CAPITAL HOLDINGS INC",
      "total": 10500.0,
      "count": 3
-    },
-    {
-     "employer": "STERLING GROUP",
-     "total": 10500.0,
-     "count": 8
     }
    ],
    "note": "Itemized donations from individuals (over $200), grouped by the employer donors listed, as spelled in FEC records. Retired, self-employed and not-employed entries are left out."
   }
  },
- "detail_fetched_ts": 1798134646.7001886,
+ "detail_fetched_ts": 1798743549.874926,
  "sources": {
   "summary": "FEC candidate summary file (weball)",
   "pac_contributions": "FEC contributions from committees to candidates (pas2), direct and in-kind contributions; outside spending from independent expenditures in the same file",

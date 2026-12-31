@@ -2538,70 +2538,70 @@
    ]
   ],
   "donor_states": {
-   "itemized_total": 6159533.04,
+   "itemized_total": 6255764.28,
    "home_state": "CA",
-   "home_state_total": 2396594.37,
+   "home_state_total": 2440260.43,
    "home_state_share": 39,
    "top": [
     {
      "state": "CA",
      "state_full": "California",
-     "total": 2396594.37,
-     "count": 19212
+     "total": 2440260.43,
+     "count": 19542
     },
     {
      "state": "TX",
      "state_full": "Texas",
-     "total": 522152.44,
-     "count": 14559
+     "total": 527210.47,
+     "count": 14715
     },
     {
      "state": "FL",
      "state_full": "Florida",
-     "total": 501269.83,
-     "count": 11535
+     "total": 504777.55,
+     "count": 11691
     },
     {
      "state": "DC",
      "state_full": "District Of Columbia",
-     "total": 230314.72,
-     "count": 230
+     "total": 232314.72,
+     "count": 231
     },
     {
      "state": "NY",
      "state_full": "New York",
-     "total": 228215.47,
-     "count": 2792
+     "total": 229961.99,
+     "count": 2827
     },
     {
      "state": "VA",
      "state_full": "Virginia",
-     "total": 203474.98,
-     "count": 4076
+     "total": 207755.42,
+     "count": 4163
     },
     {
      "state": "IL",
      "state_full": "Illinois",
-     "total": 150079.92,
-     "count": 3879
+     "total": 154447.81,
+     "count": 3961
     },
     {
      "state": "GA",
      "state_full": "Georgia",
-     "total": 127561.49,
-     "count": 4236
+     "total": 129366.42,
+     "count": 4311
     },
     {
      "state": "AZ",
      "state_full": "Arizona",
-     "total": 113829.74,
-     "count": 5350
+     "total": 115929.47,
+     "count": 5451
     },
     {
      "state": "MD",
      "state_full": "Maryland",
-     "total": 112571.4,
-     "count": 1551
+     "total": 113529.6,
+     "count": 1575
     }
    ],
    "note": "Itemized donations from individuals (over $200), by the donor's state."
@@ -2624,12 +2624,7 @@
      "count": 5
     },
     {
-     "employer": "STARLIGHT INDUSTRIES",
-     "total": 14000.0,
-     "count": 3
-    },
-    {
-     "employer": "ELLIOTT INVESTMENT MANAGEMENT",
+     "employer": "FOUNDERS FUND",
      "total": 14000.0,
      "count": 4
     },
@@ -2639,9 +2634,14 @@
      "count": 4
     },
     {
-     "employer": "FOUNDERS FUND",
+     "employer": "ELLIOTT INVESTMENT MANAGEMENT",
      "total": 14000.0,
      "count": 4
+    },
+    {
+     "employer": "STARLIGHT INDUSTRIES",
+     "total": 14000.0,
+     "count": 3
     },
     {
      "employer": "HARVEST SMALL BUSINESS FINANCE",
@@ -2662,7 +2662,7 @@
    "note": "Itemized donations from individuals (over $200), grouped by the employer donors listed, as spelled in FEC records. Retired, self-employed and not-employed entries are left out."
   }
  },
- "detail_fetched_ts": 1798134646.7001886,
+ "detail_fetched_ts": 1798743549.874926,
  "sources": {
   "summary": "FEC candidate summary file (weball)",
   "pac_contributions": "FEC contributions from committees to candidates (pas2), direct and in-kind contributions; outside spending from independent expenditures in the same file",

@@ -20759,7 +20759,7 @@
    "name": "CINEMA PAC, THE COMMITTEE OF THE NATIONAL ASSOCIATION OF THEATRE OWNERS, INC.",
    "connected_org": null,
    "org_type": "T",
-   "type": "N",
+   "type": "Q",
    "designation": "U"
   },
   {
@@ -27879,7 +27879,7 @@
    "name": "VALLEY FIRST LEADERSHIP PAC",
    "connected_org": null,
    "org_type": null,
-   "type": "N",
+   "type": "Q",
    "designation": "D"
   },
   {
@@ -41269,7 +41269,7 @@
   {
    "id": "C00782847",
    "name": "KEEPING AMERICA STRONG PAC",
-   "connected_org": "NONE",
+   "connected_org": null,
    "org_type": null,
    "type": "O",
    "designation": "U"
@@ -43597,7 +43597,7 @@
   {
    "id": "C00800223",
    "name": "NATIONAL RURAL LENDERS ASSOCIATION INC. POLITICAL ACTION COMMITTEE (NRLA PAC)",
-   "connected_org": "ONERD POLITICAL ACTION COMMITTEE",
+   "connected_org": "NATIONAL RURAL LENDERS ASSOCIATION INC.",
    "org_type": "T",
    "type": "N",
    "designation": "B"
@@ -43616,6 +43616,14 @@
    "connected_org": null,
    "org_type": null,
    "type": "Q",
+   "designation": "U"
+  },
+  {
+   "id": "C00800230",
+   "name": "UNITED WE VOTE PAC",
+   "connected_org": "NONE",
+   "org_type": null,
+   "type": "N",
    "designation": "U"
   },
   {
@@ -44047,7 +44055,7 @@
    "name": "FAITH IN AMERICA PAC",
    "connected_org": null,
    "org_type": null,
-   "type": "N",
+   "type": "Q",
    "designation": "D"
   },
   {
@@ -44269,7 +44277,7 @@
   {
    "id": "C00807644",
    "name": "FORGING INDUSTRY ASSOCIATION POLITICAL ACTION COMMITTEE-FORGING FORGINGPAC",
-   "connected_org": "FORGING INDUSTRY ASSOCIATION",
+   "connected_org": null,
    "org_type": "T",
    "type": "N",
    "designation": "U"
@@ -50541,7 +50549,7 @@
   {
    "id": "C00844266",
    "name": "BUILDING A COMPETITIVE KEYSTONE STATE (BACKS) PAC",
-   "connected_org": "MONTERO",
+   "connected_org": null,
    "org_type": null,
    "type": "N",
    "designation": "D"
@@ -50549,7 +50557,7 @@
   {
    "id": "C00844274",
    "name": "TEAM MONTERO",
-   "connected_org": "NONE",
+   "connected_org": null,
    "org_type": null,
    "type": "N",
    "designation": "J"
@@ -64717,7 +64725,7 @@
   {
    "id": "C00895516",
    "name": "LOUISIANA LEADERSHIP",
-   "connected_org": "FIELDS",
+   "connected_org": null,
    "org_type": null,
    "type": "N",
    "designation": "D"
@@ -76029,7 +76037,7 @@
   {
    "id": "C00937763",
    "name": "LEADING DEMOCRACY INC",
-   "connected_org": "NONE",
+   "connected_org": null,
    "org_type": null,
    "type": "O",
    "designation": "U"
@@ -77629,7 +77637,7 @@
   {
    "id": "C00943266",
    "name": "BLUEPRINT FOR AMERICA",
-   "connected_org": "NONE",
+   "connected_org": null,
    "org_type": null,
    "type": "O",
    "designation": "U"
@@ -79325,7 +79333,7 @@
   {
    "id": "C00948042",
    "name": "COMMON SENSE FOR AMERICA",
-   "connected_org": "NONE",
+   "connected_org": null,
    "org_type": null,
    "type": "N",
    "designation": "U"
@@ -80927,7 +80935,7 @@
    "name": "X-ENERGY EMPLOYEE PAC",
    "connected_org": null,
    "org_type": "C",
-   "type": "N",
+   "type": "Q",
    "designation": "U"
   },
   {
@@ -81341,7 +81349,7 @@
   {
    "id": "C00953547",
    "name": "SHORING UP REPUBLICAN FUTURES FUND (SURF FUND)",
-   "connected_org": "NONE",
+   "connected_org": null,
    "org_type": null,
    "type": "N",
    "designation": "J"

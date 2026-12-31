@@ -653,8 +653,8 @@
   "coverage_end": "2026-11-23T00:00:00",
   "receipts": 1553137.18,
   "amounts": {
-   "individuals_200_or_less": 313049.28,
-   "individuals_over_200": 465562.48,
+   "individuals_200_or_less": 314167.06,
+   "individuals_over_200": 464444.7,
    "pacs_and_parties": 394460.0,
    "candidate_own": 0.0,
    "transfers_from_authorized": 378611.47,
@@ -667,11 +667,11 @@
    ],
    [
     "Individuals giving more than $200",
-    40
+    39
    ],
    [
     "PACs and party committees",
-    33
+    34
    ],
    [
     "Candidate’s own money",
@@ -803,7 +803,7 @@
    "note": "Itemized donations from individuals (over $200), grouped by the employer donors listed, as spelled in FEC records. Retired, self-employed and not-employed entries are left out."
   }
  },
- "detail_fetched_ts": 1798134646.7001886,
+ "detail_fetched_ts": 1798743549.874926,
  "sources": {
   "summary": "FEC candidate summary file (weball)",
   "pac_contributions": "FEC contributions from committees to candidates (pas2), direct and in-kind contributions; outside spending from independent expenditures in the same file",
