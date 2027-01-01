@@ -5228,9 +5228,9 @@
     "party": "Republican",
     "status": "Challenger",
     "bioguide": null,
-    "receipts": 18960.0,
-    "cash_on_hand": 12.0,
-    "coverage_end": "11/23/2026"
+    "receipts": 19770.38,
+    "cash_on_hand": 0.0,
+    "coverage_end": "12/31/2026"
    },
    {
     "candidate_id": "H6CA43170",
@@ -7741,6 +7741,16 @@
     "coverage_end": "06/30/2025"
    },
    {
+    "candidate_id": "S4DE00094",
+    "name": "HANSEN, ERIC",
+    "party": "Democrat",
+    "status": "Challenger",
+    "bioguide": null,
+    "receipts": 0.0,
+    "cash_on_hand": 0.0,
+    "coverage_end": "01/09/2025"
+   },
+   {
     "candidate_id": "S8DE00079",
     "name": "CARPER, THOMAS R.",
     "party": "Democrat",
@@ -7759,16 +7769,6 @@
     "receipts": 0.0,
     "cash_on_hand": 471.26,
     "coverage_end": "09/30/2026"
-   },
-   {
-    "candidate_id": "S4DE00094",
-    "name": "HANSEN, ERIC",
-    "party": "Democrat",
-    "status": "",
-    "bioguide": null,
-    "receipts": 0.0,
-    "cash_on_hand": 0.0,
-    "coverage_end": "01/09/2025"
    }
   ],
   "FL-01": [
@@ -9374,8 +9374,8 @@
     "party": "Republican",
     "status": "Challenger",
     "bioguide": null,
-    "receipts": 277770.2,
-    "cash_on_hand": 25665.35,
+    "receipts": 284848.84,
+    "cash_on_hand": 6640.99,
     "coverage_end": "09/30/2026"
    },
    {
@@ -9825,7 +9825,7 @@
     "status": "Open seat",
     "bioguide": null,
     "receipts": 5442627.42,
-    "cash_on_hand": 34641.58,
+    "cash_on_hand": 0.0,
     "coverage_end": "11/23/2026"
    },
    {
@@ -12698,7 +12698,7 @@
     "candidate_id": "H6GU00059",
     "name": "TORRES, MARY CAMACHO",
     "party": "Republican",
-    "status": "",
+    "status": "Challenger",
     "bioguide": null,
     "receipts": 144035.47,
     "cash_on_hand": 1086.65,
@@ -15358,7 +15358,7 @@
     "candidate_id": "S6IL00730",
     "name": "BROWN, SEAN AMEDEE",
     "party": "Democrat",
-    "status": "",
+    "status": "Open seat",
     "bioguide": null,
     "receipts": 10216.99,
     "cash_on_hand": 538.49,
@@ -15946,9 +15946,9 @@
     "party": "Democrat",
     "status": "Challenger",
     "bioguide": null,
-    "receipts": 531922.62,
-    "cash_on_hand": 9258.36,
-    "coverage_end": "11/23/2026"
+    "receipts": 532438.5,
+    "cash_on_hand": 2357.0,
+    "coverage_end": "12/31/2026"
    },
    {
     "candidate_id": "H4IN08231",
@@ -17164,7 +17164,7 @@
     "candidate_id": "S6KY00393",
     "name": "WENZEL, DONALD RAY",
     "party": "Republican",
-    "status": "",
+    "status": "Open seat",
     "bioguide": null,
     "receipts": 2531.4,
     "cash_on_hand": 0.0,
@@ -17333,7 +17333,7 @@
     "status": "Challenger",
     "bioguide": null,
     "receipts": 7443.0,
-    "cash_on_hand": 3940.01,
+    "cash_on_hand": 743.09,
     "coverage_end": "11/23/2026"
    },
    {
@@ -18611,6 +18611,16 @@
     "coverage_end": "11/23/2026"
    },
    {
+    "candidate_id": "H6MD03508",
+    "name": "DYCHES, AUSTIN",
+    "party": "Democrat",
+    "status": "Challenger",
+    "bioguide": null,
+    "receipts": 8908.78,
+    "cash_on_hand": 2132.15,
+    "coverage_end": "06/30/2026"
+   },
+   {
     "candidate_id": "H6MD03292",
     "name": "SARBANES, JOHN P. MR.",
     "party": "Democrat",
@@ -19261,18 +19271,6 @@
     "coverage_end": "09/30/2026"
    }
   ],
-  "MD-AL": [
-   {
-    "candidate_id": "H6MD03508",
-    "name": "DYCHES, AUSTIN",
-    "party": "Democrat",
-    "status": "",
-    "bioguide": null,
-    "receipts": 8908.78,
-    "cash_on_hand": 2132.15,
-    "coverage_end": "06/30/2026"
-   }
-  ],
   "MD-SEN": [
    {
     "candidate_id": "S4MD00319",
@@ -19769,8 +19767,8 @@
     "status": "Challenger",
     "bioguide": null,
     "receipts": 61704.96,
-    "cash_on_hand": 39.69,
-    "coverage_end": "09/30/2026"
+    "cash_on_hand": 0.0,
+    "coverage_end": "12/30/2026"
    },
    {
     "candidate_id": "H6MI01259",
@@ -21044,7 +21042,7 @@
     "candidate_id": "S8MI00422",
     "name": "WILLIS, VALERIE LEE",
     "party": "Independent",
-    "status": "",
+    "status": "Open seat",
     "bioguide": null,
     "receipts": 0.0,
     "cash_on_hand": 0.0,
@@ -23184,7 +23182,7 @@
     "candidate_id": "S6MT00329",
     "name": "CALHOUN, LEE",
     "party": "Republican",
-    "status": "",
+    "status": "Open seat",
     "bioguide": null,
     "receipts": 8325.38,
     "cash_on_hand": 0.0,
@@ -25392,7 +25390,7 @@
     "candidate_id": "S6NH00190",
     "name": "SULLIVAN, JARED",
     "party": "Democrat",
-    "status": "",
+    "status": "Open seat",
     "bioguide": null,
     "receipts": 100112.19,
     "cash_on_hand": 0.0,
@@ -31716,9 +31714,9 @@
     "party": "Independent",
     "status": "Challenger",
     "bioguide": null,
-    "receipts": 15902.61,
-    "cash_on_hand": 1596.07,
-    "coverage_end": "10/14/2026"
+    "receipts": 19027.01,
+    "cash_on_hand": 451.99,
+    "coverage_end": "11/23/2026"
    },
    {
     "candidate_id": "S6OK04213",
@@ -32208,7 +32206,7 @@
     "candidate_id": "H6OR02314",
     "name": "QUINCE, PETER L",
     "party": "02",
-    "status": "",
+    "status": "Challenger",
     "bioguide": null,
     "receipts": 7919.38,
     "cash_on_hand": 6985.0,
@@ -34048,7 +34046,7 @@
     "bioguide": null,
     "receipts": 24658.68,
     "cash_on_hand": 0.0,
-    "coverage_end": "09/30/2026"
+    "coverage_end": "12/12/2026"
    },
    {
     "candidate_id": "H6SC04197",
@@ -35636,7 +35634,7 @@
     "candidate_id": "S4TN00534",
     "name": "MILLER-WATKINS, CIVIL",
     "party": "Democrat",
-    "status": "",
+    "status": "Challenger",
     "bioguide": null,
     "receipts": 7376.41,
     "cash_on_hand": 3713.3,
@@ -36962,7 +36960,7 @@
     "party": "Republican",
     "status": "Incumbent",
     "bioguide": "S000250",
-    "receipts": 1397073.12,
+    "receipts": 1392073.12,
     "cash_on_hand": 1044942.4,
     "coverage_end": "11/23/2026"
    },
@@ -39216,7 +39214,7 @@
     "candidate_id": "S6TX00586",
     "name": "SIMS, DANIEL M",
     "party": "Libertarian",
-    "status": "",
+    "status": "Challenger",
     "bioguide": null,
     "receipts": 11665.57,
     "cash_on_hand": 200.0,
@@ -39366,7 +39364,7 @@
     "candidate_id": "S4TX00441",
     "name": "AYERS, AVERY L",
     "party": "W",
-    "status": "",
+    "status": "Challenger",
     "bioguide": null,
     "receipts": 0.0,
     "cash_on_hand": 210.0,
@@ -43284,7 +43282,7 @@
     "candidate_id": "S6WV00204",
     "name": "WILSON, S. MARSHALL",
     "party": "CON",
-    "status": "",
+    "status": "Challenger",
     "bioguide": null,
     "receipts": 102863.84,
     "cash_on_hand": 341.0,
@@ -43314,7 +43312,7 @@
     "candidate_id": "S4WV00407",
     "name": "MCNULTY, JANET",
     "party": "Republican",
-    "status": "",
+    "status": "Challenger",
     "bioguide": null,
     "receipts": 6880.43,
     "cash_on_hand": 0.0,
@@ -43347,8 +43345,8 @@
     "status": "Challenger",
     "bioguide": null,
     "receipts": 0.0,
-    "cash_on_hand": 9583.91,
-    "coverage_end": "09/30/2026"
+    "cash_on_hand": 0.0,
+    "coverage_end": "12/31/2026"
    },
    {
     "candidate_id": "S4WV00399",
@@ -43367,8 +43365,8 @@
     "status": "Challenger",
     "bioguide": null,
     "receipts": 0.0,
-    "cash_on_hand": 9583.91,
-    "coverage_end": "09/30/2026"
+    "cash_on_hand": 0.0,
+    "coverage_end": "12/31/2026"
    },
    {
     "candidate_id": "S8WV00127",

@@ -1,5 +1,5 @@
 {
- "started": "2026-12-31 18:53:30 UTC",
+ "started": "2027-01-01 18:55:30 UTC",
  "run": "daily",
  "steps": {
   "members": {
@@ -8,23 +8,23 @@
   },
   "votes": {
    "ok": true,
-   "seconds": 320
+   "seconds": 318
   },
   "upcoming": {
    "ok": true,
-   "seconds": 17
+   "seconds": 64
   },
   "money": {
    "ok": true,
-   "seconds": 1115
+   "seconds": 1047
   },
   "bills": {
    "ok": true,
-   "seconds": 207
+   "seconds": 16
   },
   "lobbying": {
    "ok": true,
-   "seconds": 978
+   "seconds": 1919
   },
   "landing": {
    "ok": true,
@@ -32,11 +32,11 @@
   },
   "plain": {
    "ok": true,
-   "seconds": 14
+   "seconds": 11
   },
   "app": {
    "ok": true,
-   "seconds": 10
+   "seconds": 9
   },
   "app_map_detail": {
    "ok": false,
@@ -53,11 +53,11 @@
   "clerk.house.gov": 10,
   "www.senate.gov": 3,
   "docs.house.gov": 4,
-  "api.congress.gov": 136,
+  "api.congress.gov": 24,
   "www.fec.gov": 3,
-  "api.open.fec.gov": 843,
+  "api.open.fec.gov": 844,
   "lda.gov": 900,
   "www2.census.gov": 1
  },
- "finished": "2026-12-31 19:37:53 UTC"
+ "finished": "2027-01-01 19:51:56 UTC"
 }

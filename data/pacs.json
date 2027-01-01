@@ -35517,7 +35517,7 @@
   {
    "id": "C00728360",
    "name": "MOVEMENT VOTER PAC",
-   "connected_org": null,
+   "connected_org": "NONE",
    "org_type": null,
    "type": "V",
    "designation": "U"
@@ -43621,6 +43621,14 @@
   {
    "id": "C00800230",
    "name": "UNITED WE VOTE PAC",
+   "connected_org": "NONE",
+   "org_type": null,
+   "type": "N",
+   "designation": "U"
+  },
+  {
+   "id": "C00800232",
+   "name": "TAKE BACK SANIBEL",
    "connected_org": "NONE",
    "org_type": null,
    "type": "N",
